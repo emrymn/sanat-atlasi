@@ -70,6 +70,26 @@
     "inanc-cranach",
     "inanc-michelangelo"
    ]
+  },
+  {
+   "id": "olumler",
+   "ad": "Ölümler",
+   "aciklama": "Sanatçıların son ayları: neyin yarım kaldığı, kimin yanlarında olduğu, ölümün ardından eserlerine ne olduğu. Nedeni tartışmalıysa kimin ne zaman ne dediğiyle.",
+   "bolumler": [
+    "olumler-raphael",
+    "olumler-caravaggio",
+    "olumler-van-gogh"
+   ]
+  },
+  {
+   "id": "kiskanclik",
+   "ad": "Kıskançlık",
+   "aciklama": "Sanatçılar arasındaki sessiz, çoğu zaman tek taraflı kırgınlıklar. Kıskançlık ancak bir söz ya da tanıkla kanıtlanıyorsa anlatılır.",
+   "bolumler": [
+    "kiskanclik-michelangelo-raphael",
+    "kiskanclik-manet-monet",
+    "kiskanclik-vasari"
+   ]
   }
  ],
  "bolumler": {
@@ -2778,6 +2798,787 @@
     }
    ],
    "kelime": 1120,
+   "model": "gemini-4-neon (Gemini uygulaması, Görev)",
+   "denetci": "Gemini + Claude",
+   "olusturma": "2026-11-28"
+  },
+  "olumler-raphael": {
+   "dizi": "olumler",
+   "baslik": "Raphael'in Ölümü",
+   "alt_baslik": "Otuz yedi yaşında, Roma'nın en aranan ressamı ve Aziz Petrus'un başmimarıyken ölen ustanın ardından yarım kalan büyük düşler",
+   "sanatcilar": [
+    "raphael"
+   ],
+   "giris": [
+    "6 Nisan 1520 akşamı, güneş battıktan yaklaşık üç saat sonra, Roma'daki zarif sarayında otuz yedi yaşındaki Raffaello Sanzio son nefesini verdi. O gün Katolik takviminde Kutsal Cuma idi. Ertesi sabah Mantua elçisi Pandolfo Pico, Düşes Isabella d'Este'ye yazdığı mektupta Roma'da başka hiçbir şeyin konuşulmadığını bildirdi. Venedikli soylu Marcantonio Michiel ise günlüğüne, yalnızca ressamların değil tüm bilginlerin ve edebiyatçıların yas tuttuğunu kaydetti.",
+    "Raphael öldüğünde kariyerinin doruğundaydı. Yalnızca Vatikan'ın en ünlü ressamı değil, yeni Aziz Petrus Bazilikası'nın başmimarı, Roma'nın antik kalıntılarından sorumlu görevlisi ve elli kişiyi aşan dev bir atölyenin yöneticisiydi. Ansızın gelen bu ölüm, kentin ortasında yarım kalmış saraylar, haritalar ve sunak panoları bıraktı. Peki o son aylarda masasında neler duruyordu, yarım kalan işlerini kimler tamamladı ve doğduğu gün öldü anlatısı neden bu kadar çabuk yayıldı?"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Roma'yı Yeniden Kuran Atölye",
+     "yillar": "1514–1519",
+     "paragraflar": [
+      "1483 doğumlu Raphael, 1508 sonunda yirmi beş yaşındayken Papa İkinci Julius tarafından Roma'ya çağrıldığında kentin en hızlı yükselen ustası olmuştu. 1514'te, otuz bir yaşındayken, hamisi ve hemşehrisi Donato Bramante'nin ölümüyle Papa Onuncu Leo onu yeni Aziz Petrus Bazilikası'nın başmimarı atadı. Artık yalnızca fırça tutmuyordu; Bramante'nin merkezi kilise tasarımını Latin haçı biçiminde uzunlamasına bir plana dönüştürmeye girişti. Aynı yıllarda Kardinal Giulio de' Medici için Monte Mario yamacında görkemli Villa Madama'yı tasarlamaya başladı ve Vatikan'daki dördüncü papalık odası olan Konstantin Salonu'nun ilk çizimlerini hazırladı.",
+      "Papa Onuncu Leo, 1515'te ona Roma'daki antik yazıtlı mermerleri denetleme ve koruma yetkisi verdi. 1519'da Raphael, yakın dostu diplomat ve yazar Baldassare Castiglione ile birlikte Papa'ya ünlü bir mektup kaleme aldı. Mektupta antik Roma'nın yıkıntılarını ölçerek kentin eksiksiz bir arkeolojik çizim haritasını çıkarmayı öneriyordu. Baldassare Castiglione'nin Portresi'ne baktığınızda, bu iki insan arasındaki dingin entelektüel yakınlığı hemen hissedersiniz: yumuşak gri ve siyah tonlar içinde sakin bakışlı dost, yalnızca bir diplomat değil, Raphael'in antik Roma düşünün ortağıdır.",
+      "Ölüm gününde Marcantonio Michiel'in günlüğüne düştüğü not, bu projenin Roma'da ne kadar önemsendiğini gösterir. Michiel, bütün edebiyatçıların özellikle antik Roma tasvirinin ve haritasının yarım kalmasına kahrolduğunu yazar. Raphael'in evinde ve atölyesinde aynı anda mimari çizimler, duvar halısı kartonları, saray planları ve portreler ilerliyordu; onun yokluğu tek bir ressamın değil, bütün bir kültürel projenin aniden durması anlamına geliyordu."
+     ],
+     "eserler": [
+      {
+       "sanatci": "raphael",
+       "qid": "Q546977",
+       "bag": "1514 ile 1515 civarında boyanan Baldassare Castiglione'nin Portresi, Raphael'in 1519'da Papa Onuncu Leo'ya yazdığı antik Roma mektubundaki en yakın çalışma arkadaşını dingin bir gerçekçilikle gösterir."
+      }
+     ]
+    },
+    {
+     "baslik": "Kısa Süren Ateş ve Ölümün Nedeni",
+     "yillar": "1518–1520",
+     "paragraflar": [
+      "1518 ile 1519 arasında boyadığı X. Leo'nun Portresi, Raphael'in son yıllarındaki gücü ve yoğunluğu yansıtır. Kızıl kadifeler içinde oturan Papa Onuncu Leo, masanın üzerindeki tezhipli elyazmasını bir büyüteçle incelerken yanında iki kardinal durur; bunlardan biri, ileride Papa Yedinci Clemens olacak ve Raphael'e son büyük tablosunu sipariş etmiş olan Kardinal Giulio de' Medici'dir. Papa, ressamına büyük değer veriyordu; Mart 1520 sonunda Raphael yüksek ateşle yatağa düştüğünde, çağdaş kayıtlara göre Papa sağlığını sormak için defalarca adam gönderdi.",
+      "Çağdaş mektuplar hastalığın sekiz ila on beş gün sürdüğünü ve yüksek, kesintisiz bir ateşle ilerlediğini bildirir. Ferrara Dükü'nün Roma'daki temsilcisi Alfonso Paolucci, 7 Nisan 1520 tarihli mektubunda on beş günlük bir hastalıktan söz eder. Ateşe karşın Raphael'in bilinci son günlere dek açıktı; mallarını dağıttı, vasiyetini yazdırdı ve cenaze yerini kendi seçti. Ancak ölümün kesin nedeni hiçbir çağdaş belgede açıkça adlandırılmadı.",
+      "Otuz yıl sonra, 1550'de Yaşamlar kitabını yayımlayan Giorgio Vasari, Raphael'in tutkulu bir gecenin ardından şiddetli ateşe yakalandığını, bunu hekimlerden gizlediğini ve hekimlerin yanlış teşhisle kan alarak onu büsbütün tükettiğini anlattı. Bu satırlar yüzyıllar boyunca frengi söylentilerine kapı araladı. Temmuz 2020'de Milano-Bicocca Üniversitesi tıp tarihçileri, çağdaş belirtilerin frengi, tifo ya da sıtmadan çok zatürreye işaret ettiğini ve akciğer hastalığında uygulanan yanlış kan almanın ölümü hızlandırmış olabileceğini öne sürdü. Başka araştırmacılar farklı enfeksiyon olasılıklarını da tartıştı; ancak elde kesin tıbbi kanıt olmadığı için Raphael'in ölüm nedeni bugün hâlâ kesin bilinmiyor."
+     ],
+     "eserler": [
+      {
+       "sanatci": "raphael",
+       "qid": "Q2610729",
+       "bag": "1518 civarındaki X. Leo'nun Portresi, Raphael'i Aziz Petrus'un başmimarı yapan Papa Onuncu Leo ile son büyük tablosu Başkalaşım'ı sipariş eden Kardinal Giulio de' Medici'yi bir arada gösterir."
+      }
+     ]
+    },
+    {
+     "baslik": "Kutsal Cuma Anlatısı ve Söylentiler",
+     "yillar": "1518–1520",
+     "paragraflar": [
+      "Raphael'in ölümünün hemen ardından, hayatıyla ilgili simgesel bir anlatı hızla yerleşti. Marcantonio Michiel aynı gece günlüğüne onun doğum gününe denk gelen Kutsal Cuma akşamı öldüğünü yazdı; Pantheon'daki mezar yazıtı da 6 Nisan 1483'te doğup 6 Nisan 1520'de öldüğünü kayda geçirdi. Oysa 1483 yılında Kutsal Cuma, 6 Nisan'a değil 28 Mart'a denk geliyordu. Bu yüzden tarihçiler onun 28 Mart'ta mı yoksa 6 Nisan'da mı doğduğu konusunda hâlâ görüş ayrılığı içindedir.",
+      "Aynı dönemde ressamın özel hayatı da söylentilere karıştı. Raphael, güçlü hamilerinden Kardinal Bernardo Dovizi da Bibbiena'nın yeğeni Maria Bibbiena ile nişanlıydı; ancak düğün yıllarca ertelendi ve Maria, Raphael'den önce hayata veda etti. Öte yandan Raphael'in 1518 ile 1519 arasında boyadığı ve sol kolundaki bilekliğe kendi adını yazdığı Fırıncı Kızı tablosu, sonradan La Fornarina adıyla anıldı ve Sienalı bir fırıncının kızı olan Margherita Luti ile gizli bir aşk yaşadığı anlatıldı.",
+      "Fırıncı Kızı tablosuna yakından baktığınızda, doğrudan izleyiciye bakan yarı çıplak genç kadının kolundaki ince şeritte Raphael Urbinas imzasını görürsünüz. Tablo gerçekten de kişisel bir yakınlık duygusu taşır; ancak modelin Margherita Luti olduğu ya da Raphael'in bu yüzden evlenmeyi ertelediği çağdaş belgelerle doğrulanmış değildir. Yine de bu gizemli portre, Vasari'nin aşk hikâyeleriyle birleşince ölümünün etrafındaki romantik efsaneyi besledi."
+     ],
+     "eserler": [
+      {
+       "sanatci": "raphael",
+       "qid": "Q153441",
+       "bag": "1518 ile 1519 arasında boyanan Fırıncı Kızı, kadının kolundaki Raphael imzasıyla kişisel bir bağa işaret eder, ancak modelin Margherita Luti olduğu anlatısı belgeye dayanmayan bir söylentidir."
+      }
+     ]
+    },
+    {
+     "baslik": "Başkalaşım, Pantheon ve Kalanlar",
+     "yillar": "1520–1833",
+     "paragraflar": [
+      "Raphael son yıllarında Kardinal Giulio de' Medici'nin Fransa'daki Narbonne Katedrali için sipariş ettiği Başkalaşım üzerinde çalışıyordu. Bu sipariş aynı zamanda sessiz bir yarıştı: kardinal, aynı katedral için Venedikli Sebastiano del Piombo'ya da Lazarus'un Dirilişi tablosunu vermiş, Floransa'daki Michelangelo ise Raphael'e karşı Sebastiano'ya çizimler göndererek destek olmuştu. Başkalaşım'a baktığınızda iki ayrı dünyayı tek panoda görürsünüz: yukarıda ışıklar içinde yükselen İsa, aşağıda ise karanlık bir karmaşa içinde iyileştirilmeyi bekleyen çocuk ve şaşkın havariler.",
+      "Giorgio Vasari, Raphael öldüğünde Başkalaşım tablosunun yatağının başucuna konduğunu ve cenazesinde sergilendiğini anlatır. Tablo tümüyle bitmemişti; alt bölümdeki bazı ayrıntılar öğrencisi Giulio Romano ve atölye yardımcıları tarafından tamamlandı. Kardinal Giulio de' Medici, ustanın bu son eserini Fransa'ya göndermekten vazgeçip Roma'da tuttu ve San Pietro in Montorio Kilisesi'nin ana sunağına yerleştirdi. Raphael'in baş öğrencileri Giulio Romano ile Gianfrancesco Penni ise atölyenin mirasını devralıp Vatikan'daki Konstantin Salonu'nun fresklerini 1520 ile 1524 arasında ustanın taslaklarına dayanarak tamamladılar; buna karşılık Villa Madama ve antik Roma haritası hiçbir zaman tasarlandığı gibi bitirilemedi.",
+      "Raphael, kendi vasiyeti doğrultusunda antik Roma'nın en görkemli tapınağı olan Pantheon'a gömüldü. Lahdinin üzerine, dostu hümanist Pietro Bembo'ya atfedilen ünlü Latince beyit kazındı: Burada Raphael yatar; o yaşarken her şeyin ulu anası Doğa yenilmekten korktu, o ölürken kendisi de ölmekten korktu. Yüzlerce yıl sonra, 14 Eylül 1833'te kemiklerinin gerçekten orada olup olmadığını doğrulamak için mezar açıldı ve kafatasının alçı kalıbı çıkarıldı; 2020'de bu kalıptan yapılan üç boyutlu yüz çalışması mezarın gerçekten ona ait olduğu görüşünü destekledi."
+     ],
+     "eserler": [
+      {
+       "sanatci": "raphael",
+       "qid": "Q2344437",
+       "bag": "1516 ile 1520 arasında boyanan Başkalaşım, Raphael'in ölümüyle yarım kalıp atölyesince tamamlanan ve Vasari'nin anlatısına göre cenazesinde başucuna konan son büyük eseridir."
+      }
+     ]
+    }
+   ],
+   "kapanis": [
+    "6 Nisan 1520'de kapanan yalnızca otuz yedi yıllık bir ömür değildi; Roma'yı hem yeni yapılarıyla hem de antik mirasıyla yeniden kurmayı amaçlayan dev bir atölye bir gecede başsız kaldı. Michelangelo yetmişlerini ve seksenlerini görürken, Raphael'in sanatı iki on yıla sığan bir yoğunlukla yarım kaldı. Doğduğu gün öldü anlatısı ve aşk söylentileri yüzyıllarca dilden dile dolaşsa da, asıl izini bırakan şey Pantheon'daki sakin lahdi, öğrencilerinin tamamladığı Vatikan duvarları ve yarım kalmış hâliyle bile Roma'dan gönderilmeye kıyılamayan Başkalaşım oldu."
+   ],
+   "kaynaklar": [
+    {
+     "baslik": "The National Gallery, London — A brief introduction to Raphael's life and times",
+     "adres": "https://www.nationalgallery.org.uk/exhibitions/past/the-credit-suisse-exhibition-raphael/a-brief-introduction-to-raphael-s-life-and-times"
+    },
+    {
+     "baslik": "The National Gallery, London — Sebastiano del Piombo, The Raising of Lazarus",
+     "adres": "https://www.nationalgallery.org.uk/paintings/sebastiano-del-piombo-incorporating-designs-by-michelangelo-the-raising-of-lazarus"
+    },
+    {
+     "baslik": "The Open University (Shearman) — Diary of Marcantonio Michiel, 6 April 1520",
+     "adres": "https://www.open.edu/openlearn/mod/resource/view.php?id=31741"
+    },
+    {
+     "baslik": "The Open University (Shearman) — Epitaph for Raphael's Tomb, c. 1520",
+     "adres": "https://www.open.edu/openlearn/mod/resource/view.php?id=31740"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Raphael: Last years in Rome",
+     "adres": "https://www.britannica.com/biography/Raphael-Italian-painter-and-architect/Last-years-in-Rome"
+    },
+    {
+     "baslik": "The Guardian — Medical error led to painter Raphael's death, study finds (2020)",
+     "adres": "https://www.theguardian.com/artanddesign/2020/jul/17/medical-error-lead-to-painter-raphaels-death-study-finds"
+    },
+    {
+     "baslik": "Musei Vaticani — Raffaello Sanzio, The Transfiguration",
+     "adres": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/la-pinacoteca/sala-viii---secolo-xvi/raffaello-sanzio--trasfigurazione.html"
+    },
+    {
+     "baslik": "Musei Vaticani — From Raphael to Laureti (Sala di Costantino Restoration)",
+     "adres": "https://www.museivaticani.va/content/museivaticani/en/eventi-e-novita/iniziative/il-giovedi-dei-musei/2025/restauro-sala-costantino-raffaello.html"
+    },
+    {
+     "baslik": "Factum Arte — The tomb of Raphael in the Pantheon (1833 Exhumation)",
+     "adres": "https://www.factum-arte.com/pag/1578/the-tomb-of-raphael-in-the-pantheon"
+    },
+    {
+     "baslik": "Royal Collection Trust — The plan and elevation of Villa Madama",
+     "adres": "https://www.rct.uk/collection/854175/the-plan-and-elevation-of-villa-madama"
+    }
+   ],
+   "kelime": 1068,
+   "model": "gemini-4-neon (Gemini uygulaması, Görev)",
+   "denetci": "Gemini + Claude",
+   "olusturma": "2026-11-28"
+  },
+  "olumler-caravaggio": {
+   "dizi": "olumler",
+   "baslik": "Caravaggio'nun Ölümü",
+   "alt_baslik": "Papa'nın affını almak için Napoli'den Roma'ya doğru yola çıkan ressam neden kente hiç ulaşamadı",
+   "sanatcilar": [
+    "caravaggio"
+   ],
+   "giris": [
+    "Temmuz 1610 ortasında, Toskana kıyısındaki küçük İspanyol garnizonu Porto Ercole'ye ateşler içinde bir yolcu ulaştı. Otuz sekiz yaşındaki Michelangelo Merisi da Caravaggio, dört yıllık kaçak hayatının ardından nihayet Roma'ya dönmek ve Papa Beşinci Paulus'tan af almak için Napoli'den gemiye binmişti. Ancak birkaç gün önce Roma'nın kuzeyindeki Palo limanında tutuklanmış, para ödeyip serbest kaldığında ise tablolarını taşıyan feluka çoktan demir almıştı.",
+    "18 Temmuz 1610'da Porto Ercole'de öldüğünde, geride hem yarım kalmış bir dönüş hikâyesi hem de dört yüzyıl sürecek bir tartışma bıraktı. İtalya'nın en çok konuşulan ressamı neden Roma'nın eşiğinde tek başına can verdi, ölümünün gerçek nedeni hakkında çağdaş belgeler ne söylüyor ve peşinden koştuğu o son tabloların başına ne geldi?"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Malta'dan Sicilya'ya Kaçış",
+     "yillar": "1606–1609",
+     "paragraflar": [
+      "1571 doğumlu Caravaggio'nun dört yıllık sürgünü, 28 Mayıs 1606'da Roma'da Ranuccio Tomassoni'yi bir kavgada öldürüp hakkında idam kararı çıkarılmasıyla başlamıştı. Önce Colonna ailesinin korumasındaki topraklara, ardından Napoli'ye sığındı. Napoli'de kısa sürede büyük kilise siparişleri aldı; ancak aklı hep Roma'ya dönmekteydi. Temmuz 1607'de, Malta Şövalyeleri'ne katılmanın papalık affını kolaylaştıracağı umuduyla adaya geçti. Büyük Üstat Alof de Wignacourt, Caravaggio'nun sanatına hayran kalarak Papa Beşinci Paulus'tan özel izin aldı ve ressam 14 Temmuz 1608'de otuz altı yaşında tarikat şövalyesi kabul edildi.",
+      "Malta'da tarikat kilisesinin hitabet salonu için en büyük tuvalini, Vaftizci Yahya'nın Boynunun Vurulması'nı boyadı. Tuvale baktığınızda neredeyse boş ve karanlık bir hapishane avlusunda yere yatırılmış azizin boynundan akan kanı, celladın işini bitirmek için belindeki bıçağa uzanışını ve parmaklıkların ardından bakan iki mahkûmu görürsünüz. Caravaggio hayatında yalnızca bu tek tabloyu imzaladı ve yeni şövalyelik unvanıyla adını doğrudan o kırmızı kanın içine yazdı. Ancak bu itibar yalnızca haftalar sürdü: 18 Ağustos 1608 gecesi üst rütbeli şövalye Giovanni Rodomonte Roero'nun yaralandığı bir kavgaya karıştı ve Fort St. Angelo zindanına atıldı.",
+      "Ekim 1608 başında kaleden gizlice kaçıp bir tekneyle Sicilya'ya geçti. 1 Aralık 1608'de tarikat meclisi, tam da onun Vaftizci Yahya'nın Boynunun Vurulması tablosunun önünde toplandı ve Caravaggio'yu çürümüş ve kokuşmuş bir uzuv ilan ederek gıyabında tarikattan attı. Siraküza, Messina ve Palermo'da geçirdiği aylarda Azize Lucia'nın Gömülüşü ve Lazarus'un Dirilişi gibi kasvetli sunak panoları boyadı; artık hem Roma adaletinin hem de Malta'dan gelecek bir intikamın gölgesinde yaşıyordu."
+     ],
+     "eserler": [
+      {
+       "sanatci": "caravaggio",
+       "qid": "Q2727560",
+       "bag": "1608'de Malta'da boyanan Vaftizci Yahya'nın Boynunun Vurulması, Caravaggio'nun imzaladığı tek tablodur ve birkaç ay sonra tarikattan atılma töreni tam bu eserin önünde yapılmıştır."
+      }
+     ]
+    },
+    {
+     "baslik": "Napoli'de Pusu ve Son Tablolar",
+     "yillar": "1609–1610",
+     "paragraflar": [
+      "Caravaggio 1609 sonbaharında yeniden Napoli'ye döndü ve eski hamisi Marchesa Costanza Colonna'nın sarayına yerleşti. Artık resim dili belirgin biçimde koyulaşmış, figürler yoğun gölgelerin içine çekilmiş, renk yelpazesi daralmıştı. Malta ya da ikinci Napoli dönemine tarihlenen Meryem'e Müjde tablosuna baktığınızda, geniş karanlık boşluk içinden süzülen meleğin ve yere eğilen Meryem'in üzerindeki o yalın, ağır hüznü hemen fark edersiniz. Ancak Napoli de onun için güvenli değildi.",
+      "Ekim 1609'da Osteria del Cerriglio meyhanesinin dışında silahlı adamların pususuna düştü ve yüzünden ağır biçimde yaralandı. Saldırganların kimliği hiçbir belgede yer almadı; yüz kesmek geleneksel bir onur intikamı olduğu için pek çok tarihçi, Malta'da yaralanan şövalyenin çevresini akla getirir. Yara öylesine ağırdı ki Roma'da Caravaggio'nun öldüğü söylentisi dolaştı ve ressam aylarca kendine gelemedi.",
+      "İyileşme döneminde bilinen son belgelenmiş eseri olan Aziz Ursula'nın Şehitliği'ni Cenovalı soylu Marcantonio Doria için tamamladı. Doria'nın Napoli'deki temsilcisinin mektuplarıyla izlenen bu tablo, 27 Mayıs 1610'da gemiyle yola çıkarıldı ve 18 Haziran'da Cenova'ya ulaştı. Tuvalde göğsünden okla vurulan azizenin hemen arkasında, karanlığın içinden çaresizce bakan yüz Caravaggio'nun kendi otoportresidir. Fırça vuruşları önceki yıllarına kıyasla daha hızlı, daha gergin ve acelecidir; sanki zamanının daraldığını hissetmektedir."
+     ],
+     "eserler": [
+      {
+       "sanatci": "caravaggio",
+       "qid": "Q1448728",
+       "bag": "1608 ile 1610 arasına tarihlenen Meryem'e Müjde, Caravaggio'nun sürgün yıllarındaki koyulaşan paletini ve yalınlaşan karanlık mekân kurgusunu yansıtır."
+      }
+     ]
+    },
+    {
+     "baslik": "Palo, Porto Ercole ve Bitmeyen Tartışma",
+     "yillar": "1610–2018",
+     "paragraflar": [
+      "1610 yazında Costanza Colonna'nın da desteğiyle Papa Beşinci Paulus'un yeğeni Kardinal Scipione Borghese üzerinden af görüşmeleri olgunlaştı. Caravaggio Temmuz 1610 başında bir felukaya binerek Roma yönüne açıldı. Napoli'deki papalık temsilcisi Deodato Gentile'nin 29 Temmuz 1610'da Kardinal Borghese'ye yazdığı mektuba göre, teknede Kardinal'e sunulacak iki Vaftizci Yahya ve bir Mecdelli Meryem tablosu vardı. Sanat tarihçilerinin büyük bölümü, en geç 1613'te Borghese koleksiyonuna giren Davut ve Golyat'ın Başı'nın da bu af yakarışının bir parçası olduğunu düşünür. Tabloya baktığınızda, genç Davut'un zaferle değil derin bir kederle tuttuğu kesik Golyat başının Caravaggio'nun kendi yüzü olduğunu görürsünüz; kılıçtaki harfler ise alçakgönüllülük kibri öldürür sözüne yorulur.",
+      "Ancak yolculuk Roma'ya varmadan koptu. Caravaggio, Roma'nın kuzeyindeki Palo limanında kimlik karışıklığı ya da belge eksikliği yüzünden tutuklandı. Ödeme yapıp serbest bırakıldığında feluka tablolarla birlikte ayrılmış ve Napoli'ye doğru geri dönmüştü. Caravaggio temmuz sıcağında Toskana kıyısındaki Porto Ercole'ye ulaştı ve 18 Temmuz 1610'da, kimi kaynaklara göre bir gün sonra, otuz sekiz yaşında öldü. Önce Procida'da öldüğü söylentisi yayıldıysa da Deodato Gentile 29 Temmuz tarihli mektubunda bunun yanlış olduğunu ve ölümün Porto Ercole'de gerçekleştiğini bildirdi. Rakibi Giovanni Baglione 1642'de onun yaşadığı gibi sefilce öldüğünü yazdı; Giovanni Pietro Bellori ise 1672'de yakıcı güneş altında sahilde dolaştıktan sonra kötücül bir ateşe yenik düştüğünü anlattı. Papanın affının ölümüne yakın günlerde çıkmak üzere olduğu belirtilse de Caravaggio bu haberi hiç göremedi.",
+      "Ölüm nedeni dört yüzyıldır tartışmalıdır. Çağdaş tanıklar ve erken biyografiler yüksek ateşi ya da sıtmayı işaret eder. 2010 yılında Silvano Vinceti liderliğindeki ekip, Porto Ercole mezarlığında bulunan bazı kemiklerin yüksek olasılıkla Caravaggio'ya ait olduğunu ve boyalardan gelen kurşun düzeyiyle birlikte enfekte yaralar ve güneş çarpmasının ölümü getirdiğini öne sürdü. 2018'de Marsilya merkezli Fransız ve İtalyan bir bilim ekibi ise aynı kalıntıların diş özünde sıtma veya frengi izine rastlamadığını, buna karşılık bir kavgada alınan yaradan kaynaklanan stafilokok sepsisi bulgularını saptadığını açıkladı. Ancak pek çok sanat tarihçisi bu kemiklerin gerçekten Caravaggio'ya ait olduğunun kesinleşmediğini vurgular; Malta Şövalyeleri veya Tomassoni çevresince öldürüldüğü tezi de kanıtlanamamıştır. Kesin ölüm nedeni bugün hâlâ bilinmemektedir.",
+      "Ölümünün ardından teknedeki tablolar Napoli'ye, Costanza Colonna'nın sarayına geri döndü. Malta Şövalyeleri'nin temsilcisi, Caravaggio eski bir tarikat üyesi olduğu gerekçesiyle tablolara el koymaya çalıştıysa da Napoli Genel Valisi buna engel oldu. Bir yıl sonra, Ağustos 1611'de Vaftizci Yahya tablosu, en geç 1613'te ise Davut ve Golyat'ın Başı Kardinal Scipione Borghese'nin Roma'daki koleksiyonuna ulaştı. Caravaggio'nun bedeni Roma'ya hiç giremedi; ama affını dilemek için boyadığı karanlık yüzü kentin en görkemli galerisine yerleşti."
+     ],
+     "eserler": [
+      {
+       "sanatci": "caravaggio",
+       "qid": "Q2627056",
+       "bag": "Galleria Borghese'deki Davut ve Golyat'ın Başı, Golyat'ın kesik başında Caravaggio'nun kendi yüzünü taşımasıyla Papa'dan af dileğinin en çarpıcı görsel belgesi olarak okunur."
+      }
+     ]
+    }
+   ],
+   "kapanis": [
+    "Caravaggio'nun ölümü, sürgün yıllarındaki o amansız koşuşturmanın ani bir kopuşudur. Temmuz 1610'da Porto Ercole'de işaretsiz bir mezara uzanan son günleri hakkında ateş, yara enfeksiyonu, kurşun ya da suikast tezleri hâlâ konuşulsa da elimizdeki en sağlam tanıklık son dört yılda boyadığı tuvallerdir. Roma'ya bir daha adım atamayan ressam, Malta'daki kanla imzalanmış infazdan Napoli'deki okla vurulan azizeye ve Galleria Borghese'deki kesik başa kadar kendi korkusunu, pişmanlığını ve af arayışını karanlığın içinden bugüne bıraktı.",
+    "Aradan dört yüzyıl geçse de bu son yolculuk sanat tarihinin en çok sorulan düğümlerinden biri olmayı sürdürüyor. Çünkü Porto Ercole'de yarım kalan şey yalnızca otuz sekiz yaşındaki bir ressamın ömrü değildi; Avrupa resminde ışığı ve gölgeyi kökten değiştiren bir ustanın Roma'ya dönüp yeni bir sayfa açma ihtimaliydi."
+   ],
+   "kaynaklar": [
+    {
+     "baslik": "Galleria Borghese — David with the Head of Goliath (Catalogue Entry)",
+     "adres": "https://www.collezionegalleriaborghese.it/en/opere/david-with-the-head-of-goliath"
+    },
+    {
+     "baslik": "Galleria Borghese — Saint John the Baptist (Deodato Gentile Letters)",
+     "adres": "https://www.collezionegalleriaborghese.it/en/opere/saint-john-the-baptist"
+    },
+    {
+     "baslik": "The Metropolitan Museum of Art — Caravaggio's Final Days",
+     "adres": "https://www.metmuseum.org/perspectives/caravaggio-final-days"
+    },
+    {
+     "baslik": "The National Gallery, London — The Last Caravaggio (The Martyrdom of Saint Ursula)",
+     "adres": "https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/the-last-caravaggio"
+    },
+    {
+     "baslik": "Musée des Beaux-Arts de Nancy — L'Annonciation du Caravage",
+     "adres": "https://musee-des-beaux-arts.nancy.fr/les-expositions/expositions-passees/detail-exposition-passee?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bnews%5D=418&cHash=a7c19655cfea3b6d3e27b0507fa53e7c"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Caravaggio: Naples, Malta, Sicily, Naples, Porto Ercole (1606–10)",
+     "adres": "https://www.britannica.com/biography/Caravaggio/Naples-Malta-Sicily-Naples-Porto-Ercole-1606-10"
+    },
+    {
+     "baslik": "The Guardian — The mystery of Caravaggio's death solved at last (2010 Silvano Vinceti)",
+     "adres": "https://www.theguardian.com/artanddesign/2010/jun/16/caravaggio-italy-remains-ravenna-art"
+    },
+    {
+     "baslik": "Smithsonian Magazine — Caravaggio May Have Died of Infected Sword Wound (2018 Study)",
+     "adres": "https://www.smithsonianmag.com/smart-news/caravaggio-may-have-died-infected-sword-wound-not-syphilis-180970374/"
+    },
+    {
+     "baslik": "St John's Co-Cathedral, Valletta — Caravaggio in Malta",
+     "adres": "https://www.stjohnscocathedral.com/the-co-cathedral/caravaggio/"
+    }
+   ],
+   "kelime": 1034,
+   "model": "gemini-4-neon (Gemini uygulaması, Görev)",
+   "denetci": "Gemini + Claude",
+   "olusturma": "2026-11-28"
+  },
+  "olumler-van-gogh": {
+   "dizi": "olumler",
+   "baslik": "Van Gogh'un Ölümü",
+   "alt_baslik": "Auvers'deki yetmiş günde yetmişten fazla eser boyayan ressamı ölüme götüren 27 Temmuz akşamı hakkında belgeler ne söylüyor",
+   "sanatcilar": [
+    "vincent-van-gogh"
+   ],
+   "giris": [
+    "27 Temmuz 1890 Pazar akşamı, güneşin batışından sonra Auvers-sur-Oise köyündeki Ravoux Hanı'nın yemek masasında bir sandalye boş kaldı. Otuz yedi yaşındaki Vincent van Gogh her zaman saatinde dönen düzenli bir konuktu; bu yüzden hancı ailesi hemen endişelendi. Saat dokuz sularında kapı açıldı ve Vincent karnını tutarak, zorlukla yürüyerek merdivenlerden beş numaralı küçük çatı odasına çıktı. Hancı Arthur Ravoux ne olduğunu sorduğunda, Vincent kendini öldürmeye çalıştığını söyledi.",
+    "Oysa yalnızca iki ay önce, büyük bir umutla geldiği bu sakin Fransız köyünde yetmiş günde yetmişten fazla tablo boyamıştı. İki gün sonra kardeşi Theo'nun yanında hayata veda eden Van Gogh'un son haftalarında neler yaşandı, Kargalı Buğday Tarlası gerçekten son tablosu muydu ve son yıllarda çok konuşulan kaza kurşunu tezi karşısında belgeler ne diyor?"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Auvers'de Yetmiş Gün ve Yeni Bir Tempo",
+     "yillar": "Mayıs–Haziran 1890",
+     "paragraflar": [
+      "1853 doğumlu Vincent van Gogh, güney Fransa'daki Saint-Rémy akıl hastanesinde geçirdiği bir yılın ardından kuzeye, Paris'te yaşayan kardeşi Theo'ya yakın olmaya karar verdi. 16 Mayıs 1890'da hastaneden ayrıldı ve 20 Mayıs'ta Paris'in yaklaşık otuz kilometre kuzeyindeki sanatçılar köyü Auvers-sur-Oise'a ulaştı. Ravoux Hanı'nda yemek dâhil günde üç buçuk franga yedi metrekarelik mütevazı bir çatı odası kiraladı; gün ışığından yararlanarak neredeyse her gün bir tablo boyamaya başladı.",
+      "Köyde ona göz kulak olması için önerilen homeopatik hekim Doktor Paul Gachet ile hemen dost oldu. Kendisi de amatör ressam ve gravürcü olan Gachet, Vincent'ı ilaçtan çok resim yapmaya teşvik etti. Haziran 1890'da boyadığı Doktor Gachet'nin Portresi'ne baktığınızda, başını eline yaslamış hekimin yüzündeki durgun kederi ve önündeki yüksükotu çiçeğini hemen görürsünüz. Aynı günlerde boyadığı Auvers'deki Kilise ise derin kobalt mavisi bir gökyüzü altında mor gölgelerle titreşir; Vincent mektubunda bu yapının ona Hollanda'daki çocukluk yıllarını hatırlattığını yazdı.",
+      "8 Haziran'da Theo, eşi Jo van Gogh-Bonger ve yeni doğan oğulları Vincent Willem köye gelip mutlu bir gün geçirdiler. Dışarıdan bakıldığında Vincent'ın sağlığı toparlanıyor, fırçası hiç olmadığı kadar verimli çalışıyordu. Yetmiş güne yetmişten fazla tablo ve otuzdan fazla çizim sığdırdı; ancak bu yoğun üretim, yaklaşan kaygıları durdurmaya yetmedi."
+     ],
+     "eserler": [
+      {
+       "sanatci": "vincent-van-gogh",
+       "qid": "Q17023954",
+       "bag": "Haziran 1890'da boyanan Dr. Gachet'nin Portresi, Vincent'ın Auvers'de kendisine göz kulak olan hekimle kurduğu yakınlığı ve dönemin melankolik ruh hâlini yansıtır."
+      },
+      {
+       "sanatci": "vincent-van-gogh",
+       "qid": "Q1213917",
+       "bag": "Haziran 1890 tarihli Auvers'deki Kilise, Vincent'ın köyün mimarisinde kuzeydeki gençlik yıllarından tanıdık bir huzur arayışını canlı kobalt mavisiyle birleştirir."
+      }
+     ]
+    },
+    {
+     "baslik": "Paris'ten Gelen Kaygı ve Daubigny'nin Bahçesi",
+     "yillar": "Temmuz 1890",
+     "paragraflar": [
+      "Temmuz başında, 6 Temmuz 1890'da Vincent günübirlik Paris'e giderek Theo ve Jo'yu ziyaret etti. O görüşmede kardeşinin yıllardır çalıştığı sanat galerisinden ayrılıp kendi işini kurmayı düşündüğünü ve maddi bir belirsizlikle yüzleştiğini öğrendi; üstelik küçük bebek de kısa süre önce rahatsızlanmıştı. Yıllardır maddi olarak Theo'nun desteğine yaslanan Vincent, Auvers'e derin bir tedirginlikle döndü.",
+      "10 Temmuz civarında Theo ve Jo'ya yazdığı 898 numaralı mektupta, kardeşini tehdit eden fırtınanın kendi üzerine de çöktüğünü hissettiğini belirtti ve hayatının kökünden sarsıldığını, adımlarının sendelediğini yazdı. Theo ve Jo onu yatıştırmak için sıcak mektuplar gönderseler de Vincent geleceğe dair karanlık düşüncelerden ve yeni bir kriz geçirme korkusundan kurtulamadı.",
+      "Yine de boyamayı bırakmadı. Auvers'de yaşamış eski manzara ustası Charles-François Daubigny'ye duyduğu hayranlıkla onun bahçesini defalarca resmetti. Hatta Daubigny'nin Bahçesi'nin ilk küçük versiyonunu, elinde tuval kalmadığı için bir mutfak bezinin üzerine boyadı; ardından aynı bahçenin iki büyük tuvalini daha tamamladı. Bu ısrarlı çalışma temposu, umutsuzlukla resim tutkusunun son haftalarda nasıl iç içe geçtiğini gösterir."
+     ],
+     "eserler": [
+      {
+       "sanatci": "vincent-van-gogh",
+       "qid": "Q2335084",
+       "bag": "Daubigny'nin Bahçesi, Vincent'ın elinde tuval kalmadığında bile mutfak bezi üzerine resim yapacak kadar tutkulu çalıştığı son haftaların somut bir örneğidir."
+      }
+     ]
+    },
+    {
+     "baslik": "Son Tablo Efsanesi ve 27 Temmuz Akşamı",
+     "yillar": "Temmuz 1890",
+     "paragraflar": [
+      "Temmuz ortasında boyadığı Kargalı Buğday Tarlası, yıllar boyunca Van Gogh'un son tablosu ve intiharının habercisi olarak anlatıldı. Tuvale baktığınızda fırtınalı koyu mavi gökyüzünü, sarı buğdayların üzerinde savrulan siyah kargaları ve ortadan kesilen kırmızı yolu görürsünüz. Vincent 10 Temmuz civarındaki mektubunda bu büyük buğday tarlalarında hüzün ve aşırı yalnızlık anlatmaya çalıştığını yazsa da, aynı cümlede kırların sağlıklı ve güçlendirici yanını da göstermek istediğini ekler. Üstelik Van Gogh Müzesi, Kargalı Buğday Tarlası'nın son tablo olduğu fikrinin kalıcı bir efsane olduğunu ve ressamın bundan sonra birkaç eser daha boyadığını açıkça vurgular.",
+      "27 Temmuz 1890 akşamı göğsünden vurulmuş hâlde hana döndüğünde, Doktor Mazery ve Doktor Paul Gachet yarayı muayene etti ancak kurşunun bulunduğu derinlik yüzünden çıkarılmasını tehlikeli gördü. Ertesi gün jandarmalar yatağının başına gelip ifade aldı; o sırada on üç yaşında olan hancının kızı Adeline Ravoux, 1956'da yani altmış yılı aşkın süre sonra kaleme aldığı anılarında Vincent'ın jandarmalara kendi bedeni üzerinde özgür olduğunu söylediğini aktardı. Ressam dostu Émile Bernard'ın cenazeden hemen sonra yazdığı mektup da jandarmaların ziyaretini doğrular.",
+      "28 Temmuz'da Paris'ten yetişen Theo kardeşinin başından ayrılmadı. Vincent 29 Temmuz 1890 sabaha karşı otuz yedi yaşında öldü. Theo, 5 Ağustos'ta kız kardeşi Elisabeth'e yazdığı mektupta Vincent'ın son sözlerinden birinin Hüzün sonsuza dek sürecek olduğunu aktardı. Vincent'ın cebinden ise Theo'ya yazılmış 902 numaralı mektubun gönderilmemiş taslağı çıktı; satırlarda kendi işi uğruna hayatını tehlikeye attığını ve aklının yarı yarıya battığını yazıyordu."
+     ],
+     "eserler": [
+      {
+       "sanatci": "vincent-van-gogh",
+       "qid": "Q634122",
+       "bag": "Kargalı Buğday Tarlası sıkça Van Gogh'un son tablosu olarak anılsa da Van Gogh Müzesi bunun bir efsane olduğunu ve ressamın ardından başka tuvaller de boyadığını belirtir."
+      }
+     ]
+    },
+    {
+     "baslik": "Ağaç Kökleri, Tartışmalı Tezler ve Miras",
+     "yillar": "1890–2020",
+     "paragraflar": [
+      "Van Gogh Müzesi araştırmacılarına göre ressamın büyük olasılıkla en son boyadığı eser, yarım kalmış olan Ağaç Kökleri'dir. Tuvale ilk baktığınızda parlak mavi, yeşil ve sarı soyut biçimler görürsünüz; yaklaştıkça kireçtaşı bir yamaçtaki ağaç gövdelerini ve kıvrılan kökleri seçersiniz. Theo'nun kayınbiraderi Andries Bonger, Vincent'ın ölümünden önceki sabah güneş ve hayat dolu bir orman içi boyadığını kaydetmiştir. Temmuz 2020'de araştırmacı Wouter van der Veen, 1900'lerin başından kalma bir kartpostalla bu yamacın Ravoux Hanı'na yalnızca yüz elli metre mesafede olduğunu buldu; Van Gogh Müzesi uzmanları da bu saptamayı doğruladı.",
+      "2011 yılında biyografi yazarları Steven Naifeh ve Gregory White Smith, Auvers'de Vincent ile alay eden on altı yaşındaki René Secrétan'ın 1957'de verdiği bir röportaja dayanarak ressamın kazayla vurulduğunu ve genci korumak için intihar dediğini öne sürdü. Buna karşılık Van Gogh Müzesi araştırmacıları Louis van Tilborgh ve Teio Meedendorp, Temmuz 2013'te yayımladıkları kapsamlı çalışmada Doktor Gachet'nin, Theo'nun, Émile Bernard'ın, hancı Ravoux'nun ve Vincent'ın kendi ifadelerinin intiharı gösterdiğini belirterek bu tezi reddetti. 1960 civarında Auvers'deki bir tarlada bulunan paslı yedi milimetrelik Lefaucheux tabanca ise 2016'da Van Gogh Müzesi'nde sergilendi ve 2019'da Paris'te açık artırmayla satıldı; ancak kesin olarak o silah olup olmadığı bugün de kanıtlanabilmiş değildir.",
+      "Vincent, Katolik rahibin kilise törenini reddetmesi üzerine 30 Temmuz 1890'da sade bir törenle Auvers mezarlığına gömüldü. Kardeşinin acısına dayanamayan Theo, yalnızca altı ay sonra, 25 Ocak 1891'de Utrecht'te hayatını kaybetti. Vincent'ın sekiz yüz elliden fazla tablosunu, yüzlerce çizimini ve mektuplarını koruyup dünyaya tanıtan kişi Theo'nun eşi Jo van Gogh-Bonger oldu. Jo, sergiler düzenledi, 1914'te mektupları kitaplaştırdı ve aynı yıl Theo'nun mezarını Auvers'de Vincent'ın yanına taşıttı."
+     ],
+     "eserler": [
+      {
+       "sanatci": "vincent-van-gogh",
+       "qid": "Q4233325",
+       "bag": "Yarım kalan Ağaç Kökleri, Van Gogh Müzesi'ne göre ressamın büyük olasılıkla son tablosudur; boyandığı yamaç 2020'de Ravoux Hanı'nın hemen yakınında tespit edilmiştir."
+      }
+     ]
+    }
+   ],
+   "kapanis": [
+    "Auvers-sur-Oise'daki yetmiş gün, Van Gogh'un hayatının en üretken ve en kırılgan dönemi olarak yan yana durur. 27 Temmuz 1890 akşamına dair tartışmalar ve efsaneler bugün de sürse de, geriye kalan mektuplar, Ağaç Kökleri'nin yarım kalmış canlı fırça izleri ve Jo van Gogh-Bonger'in koruduğu yüzlerce tuval, bir ölüm hikâyesinden çok son gününe dek ışığın ve rengin peşini bırakmayan bir ressamın mirasını anlatır."
+   ],
+   "kaynaklar": [
+    {
+     "baslik": "Van Gogh Museum — Vincent van Gogh's Final Months: 1890",
+     "adres": "https://www.vangoghmuseum.nl/en/art-and-stories/vincents-life-1853-1890/vincents-final-months"
+    },
+    {
+     "baslik": "Van Gogh Museum — The Last Days of Vincent van Gogh",
+     "adres": "https://www.vangoghmuseum.nl/en/art-and-stories/stories/the-last-days-of-vincent-van-gogh"
+    },
+    {
+     "baslik": "Van Gogh Museum — Wheatfield with Crows (Collection Entry)",
+     "adres": "https://www.vangoghmuseum.nl/en/collection/s0149v1962"
+    },
+    {
+     "baslik": "Van Gogh Museum — Tree Roots (Collection Entry)",
+     "adres": "https://www.vangoghmuseum.nl/en/collection/s0195v1962"
+    },
+    {
+     "baslik": "Van Gogh Museum — Discovery of the Place Where Van Gogh Painted Tree Roots (2020)",
+     "adres": "https://www.vangoghmuseum.nl/en/about/news-and-press/press-releases/discovery-of-the-place-where-van-gogh-painted-his-last-masterpiece-tree-roots"
+    },
+    {
+     "baslik": "Van Gogh Museum — Daubigny's Garden (Collection Entry)",
+     "adres": "https://www.vangoghmuseum.nl/en/collection/s0104v1962"
+    },
+    {
+     "baslik": "Van Gogh Letters — Letter RM25 (Unsent Draft Found on Vincent, 23 July 1890)",
+     "adres": "https://vangoghletters.org/detail/urn:mace:huc.knaw.nl:vangogh:RM25"
+    },
+    {
+     "baslik": "Van Gogh Letters — The Early Publications of the Letters (Jo van Gogh-Bonger, 1914)",
+     "adres": "https://vangoghletters.org/detail/urn:mace:huc.knaw.nl:vangogh:introIV"
+    },
+    {
+     "baslik": "The Art Newspaper — Van Gogh's suicide: Ten reasons why the murder story is a myth",
+     "adres": "https://www.theartnewspaper.com/2025/06/20/van-goghs-suicide-ten-reasons-why-the-murder-story-is-a-myth"
+    },
+    {
+     "baslik": "The Art Newspaper — What lies behind the auction of Van Gogh's gun?",
+     "adres": "https://www.theartnewspaper.com/2019/04/05/what-lies-behind-the-auction-of-van-goghs-gun"
+    },
+    {
+     "baslik": "Maison de Van Gogh (Auberge Ravoux) — Van Gogh's Room",
+     "adres": "https://www.maisondevangogh.fr/en/chambre-van-gogh.php"
+    }
+   ],
+   "kelime": 1003,
+   "model": "gemini-4-neon (Gemini uygulaması, Görev)",
+   "denetci": "Gemini + Claude",
+   "olusturma": "2026-11-28"
+  },
+  "kiskanclik-michelangelo-raphael": {
+   "dizi": "kiskanclik",
+   "baslik": "Michelangelo ile Raphael",
+   "alt_baslik": "Vatikan'da birkaç oda ötede çalışan iki ustadan biri neden ötekinin kendisinden çaldığına inandı",
+   "sanatcilar": [
+    "michelangelo",
+    "raphael"
+   ],
+   "giris": [
+    "Ekim 1542'de, altmış yedi yaşındaki Michelangelo Buonarroti, Roma'dan bir kilise yetkilisine uzun ve öfkeli bir mektup yazdı. Konu, yıllardır peşini bırakmayan Papa İkinci Julius'un mezar sözleşmesiydi; ama kalemi birden otuz yıl geriye, artık hayatta olmayan iki rakibe döndü. Papa ile yaşadığı bütün anlaşmazlıkların mimar Donato Bramante ile ressam Raphael'in kıskançlığından doğduğunu ileri sürdü ve Raphael için sert bir yargı bıraktı: Sanatta sahip olduğu her şeyi benden aldı.",
+    "Bu satırlar yazıldığında Raphael toprağa verileli tam yirmi iki yıl olmuştu. İki usta hiçbir zaman açık bir düello ilan etmedi; ama 1508'den 1520'ye kadar Vatikan'da birkaç oda arayla çalıştıkları yıllarda aralarında sessiz, gergin ve son derece üretken bir gerilim büyüdü. Michelangelo bu inancında ne kadar haklıydı, kıskançlığın arkasındaki somut nedenler nelerdi ve Raphael'in bu sessiz rekabete yanıtı ne oldu?"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Vatikan'da Birkaç Oda Arayla",
+     "yillar": "1508–1511",
+     "paragraflar": [
+      "1508 yılında Papa İkinci Julius, Vatikan Sarayı'nda iki büyük projeyi aynı anda başlattı. 1475 doğumlu, otuz üç yaşındaki Michelangelo, aslında Papa'nın anıt mezarı için mermer yontmak isterken istemeye istemeye Sistine Şapeli Tavanı'nı boyamak üzere iskeleye çıktı. Yalnızca birkaç koridor ötede, 1483 doğumlu, yirmi beş yaşındaki Urbinolu Raphael, hemşehrisi ve Aziz Petrus'un başmimarı Donato Bramante'nin önerisiyle Papa'nın özel dairelerini, ilk olarak da Stanza della Segnatura odasını boyamaya başladı.",
+      "İki sanatçının konumu, çevresi ve mizacı birbirinden bütünüyle farklıydı. Michelangelo kendini her şeyden önce bir heykeltıraş sayıyor, tek başına ve kapıları kilitli bir şapelde kuşkucu bir disiplinle çalışıyordu; Papa ile sık sık para, iskele ve zaman yüzünden çatışıyordu. Raphael ise saray çevresinde kolayca sevilen, genç yaşına karşın büyük bir atölyeyi ustalıkla yöneten uzlaşmacı bir ressamdı. Sistine Şapeli Tavanı'nın üstünde yalnız başına ter döken Michelangelo, Papa'nın gözünde hızla yükselen bu genç rakibe ve onu koruyan Bramante'ye en başından beri kuşkuyla baktı.",
+      "Raphael'in 1509 ile 1511 arasında boyadığı Atina Okulu freskine baktığınızda, tam ön planda bir mermer bloğa yaslanmış, başını eline dayayıp kendi başına yazı yazan kederli bir figür görürsünüz. Antik filozof Herakleitos olarak kurgulanan bu figür, yaygın olarak Michelangelo'nun portresi diye okunur. Üstelik Milano'daki Pinacoteca Ambrosiana'da korunan tam boy ön çizim kartonunda bu figür yoktur; teknik incelemeler, Raphael'in fresk neredeyse bittikten sonra duvara taze bir sıva yaması koyup Michelangelo'yu sonradan eklediğini ortaya koyar. Bu tek ekleme bile Raphael'in komşu odadaki ustanın ağırlığını ne kadar yakından hissettiğini gösterir."
+     ],
+     "eserler": [
+      {
+       "sanatci": "michelangelo",
+       "qid": "Q844675",
+       "bag": "1508 ile 1512 arasında boyanan Sistine Şapeli Tavanı, Michelangelo'nun kapıları kapatarak tek başına yarattığı ve Raphael'in Roma üslubunu derinden sarsan anıtsal dönüm noktasıdır."
+      },
+      {
+       "sanatci": "raphael",
+       "qid": "Q186953",
+       "bag": "Atina Okulu'nun ön planında mermer bloğa yaslanan Herakleitos figürü, ön çizim kartonunda yer almayan ve Michelangelo'nun yüzüyle taze sıvaya sonradan eklenen çarpıcı bir selamdır."
+      }
+     ]
+    },
+    {
+     "baslik": "Gizli Kapı Anlatısı ve Gerçek Etki",
+     "yillar": "1511–1514",
+     "paragraflar": [
+      "Giorgio Vasari ve Michelangelo'nun öğrencisi Ascanio Condivi, yıllar sonra yazdıkları biyografilerde ünlü bir olay anlatırlar. Rivayete göre Sistine Şapeli'nin anahtarlarını elinde tutan mimar Donato Bramante, Michelangelo Roma'da değilken genç dostu Raphael'i şapele gizlice soktu ve tavanın biten bölümlerini gösterdi. Ancak her iki yazarın da Michelangelo'ya yakın ve taraflı olduğu unutulmamalıdır; bu gizli ziyaretin gerçekten yaşanıp yaşanmadığı tarihçiler arasında bugün de tartışmalıdır.",
+      "Kesin olarak bilinen şey, Sistine tavanının ilk yarısının Ağustos 1511'de resmen açıldığı ve bütün Roma'yı sarstığıdır. Michelangelo'nun Delphi Sibyl'i ve Libya Sibyl'i gibi heykelsi, güçlü ve kıvrımlı figürleri, dönemin resim dilini bir gecede değiştirdi. Tavanın ikinci yarısı Ekim 1512 sonunda tamamlandığında Michelangelo artık çağının en büyük ustası olarak anılıyordu. Raphael'in bu yeni dili görmezden gelmesi imkânsızdı ve gerçekten de eserlerinde belirgin bir dönüşüm başladı.",
+      "1511 ile 1512 arasında boyadığı Foligno Meryemi'ne baktığınızda, Raphael'in erken dönemindeki narin ve dingin dengenin yerini daha dolgun hacimlere, canlı renklere ve güçlü bir harekete bıraktığını görürsünüz. Aynı yıllarda Roma'daki Sant'Agostino Kilisesi'ne boyadığı İşaya peygamberi, 1514'teki Santa Maria della Pace Sibilleri ve 1517 civarındaki Ezekiel'in Görüsü, Michelangelo'nun anıtsal beden anlayışıyla açık bir diyalog taşır. Ama Raphael bunu mekanik biçimde kopyalamadı; Michelangelo'nun kaslı gerilimini kendi berrak mekân düzeni, yumuşak ışığı ve sıcak uyumu içinde eritti."
+     ],
+     "eserler": [
+      {
+       "sanatci": "michelangelo",
+       "qid": "Q3482971",
+       "bag": "Delphi Sibyl'i ve Libya Sibyl'i'ndeki heykelsi kütle ve güçlü beden dönüşleri, Raphael'in 1511 sonrası Roma eserlerinde doğrudan karşılık buldu."
+      },
+      {
+       "sanatci": "raphael",
+       "qid": "Q2610709",
+       "bag": "1511 ile 1512 tarihli Foligno Meryemi, Raphael'in Floransa dinginliğinden çıkıp daha anıtsal ve dramatik bir Roma üslubuna geçişini gösterir."
+      }
+     ]
+    },
+    {
+     "baslik": "Sebastiano del Piombo ve İki Sunak Panosu",
+     "yillar": "1516–1520",
+     "paragraflar": [
+      "Papa Onuncu Leo döneminde Raphael'in saraydaki ağırlığı daha da büyüdü ve 1514'te Bramante'nin ölümüyle Aziz Petrus Bazilikası'nın başmimarlığını devraldı. Floransa'ya Medici işleri için gönderilen Michelangelo ise Roma'daki rekabeti dolaylı bir cepheye taşıdı. 1511'de Roma'da tanıştığı Venedikli ressam Sebastiano del Piombo'ya kendi figür çizimlerini vererek destek oldu. Amaç açıktı: Michelangelo'nun Floransa çizim gücü ile Sebastiano'nun Venedik renk ustalığı birleşecek ve Raphael'in Roma'daki egemenliğini kıracaktı.",
+      "Bu gizli yarış, Kardinal Giulio de' Medici'nin 1516 sonunda Fransa'daki Narbonne Katedrali için verdiği çifte siparişle somutlaştı: Kardinal, Raphael'e Başkalaşım'ı, Sebastiano del Piombo'ya ise Lazarus'un Dirilişi'ni ısmarladı. Michelangelo, Floransa'dan gönderdiği hazırlık çizimleriyle Sebastiano'nun tablosuna doğrudan katkıda bulundu. İki dost arasındaki mektuplar gerilimi bütün çıplaklığıyla belgeler: Michelangelo'nun yardımcısı Leonardo Sellaio Ocak 1517'de Sebastiano'nun Raphael'in engelinden korktuğunu yazdı; Sebastiano ise 2 Temmuz 1518'de Michelangelo'ya, Raphael kendi eserini teslim etmeden benimkini görmesin diye tabloyu kasten geciktirdiğini bildirdi.",
+      "Sebastiano aynı yıl başka bir mektubunda Raphael'in Fransa kralı için boyadığı eserleri dumandan geçmiş ya da parlayan demir figürlere benzeterek küçümsedi. Buna karşılık Raphael'in elinden çıkmış pek az mektup günümüze ulaştı ve bunların hiçbirinde Michelangelo hakkında kırıcı bir söz bulunmaz. O, polemiğe girmek yerine Başkalaşım'da yukarıdaki ilahi ışık ile aşağıdaki karanlık karmaşayı yüksek bir dramatik gerilimle birleştirerek yanıtını doğrudan tuvalde verdi."
+     ],
+     "eserler": [
+      {
+       "sanatci": "raphael",
+       "qid": "Q2344437",
+       "bag": "1516 ile 1520 arasında boyanan Başkalaşım, Sebastiano del Piombo ile Michelangelo iş birliğindeki Lazarus'un Dirilişi'ne karşı üretilmiş sessiz rekabetin son büyük eseri oldu."
+      }
+     ]
+    },
+    {
+     "baslik": "Kırk Dört Yıl Süren Gölge",
+     "yillar": "1520–1564",
+     "paragraflar": [
+      "Raphael 6 Nisan 1520'de otuz yedi yaşında aniden öldüğünde, Michelangelo kırk beş yaşındaydı ve önünde kırk dört yıl daha vardı. Rakibinin erken ölümü Michelangelo'nun içindeki eski kırgınlığı silmedi. Yıllar sonra bile Roma'daki o eski dönem açıldığında öfkesi yeniden alevleniyordu. Aradan yirmi iki yıl geçtikten sonra yazdığı Ekim 1542 mektubunda, Bramante ile Raphael'in kendisini Papa İkinci Julius'un gözünden düşürmeye çalıştığını hâlâ canlı bir öfkeyle hatırlıyor ve Raphael'in sanatta bildiği her şeyi kendisinden aldığını savunuyordu.",
+      "1553'te Michelangelo'nun yakın çevresinde yetişen ve neredeyse onun ağzından yazan Ascanio Condivi'nin yayımladığı biyografi de bu tek taraflı bakış açısını tarih sayfalarına yerleştirdi. Aynı yıllarda Giorgio Vasari de iki ustayı karşılaştırırken Michelangelo'yu sanatın doruğu olarak konumlandırdı. Oysa bugün Âdem'in Yaratılışı'ndaki yalın, gerilimli kudret ile Raphael'in Atina Okulu'ndaki düzenli ve dingin kurguya yan yana baktığınızda, ortada basit bir taklit olmadığını hemen görürsünüz. Michelangelo, kendisinden öğrenen genç bir ustanın gördüğünü kendi diline çevirmesini ve sarayda daha kolay sevilmesini bir tür haksızlık gibi yaşadı; Raphael ise büyük bir ustadan öğrenmenin utanılacak bir şey olmadığını eserleriyle kanıtladı."
+     ],
+     "eserler": [
+      {
+       "sanatci": "michelangelo",
+       "qid": "Q500242",
+       "bag": "Âdem'in Yaratılışı'ndaki yalın ve gerilimli beden dili, Michelangelo'nun Raphael'e miras bıraktığını ileri sürdüğü özgün yaratıcı gücün simgesidir."
+      }
+     ]
+    }
+   ],
+   "kapanis": [
+    "Michelangelo ile Raphael'in hikâyesi, açık bir düellodan çok tek taraflı belgelenmiş bir kırgınlığın ve sessiz bir sanat alışverişinin öyküsüdür. Michelangelo'nun 1542 mektubundaki öfkesi ile Sebastiano del Piombo'nun mektuplarındaki gerginlik, Roma'daki hami, para ve itibar yarışının ne kadar sert olduğunu gösterir. İki ustanın yaş farkı, atölye düzeni ve papa sarayındaki konumları bu mesafeyi daha da büyüttü. Ama geriye bakıldığında bu gerilim iki tarafı da küçültmedi; tam tersine, Sistine Şapeli'nden Atina Okulu'na ve Başkalaşım'a uzanan Rönesans'ın en güçlü diyaloglarından birini doğurdu."
+   ],
+   "kaynaklar": [
+    {
+     "baslik": "The National Gallery, London — Sebastiano del Piombo, The Raising of Lazarus",
+     "adres": "https://www.nationalgallery.org.uk/paintings/sebastiano-del-piombo-incorporating-designs-by-michelangelo-the-raising-of-lazarus"
+    },
+    {
+     "baslik": "The National Gallery, London — Sebastiano del Piombo Biography",
+     "adres": "https://www.nationalgallery.org.uk/artists/sebastiano-del-piombo"
+    },
+    {
+     "baslik": "Le Gallerie degli Uffizi — Ezekiel's Vision by Raphael",
+     "adres": "https://www.uffizi.it/en/artworks/ezekiel-raphael"
+    },
+    {
+     "baslik": "University of Chicago Press — Perceptions of Michelangelo's Letter of 1542",
+     "adres": "https://www.journals.uchicago.edu/doi/pdfplus/10.1086/712861"
+    },
+    {
+     "baslik": "Apollo Magazine — Michelangelo and Sebastiano's fraught but fertile friendship",
+     "adres": "https://apollo-magazine.com/michelangelo-and-sebastianos-fraught-but-fertile-friendship/"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Michelangelo: The ceiling of the Sistine Chapel",
+     "adres": "https://www.britannica.com/biography/Michelangelo/The-ceiling-of-the-Sistine-Chapel"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Raphael: Last years in Rome",
+     "adres": "https://www.britannica.com/biography/Raphael-Italian-painter-and-architect/Last-years-in-Rome"
+    },
+    {
+     "baslik": "Musei Vaticani — School of Athens (Stanza della Segnatura)",
+     "adres": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html"
+    },
+    {
+     "baslik": "Musei Vaticani — Raffaello Sanzio, Madonna of Foligno",
+     "adres": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/la-pinacoteca/sala-viii---secolo-xvi/raffaello-sanzio--madonna-di-foligno.html"
+    },
+    {
+     "baslik": "Veneranda Biblioteca Ambrosiana — Cartoon for the School of Athens",
+     "adres": "https://www.ambrosiana.it/en/discover/masterpieces/school-of-athens/"
+    }
+   ],
+   "kelime": 1001,
+   "model": "gemini-4-neon (Gemini uygulaması, Görev)",
+   "denetci": "Gemini + Claude",
+   "olusturma": "2026-11-28"
+  },
+  "kiskanclik-manet-monet": {
+   "dizi": "kiskanclik",
+   "baslik": "Manet ile Monet: Karıştırılan İki Ad",
+   "alt_baslik": "1865 Salonu'nda tek bir harf yüzünden doğan kırgınlık nasıl sıcak bir dostluğa ve ortak bir mirasa dönüştü",
+   "sanatcilar": [
+    "edouard-manet",
+    "claude-monet"
+   ],
+   "giris": [
+    "Mayıs 1865'te Paris Salonu'nun kalabalık koridorlarında otuz üç yaşındaki Édouard Manet alışılmadık bir durumla karşılaştı. Kendi tabloları olan Olympia ve Askerlerin Alay Ettiği İsa eleştirmenlerin ve ziyaretçilerin sert alayına uğrarken, tanıdıkları yanına gelip iki Normandiya deniz manzarasından dolayı onu kutlamaya başladılar. Oysa Manet o deniz manzaralarını hiç boyamamıştı; tabloların köşesinde neredeyse kendi adına benzeyen, yalnızca tek bir harfle ayrılan başka bir imza duruyordu: Claude Monet.",
+    "Manet bu övgüleri bir hakaret gibi karşıladı; anlatılır ki adını kasten kullanan bu tanınmayan gencin kim olduğunu öfkeyle sordu. Oysa sekiz yıl arayla doğmuş bu iki ressam arasındaki soğukluk uzun sürmeyecek, yıllar içinde borçların, açık hava resimlerinin ve nihayetinde bir tabutun başında omuz omuza duran derin bir dostluğa dönüşecekti. Bir harf karışıklığıyla başlayan bu gerilim nasıl kırıldı?"
+   ],
+   "bolumler": [
+    {
+     "baslik": "1865 Salonu ve İki Ayrı Dünya",
+     "yillar": "1865",
+     "paragraflar": [
+      "1832 doğumlu Édouard Manet, Paris'te Adalet Bakanlığı'nda görevli varlıklı bir burjuva ailesinin oğluydu; şık giyinen, Louvre'da eski ustaları inceleyen ve resmi Salon'da kabul görmek isteyen bir kentliydi. 1840 doğumlu Claude Monet ise çocukluğunu Normandiya kıyısındaki Le Havre'da geçirmiş, 1865'te henüz yirmi dört yaşında, Paris'te geçim sıkıntısı çeken ve neredeyse hiç tanınmayan genç bir manzara ressamıydı.",
+      "1865 Salonu'nda Manet'nin Olympia tablosuna baktığınızda, yatağında uzanan çıplak kadının mitolojik bir tanrıça gibi değil, doğrudan izleyiciye bakan çağdaş bir Parisli olarak resmedildiğini görürsünüz. Yanında sergilenen Askerlerin Alay Ettiği İsa da yalın gerçekçiliğiyle tepki topladı. Bu iki tablo salonda büyük bir gürültü kopardı; gazeteler Manet'yi acımasızca yerden yere vurdu. Aynı sergide Monet'nin iki deniz manzarası, La Pointe de la Hève'de Alçak Gelgit ve Honfleur'de Seine Ağzı, sakin ve taze ışıklarıyla beğeni topladı. İzleyiciler imzaları karıştırınca, zaten eleştiri yağmuru altında bunalmış olan Manet, bu gencin kendi üslubunu kopyalayıp adından yararlandığından kuşkulandı.",
+      "Bunalmış hâldeki Manet o yaz Ağustos 1865'te Paris'teki eleştiri fırtınasından uzaklaşıp İspanya'ya gitti; Velázquez ve Goya'nın eserlerini yakından inceledi. Ancak Paris'e döndüğünde bu tek harf farkı ve genç Monet'nin yükselişi peşini bırakmayacaktı."
+     ],
+     "eserler": [
+      {
+       "sanatci": "edouard-manet",
+       "qid": "Q737062",
+       "bag": "1865 Salonu'nda büyük tepki çeken Olympia, Manet'nin sert eleştiriler altında bunaldığı ve Monet ile adının karıştırılmasına öfkelendiği o gergin haftaların merkezindeydi."
+      }
+     ]
+    },
+    {
+     "baslik": "İki Öğle Yemeği ve 1866 Salonu",
+     "yillar": "1865–1866",
+     "paragraflar": [
+      "Genç Monet aslında Manet'nin adını çalmaya çalışmıyordu; ama onun cesaretini yakından izliyordu. Manet'nin 1863'te Reddedilenler Salonu'nda büyük tartışma yaratan Çimenler Üzerinde Öğle Yemeği tablosuna baktığınızda, iki giyinik erkeğin yanında oturan çıplak kadının modern bir kır pikniğini nasıl altüst ettiğini görürsünüz. Monet 1865 ile 1866 arasında bu tabloya açık bir yanıt olarak kendi büyük boy Kırda Öğle Yemeği'ni boyamaya girişti; ancak bu kez tüm figürler giyinikti ve asıl kahraman yaprakların arasından süzülen gerçek gün ışığıydı.",
+      "1866 baharında dev tuvalini Salon'a yetiştiremeyeceğini anlayan Monet, yalnızca birkaç gün içinde sevgilisi Camille Doncieux'yü yeşil ve siyah çizgili ipek elbisesiyle tam boy resmettiği Camille tablosunu bitirdi. O güne dek tam boy portreler çoğunlukla soylulara ayrılırken Monet sıradan bir Parisli kadını aynı anıtsal ölçüyle tuvale taşıdı. 1866 Salonu'nda Manet'nin gönderdiği eserler jüri tarafından reddedilirken, Monet'nin Camille'i büyük övgü topladı; yazar Émile Zola da tabloyu coşkuyla övdü.",
+      "Ne var ki isim karışıklığı bu kez daha da gülünç bir hâl aldı. Bazı izleyiciler ve basın, Camille tablosunu yine Manet'ye mal etti. Dönemin bir karikatürünün altına şu ünlü satır yazıldı: Monet mi Manet mi? Ama bu Monet'yi Manet'ye borçluyuz; bravo Monet, teşekkürler Manet. Kısa süre sonra şair ve eleştirmen Zacharie Astruc iki ressamı tanıştırdı ve yanlış anlama çözülmeye başladı."
+     ],
+     "eserler": [
+      {
+       "sanatci": "edouard-manet",
+       "qid": "Q152509",
+       "bag": "1863 tarihli Çimenler Üzerinde Öğle Yemeği, genç Monet'yi kendi açık hava pikniğini boyamaya iten en güçlü modern çıkış noktasıydı."
+      },
+      {
+       "sanatci": "claude-monet",
+       "qid": "Q1167912",
+       "bag": "1865 ile 1866 arasında boyanan Kırda Öğle Yemeği, Monet'nin Manet'ye doğrudan yanıt vererek gerçek gün ışığını tuvalin merkezine taşıdığı büyük denemeydi."
+      },
+      {
+       "sanatci": "claude-monet",
+       "qid": "Q829572",
+       "bag": "1866 Salonu'nda büyük beğeni toplayan Camille, Manet'nin reddedildiği yıl iki ismin yeniden karıştırılmasına yol açan tam boy portredir."
+      }
+     ]
+    },
+    {
+     "baslik": "Café Guerbois'dan Açık Havaya",
+     "yillar": "1866–1874",
+     "paragraflar": [
+      "1866'dan itibaren Paris'in Batignolles semtindeki Café Guerbois, genç yenilikçi ressamların buluşma yeri oldu. Masanın başında zarif ve keskin dilli Manet oturuyor; etrafında Monet, Renoir, Degas, Pissarro ve Zola toplanıyordu. Henri Fantin-Latour'un 1870 tarihli atölye tablosunda bile Manet şövalesinin başında merkezde otururken, genç Monet onun arkasında yer alan savunucular arasında durur. Monet aynı yıllarda, 1866 ile 1867 arasında Bahçedeki Kadınlar'ı bütünüyle açık havada boyamak için bahçeye bir çukur kazıp dev tuvali makara sistemiyle indirip kaldırdı. Tablo 1867 Salonu'nda reddedilse de, Monet'nin güneş ışığını doğrudan yakalama ısrarı çevresindeki herkesi etkilemeye başladı.",
+      "1870'lerin başında, özellikle 1873 mali krizinden sonra tablo satışları durunca Monet ağır bir geçim sıkıntısına düştü ve dostlarına sık sık yardım isteyen mektuplar yazdı. Bir zamanlar adını çaldığını sandığı genç meslektaşına el uzatanların başında Manet vardı; ona maddi destek sağladı, tablolarını değiş tokuş etti ve alıcı bulmasına yardım etti. Nisan 1874'te Monet ve arkadaşları ilk bağımsız İzlenimci sergiyi açtıklarında Manet onlara katılmayı reddetti ve sonraki yedi sergide de yer almadı; çünkü kendi savaşını resmi Salon'un içinde kazanmak istiyordu. Buna karşın aralarındaki dostluk hiç sarsılmadı."
+     ],
+     "eserler": [
+      {
+       "sanatci": "claude-monet",
+       "qid": "Q2734892",
+       "bag": "1866 ile 1867 arasında açık havada boyanan Bahçedeki Kadınlar, Monet'nin Manet'nin atölye gerçekçiliğinden ayrılıp doğrudan güneş ışığına yöneldiği eşiği gösterir."
+      }
+     ]
+    },
+    {
+     "baslik": "Argenteuil Yazı ve Olympia'nın Kurtuluşu",
+     "yillar": "1874–1890",
+     "paragraflar": [
+      "1874 yazında, Temmuz ve Ağustos aylarında Manet ailesinin Gennevilliers'deki evinde kalırken, Seine Nehri'nin hemen karşı kıyısındaki Argenteuil'de yaşayan Monet ile neredeyse her gün görüştü. Birlikte açık havada resim yaptılar, kimi günler Renoir da onlara katıldı. Manet o yaz Monet'nin bahçesinde Camille ile küçük oğulları Jean'ı resmederken, Monet de hemen yanında Manet'yi şövalesi başında boyadı. Manet'nin aynı yaz boyadığı Claude Monet Atölye Teknesinde Resim Yaparken tablosuna baktığınızda, iki usta arasındaki dönüşümü tek bakışta okursunuz: Manet koyu atölye gölgelerini bırakıp Monet'nin parlak, hızlı fırça vuruşlarıyla su üzerindeki ışığı yakalamış, dostunu karısıyla birlikte nehirde resim yaparken ölümsüzleştirmiştir.",
+      "Manet'nin sağlığı 1880'lerin başında hızla bozuldu ve sol bacağındaki kangren nedeniyle 30 Nisan 1883'te elli bir yaşında hayata veda etti. 3 Mayıs'ta Passy Mezarlığı'ndaki cenazede Monet, tabutun kordonlarını tutan yakın dostlar arasındaydı. Altı yıl sonra, 1889 ile 1890'da ise Manet'nin 1865'te skandal yaratan Olympia tablosunu yabancı alıcılara kaptırmamak ve Fransa ulusal koleksiyonuna kazandırmak için halka açık bağış kampanyasını bizzat Monet örgütledi."
+     ],
+     "eserler": [
+      {
+       "sanatci": "edouard-manet",
+       "qid": "Q2977843",
+       "bag": "1874 Argenteuil yazında boyanan Claude Monet Atölye Teknesinde Resim Yaparken, 1865'teki kırgınlığın yerini alan dostluğu ve Manet'nin açık hava ışığına açılışını belgeler."
+      }
+     ]
+    }
+   ],
+   "kapanis": [
+    "1865 Salonu'nda tek bir harf yüzünden doğan kırgınlık, sanat tarihinin en üretken dostluklarından birine evrildi. Varlıklı kentli Manet, borç içindeki genç Monet'ye el uzatıp onun açık hava ışığını kendi fırçasına kattı; Monet ise yıllar sonra Olympia'yı Fransa müzelerine kazandırarak eski dostunun adını kalıcı kıldı. Aralarındaki yaş, sınıf ve sergi tercihi farkı hiçbir zaman bütünüyle ortadan kalkmadı; Manet resmi Salon'u, Monet ise bağımsız İzlenimci sergileri seçti. Ama bu ayrılık rekabete değil karşılıklı saygıya dönüştü.",
+    "Manet ile Monet'nin öyküsü, sanat dünyasında yanlış anlamaların ve gurur yaralarının her zaman kopuşla bitmediğini gösterir. Bir zamanlar kendi imzasını tehdit eden bir gölge sandığı genç adam, Manet'nin ölümünden sonra onun en tartışmalı eserini Fransa'ya kazandıran en sadık savunucusu oldu. İki isim bugün hâlâ sıkça karıştırılıyor; ama bu kez kırgınlıkla değil, modern resmin iki kurucu ayağı olarak yan yana anılıyorlar."
+   ],
+   "kaynaklar": [
+    {
+     "baslik": "Kimbell Art Museum — Claude Monet, La Pointe de la Hève at Low Tide (1865)",
+     "adres": "https://kimbellart.org/collection/ap-196807"
+    },
+    {
+     "baslik": "Kunsthalle Bremen — Claude Monet, Camille (1866)",
+     "adres": "https://bremen.museum-digital.de/object/111?navlang=en"
+    },
+    {
+     "baslik": "The Metropolitan Museum of Art — Édouard Manet (1832–1883)",
+     "adres": "https://www.metmuseum.org/essays/edouard-manet-1832-1883"
+    },
+    {
+     "baslik": "The Metropolitan Museum of Art — The Monet Family in Their Garden at Argenteuil (1874)",
+     "adres": "https://www.metmuseum.org/art/collection/search/436965"
+    },
+    {
+     "baslik": "Musée du Louvre — Étude pour l'Olympia (1890 Souscription)",
+     "adres": "https://collections.louvre.fr/en/ark:/53355/cl020220578"
+    },
+    {
+     "baslik": "The Art Institute of Chicago — Édouard Manet, Jesus Mocked by the Soldiers (1865)",
+     "adres": "https://www.artic.edu/artworks/16499/jesus-mocked-by-the-soldiers"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Édouard Manet: Later life and works",
+     "adres": "https://www.britannica.com/biography/Edouard-Manet/Later-life-and-works"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Claude Monet Biography",
+     "adres": "https://www.britannica.com/biography/Claude-Monet"
+    }
+   ],
+   "kelime": 960,
+   "model": "gemini-4-neon (Gemini uygulaması, Görev)",
+   "denetci": "Gemini + Claude",
+   "olusturma": "2026-11-28"
+  },
+  "kiskanclik-vasari": {
+   "dizi": "kiskanclik",
+   "baslik": "Vasari'nin Kalemi",
+   "alt_baslik": "İlk büyük sanatçı biyografilerini yazan Giorgio Vasari, kimi yücelterek kimi küçülterek sanat tarihini nasıl biçimlendirdi",
+   "sanatcilar": [
+    "cimabue",
+    "giotto-di-bondone",
+    "michelangelo",
+    "titian"
+   ],
+   "giris": [
+    "1550 yılında Floransa'daki Lorenzo Torrentino matbaasından iki ciltlik bir kitap çıktı. Arezzo doğumlu otuz sekiz yaşındaki ressam ve mimar Giorgio Vasari, En Seçkin Mimarların, Ressamların ve Heykeltıraşların Yaşamları adını verdiği bu eserini Dük Birinci Cosimo de' Medici'ye adamıştı. O güne dek sanatçılar çoğunlukla atölye ustaları ya da zanaatkârlar olarak görülürken, Vasari onların hayatlarını, kavgalarını, yükselişlerini ve üsluplarını bir arada anlatan ilk büyük sanat tarihini kurdu.",
+    "Ne var ki Vasari'nin kalemi tarafsız bir tarihçinin kalemi değildi. Medici sarayının gözde çalışanı ve ateşli bir Floransa savunucusu olarak, bazı ustaları göklere çıkarırken kendi rakiplerini sertçe yerdi, Venedik resmine tepeden baktı ve belgelerin sustuğu yerleri unutulmaz hikâyelerle doldurdu. Peki Vasari'nin 1550 ve 1568 baskıları Batı sanat tarihini nasıl biçimlendirdi ve uydurduğu ya da büyüttüğü öyküler bugün bile neden tekrarlanıyor?"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Yeniden Doğuşun Floransa Merkezli Şeması",
+     "yillar": "1550–1568",
+     "paragraflar": [
+      "1511 doğumlu Giorgio Vasari, sanat tarihine bugün bile kullandığımız iki temel çerçeve bıraktı: rinascita, yani yeniden doğuş kavramı ve sanatın üç çağı şeması. Vasari'ye göre Antik Yunan ve Roma'nın yüksek sanatı Orta Çağ'da gerilemiş, ancak on dördüncü yüzyılda Toskana'da yeniden doğmuştu. Bu yükselişin ilk ışığını Cimabue ile öğrencisi Giotto di Bondone yakmış, on beşinci yüzyıl ustaları onu olgunlaştırmış ve on altıncı yüzyılda Michelangelo sanatın kusursuz doruğuna ulaşmıştı.",
+      "Bu kurgunun ne kadar bilinçli olduğunu 1550 baskısındaki çarpıcı bir tercihten anlarsınız: Vasari kitabına yalnızca ölmüş sanatçıları almış, yaşayan tek bir istisna bırakmıştı: Michelangelo. 1568'de Giunti matbaasından çıkan çok daha geniş ikinci baskıda ise yaşayan birçok sanatçıyı, tahta baskı portreleri, Venedikli ustaları ve kendi otobiyografisini de ekledi. İki baskı arasındaki bu fark, Vasari'nin hem gelen tepkileri hem de sanat dünyasındaki kendi yükselen konumunu metne nasıl yansıttığını gösterir.",
+      "Kitabın ortaya çıkışı da Roma'nın kültür çevreleriyle doğrudan bağlantılıydı. Vasari'nin kendi anlatımına göre 1546'da Roma'da bir akşam yemeğinde tarihçi Paolo Giovio sanatçıların yaşamlarını yazma fikrini ortaya attı; Vasari ise yıllardır notlar topluyordu. 1550 baskısındaki Michelangelo bölümü öylesine yankı uyandırdı ki, Michelangelo'nun öğrencisi Ascanio Condivi 1553'te hataları düzeltmek üzere rakip bir biyografi yayımladı. Vasari ise 1568 baskısında hem bu eleştirilere sessizce yanıt verdi hem de Lodovico Guicciardini'nin 1567 tarihli kayıtlarından yararlanarak Kuzey Avrupalı ressamlara kısa notlar ekledi.",
+      "Cimabue'nin Meleklerle Çevrili Görkemli Meryem ile Çocuk İsa tablosuna ve ardından Giotto'nun Tahtta Meryem'ine baktığınızda, Vasari'nin kurduğu ilerleme çizgisini gözünüzle izlersiniz: Bizans'ın düz altın zemininden çıkan hacimli, ağırlıklı ve canlı bedenler. Ancak bu parlak şema, Floransa ve Toskana dışındaki pek çok İtalyan ve Avrupa merkezini bilinçli olarak gölgede bıraktı."
+     ],
+     "eserler": [
+      {
+       "sanatci": "cimabue",
+       "qid": "Q1608116",
+       "bag": "Vasari'nin sanat tarihinde yeniden doğuşun ilk kıvılcımı sayılan Cimabue, Bizans geleneğinden kopuşun başlangıç noktası olarak konumlandırıldı."
+      },
+      {
+       "sanatci": "giotto-di-bondone",
+       "qid": "Q2016193",
+       "bag": "Giotto'nun Tahtta Meryem'indeki hacimli bedenler ve doğal duruş, Vasari'nin Toskana merkezli ilerleme anlatısının temel direği oldu."
+      }
+     ]
+    },
+    {
+     "baslik": "Venedik'e Mesafe ve Tiziano'nun Danae'si",
+     "yillar": "1546–1568",
+     "paragraflar": [
+      "Vasari'nin estetik ölçütü Floransa geleneğinin kalbi olan disegno, yani çizim ve yapısal tasarımdı. Ona göre resim de heykel de çizimin kızlarıydı. Bu yüzden rengi, ışığı ve fırça dokusunu öne çıkaran Venedik resmine uzun süre mesafeli yaklaştı. 1550 baskısında Venedikli ustalara çok az yer verdi; hatta çağının en büyük ressamlarından Tiziano'ya ayrı bir yaşam bölümü bile ayırmadı.",
+      "1568 baskısında Tiziano'nun yaşamını eklediğinde ise ünlü bir anekdot anlattı. Vasari'nin aktarımına göre 1546'da Roma'da Michelangelo ile birlikte Tiziano'nun atölyesine gidip yeni bitirdiği Danae tablosunu gördüler. Tiziano'nun Danae'sine ya da Urbino Venüsü'ne baktığınızda, sert çizgiden çok sıcak altın ışığın, yumuşak ten tonlarının ve zengin renk geçişlerinin resmi kurduğunu fark edersiniz. Vasari, Michelangelo'nun atölyeden çıkınca Tiziano'nun rengini ve canlılığını övdüğünü, ama hemen ardından Venedik'te baştan iyi çizim öğretilmemesine üzüldüğünü, eğer Tiziano doğadan aldığı yeteneği çizim bilgisiyle destekleseydi kimsenin onu geçemeyeceğini söylediğini yazdı.",
+      "Vasari 1566 ilkbaharında bizzat Venedik'e gidip yaşlı Tiziano'yu fırçası elinde ziyaret etti ve 1568 baskısında ona çok daha geniş yer ayırdı. Yine de Tiziano'nun geç dönemindeki serbest fırça vuruşlarını yakından bakınca dağınık, ancak uzaktan bakınca etkileyici diye tarif ederek Floransa çiziminin üstünlüğü inancından hiç vazgeçmedi."
+     ],
+     "eserler": [
+      {
+       "sanatci": "titian",
+       "qid": "Q1634112",
+       "bag": "Vasari'nin 1546'da Michelangelo ile birlikte gördüğünü anlattığı Danae, Floransa çizimi ile Venedik rengi arasındaki ünlü tartışmanın simgesi hâline geldi."
+      },
+      {
+       "sanatci": "titian",
+       "qid": "Q727875",
+       "bag": "Urbino Venüsü'nün sıcak ışık ve renk uyumu, Vasari'nin çizim merkezli ölçütlerinin Venedik resmini neden tam kavrayamadığını açıkça gösterir."
+      }
+     ]
+    },
+    {
+     "baslik": "Unutulmayan Efsaneler ve Belgeyle Çürütülen Hikâyeler",
+     "yillar": "1550–1568",
+     "paragraflar": [
+      "Vasari kusursuz bir anlatıcıydı; ama elinde belge olmadığında ya da hikâyeyi daha çarpıcı kılmak istediğinde söylentileri gerçekmiş gibi yazmaktan çekinmedi. En sarsıcı örnek, on beşinci yüzyıl ressamı Andrea del Castagno'ya attığı cinayet suçlamasıdır. Vasari, Castagno'nun yağlıboya tekniğinin sırrını öğrendikten sonra kıskançlıktan meslektaşı Domenico Veneziano'yu pusu kurup öldürdüğünü anlattı. Oysa yüzyıllar sonra incelenen Floransa arşivleri bu hikâyeyi tümüyle çürüttü: Andrea del Castagno 19 Ağustos 1457'de vebadan ölmüş, Domenico Veneziano ise ondan tam dört yıl sonra, 1461'de hayata veda etmişti.",
+      "Benzer biçimde, Cimabue'nin çoban çocuk Giotto'yu kırda bir taşın üzerine koyun çizerken keşfetmesi ve Giotto'nun papanın elçisine tek fırça darbesiyle kusursuz bir O harfi çizip göndermesi de Giotto'nun 1337'deki ölümünden iki yüzyılı aşkın süre sonra Vasari'nin kalemiyle yerleşmiş efsanelerdir. Leonardo da Vinci'nin Fransa Kralı Birinci François'nın kollarında öldüğü ünlü sahne de yine Vasari'nin anlattığı, ancak çağdaş belgelerin doğrulamadığı bir başka masaldır. Bu hikâyeler öylesine canlı ve akılda kalıcıydı ki, arşivler aksini kanıtlasa bile yüzyıllarca tekrarlanmaya devam etti.",
+      "Vasari bu öyküleri yalnızca okuru eğlendirmek için anlatmadı; her bir anekdot onun kurduğu büyük sanat tarihi tezine hizmet ediyordu. Çoban çocuk Giotto efsanesi doğadan gelen yeteneğin yükselişini, Castagno cinayeti ise teknik sırların doğurduğu ölümcül kıskançlığı simgeliyordu. Bu yüzden Vasari'nin kalemi, tek tek olgularda yanıldığı yerde bile, Rönesans sanatçısını sıradan bir zanaatkârdan tutkulu ve bağımsız bir yaratıcıya dönüştüren güçlü bir imge yarattı."
+     ],
+     "eserler": [
+      {
+       "sanatci": "giotto-di-bondone",
+       "qid": "Q2067212",
+       "bag": "Padova'daki Ağıt freskinin derin insani duygusu, Giotto hakkında sonradan üretilen koyun çizme ve kusursuz çember efsanelerinin çok ötesinde bir ustalığa işaret eder."
+      }
+     ]
+    },
+    {
+     "baslik": "Saraydaki Rakipler ve Vasari'nin Kendi Fırçası",
+     "yillar": "1554–1574",
+     "paragraflar": [
+      "Vasari'nin yargılarında kişisel kırgınlıkların ve saray rekabetlerinin de payı büyüktü. 1554'ten itibaren Floransa'da Dük Birinci Cosimo de' Medici'nin baş sanatçısı ve mimarı olarak çalışırken, aynı hamiden iş bekleyen meslektaşlarıyla sık sık çatıştı. Gençliğinde çizim öğrendiği heykeltıraş Baccio Bandinelli hakkında Yaşamlar'da son derece acımasız bir portre çizdi ve onu neredeyse kitabın kötü karakterine dönüştürdü. Heykeltıraş Benvenuto Cellini ise kendi otobiyografisinde Vasari ile yaşadığı sürtüşmeleri alaycı bir dille anlattı.",
+      "Vasari'nin gençliğindeki atölye bağları bu rekabeti daha da kişisel kılıyordu. Arezzo'da Guglielmo de Marcillat'ın yanında yetiştikten sonra Floransa'da Andrea del Sarto ve Baccio Bandinelli çevresinde çalıştı; 1527'de kentteki karışıklık sırasında Francesco Salviati ile birlikte Michelangelo'nun Davut heykelinin kırılan kolunun parçalarını kurtardı. Medici hamiliğinde yükselip 1555'ten itibaren Palazzo Vecchio'yu yenilerken ve 1560'ta Uffizi binası ile 1565'te Vasari Koridoru'nu kurarken mimar olarak kalıcı bir iz bıraktı.",
+      "Buna karşılık kalemi bu kadar keskin olan Vasari'nin kendi resimleri aynı hayranlığı uyandırmadı. Roma'da Papa Üçüncü Paulus için Palazzo della Cancelleria'daki büyük freskleri yüz günde bitirmesiyle övünmüştü; ancak kalabalık yardımcılarla aceleyle ürettiği Palazzo Vecchio tavanları ve 1572'de başlayıp 27 Haziran 1574'te altmış iki yaşında ölünce Federico Zuccari'nin 1579'da kuru fresk tekniğiyle tamamladığı üç bin altı yüz metrekarelik, yaklaşık yedi yüz figürlü Floransa Katedrali kubbesindeki Son Yargı, Michelangelo'nun Doni Tondosu'ndaki ya da Sistine Şapeli Tavanı'ndaki yoğunluğun çok gerisinde, yüzeysel ve ortalama çalışmalar sayıldı."
+     ],
+     "eserler": [
+      {
+       "sanatci": "michelangelo",
+       "qid": "Q1473546",
+       "bag": "Doni Tondosu'nun keskin çizgisi ve heykelsi berraklığı, Vasari'nin Floransa çizim idealini neden her şeyin üstünde tuttuğunu özetler."
+      },
+      {
+       "sanatci": "michelangelo",
+       "qid": "Q844675",
+       "bag": "Sistine Şapeli Tavanı, Vasari'nin üç çağ şemasında sanatın ulaştığı mutlak doruk olarak yücelttiği ve kendi resimlerinde ulaşamadığı ölçütdür."
+      }
+     ]
+    }
+   ],
+   "kapanis": [
+    "Giorgio Vasari ressam olarak orta düzeyde, mimar olarak yetkin, ama sanat tarihçisi olarak vazgeçilmez bir figürdür. Önyargıları, Floransa tutkusu, rakiplerine duyduğu kızgınlık ve belgesiz efsaneleri yüzünden bugün her satırı dikkatle süzgeçten geçirilir. Hiçbir modern tarihçi onun sözlerini tek başına kesin kanıt saymaz; çünkü kaleminin ucunda her zaman sarayın, kentin ve kendi beğenisinin izi vardır.",
+    "Yine de Rönesans dediğimizde aklımıza gelen sıralamayı, kahramanları ve pek çok hikâyeyi hâlâ onun 1550 ile 1568'de kurduğu o güçlü çerçevenin merceğinden görüyoruz. Vasari, fırçasıyla ulaşamadığı kalıcılığı kalemiyle kurdu ve dört buçuk yüzyıldır sanat tarihini konuşma biçimimizi belirledi."
+   ],
+   "kaynaklar": [
+    {
+     "baslik": "Le Gallerie degli Uffizi — Vasari Corridor & Uffizi History",
+     "adres": "https://www.uffizi.it/en/corridoio-vasariano"
+    },
+    {
+     "baslik": "Fordham University Sourcebook — Vasari's Life of Titian (1566 Venice Visit)",
+     "adres": "https://sourcebooks.web.fordham.edu/basis/vasari/vasari25.asp"
+    },
+    {
+     "baslik": "Fordham University Sourcebook — Vasari's Lives of Cimabue and Giotto",
+     "adres": "https://sourcebooks.web.fordham.edu/basis/vasari/vasari1.asp"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Giorgio Vasari Biography",
+     "adres": "https://www.britannica.com/biography/Giorgio-Vasari"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Andrea del Castagno (1457 Death Date)",
+     "adres": "https://www.britannica.com/biography/Andrea-del-Castagno"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — How Did Leonardo da Vinci Die?",
+     "adres": "https://www.britannica.com/topic/How-Did-Leonardo-da-Vinci-Die"
+    },
+    {
+     "baslik": "Dictionary of Art Historians — Giorgio Vasari",
+     "adres": "https://arthistorians.info/vasarig/"
+    },
+    {
+     "baslik": "Fondazione Memofonte — Giorgio Vasari (Le Vite 1550 e 1568)",
+     "adres": "https://www.memofonte.it/ricerche/giorgio-vasari/"
+    },
+    {
+     "baslik": "Opera di Santa Maria del Fiore — The Last Judgment in Brunelleschi's Dome (Vasari & Zuccari)",
+     "adres": "https://duomo.firenze.it/en/opera-magazine/post/11216/the-last-judgment-in-brunelleschi-s-dome"
+    }
+   ],
+   "kelime": 1087,
    "model": "gemini-4-neon (Gemini uygulaması, Görev)",
    "denetci": "Gemini + Claude",
    "olusturma": "2026-11-28"
