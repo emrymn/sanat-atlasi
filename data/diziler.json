@@ -90,6 +90,36 @@
     "kiskanclik-manet-monet",
     "kiskanclik-vasari"
    ]
+  },
+  {
+   "id": "efsaneler",
+   "ad": "Yalanlar ve Efsaneler",
+   "aciklama": "Sanat tarihinin en çok anlatılan hikâyeleri: ilk kim anlattı, belgeler ne diyor, ve efsane neden bu kadar sevildi.",
+   "bolumler": [
+    "efsaneler-van-gogh-kulagi",
+    "efsaneler-sistine-sirtustu",
+    "efsaneler-leonardo-son-nefes"
+   ]
+  },
+  {
+   "id": "intikam",
+   "ad": "İntikam",
+   "aciklama": "Bir tablo, bir figür, bir hesaplaşma. İntikam ancak belgeyle anlatılır; zarar gören de kişi olarak anlatılır.",
+   "bolumler": [
+    "intikam-son-yargi-biagio",
+    "intikam-bernini-costanza",
+    "intikam-goya-carlos"
+   ]
+  },
+  {
+   "id": "cokusler",
+   "ad": "Çöküşler",
+   "aciklama": "Ünün ardından gelen borç, sürgün ve unutulma yılları. Çöküşün somut nedenleri ve o yıllarda süren iş.",
+   "bolumler": [
+    "cokusler-rembrandt-iflas",
+    "cokusler-frans-hals",
+    "cokusler-david-surgun"
+   ]
   }
  ],
  "bolumler": {
@@ -3579,6 +3609,1176 @@
     }
    ],
    "kelime": 1087,
+   "model": "gemini-4-neon (Gemini uygulaması, Görev)",
+   "denetci": "Gemini + Claude",
+   "olusturma": "2026-11-28"
+  },
+  "efsaneler-van-gogh-kulagi": {
+   "dizi": "efsaneler",
+   "baslik": "Van Gogh Kulağını Kime Verdi, Ne Kadarını Kesti?",
+   "alt_baslik": "Delirip kulağının ucunu sevgilisine hediye eden ressam efsanesi nasıl kuruldu ve 2016'da bulunan belgeler neyi değiştirdi",
+   "sanatcilar": [
+    "vincent-van-gogh",
+    "paul-gauguin"
+   ],
+   "giris": [
+    "30 Aralık 1888 Pazar günü, Güney Fransa'daki Arles kasabasının yerel gazetesi Le Forum Républicain'in arka sayfalarında birkaç satırlık bir haber yayımlandı. Habere göre, Vincent adlı Hollandalı bir ressam bir hafta önce gece yarısına doğru bir nöbet geçirmiş, kendi kulağını kesmiş ve bir geneleve giderek Rachel adlı bir kadına bu nesneyi dikkatle saklamasını söylemişti. O günlerde ressamın tablolarını tanıyanların sayısı bir elin parmaklarını geçmiyordu; ama o birkaç satırlık gazete haberi, sanat tarihinin en kalıcı efsanelerinden birinin ilk taşı oldu.",
+    "Arles'daki Sarı Ev'de Paul Gauguin ile yaşanan kopuş ve 23 Aralık 1888 gecesinin kronolojisi başka bir bölümde anlatıldı; burada asıl mesele o geceden sonra kurulan anlatılar. Yüz yılı aşkın süre boyunca Van Gogh'un yalnızca kulak memesini kestiği, bunu bir fahişeye ya da sevgilisine hediye ettiği, hatta kulağı aslında Gauguin'in kılıçla kestiği söylendi. Peki bu anlatılar ilk ne zaman ve hangi kaynaklarda ortaya çıktı, 2016'da Kaliforniya'daki bir arşiv kutusundan çıkan reçete kâğıdı neyi değiştirdi?"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Efsanenin İlk Katmanları: Gazete Haberi ve Eksik Hatıralar",
+     "yillar": "1888–1936",
+     "paragraflar": [
+      "Kulak hikâyesinin ilk kalıcı parçası, yerel gazetedeki o kısa haberle atıldı. Gazete kadını yalnızca Rachel diye andığı ve olayın bir genelevde geçtiğini yazdığı için, okurlar kulağın bir fahişeye ya da Vincent'ın tutkuyla bağlandığı bir sevgilisine hediye edildiğini düşündü. Yıllar içinde anlatı giderek romantikleştirildi; kesilen organ kimi kitaplarda çaresiz bir aşk nişanesine, kimi anlatılarda ise sanatçının aklını yitirişinin en çarpıcı simgesine dönüştü. Gerçek kadının adı, yaşı ve o evde ne iş yaptığı ise bir asırdan fazla karanlıkta kaldı.",
+      "İkinci büyük efsane kesilen parçanın boyutuyla ilgiliydi. Yirminci yüzyılın büyük bölümünde müze rehberleri ve biyografiler, Vincent'ın kulağının tamamını değil yalnızca küçük bir ucunu ya da memesini kestiğini yazdı. Bu görüş, olayı farklı zamanlarda gören ilk tanıkların çelişkili hatıralarından besleniyordu. Vincent'ın yengesi Jo van Gogh-Bonger 1914'teki anılarında kulağın yalnızca bir parçasından söz etti; Mart 1889'da Arles'da Vincent'ı ziyaret eden ressam Paul Signac 1921'de eleştirmen Gustave Coquiot'ya bunun kulak değil kulak memesi olduğunu yazdı; Auvers'de ressamı tanıyan Paul Gachet'nin oğlu da memeden biraz fazlasının gittiğini hatırladı.",
+      "Buna karşılık olaya müdahale eden polis memuru Alphonse Robert 1929'da kulağın tamamının kesildiğini kaydetti; Paul Gauguin ise ölümünden hemen önce, 1903'te kaleme aldığı Avant et Après adlı anılarında Vincent'ın kulağını dibinden kestiğini öne sürdü. 1936'da Doktor Victor Doiteau ve Doktor Edgar Leroy hayattaki tanıkları dinleyerek kulağın yarısından biraz fazlasının kesildiği sonucuna vardı. Ağustos 1888'de Arles'da boyadığı Ayçiçekleri tablosuna baktığınızda, Gauguin'i karşılamak için seçtiği o parlak sarıların ardında nasıl bir umut ve tasarım bilinci taşıdığını görürsünüz; oysa sonradan kurulan hikâye, bu titiz sanat emeğinin üzerini tek bir kanlı geceyle örtecekti."
+     ],
+     "eserler": [
+      {
+       "sanatci": "vincent-van-gogh",
+       "qid": "Q157541",
+       "bag": "1888'de Arles'da Gauguin'in odasını süslemek için boyanan Ayçiçekleri, kulak efsanesinin gölgesinde kalan o yoğun ve bilinçli sanat arayışını hatırlatır."
+      }
+     ]
+    },
+    {
+     "baslik": "2016'da Açılan Kutu: Doktor Rey'in Krokisi ve Gabrielle Berlatier",
+     "yillar": "1930–2016",
+     "paragraflar": [
+      "Yüz yılı aşan bu belirsizlik, İngiliz araştırmacı Bernadette Murphy'nin yedi yıllık arşiv takibiyle beklenmedik bir belgeye ulaştı. Murphy, Amerikalı yazar Irving Stone'un 1930'da romanı için araştırma yaparken Arles'da Vincent'ı tedavi eden Doktor Félix Rey ile görüştüğünü biliyordu. Stone'un Kaliforniya'daki Berkeley Üniversitesi Bancroft Kütüphanesi'nde saklanan evrakı arasında, reçete kâğıdına çizilmiş bir not ortaya çıktı.",
+      "18 Ağustos 1930 tarihli bu mektupta Doktor Félix Rey iki küçük kroki çizmişti. İlk çizimde bir kulağın üzerinde usturanın izini gösteren noktalı bir çizgi, ikinci çizimde ise geriye yalnızca küçük bir kulak memesi kırıntısının kaldığı görülüyordu. Yani hekimin belleğine göre kesilen yer yalnızca kulak memesi değil, kulağın neredeyse tamamıydı. Belge Temmuz 2016'da Amsterdam'daki Van Gogh Müzesi'nin Deliliğin Eşiğinde başlıklı sergisinde izleyiciyle buluştu ve müze bu bulguyu mektuplar arşivine işledi. Yine de Van Gogh uzmanı Martin Bailey gibi araştırmacılar, Doktor Rey'in bu çizimi olaydan kırk iki yıl sonra hafızasından yaptığına dikkat çekerek kesin oran konusunda temkinli olunması gerektiğini hatırlatır; bu yüzden kesilen parçanın tam boyutu hâlâ kısmen tartışmalıdır.",
+      "Murphy aynı araştırmada kulağın verildiği genç kadının izini de sürdü. 8 Ocak 1888'de Arles yakınlarındaki bir çiftlikte kuduz bir köpek tarafından ısırılan on sekiz yaşındaki bir çiftçi kızı, Paris'te Louis Pasteur'ün yeni kuduz aşısıyla ölümden kurtulmuştu; ancak tedavi masrafları ailesini ağır borca soktu. Genç kız borcu ödemek için Arles'daki genelevde temizlikçi ve hizmetçi olarak çalışıyordu; Murphy'nin bulgularına göre kayıtlı bir fahişe değildi. Murphy ailenin torunlarına verdiği söz gereği 2016'daki kitabında soyadını gizli tuttu; ancak 20 Temmuz 2016'da Martin Bailey, Paris'teki Pasteur Enstitüsü kayıtlarından bu kadının Gabrielle Berlatier olduğunu doğruladı. Kulağı bir sevgili değil, aynı yıl hem kuduz köpekle hem de travmatik bir geceyle sarsılan ve bunu ömrü boyunca sır saklayan genç bir işçi kadın almıştı."
+     ],
+     "eserler": [
+      {
+       "sanatci": "vincent-van-gogh",
+       "qid": "Q1118295",
+       "bag": "Aralık 1888'de boyanan Van Gogh'un Sandalyesi, piposu ve sade hasır oturma yeriyle Vincent'ın Arles'daki yalın günlük hayatını efsanelerden arınmış biçimde yansıtır."
+      }
+     ]
+    },
+    {
+     "baslik": "Kılıç Tezi ve Aynadaki Yanılgı",
+     "yillar": "1889–2009",
+     "paragraflar": [
+      "Kulak gecesine dair en çok tartışılan alternatif iddia 2008 ve 2009 yıllarında Almanya'dan geldi. Sanat tarihçileri Hans Kaufmann ve Rita Wildegans, Arles polis kayıtlarını ve mektupları yeniden okuyarak kulağı Vincent'ın değil, eskrim bilen Paul Gauguin'in bir kılıçla kestiğini, iki ressamın polisi yanıltmak için sessizlik anlaşması yaptığını öne sürdü. Bu tez uluslararası basında geniş yankı uyandırsa da Van Gogh Müzesi küratörleri ne böyle bir kılıcın ne de bir gizleme anlaşmasının belgelendiğini belirterek iddiayı kanıtsız buldu ve reddetti. Bugün eldeki belgeler, kulağı Vincent'ın kendisinin kestiğini göstermeye devam ediyor.",
+      "Bir başka yaygın yanılgı ise doğrudan resimlere bakarken ortaya çıkar. Vincent, 2 Ocak 1889'da Doktor Félix Rey ile birlikte Theo'ya mektup yazdıktan kısa süre sonra hastaneden çıktı ve Ocak 1889'da Londra'daki Courtauld Gallery'de bulunan Sargılı Kulaklı Otoportre ile pipolu ikinci versiyonunu boyadı. Bu tablolara bakan pek çok kişi ressamın sağ kulağını kestiğini sanır; oysa Vincent aynaya bakarak çalıştığı için görüntü ters dönmüştü ve sargının altındaki kulak gerçekte sol kulaktı.",
+      "Courtauld Gallery'deki tabloda başına geçirdiği kürk şapka soğuk kış gününde kalın sargıyı tutturmak içindir; arkasındaki yarım bırakılmış tuval ve duvardaki Japon baskısı ise tüm sarsıntıya rağmen resim yapmaya devam etme iradesini gösterir. Saint-Rémy'de Eylül 1889'da boyadığı Otoportre ve Sakalsız Otoportre'ye baktığınızda ise sargı da yara da görünmez; ressam kendini yeniden çalışan, dik duran bir adam olarak resmeder."
+     ],
+     "eserler": [
+      {
+       "sanatci": "vincent-van-gogh",
+       "qid": "Q3630735",
+       "bag": "Eylül 1889 tarihli Otoportre'de Vincent, Saint-Rémy'de yüzünü sağlam olan sağ kulağı öne çıkacak biçimde çevirerek kesik sol kulağını görünmez kılar."
+      },
+      {
+       "sanatci": "vincent-van-gogh",
+       "qid": "Q22329831",
+       "bag": "1889'da boyadığı Sakalsız Otoportre'de de aynı açıyı seçen ressam, kriz sonrası kendini yalnızca yarasıyla değil sakin ve kararlı bakışıyla resmeder."
+      }
+     ]
+    },
+    {
+     "baslik": "Efsane Neden Bu Kadar Sevildi?",
+     "yillar": "1934–2016",
+     "paragraflar": [
+      "Belgeler bu kadar açıkken, delirip kulağının ucunu sevgilisine veren sanatçı anlatısı neden bir yüzyıldan fazla yaşadı? Bu sorunun önemli bir yanıtı 1934 yılında yayımlanan Irving Stone romanı Yaşama Tutkusu ve Kirk Douglas'ın başrol oynadığı 1956 sinema uyarlamasında yatar. Stone, Doktor Rey'in mektubunu elinde tuttuğu hâlde romanını büyük bir dramatik tutku hikâyesi olarak kurdu; film de bu romantik, acı çeken ve çağının anlayamadığı sanatçı imajını milyonlarca izleyicinin belleğine kazıdı.",
+      "Bu efsane güçlü bir duygusal ihtiyaca cevap veriyordu: modern izleyici, sıradan bir ruhsal çöküşün, yoksulluğun ve yalnızlığın soğuk gerçekliğindense, yaratıcılığın bedelini kendi bedeniyle ödeyen romantik bir kahraman fikrine daha kolay bağlandı. Oysa Van Gogh Müzesi'nin 2016'daki Deliliğin Eşiğinde sergisi ve aynı yılın Eylül ayındaki uluslararası uzmanlar sempozyumu bambaşka bir gerçeğin altını çizdi: Vincent'ın sanatı hastalığının bir ürünü değil, hastalığına rağmen sürdürdüğü bilinçli bir emeğin sonucuydu. Kriz anlarında fırça tutamıyor, ancak zihninin berraklaştığı dönemlerde çalışabiliyordu."
+     ],
+     "eserler": [
+      {
+       "sanatci": "vincent-van-gogh",
+       "qid": "Q3630735",
+       "bag": "Dalgacıklı mavi arka planıyla 1889 tarihli Otoportre, hastalığın değil, krizler arasındaki berrak dönemlerde sürdürülen titiz bir renk ve desen disiplininin ürünüdür."
+      }
+     ]
+    }
+   ],
+   "kapanis": [
+    "23 Aralık 1888 gecesi ne romantik bir aşk jestiydi ne de gizli bir düellonun sonucu. Arles'daki yerel gazete, çelişkili tanıklıklar ve Hollywood uyarlamaları bu acı olayı zamanla bir efsaneye dönüştürdü. 2016'da gün ışığına çıkan Doktor Félix Rey krokisi ve Pasteur Enstitüsü kayıtlarındaki Gabrielle Berlatier adı ise hikâyeyi yeniden insan ölçeğine indiriyor: karşımızda delilikle süslenmiş bir mit değil, ağır bir ruhsal krizle boğuşan bir ressam ve o geceye rastlayan genç bir işçi kadının gerçek hayatı duruyor."
+   ],
+   "kaynaklar": [
+    {
+     "baslik": "Van Gogh Museum — Why Did Vincent van Gogh Cut off His Ear?",
+     "adres": "https://www.vangoghmuseum.nl/en/art-and-stories/vincent-van-gogh-faq/why-did-vincent-van-gogh-cut-off-his-ear"
+    },
+    {
+     "baslik": "Van Gogh Museum — Expert Meeting & Symposium: On the Verge of Insanity (2016)",
+     "adres": "https://www.vangoghmuseum.nl/en/about/knowledge-and-research/symposia/expert-meeting-symposium-on-the-verge-of-insanity"
+    },
+    {
+     "baslik": "Van Gogh Letters — Letter 728 (Vincent van Gogh & Félix Rey to Theo, 2 January 1889)",
+     "adres": "https://vangoghletters.org/detail/urn:mace:huc.knaw.nl:vangogh:let728"
+    },
+    {
+     "baslik": "National Gallery, London — Van Gogh's Chair",
+     "adres": "https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-van-gogh-s-chair"
+    },
+    {
+     "baslik": "National Gallery, London — Sunflowers",
+     "adres": "https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers"
+    },
+    {
+     "baslik": "The Courtauld Gallery — Self-Portrait with Bandaged Ear",
+     "adres": "https://courtauld.ac.uk/highlights/self-portrait-with-bandaged-ear/"
+    },
+    {
+     "baslik": "UC Berkeley News — Sharp eyes at the Bancroft, and a new focus on Van Gogh's ear (2016)",
+     "adres": "https://news.berkeley.edu/2016/07/12/sharp-eyes-at-bancroft-and-a-new-focus-on-van-goghs-ear/"
+    },
+    {
+     "baslik": "UC Berkeley Library — The tale of the Van Gogh note (2017)",
+     "adres": "https://www.lib.berkeley.edu/about/news/tale-van-gogh-note"
+    },
+    {
+     "baslik": "The Art Newspaper — Name of mystery woman who received Van Gogh's ear revealed for first time (2016)",
+     "adres": "https://www.theartnewspaper.com/2016/07/20/name-of-mystery-woman-who-received-van-goghs-ear-revealed-for-first-time"
+    },
+    {
+     "baslik": "The Art Newspaper — Did Van Gogh cut off his whole ear? Or only a part? (2020)",
+     "adres": "https://www.theartnewspaper.com/2020/04/17/did-van-gogh-cut-off-his-whole-ear-or-only-a-part"
+    },
+    {
+     "baslik": "The Guardian — Woman who received Van Gogh's ear named 130 years after artist cut it off (2016)",
+     "adres": "https://www.theguardian.com/artanddesign/2016/jul/20/woman-who-received-van-goghs-ear-named-130-years-after-artist-cut-it-off"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Why Did Vincent van Gogh Cut Off His Ear?",
+     "adres": "https://www.britannica.com/topic/Why-Did-Vincent-van-Gogh-Cut-Off-His-Ear"
+    }
+   ],
+   "kelime": 1105,
+   "model": "gemini-4-neon (Gemini uygulaması, Görev)",
+   "denetci": "Gemini + Claude",
+   "olusturma": "2026-11-28"
+  },
+  "efsaneler-sistine-sirtustu": {
+   "dizi": "efsaneler",
+   "baslik": "Sistine Tavanı Sırtüstü Yatarak mı Boyandı?",
+   "alt_baslik": "Michelangelo'nun dört yıl sırtüstü yattığı efsanesi nereden çıktı ve kendi çizdiği karikatür gerçeği nasıl gösteriyor",
+   "sanatcilar": [
+    "michelangelo"
+   ],
+   "giris": [
+    "1509 ya da 1510 yılında, otuzlu yaşlarının ortasındaki Michelangelo Buonarroti, Vatikan'daki yüksek iskelesinden indikten sonra dostu Giovanni da Pistoia'ya kısa, sert ve alaycı bir şiir yazdı. Şiirde bu işkenceden boynunda guatr çıktığını, sakalının göğe döndüğünü, tepesindeki fırçadan yüzüne durmadan boya damladığını ve belinin bir Suriye yayı gibi gerildiğini anlatıyordu. Kâğıdın sağ kenarına da kahverengi mürekkeple küçük bir karikatür çizdi: tek kolunu havaya kaldırmış, başını geriye atmış, tavanı boyayan bir adam.",
+    "Bugün dünyanın dört bir yanında milyonlarca insan, Michelangelo'nun Sistine Şapeli Tavanı'nı dört yıl boyunca tahta kalasların üzerinde sırtüstü yatarak boyadığına inanır. Oysa sanatçının kendi elinden çıkan o küçük karikatürde figür yatmıyor, dimdik ayakta duruyor. Peki sırtüstü yatan ve her şeyi tek başına yapan sanatçı efsanesi ilk nereden çıktı, hangi kaynaklarla yayıldı, belgeler bu dört yıllık çalışmayı nasıl anlatıyor ve bu hikâye neden bu kadar sevildi?"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Bramante'nin Halatları ve Michelangelo'nun İskelesi",
+     "yillar": "1504–1508",
+     "paragraflar": [
+      "Hikâye Mayıs 1504'te Sistine Şapeli'nin tavanında uzun bir çatlak açılmasıyla başladı. Papa İkinci Julius, saray mimarı Donato Bramante'ye yapıyı demir gergilerle sağlamlaştırmasını emretti; ardından eski yıldızlı gökyüzü bezemesinin yerine yeni freskler yaptırmaya karar verdi. 8 Mayıs 1508'de otuz üç yaşındaki Michelangelo ile sözleşme imzalandı; iki gün sonra, 10 Mayıs'ta sanatçı defterine ilk avansı aldığını ve işe başladığını yazdı. Başlangıçta yalnızca on iki havari ve bezemeler planlanmıştı; ancak kendisini her şeyden önce heykeltıraş sayan Michelangelo bu tasarıyı yoksul bularak kapsamı genişletti ve Tekvin'den dokuz sahne, peygamberler ve kâhinelerle dolu üç yüzden fazla figürlük bir program kurdu.",
+      "İlk büyük engel boya değil yükseklikti: tavan yerden yirmi metreden fazla yukarıdaydı ve neredeyse kırk metre uzunluğundaydı. Donato Bramante, tavanı delip halatlarla aşağı sarkan bir asma iskele kurmayı önerdi. Michelangelo'nun öğrencisi Ascanio Condivi 1553'te, biyografi yazarı Giorgio Vasari ise 1550 ve 1568'de Michelangelo'nun bu öneriye hemen itiraz ettiğini anlatır: fresk bittiğinde halatların tavanda açtığı delikler nasıl kapanacaktı? Michelangelo kendi çözümünü üretti ve şapelin yüksek pencerelerinin yakınındaki duvar deliklerine oturan ahşap destekler üzerinde yükselen düz bir köprü iskele tasarladı.",
+      "Bu mühendislik çözümü yalnızca tavanı delinmekten kurtarmakla kalmadı, şapelin altındaki papalık ayinlerinin kesintisiz sürmesine de izin verdi. İskele bölümler hâlinde ileri taşınabiliyor, böylece sanatçı tavanın kavisli yüzeyine hemen aşağıdan, ayakta durarak ulaşabiliyordu. Yani efsanenin tersine, Michelangelo çaresizce dar bir tahtaya uzanmak zorunda kalmamış, tersine kendi çalışma koşullarını bizzat tasarlamıştı. Sistine Şapeli Tavanı'nın bütününe yerden baktığınızda, bu yüksekliğin ve kavisin tek bir mimari iskelet içinde nasıl toplandığını hâlâ açıkça görürsünüz."
+     ],
+     "eserler": [
+      {
+       "sanatci": "michelangelo",
+       "qid": "Q844675",
+       "bag": "1508 ile 1512 arasında boyanan Sistine Şapeli Tavanı, Michelangelo'nun duvardaki deliklere oturtarak kurduğu köprü iskele sayesinde ayakta ve bölüm bölüm tamamlandı."
+      }
+     ]
+    },
+    {
+     "baslik": "Şiirdeki İtiraf ve Sırtüstü Efsanesinin Doğuşu",
+     "yillar": "1509–1965",
+     "paragraflar": [
+      "Michelangelo'nun çalışma duruşunun en doğrudan kanıtı, bugün Floransa'daki Casa Buonarroti arşivinde saklanan o sone ve karikatürdür. Şair Gail Mazur'un İngilizce çevirisinden aktarıldığı biçimiyle Michelangelo, başının üstündeki fırçanın yüzünü damlayan boyalarla zengin bir döşemeye çevirdiğini, derisinin önde gerilip arkada düğümlendiğini, adımlarının kör ve amaçsız kaldığını yazar; dizelerini Ben doğru yerde değilim, ben ressam değilim yakınmasıyla bitirir. Ayakta, başı saatlerce geriye eğik çalışmak gerçekten de yıkıcıydı. Ascanio Condivi, iş bittikten sonra Michelangelo'nun gözlerinin geçici olarak öyle bozulduğunu anlatır ki, sanatçı bir süre mektupları ve çizimleri ancak başının üstünde tutup yukarı bakarak okuyabilmişti.",
+      "Öyleyse sırtüstü yatarak boyama imajı nereden çıktı? Rönesans tarihçisi Paolo Giovio'nun kısa bir notunda sanatçının sırtüstü çalıştığı yönünde bir ifade geçse de, Michelangelo'yu yakından tanıyan Vasari ve Condivi bunu doğrulamadı. Efsaneyi küresel ölçekte yerleştiren asıl kırılma dört yüzyıl sonra yaşandı. Amerikalı yazar Irving Stone, 1961 yılında yayımlanan çoksatan romanı Acı ve İlham'da Michelangelo'yu tavanın altında sırtüstü yatarken betimledi; 1965'te çekilen sinema uyarlamasında ise Charlton Heston kalasların üzerine uzanıp fırça salladı.",
+      "O tek sinema sahnesi, yüzyılların belgelerinden daha güçlü çıktı ve popüler kültürde silinmez bir görsel kalıba dönüştü. Oysa yaş sıva üzerine hızla boyanan gerçek fresk tekniğinde sırtüstü yatarak boyanın akmasını kontrol etmek, kolu uzun süre havada tutarak fırçaya basınç uygulamak ve Âdem'in Yaratılışı gibi büyük anatomik formları sıva kurumadan tek günde kurmak fiziksel olarak da son derece zordu. Sanatçı her gün yalnızca o gün boyayabileceği kadar taze sıva serdiriyor ve ayakta, omuz gücünü kullanarak çalışıyordu."
+     ],
+     "eserler": [
+      {
+       "sanatci": "michelangelo",
+       "qid": "Q500242",
+       "bag": "1511 civarında tavanın ikinci yarısında boyanan Âdem'in Yaratılışı, Michelangelo'nun iskelede ayakta durarak kurduğu güçlü anatomik dengeyi ve hızlanan fresk ustalığını gösterir."
+      }
+     ]
+    },
+    {
+     "baslik": "Dört Yıl Tek Başına mı Çalıştı?",
+     "yillar": "1508–1512",
+     "paragraflar": [
+      "Sırtüstü yatma anlatısına çoğu zaman ikinci bir efsane eşlik eder: Michelangelo'nun şapelin kapısını kilitleyip dört yıl boyunca tek başına çalıştığı hikâyesi. Bu imajın kökleri de Vasari'nin 1550 tarihli anlatısındaki kilitli kapı sahnesine ve Condivi'nin ustayı yücelten satırlarına uzanır. Gerçekte Michelangelo fresk tekniğinde deneyimsiz olduğu için 1508'de arkadaşı Francesco Granacci aracılığıyla Floransa'dan Giuliano Bugiardini, Bastiano da Sangallo ve Agnolo di Donnino gibi deneyimli fresk ustaları getirtti.",
+      "Michelangelo'nun onların boyama tarzından memnun kalmayıp bir kısmını kısa sürede geri gönderdiği belgelerle uyumludur; ancak iskele hiçbir zaman tamamen boşalmadı. Modern sanat tarihçisi William Wallace'ın arşiv çalışmaları, yaş sıvayı her gün taze olarak seren sıvacıların, pigment ezen çırakların, desen aktaran ve mimari çerçeveleri boyayan yardımcıların proje boyunca orada olduğunu gösterir. Ana figürler ve büyük sahneler elbette Michelangelo'nun kendi fırçasından çıktı; ancak bu dev yapı bir ekip lojistiği olmadan bitirilemezdi.",
+      "Ağustos 1510'da tavanın ilk yarısını bitirip ödeme anlaşmazlığı ve Papa'nın Bologna seferi yüzünden uzun bir ara verdikten sonra, 1511 ile 1512 arasında çok daha büyük ve cesur figürler boyadı. Sunak duvarının hemen üstündeki Yunus figürüne baktığınızda, başını geriye atarak yükseliyormuş gibi görünen o güçlü kısaltmanın iskele üzerindeki hesaplı bir mühendislik ve optik ustalık işi olduğunu görürsünüz. Tavan 31 Ekim 1512'de tamamlandı ve Papa İkinci Julius 1 Kasım 1512'de Azizler Günü ayinini yeni fresklerin altında yönetti."
+     ],
+     "eserler": [
+      {
+       "sanatci": "michelangelo",
+       "qid": "Q3765109",
+       "bag": "Tavanın en son tamamlanan büyük figürlerinden Yunus, kavisli yüzey üzerinde yarattığı güçlü derinlik yanılsamasıyla Michelangelo'nun dört yıllık sürecin sonunda ulaştığı ustalığı sergiler."
+      }
+     ]
+    },
+    {
+     "baslik": "Restorasyonla Değişen Tavan ve Efsanenin Gücü",
+     "yillar": "1980–1994",
+     "paragraflar": [
+      "Yirminci yüzyılın sonuna kadar Sistine Şapeli Tavanı hakkında bir başka yanılgı daha yaşıyordu: pek çok kişi Michelangelo'nun karanlık, ağır ve neredeyse taş renginde bir palet kullandığını sanıyordu. 1980 ile 1994 yılları arasında Gianluigi Colalucci yönetiminde yürütülen on dört yıllık büyük restorasyon, yüzyılların mum isini, tozunu ve eski onarımlardan kalan hayvansal tutkal katmanlarını temizleyince bambaşka bir yüzey ortaya çıktı. Delphi Sibyl'i ve Libya Sibyl'i figürlerinin giysilerine baktığınızda parlak sarılar, turuncular, pembeler ve yeşillerin birbirine geçtiği canlı bir renk dünyası görürsünüz.",
+      "Columbia Üniversitesi'nden sanat tarihçisi James Beck başta olmak üzere bazı uzmanlar, temizlik sırasında Michelangelo'nun kuru sıva üzerine attığı koyu gölgelerin de silindiğini savunarak sert bir tartışma başlattı. Vatikan konservatörleri ise çıkarılan katmanların sonraki yüzyılların kir ve tutkal tabakaları olduğunu bilimsel analizlerle belgeledi. Tartışma yıllarca sürse de, tavanın aslında parlak ve ışık dolu bir renk anlayışıyla boyandığı bugün geniş kabul görüyor.",
+      "Hem sırtüstü yatma hem de tek başına çalışma efsanesi bir araya geldiğinde, sanatçıyı insanüstü bir çilekeşe dönüştüren çok cazip bir tablo ortaya çıkar. İzleyici, kırk metre uzunluğundaki bir tavanın sıvacılarla, hesaplı iskele mühendisliğiyle ve günlük fresk takvimiyle boyanmasından çok, karanlıkta tek başına acı çeken bir sanatçı imajını daha etkileyici bulur. Oysa Michelangelo'nun gerçek emeği efsaneye hiç ihtiyaç duymaz: ayakta, boynu bükük, yüzüne boya damlarken bile bu görkemli yapıyı akıl, gözlem ve disiplinle kurmuş olması zaten yeterince çarpıcıdır."
+     ],
+     "eserler": [
+      {
+       "sanatci": "michelangelo",
+       "qid": "Q3482971",
+       "bag": "1980–1994 restorasyonunun ardından Delphi Sibyl'i ve Libya Sibyl'i figürlerinin giysilerinde ortaya çıkan canlı renk geçişleri, tavanın karanlık olduğu yönündeki yerleşik algıyı sarstı."
+      }
+     ]
+    }
+   ],
+   "kapanis": [
+    "Michelangelo Sistine Şapeli Tavanı'nı sırtüstü yatarak değil, kendi tasarladığı köprü iskele üzerinde ayakta durarak, başını geriye eğerek ve sıvacılarla boya hazırlayan yardımcılarla birlikte boyadı. 1961 romanı ve 1965 filmi sırtüstü imajını dünya hafızasına kazısa da, Casa Buonarroti'deki o tek sayfalık sone ve karikatür bize gerçeği doğrudan sanatçının kendi kaleminden gösteriyor. Efsane acıyı süsler; belgeler ise bir ustanın hem fiziksel zorluğa hem de teknik engellere karşı nasıl akılcı çözümler ürettiğini anlatır."
+   ],
+   "kaynaklar": [
+    {
+     "baslik": "AGNI Online (Boston University) — Michelangelo, To Giovanni da Pistoia (trans. Gail Mazur)",
+     "adres": "https://agnionline.bu.edu/poetry/to-giovanni-da-pistoia-when-the-author-was-painting-the-vault-of-the-sistine-chapel/"
+    },
+    {
+     "baslik": "Smarthistory — Michelangelo, Ceiling of the Sistine Chapel",
+     "adres": "https://smarthistory.org/michelangelo-ceiling-of-the-sistine-chapel/"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — How did Michelangelo paint the Sistine Chapel ceiling from scaffolding?",
+     "adres": "https://www.britannica.com/biography/How-did-Michelangelo-paint-the-Sistine-Chapel-ceiling-from-scaffolding"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — The Restoration of the Ceiling of the Sistine Chapel",
+     "adres": "https://www.britannica.com/art/Restoration-of-the-Ceiling-of-the-Sistine-Chapel-The-1324351"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Michelangelo",
+     "adres": "https://www.britannica.com/biography/Michelangelo"
+    },
+    {
+     "baslik": "Musei Vaticani — Sistine Chapel: Ceiling",
+     "adres": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html"
+    },
+    {
+     "baslik": "Web Gallery of Art — Michelangelo, Sonnet with a Caricature (Casa Buonarroti)",
+     "adres": "https://www.wga.hu/html_m/m/michelan/4drawing/04/sonette.html"
+    },
+    {
+     "baslik": "TIME — Art: Out Of Grime, a Domain of Light (Sistine Restoration)",
+     "adres": "https://time.com/archive/6709031/art-out-of-grime-a-domain-of-light/"
+    },
+    {
+     "baslik": "Serenade Magazine — Did Michelangelo Paint the Sistine Chapel Lying on His Back?",
+     "adres": "https://serenademagazine.art/did-michelangelo-paint-the-sistine-chapel-lying-on-his-back/"
+    }
+   ],
+   "kelime": 1107,
+   "model": "gemini-4-neon (Gemini uygulaması, Görev)",
+   "denetci": "Gemini + Claude",
+   "olusturma": "2026-11-28"
+  },
+  "efsaneler-leonardo-son-nefes": {
+   "dizi": "efsaneler",
+   "baslik": "Leonardo Kralın Kollarında mı Öldü?",
+   "alt_baslik": "Birinci François'nın ölüm döşeğindeki sahnesi neden belgelerle uyuşmuyor ve Ingres 1818'de bu sahneyi neden yeniden resmetti",
+   "sanatcilar": [
+    "leonardo-da-vinci",
+    "jean-auguste-dominique-ingres"
+   ],
+   "giris": [
+    "2 Mayıs 1519 günü, Fransa'nın Loire Vadisi'ndeki Amboise kasabasında, altmış yedi yaşındaki Leonardo da Vinci hayata veda etti. Sanat tarihinin en meşhur sahnelerinden birine göre, o sabah malikânenin kapısı açılmış, genç Fransa Kralı Birinci François içeri girmişti. Yaşlı usta saygıyla yatağında doğrulmaya çalışmış, ancak gücü yetmeyip kralın kollarına yığılmış ve son nefesini hükümdarın göğsünde vermişti.",
+    "Kraliyet arşivlerine bakıldığında ise bu sahnenin gerçekleşmiş olması neredeyse imkânsız görünür: çünkü aynı gün Birinci François, Amboise'dan yaklaşık iki yüz kilometre uzakta, Paris yakınlarındaki bir başka şatoda devlet fermanları imzalıyordu. Peki bu ünlü efsaneyi ilk kim, ne zaman anlattı, belgeler ne söylüyor ve Fransız ressam Jean-Auguste-Dominique Ingres 1818'de bu sahneyi neden yeniden boyadı?"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Amboise'daki Son Üç Yıl ve Yanında Götürdüğü Tablolar",
+     "yillar": "1516–1519",
+     "paragraflar": [
+      "1516 sonbaharında altmış dört yaşındaki Leonardo, İtalya'daki son hamisi Giuliano de' Medici'nin ölümünün ardından yirmi iki yaşındaki Fransa Kralı Birinci François'nın davetini kabul etti. Katır sırtında Alpleri aşarak Amboise Şatosu'na beş yüz metre uzaklıktaki Clos Lucé malikânesine yerleşti. Kral ona birinci ressam, mühendis ve mimar unvanıyla yıllık yedi yüz altın écu ödenek bağladı. Leonardo'nun yanında sadık öğrencisi Francesco Melzi, hizmetkârı Battista de Vilanis ve 1518'de Milano'ya dönecek olan Gian Giacomo Caprotti, yani Salaì vardı. Amboise'daki bu üç yıl, ustanın hem saray şenlikleri tasarladığı hem de defterlerini düzenlediği sakin bir son dönem oldu.",
+      "Leonardo Fransa'ya giderken atölyesindeki üç büyük tabloyu da yanında götürdü: Mona Lisa, Meryem, Bebek İsa ve Azize Anna ile Vaftizci Yahya. Ekim 1517'de malikâneyi ziyaret eden Kardinal Luigi d'Aragona'nın sekreteri Antonio de Beatis, günlüğünde bu üç eseri gördüğünü ve yaşlı ustanın sağ elinde felç olduğu için artık eskisi gibi rahat resim yapamadığını kaydetti. Yine de zihni berraktı; doğanın yıkıcı gücünü inceleyen tufan eskizleri çiziyor, su mühendisliği projeleri ve kral için atlı anıt tasarımları hazırlıyordu.",
+      "Bugün Louvre Müzesi'nde korunan Mona Lisa ile Meryem, Bebek İsa ve Azize Anna'ya baktığınızda, Leonardo'nun yaşamının son yıllarına kadar bu panoları neden elinden bırakmadığını hissedersiniz. Yumuşak gölge geçişleri, ince ışık katmanları ve dağlık arka planların derinliği, yıllar boyunca üzerinde çalıştığı optik ve anatomi gözlemlerinin özetiydi. Fransa'ya getirdiği bu tablolar, ustanın ölümünün ardından Fransız kraliyet koleksiyonuna geçerek Avrupa resim tarihinin en ünlü mirasına dönüşecekti."
+     ],
+     "eserler": [
+      {
+       "sanatci": "leonardo-da-vinci",
+       "qid": "Q12418",
+       "bag": "Leonardo'nun 1516'da İtalya'dan Fransa'ya katır sırtında götürdüğü Mona Lisa, Ekim 1517'de Clos Lucé'yi ziyaret eden Antonio de Beatis'in günlüğünde de anılır."
+      },
+      {
+       "sanatci": "leonardo-da-vinci",
+       "qid": "Q563727",
+       "bag": "Meryem, Bebek İsa ve Azize Anna, ustanın son yıllarına kadar yanında tuttuğu ve Fransız kraliyet koleksiyonuna geçerek bugün Louvre'da korunan üç temel eserden biridir."
+      }
+     ]
+    },
+    {
+     "baslik": "Vasari'nin Sahnesi ve Onu Çürüten Belgeler",
+     "yillar": "1519–1568",
+     "paragraflar": [
+      "Leonardo 23 Nisan 1519'da Amboise'da vasiyetini yazdırdı. Bütün defterlerini, elyazmalarını ve çizimlerini Francesco Melzi'ye, Milano'daki bağını ise Salaì ile Battista de Vilanis'e bıraktı; gömülmek istediği yer olarak da Amboise Şatosu içindeki Saint-Florentin kilisesini seçti. Dokuz gün sonra, 2 Mayıs 1519'da altmış yedi yaşında öldü. Kralın kollarında son nefesini verdiği anlatısı ise ilk kez otuz bir yıl sonra, 1550'de Giorgio Vasari'nin Sanatçıların Hayatları kitabında ortaya çıktı. Vasari olaya tanık değildi; yine de ustanın ölümünü yüceltmek ve onu hem inançlı hem de krallarca kucaklanan bir bilge olarak göstermek için bu unutulmaz sahneyi kurdu.",
+      "Oysa dönemin belgeleri bambaşka bir tablo çizer. 31 Mart 1519'da Kraliçe Claude, Paris yakınlarındaki Saint-Germain-en-Laye Şatosu'nda ikinci oğlunu, yani gelecekteki İkinci Henri'yi doğurmuştu ve kraliyet sarayı hâlâ oradaydı. 1 Mayıs 1519 tarihli bir kraliyet fermanı, Birinci François'nın Leonardo'nun öldüğü gün Amboise'dan iki yüz kilometre kuzeyde olduğunu kanıtlar. O çağın yollarında at sırtında bile en az iki günlük bir mesafe söz konusuydu ve kralın o sabah Amboise'da bulunması fiilen mümkün değildi.",
+      "İkinci güçlü kanıt, ölüm döşeğinin başındaki Francesco Melzi'nin 1 Haziran 1519'da Leonardo'nun Floransa'daki kardeşlerine yazdığı mektuptur. Melzi, ustasını babaların en iyisi diye anar, ölümün herkes için büyük bir kayıp olduğunu ve bu acıyı ömrü boyunca taşıyacağını yazar; ancak kralın odada bulunduğundan tek kelimeyle bile söz etmez. 1797'de İtalyan bilgin Giovanni Battista Venturi kraliyet kayıtlarına dayanarak bu efsanenin tutmadığını yazdı. Kralın ölüm haberini sonradan alıp ağladığı ve heykeltıraş Benvenuto Cellini'ye Leonardo kadar bilge bir başkasının doğmadığını söylediği bilinir; ama o sabah odada değildi."
+     ],
+     "eserler": [
+      {
+       "sanatci": "leonardo-da-vinci",
+       "qid": "Q783215",
+       "bag": "Leonardo'nun Fransa'ya götürdüğü üçüncü büyük tablo olan Vaftizci Yahya, karanlıktan çıkan yumuşak ışık geçişleriyle ustanın son dönemindeki sakin ve gizemli anlatımını taşır."
+      }
+     ]
+    },
+    {
+     "baslik": "Ménageot, Ingres ve Monarşinin İhtiyacı",
+     "yillar": "1781–1818",
+     "paragraflar": [
+      "Belgeler bu kadar açıkken, efsane neden on sekizinci ve on dokuzuncu yüzyıllarda yeniden ve daha görkemli biçimde canlandı? İlk büyük dalga 1781'de geldi. Fransız Devrimi'nden sekiz yıl önce tahtın sarsılan itibarını parlatmak isteyen Kral On Altıncı Louis, ressam François-Guillaume Ménageot'ya Gobelins duvar halılarına örnek olacak anıtsal bir Leonardo da Vinci'nin Ölümü tablosu sipariş etti. 1781 Salon sergisinde büyük ilgi gören tablo, baskı ve gravürlerle çoğaltılarak sahneyi toplumun zihnine yerleştirdi; üstelik Ménageot sahneyi yanlışlıkla Fontainebleau Şatosu'na yerleştirdi.",
+      "Asıl kalıcı imge ise 1818'de Jean-Auguste-Dominique Ingres'in fırçasından çıktı. Napolyon'un yenilgisinden sonra 1815'te tahta dönen Bourbon hanedanının, yani On Sekizinci Louis'nin Roma büyükelçisi Kont de Blacas, Fransız krallarını insancıl ve sanat koruyucusu gösteren iki küçük tablo sipariş etti. Bunlardan biri bugün Paris'te Petit Palais'de bulunan Leonardo da Vinci'nin Ölümü oldu. Devrim ve imparatorluk sarsıntılarından çıkmış monarşi, halka kendi geçmişinden soylu ve birleştirici bir sahne sunmak istiyordu.",
+      "Ingres'in tablosuna baktığınızda, kırmızı perdelerin ve altın işlemeli giysilerin ortasında iri yapılı kralın zayıf, ak sakallı Leonardo'yu adeta göğsüne bastırdığını, ön plandaki masada açık bir İncil ile haçın durduğunu görürsünüz. Kralın o gün başka bir yerde olduğu yirmi yıldır yazılıydı; Ingres'in bunu bilip bilmediği belli değil. Ama tablo, hem Katolik inancını hem de sanatı kucaklayan aydınlanmış monarşi idealini yücelten Vasari'nin sahnesini seçti. Tabloda kral, yaşlı ustayı sararken Rönesans'ın mirasını da Fransa tahtına devralıyor gibi görünür."
+     ],
+     "eserler": [
+      {
+       "sanatci": "jean-auguste-dominique-ingres",
+       "qid": "Q3210835",
+       "bag": "Ingres'in 1818 tarihli Leonardo da Vinci'nin Ölümü tablosu, Bourbon Restorasyonu döneminde Fransız monarşisini sanatın ve inancın koruyucusu olarak göstermek için Vasari'nin efsanesini bilinçli biçimde canlandırır."
+      }
+     ]
+    },
+    {
+     "baslik": "Yıkılan Kilise ve Tartışmalı Mezar",
+     "yillar": "1807–1874",
+     "paragraflar": [
+      "Leonardo'nun ölümüne dair belirsizlik yalnızca son nefesiyle sınırlı kalmadı; mezarı da yüzyıllar sonra ayrı bir tartışmaya dönüştü. Vasiyetine uygun olarak 1519'da Amboise Şatosu içindeki Saint-Florentin kilisesine gömülen ustanın istirahatgâhı, Fransız Devrimi'nin ardından kilisenin ağır hasar görmesi ve 1807 ile 1808 yıllarında tamamen yıkılmasıyla kayboldu. On dokuzuncu yüzyılın büyük bölümünde Leonardo'nun tam olarak nerede yattığı bilinmiyordu; taşlar dağılmış, mezar alanı tarım ve bahçe düzenlemeleri altında kalmıştı.",
+      "1863 yılında Fransız yazar ve güzel sanatlar müfettişi Arsène Houssaye yıkıntılarda sistemli bir kazı başlattı. Üzerinde Leonardo'nun adını çağrıştıran birkaç harfin seçildiği kırık taş parçalarının yanında büyük bir kafatası, bazı kemikler ve dönemine ait madeni paralar buldu; bunların ustaya ait olduğunu ilan etti. Bu kalıntılar önce geçici bir yere konuldu, ardından 1874'te Amboise Şatosu'nun Loire Vadisi'ne bakan terasındaki Saint-Hubert şapeline taşındı ve üzerine Fransa zambaklarıyla süslü mermer bir mezar taşı yerleştirildi.",
+      "Ancak bugün Amboise Şatosu'nun kendi tarihçileri bile bu konuda son derece temkinli konuşur: yıkılmış bir kiliseden üç yüz kırk yılı aşkın süre sonra çıkarılan bu kemiklerin gerçekten Leonardo'ya ait olduğuna dair kesin bir bilimsel kanıt yoktur; mezar taşında bile söz konusu kalıntıların varsayıldığına işaret eden ihtiyatlı bir ifade yer alır. Bu mezar da, tıpkı kralın kollarındaki son nefes sahnesi gibi, kesin belgeden çok büyük bir sanatçıyı somut bir mekâna ve görkemli bir hikâyeye bağlama arzusunun ürünüdür."
+     ],
+     "eserler": [
+      {
+       "sanatci": "jean-auguste-dominique-ingres",
+       "qid": "Q3210835",
+       "bag": "Ingres'in saraylılar ve din adamlarıyla çevrili bu törensel ölüm sahnesi, tarihsel gerçeklikten çok, büyük bir ustanın mirasını koruma ve sahiplenme arzusunu yansıtır."
+      }
+     ]
+    }
+   ],
+   "kapanis": [
+    "Leonardo da Vinci 2 Mayıs 1519'da bir kralın kollarında değil, öğrencisi Francesco Melzi'nin, hizmetkârı Battista de Vilanis'in ve ev halkının yanında, Amboise'daki sessiz bir odada öldü. Vasari'nin 1550'de kurduğu bu sahne, önce On Altıncı Louis döneminde Ménageot'nun tuvaliyle, ardından Bourbon Restorasyonu yıllarında Ingres'in fırçasıyla güçlü bir siyasi simgeye dönüştü: iktidarın sanata eğilip onu kucakladığı kusursuz bir an. Efsane bu yüzden kraliyet fermanlarıyla çürütüldükten sonra bile yaşamaya devam etti; çünkü bazen bir toplumun görmek istediği tablo, arşivdeki kuru bir belgeden çok daha uzun ömürlüdür."
+   ],
+   "kaynaklar": [
+    {
+     "baslik": "Smarthistory — Leonardo, Mona Lisa",
+     "adres": "https://smarthistory.org/leonardo-mona-lisa/"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — How Did Leonardo da Vinci Die?",
+     "adres": "https://www.britannica.com/topic/How-Did-Leonardo-da-Vinci-Die"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Leonardo da Vinci",
+     "adres": "https://www.britannica.com/biography/Leonardo-da-Vinci"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Henry II, King of France",
+     "adres": "https://www.britannica.com/biography/Henry-II-king-of-France"
+    },
+    {
+     "baslik": "Google Arts & Culture / Château du Clos Lucé — Leonardo da Vinci and France",
+     "adres": "https://artsandculture.google.com/story/leonardo-da-vinci-and-france-ch%C3%A2teau-du-clos-luc%C3%A9/zwURhU_1pPuSIg?hl=en"
+    },
+    {
+     "baslik": "Château Royal d'Amboise — The story of Leonardo da Vinci's death: fake news ahead of its time",
+     "adres": "https://www.chateau-amboise.com/en/le-recit-de-la-mort-de-leonard-de-vinci-une-fake-news-avant-lheure/"
+    },
+    {
+     "baslik": "L'Histoire par l'image (RMN-Grand Palais) — La Mort de Léonard de Vinci (Ménageot & Ingres)",
+     "adres": "https://histoire-image.org/etudes/mort-leonard-vinci"
+    },
+    {
+     "baslik": "Italian Art Society — Leonardo da Vinci drew up his last will and testament on 23 April 1519",
+     "adres": "https://www.italianartsociety.org/2016/04/leonardo-da-vinci-drew-up-his-last-will-and-testament-on-23-april-1519-a-little-over-a-week-before-his-death-on-2-may/"
+    },
+    {
+     "baslik": "Château Royal d'Amboise — What you need to know about Leonardo da Vinci",
+     "adres": "https://www.chateau-amboise.com/en/leonardo-da-vinci/"
+    },
+    {
+     "baslik": "Château Royal d'Amboise Guide — Leonardo da Vinci's Tomb at Amboise",
+     "adres": "https://chateauroyaldamboise.com/leonardo-da-vinci-tomb/"
+    }
+   ],
+   "kelime": 1092,
+   "model": "gemini-4-neon (Gemini uygulaması, Görev)",
+   "denetci": "Gemini + Claude",
+   "olusturma": "2026-11-28"
+  },
+  "intikam-son-yargi-biagio": {
+   "dizi": "intikam",
+   "baslik": "Son Yargı'da Eşek Kulaklı Tören Ustası",
+   "alt_baslik": "Biagio da Cesena çıplaklıkları eleştirdiği için gerçekten cehenneme mi resmedildi ve Papa'nın ünlü cevabı ne kadar gerçek",
+   "sanatcilar": [
+    "michelangelo"
+   ],
+   "giris": [
+    "1541 yılının sonbaharında, Vatikan'daki Sistine Şapeli'nin sunak duvarında devasa bir fresk tamamlanmak üzereydi. Altmış altı yaşındaki Michelangelo Buonarroti, çeyrek yüzyıl önce tavanını boyadığı şapele bu kez Son Yargı sahnesini çizmişti. Papa Üçüncü Paulus, eseri yakından görmek için Papalık Tören Ustası Biagio da Cesena ile birlikte içeri girdi. Yetmiş sekiz yaşındaki tören ustası, duvarı kaplayan yüzlerce çıplak figüre baktı ve bu işin bir papalık şapeline değil, hamamlara ve meyhanelere yakışacağını söyledi.",
+    "Sanat tarihinin en meşhur intikam hikâyelerinden biri tam bu cümleyle başlar. Anlatılır ki Michelangelo, tören ustası dışarı çıkar çıkmaz onu cehennemin yargıcı Minos olarak duvara kazıdı: başında eşek kulakları, gövdesine dolanmış dev bir yılanla. Peki bu sahne gerçekten belgeli bir intikam mıydı, Biagio da Cesena kimdi ve şikâyet ettiğinde Papa Üçüncü Paulus'un verdiği söylenen o ünlü espri hangi kaynaktan çıktı?"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Hamamlara ve Meyhanelere Yakışan Çıplaklık",
+     "yillar": "1518–1541",
+     "paragraflar": [
+      "Bu hikâye anlatılırken Biagio da Cesena çoğu zaman sanattan anlamayan, dar kafalı bir din adamı gibi resmedilir; oysa belgeler çok daha ağırbaşlı bir portre çizer. 1463 doğumlu Biagio Martinelli, medeni hukuk ve kilise hukuku eğitimi almış kıdemli bir Vatikan bürokratıydı. 1518'den başlayarak dört ayrı papanın — Onuncu Leo, Altıncı Adrianus, Yedinci Clemens ve Üçüncü Paulus'un — tören ustası olarak görev yaptı. Papalık seçimlerinin, konsillerin ve ayinlerin düzenini ciltler dolusu titiz günlüklerde kayda geçiren bu adam için, Sistine Şapeli'nin dinî adabını korumak kişisel bir kapris değil, doğrudan mesleki göreviydi.",
+      "Michelangelo 1508 ile 1512 arasında Sistine Şapeli Tavanı'nı boyarken çıplak insan bedenini yaratılışın gücü olarak sunmuştu; ancak 1536 ile 1541 arasında boyadığı Son Yargı bambaşka bir döneme denk geldi. Protestan Reformu Avrupa'yı sarsmış, 1527'deki Roma Yağması şehri derinden yaralamış, Katolik Kilisesi kendi içinde sıkı bir ahlaki disiplin arayışına girmişti. 1534'te Papa Yedinci Clemens'in başlattığı ve Üçüncü Paulus'un sürdürdüğü bu dev sunak duvarında İsa sakalsız, güçlü bir yargıç olarak kolunu kaldırmış, etrafındaki yüzlerce aziz ve dirilen ruh neredeyse tamamen çıplak betimlenmişti.",
+      "Biyografi yazarı Giorgio Vasari'nin 1568'de yayımlanan Sanatçıların Hayatları'nın ikinci baskısında aktardığına göre, Biagio da Cesena fresk bitmek üzereyken Papa ile birlikte şapeli gezerken bu kadar çok çıplak figürün böylesine saygın bir yerde mahrem yerlerini açıkça göstermesini son derece yakışıksız bulduğunu söyledi ve bunun bir papa şapeline değil, hamamlara ve meyhanelere uygun olduğunu ekledi. Michelangelo o sırada altmış altı yaşındaydı; yıllar süren ağır çalışma yüzünden yorgundu ve eserine yöneltilen bu tür eleştirilere karşı son derece hassastı."
+     ],
+     "eserler": [
+      {
+       "sanatci": "michelangelo",
+       "qid": "Q844675",
+       "bag": "1508–1512 tarihli Sistine Şapeli Tavanı, Michelangelo'nun çıplak insan bedenini dinî anlatının merkezine yerleştirdiği ilk büyük adımdı; çeyrek yüzyıl sonra aynı şapelde iklim çok değişmişti."
+      }
+     ]
+    },
+    {
+     "baslik": "Cehennem Köşesindeki Minos ve Papa'nın Ünlü Cevabı",
+     "yillar": "1541–1568",
+     "paragraflar": [
+      "Vasari'nin anlatısına göre Michelangelo, Biagio'nun sözlerine çok öfkelendi ve tören ustası şapelden ayrılır ayrılmaz onu poz vermesine gerek kalmadan ezberden resmetti. Son Yargı'nın sağ alt köşesine baktığınızda, Dante Alighieri'nin İlahi Komedya'sından esinlenen cehennem sahnesini görürsünüz: kayıkçı Kharon küreğini savurarak lanetlileri karanlık kıyıya sürerken, sağda yeraltı dünyasının yargıcı Minos durur. Başında aptallığın ve inatçılığın geleneksel simgesi olan uzun eşek kulakları vardır; gövdesine sımsıkı dolanan dev bir yılan ise mahrem yerini ısırır.",
+      "Vasari, Biagio da Cesena'nın hem Papa'ya hem de Michelangelo'ya bu benzerliğin silinmesi için defalarca başvurduğunu, ancak hiçbir çabasının sonuç vermediğini ve figürün ibret olarak duvarda kaldığını yazar. Peki herkesin bildiği o ünlü diyalog — Papa Üçüncü Paulus'un seni arafta resmetseydi yetkimle kurtarırdım ama cehennemde yetkim yok demesi — gerçekten yaşandı mı? Belgeler burada dikkatli olmamızı gerektirir: bu esprili yanıt Vasari'nin metninde hiç geçmez.",
+      "Papa'nın bu sözü ilk kez İtalyan yazar Lodovico Domenichi'nin fıkra ve anekdot derlemesinde ortaya çıktı; ancak sonraki yüzyıllarda Vasari'nin baskılarına dipnot ve ek olarak yerleştirilerek sanki birincil bir kayıt gibi yayıldı. Yani elimizde bir mahkeme tutanağı ya da resmi bir Vatikan kaydı yoktur; Papa'nın esprisi tarihsel bir belgeden çok, Rönesans Roma'sında hızla yayılan ve sanatçının dokunulmazlığını yücelten parlak bir saray fıkrası olarak değerlendirilir."
+     ],
+     "eserler": [
+      {
+       "sanatci": "michelangelo",
+       "qid": "Q567861",
+       "bag": "1536–1541 arasında boyanan Son Yargı'nın sağ alt köşesindeki Minos figürü, eşek kulakları ve gövdesine dolanan yılanıyla Vasari'den bu yana Biagio da Cesena'nın karikatürü olarak anılır."
+      }
+     ]
+    },
+    {
+     "baslik": "Gerçekten Biagio'nun Portresi miydi?",
+     "yillar": "1541–1550",
+     "paragraflar": [
+      "İntikam hikâyesini belgeyle sınadığımızda karşımıza daha da ilginç bir soru çıkar: Minos'un yüzü gerçekten Biagio da Cesena'nın portresi miydi? Bugün Biagio'ya ait doğrulanmış başka bir portre bulunmadığı için yüz hatlarını karşılaştırma şansımız yoktur.",
+      "Hikâyeyi bize ulaştıran tek kaynak, olaydan çeyrek yüzyıl sonra yazan Vasari'dir; Michelangelo'nun kendi mektuplarında ya da Biagio'nun titiz günlüklerinde böyle bir portreden söz edilmez. Bu yüzden pek çok sanat tarihçisi, Minos'un kesin bir portre olduğunu söylemek yerine, Vasari'nin aktardığı ve çağdaş dedikodularla beslenen güçlü bir yorum olarak anmayı tercih eder.",
+      "Michelangelo'nun Son Yargı'ya gizlediği tek kişisel iz Minos değildir. İsa'nın hemen altında, derisi yüzülerek şehit edilen Aziz Bartolomeus'un sol elinde tuttuğu sarkık derinin yüzü yaygın olarak sanatçının kendi otoportresi sayılır; İnanç Krizi dizisinde de değinildiği gibi, yaşlı ressam burada kendini bitkin ve içi boşalmış bir kabuk olarak betimlemiştir. Kendi kırılganlığı ile eleştirmenine duyduğu öfke, aynı dev duvarda yan yana durur."
+     ],
+     "eserler": [
+      {
+       "sanatci": "michelangelo",
+       "qid": "Q567861",
+       "bag": "Son Yargı yalnızca bir öfke duvarı değildir; Aziz Bartolomeus'un elindeki deride görülen yüz, Michelangelo'nun bu dev freske kendi kırılganlığını da işlediğini düşündürür."
+      }
+     ]
+    },
+    {
+     "baslik": "Biagio'nun Haklı Çıktığı Gün: Trento Konsili ve Örtüler",
+     "yillar": "1545–1994",
+     "paragraflar": [
+      "Hikâyenin ironisi, Biagio da Cesena'nın 1544'te seksen bir yaşında ölümünden sonra yaşandı. Onun 1541'de dile getirdiği rahatsızlık aslında Roma'da büyüyen bir dalganın ilk işaretiydi. Kasım 1545'te ünlü yazar Pietro Aretino da Michelangelo'ya sert bir açık mektup yazarak şapeldeki çıplaklıkları ağır sözlerle eleştirdi ve bu sahnelerin bir hamam duvarına daha çok yakışacağını tekrarladı. 1549'da Kardinal Alessandro Farnese, eserin sansürleneceğinden korktuğu için ressam Marcello Venusti'ye Son Yargı'nın eksiksiz bir kopyasını yaptırttı; bugün Napoli'deki Capodimonte Müzesi'nde duran bu kopya, freskin örtülmeden önceki özgün hâlini gösteren en değerli tarihsel belgedir.",
+      "1563'te sona eren Trento Konsili dinî sanatta müstehcenliği ve aykırı figürleri yasaklayınca, 21 Ocak 1564'te — Michelangelo'nun ölümünden yalnızca birkaç hafta önce — freskteki çıplaklıkların örtülmesine resmen karar verildi. 1565'te bu zor görevi Michelangelo'nun kendi öğrencisi Daniele da Volterra üstlendi ve figürlere örtüler eklediği için ömrünün sonuna kadar Don Boyacısı anlamına gelen Il Braghettone lakabıyla anıldı. Ancak Daniele üst ve orta bölümlerde çalışırken Papa Dördüncü Pius ölünce işi yarım kaldı; alt bölümdeki ve Minos çevresindeki örtüler sonraki yüzyıllarda başka ressamlarca eklendi.",
+      "Dört yüzyıl sonra, 1990 ile 1994 arasındaki büyük Vatikan restorasyonunda konservatörler zor bir karar verdi: Daniele da Volterra'nın bazı müdahaleleri alttaki özgün sıva ve boyayı kazıdığı için tarihsel belge olarak korundu, ancak sonraki yüzyıllarda kuru boyayla eklenen örtülerin bir kısmı dikkatle temizlendi. Temizliğin ardından sağ alt köşedeki Minos figürü, yüzündeki hırçın ifade ve gövdesine dolanan yılan tüm keskinliğiyle yeniden ortaya çıktı; böylece dört yüz elli yıllık sanat ve sansür tartışması, yeni bir ışık altında tekrar görünür oldu."
+     ],
+     "eserler": [
+      {
+       "sanatci": "michelangelo",
+       "qid": "Q567861",
+       "bag": "1565'te Daniele da Volterra ile başlayan örtme dalgasının bir bölümü 1990–1994 restorasyonunda kaldırılınca, Son Yargı'nın orijinal renkleri ve Minos ayrıntısı yeniden görünür oldu."
+      }
+     ]
+    }
+   ],
+   "kapanis": [
+    "Michelangelo'nun Biagio da Cesena'yı cehenneme yerleştirdiği hikâyesi, sanatçının eleştirmene fırçayla verdiği en keskin karşılık olarak yüzyıllardır anlatılır. Yine de belgeler bize daha karmaşık bir tablo gösterir: Biagio yalnızca dört papaya hizmet etmiş kıdemli bir tören ustasıydı, Papa Üçüncü Paulus'un ünlü esprisi sonradan eklenmiş bir fıkraydı ve Minos'un gerçekten onun portresi olduğu yalnızca Vasari'nin anlatısına dayanır. Üstelik yirmi üç yıl sonra Trento Konsili'nin örtü kararıyla, bir bakıma Biagio'nun itirazı da kurumsal bir karşılık buldu; ama bugün Sistine Şapeli'ne bakan herkesin gözü hâlâ sağ alt köşedeki o eşek kulaklı yargıca takılıyor."
+   ],
+   "kaynaklar": [
+    {
+     "baslik": "British Library Archives — Diary of Biagio da Cesena, Papal Master of Ceremonies",
+     "adres": "https://searcharchives.bl.uk/?q=032-002029313&sort=hierarchy"
+    },
+    {
+     "baslik": "Taylor & Francis — The Threshold of Beauty in Creation and Art Appreciation (Last Judgment)",
+     "adres": "https://www.tandfonline.com/doi/full/10.1080/19342039.2024.2332971"
+    },
+    {
+     "baslik": "Smarthistory — Michelangelo, Last Judgment, Sistine Chapel",
+     "adres": "https://smarthistory.org/michelangelo-last-judgment/"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — The Last Judgment (Michelangelo)",
+     "adres": "https://www.britannica.com/topic/The-Last-Judgment"
+    },
+    {
+     "baslik": "The Independent — Vile bodies (Pietro Aretino's 1545 letter on Last Judgment)",
+     "adres": "https://www.independent.co.uk/life-style/vile-bodies-1143420.html"
+    },
+    {
+     "baslik": "Musei Vaticani — Sistine Chapel: The Last Judgement",
+     "adres": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/giudizio-universale.html"
+    },
+    {
+     "baslik": "Web Gallery of Art — Michelangelo, Last Judgment (Detail: Minos)",
+     "adres": "https://www.wga.hu/html/m/michelan/3sistina/lastjudg/right/last_r12.html"
+    },
+    {
+     "baslik": "Historia Minuta — Michelangelo's Revenge: The Vatican Official Painted into Hell",
+     "adres": "https://www.historiaminuta.com/p/the-serpents-bite-c92"
+    }
+   ],
+   "kelime": 1045,
+   "model": "gemini-4-neon (Gemini uygulaması, Görev)",
+   "denetci": "Gemini + Claude",
+   "olusturma": "2026-11-28"
+  },
+  "intikam-bernini-costanza": {
+   "dizi": "intikam",
+   "baslik": "Bernini ve Costanza Bonarelli",
+   "alt_baslik": "Roma'nın en güçlü heykeltıraşı sevgilisine nasıl bir şiddet uyguladı ve Costanza kendi hayatını nasıl yeniden kurdu",
+   "sanatcilar": [
+    "gian-lorenzo-bernini"
+   ],
+   "giris": [
+    "1638 yazında, Roma'da bir hizmetkâr elinde iki şişe şarapla genç bir kadının kapısını çaldı. Kapıyı açan yirmi dört yaşındaki Costanza Bonarelli, o sıralar şehrin en güçlü sanatçısı Gian Lorenzo Bernini'nin atölyesinde çalışan heykeltıraş Matteo Bonarelli'nin eşiydi. Hizmetkâr şarapları uzatır gibi yaptı ve cebinden çıkardığı keskin bir usturayla Costanza'nın yüzünü boydan boya kesti. Bu saldırının emrini veren kişi, yalnızca birkaç ay önce o yüzü mermerde olağanüstü bir şefkat ve canlılıkla ölümsüzleştiren Bernini'nin ta kendisiydi.",
+    "Bu olay bir dedikodu ya da sonradan uydurulmuş bir söylenti değil; Roma arşivlerindeki mektuplar, mahkeme kayıtları, noter defterleri ve miras belgeleriyle kanıtlanmış bir gerçek. Peki Bernini'nin bu ağır şiddeti neden papalık nezdindeki konumunu ve sanat tarihindeki yerini hiç sarsmadı ve yüzyıllar boyunca yalnızca yüzü kesilen sevgili diye anılan Costanza Piccolomini, saldırıdan sonra kendi hayatını nasıl yeniden kurdu?"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Roma'nın Dokunulmaz Ustası ve Siparişsiz Büst",
+     "yillar": "1623–1638",
+     "paragraflar": [
+      "1598 Napoli doğumlu Gian Lorenzo Bernini, babası Pietro Bernini'nin atölyesinde yetiştikten sonra henüz yirmili yaşlarında Roma'nın en parlak heykeltıraşı olarak tanınmıştı. Galleria Borghese'de bulunan 1623 tarihli Otoportre'sine ve aynı yıllarda yalnızca yedi ayda tamamladığı Davut heykeline baktığınızda, Barok sanatın tüm gerilimini ve özgüvenini bir arada görürsünüz. Sapanını fırlatmak üzere bütün gövdesiyle dönen Davut'un kaşlarını çatmış, dudaklarını sıkmış yüzünde, dönemin kaynaklarına göre Bernini'nin kendi çizgileri vardır; hatta genç sanatçı çalışırken aynayı ona gelecekteki Papa Sekizinci Urbanus'un tuttuğu anlatılır.",
+      "Hamisi Maffeo Barberini 1623'te Papa Sekizinci Urbanus seçilince Bernini'nin önü tamamen açıldı ve Roma'nın en büyük kamusal projeleri ona teslim edildi. 1624 ile 1633 yılları arasında Aziz Petrus Bazilikası'nın merkezine diktiği yaklaşık otuz metrelik dev bronz Baldacchino, onu yalnızca bir sanatçı değil, papalık Roma'sının kurumsal yüzü hâline getirdi. İşte tam bu güç ve itibar zirvesindeyken, 1636 ile 1638 arasında atölyesinde çalışan heykeltıraş Matteo Bonarelli'nin eşi Costanza ile gizli bir ilişki yaşamaya başladı.",
+      "Bernini bu dönemde, kariyerinin en kişisel ve siparişsiz eserini oydu: bugün Floransa'daki Museo Nazionale del Bargello'da sergilenen mermer Costanza Bonarelli büstü. Soylulara özgü mesafeli ve donuk duruşların tersine aralık dudakları, canlı bakışı, dağınık saçları ve gevşek gömleğiyle bu portre, bir heykeltıraşın sert mermeri canlı tene en çok yaklaştırdığı işlerden biri sayılır. Sanat tarihçisi Sarah McPhee'nin büstün arka yüzündeki özenli saç örgüsüne dikkat çekerek belirttiği gibi, karşımızdaki kadın pasif bir model değil, kendi toplumsal duruşu, zevki ve özgüveni olan canlı bir kişilikti."
+     ],
+     "eserler": [
+      {
+       "sanatci": "gian-lorenzo-bernini",
+       "commons": "Gian_Lorenzo_Bernini,_self-portrait,_c1623.jpg",
+       "bag": "1623 civarında yapılan bu gençlik otoportresi, Bernini'nin henüz yirmi beş yaşındayken Roma'da kazandığı keskin bakışı ve özgüveni yansıtır."
+      },
+      {
+       "sanatci": "gian-lorenzo-bernini",
+       "commons": "David_by_Bernini,_1623-1624,_Villa_Borghese,_Rome.jpg",
+       "bag": "1623–1624 tarihli Davut, hamisi Scipione Borghese için oyulmuş ve yüzündeki gerilimli ifadeyi bizzat Bernini'nin aynadaki kendi bakışından almıştır."
+      }
+     ]
+    },
+    {
+     "baslik": "1638 Yazındaki Saldırı ve Papalık Affı",
+     "yillar": "1638–1639",
+     "paragraflar": [
+      "İlişki 1638 yazında sert bir kırılmayla sona erdi. Gian Lorenzo, Costanza'nın kendi küçük kardeşi Luigi Bernini ile de ilişkisi olduğunu öğrendi. Öfkeye kapılan heykeltıraş, eline geçirdiği demir çubukla kardeşine saldırdı ve iki kaburgasını kırdı; Luigi canını kurtarmak için Santa Maria Maggiore kilisesine sığınmak zorunda kaldı. Gian Lorenzo'nun öfkesi burada durmadı ve bir hizmetkârını iki şişe şarapla Costanza'nın evine göndererek yüzünü usturayla kestirdi. On yedinci yüzyıl İtalya'sında sfregio adı verilen bu eylem, bir kadını sözde onur adına ömür boyu damgalamak ve toplum dışına itmek için uygulanan ağır ve planlı bir şiddet biçimiydi.",
+      "Olay Roma sokaklarında ve saray çevrelerinde büyük yankı uyandırdı; Bernini'nin annesi Angelica Galante bile Papa'nın yeğeni Kardinal Francesco Barberini'ye mektup yazarak oğlunun kibrini ve öfkesini dizginlemesi için yardım istedi. Ancak ardından gelen kararlar, dönemin sert iktidar ve sınıf eşitsizliğini açıkça ortaya koydu. Saldırıyı bizzat gerçekleştiren hizmetkâr sürgüne gönderildi, Luigi Bernini can güvenliği için Roma'dan uzaklaştırıldı ve Gian Lorenzo'ya üç bin scudi tutarında yüklü bir para cezası kesildi.",
+      "Fakat Papa Sekizinci Urbanus, Roma'nın en değerli sanatçısını ve dev mimari projelerinin yürütücüsünü kaybetmek istemiyordu. Kısa süre içinde Bernini'yi resmen affetti, para cezasını sildi ve skandalı kapatmak için derhâl evlenmesini istedi; Bernini de Mayıs 1639'da Roma'nın saygın ailelerinden Caterina Tezio ile evlendi. Saldırıya uğrayan Costanza ise zina suçlamasıyla dört ay boyunca Casa Pia adlı kadın kurumuna kapatıldı. Ancak Roma valisine yazdığı kararlı dilekçenin ardından serbest bırakılarak kocası Matteo Bonarelli'nin yanına dönebildi."
+     ],
+     "eserler": [
+      {
+       "sanatci": "gian-lorenzo-bernini",
+       "commons": "Baldaquin_Bernin_Saint-Pierre_Vatican.jpg",
+       "bag": "1624–1633 arasında Aziz Petrus Bazilikası için yapılan dev Baldacchino, Bernini'nin Papa Sekizinci Urbanus nezdindeki sarsılmaz konumunu ve 1638'deki affın arka planını açıklar."
+      }
+     ]
+    },
+    {
+     "baslik": "Costanza Piccolomini'nin Kendi Hayatı",
+     "yillar": "1639–1662",
+     "paragraflar": [
+      "Yüzyıllar boyunca Costanza'nın hikâyesi 1638 yılında donduruldu. Bernini'nin oğlu Domenico Bernini, 1713'te yayımlanan ve babasını savunan biyografisinde olayı babasının bu kadın yüzünden aklını kaybetmesi diye özetledi; sonraki pek çok anlatı da Costanza'yı yalnızca yüzü kesilen sevgili olarak andı. Bu tek yanlı bakışı kıran, Emory Üniversitesi'nden sanat tarihçisi Sarah McPhee oldu. McPhee yıllar boyunca Roma'daki noter, kilise ve mahkeme arşivlerini taradı ve 2012'de yayımlanan kitabında Costanza'nın gerçek yaşamını bütün ayrıntılarıyla gün ışığına çıkardı.",
+      "Yaklaşık 1614'te Viterbo'da doğan ve kendi vasiyetinde soylu Sienalı ailesinin Piccolomini adını kullanan Costanza, 1639'da kocasıyla barıştıktan sonra içine kapanmadı ve yüzündeki yaranın hayatını belirlemesine izin vermedi. Ailenin sanat ve ticaret işlerinde etkin bir rol üstlendi, müşterilerle görüştü ve mali hesapları takip etti. Kocası Matteo Bonarelli 1654'te öldüğünde tüm mal varlığını en sevgili eşim diye andığı Costanza'ya bıraktı. Costanza bundan sonra heykel atölyesini bizzat yönetti ve Roma'nın saygın sanat tacirlerinden biri hâline geldi.",
+      "Arşiv belgelerinde Signora Costanza ve hatta kadın heykeltıraş anlamında anılan Costanza Piccolomini, evinin katlarını büyük bir sanat galerisi gibi düzenledi ve döneminin önemli koleksiyoncularıyla doğrudan çalıştı. Nicolas Poussin'in bugün Louvre Müzesi'nde bulunan Aşdod Vebası tablosu da dâhil olmak üzere pek çok önemli eserin satışına aracılık etti. 3 Aralık 1662'de öldüğünde yedi yaşındaki kızı Olimpia Caterina için güçlü bir miras, yüzü aşkın tablo ve onlarca heykel bıraktı; Roma'nın en büyük kiliselerinden Santa Maria Maggiore Bazilikası'na gömülmesi, kendi emeğiyle ulaştığı toplumsal saygınlığın açık bir göstergesiydi."
+     ],
+     "eserler": [
+      {
+       "sanatci": "gian-lorenzo-bernini",
+       "commons": "Gian_Lorenzo_Bernini,_self-portrait,_c1623.jpg",
+       "bag": "Bernini'nin kendi portreleri ve biyografileri yüzyıllarca ön planda tutulurken, Costanza Piccolomini'nin başarılı bir sanat taciri olarak kurduğu yaşam ancak 2012'deki arşiv çalışmasıyla görünür oldu."
+      }
+     ]
+    },
+    {
+     "baslik": "Sanatın Yüceliği ile Şiddet Arasındaki Gerilim",
+     "yillar": "1647–1680",
+     "paragraflar": [
+      "1638 yazındaki saldırı Gian Lorenzo Bernini'nin sanat yaşamında en küçük bir kesintiye yol açmadı. Papalık himayesi kesintisiz sürdü; 1647 ile 1652 yılları arasında Roma'daki Santa Maria della Vittoria kilisesinin Cornaro Şapeli için oyduğu Azize Teresa'nın Vecdi, Barok heykelin en etkili yapıtlarından biri sayıldı. Mermer bulutların üzerinde yaldızlı ışık demetlerinin altında yükselen Teresa figürüne baktığınızda, sert taşın nasıl ince bir ruhsal ve bedensel duyarlılığa dönüştüğünü, kıvrımlı kumaşların adeta nefes aldığını görürsünüz.",
+      "1665'te Fransa Kralı On Dördüncü Louis'nin davetiyle Paris'e giden Bernini, orada Richelieu Dükü'nün koleksiyonunda bir zamanlar Costanza'nın sattığı Nicolas Poussin tablosunu gördü. 1680'de seksen bir yaşında öldüğünde sekiz papaya hizmet etmiş, Avrupa'nın en çok yüceltilen sanatçılarından biriydi; oysa 1638'de yaşananlar ne bir anlık delilikti ne de biyografinin kenarına sıkıştırılabilecek önemsiz bir dipnot.",
+      "Bugün Floransa'daki Bargello Müzesi'nde Costanza'nın mermer büstüne ya da Roma'da Azize Teresa'nın Vecdi'ne bakan izleyici, kolayca çözülemeyen bir gerilimle baş başa kalır. Olağanüstü bir duyarlılıkla mermer yontan aynı el, sevdiği kadının yüzünü kestirme emrini verebilmiş ve papalık affıyla cezasız kalmıştı. Tarih ne Bernini'nin heykeltıraşlık gücünü silebilir ne de 1638 yazındaki şiddeti aklayabilir; bu iki gerçek yan yana durur ve değerlendirmeyi bugünün okuruna bırakır."
+     ],
+     "eserler": [
+      {
+       "sanatci": "gian-lorenzo-bernini",
+       "commons": "Ecstasy_of_St._Theresa.jpg",
+       "bag": "1647–1652 tarihli Azize Teresa'nın Vecdi, 1638 skandalının Bernini'nin papalık nezdindeki itibarını ve sanat üretimini hiç sarsmadığını gösteren en ünlü geç dönem yapıtıdır."
+      }
+     ]
+    }
+   ],
+   "kapanis": [
+    "Gian Lorenzo Bernini ve Costanza Bonarelli hikâyesi, sanat tarihinde sıkça üstü örtülen güç ve ceza eşitsizliğini çıplak biçimde gösterir. 1638'deki saldırının ardından papalık affıyla korunan heykeltıraş Roma'nın en büyük anıtlarını yapmaya ve övgüler toplamaya devam etti; yüzü yaralanan ve dört ay kapatılan Costanza ise kendisine biçilen sessiz kurban rolünde kalmadı. Arşivlerin yeniden ortaya çıkardığı Costanza Piccolomini, kendi heykel atölyesini ve geniş koleksiyonunu yöneten, ardında yüzlerce eser ve güçlü bir miras bırakan bağımsız bir kadın olarak bu hikâyenin gerçek ağırlık merkezini yeniden kuruyor."
+   ],
+   "kaynaklar": [
+    {
+     "baslik": "Galleria Borghese — Gian Lorenzo Bernini, David (Catalogue Entry)",
+     "adres": "https://www.collezionegalleriaborghese.it/en/opere/david"
+    },
+    {
+     "baslik": "Galleria Borghese — Gian Lorenzo Bernini, Self-portrait as a Young Man (Catalogue Entry)",
+     "adres": "https://www.collezionegalleriaborghese.it/en/opere/self-portrait-as-a-young-man"
+    },
+    {
+     "baslik": "Smarthistory — Gian Lorenzo Bernini, Ecstasy of Saint Teresa",
+     "adres": "https://smarthistory.org/bernini-ecstasy-of-st-teresa/"
+    },
+    {
+     "baslik": "Smarthistory — Gian Lorenzo Bernini, Baldacchino, Saint Peter's",
+     "adres": "https://smarthistory.org/bernini-baldacchino/"
+    },
+    {
+     "baslik": "The Guardian — Slashed with a knife: the tender sculpture that hides a shocking crime against women (2024)",
+     "adres": "https://www.theguardian.com/society/article/2024/jul/28/sculpture-crime-against-women-costanza-piccolomini-bernini"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Urban VIII (Patronage of Bernini)",
+     "adres": "https://www.britannica.com/biography/Urban-VIII"
+    },
+    {
+     "baslik": "The Art Story — Gian Lorenzo Bernini Biography & Works",
+     "adres": "https://www.theartstory.org/artist/bernini-gian-lorenzo/"
+    },
+    {
+     "baslik": "Coral Gables Gazette — Sarah McPhee lecture on Costanza Piccolomini & Bernini's Beloved (2026)",
+     "adres": "https://gables-gazette.com/lowe-lecture-explores-the-woman-behind-berninis-celebrated-marble-bust/"
+    }
+   ],
+   "kelime": 1084,
+   "model": "gemini-4-neon (Gemini uygulaması, Görev)",
+   "denetci": "Gemini + Claude",
+   "olusturma": "2026-11-28"
+  },
+  "intikam-goya-carlos": {
+   "dizi": "intikam",
+   "baslik": "Goya Kraliyet Ailesiyle Dalga mı Geçti?",
+   "alt_baslik": "IV. Carlos ve Ailesi gizli bir hiciv miydi, yoksa kraliçenin beğendiği ve Velázquez'e selam gönderen bir saray gerçekçiliği mi",
+   "sanatcilar": [
+    "francisco-de-goya"
+   ],
+   "giris": [
+    "1800 baharında, Madrid'in güneyindeki Aranjuez Kraliyet Sarayı'nda İspanya'nın en büyük aile portresi için hazırlıklar başladı. Elli dört yaşındaki Francisco de Goya, birkaç ay önce birinci saray ressamı atanmıştı ve önüne iki yüz seksen santimetreye üç yüz otuz altı santimetrelik dev bir tuval sipariş edilmişti. Bir yıl sonra tamamlanan IV. Carlos ve Ailesi, bugün Madrid'deki Prado Müzesi'nde durur ve sanat tarihinin en çok tartışılan sorularından birini taşır: Goya bu tabloyla kendi kralını ve kraliçesini gizlice gülünç duruma mı düşürdü?",
+    "On dokuzuncu yüzyıldan bu yana pek çok yazar ve eleştirmen, sırmalı giysilerin içindeki bu on üç kraliyet üyesini kibirli, sıradan ve acımasızca karikatürize edilmiş figürler olarak yorumladı. Oysa dönemin saray mektuplarına, kraliçenin tepkisine ve Goya'nın daha önceki portrelerine baktığınızda bambaşka bir tablo çıkar: aile bu resimden memnundu ve Goya'nın elinde gizli bir intikam bıçağı değil, zaten yıllardır kullandığı sarsılmaz bir gerçekçilik vardı."
+   ],
+   "bolumler": [
+    {
+     "baslik": "Aranjuez'deki On Eskiz ve Kraliçenin Memnuniyeti",
+     "yillar": "1799–1801",
+     "paragraflar": [
+      "1746'da Aragon'un Fuendetodos köyünde doğan Francisco de Goya, uzun ve sabırlı bir tırmanışla İspanya sarayının zirvesine ulaşmıştı. 1775'ten itibaren Kraliyet Halı Fabrikası için altmıştan fazla karton tasarladı, 1786'da kralın ressamı, 1789'da ise yeni tahta çıkan Dördüncü Carlos'un saray ressamı oldu. 31 Ekim 1799'da yıllık elli bin real maaş ve beş yüz duka araba ödeneğiyle birinci saray ressamı, yani Primer Pintor de Cámara unvanını aldı. Bu unvan, İspanya'da bir ressamın ulaşabileceği en yüksek resmi makamdı ve Goya bu konumu tehlikeye atacak bir yerde değildi.",
+      "1800 ilkbahar ve yazında Aranjuez Kraliyet Sarayı'nda kraliyet ailesinin her bir üyesi için ayrı yağlıboya etütler yaptı; bu on hazırlık çalışmasının beşi bugün hâlâ Madrid'deki Prado Müzesi'nde korunur. Goya aile bireylerini tek tek, doğrudan karşılarından çalışıp daha sonra Madrid'de büyük tuvalde bir araya getirdi. Kraliçe María Luisa de Parma'nın 9 Haziran ve 14 Haziran 1800 tarihlerinde Başbakan Manuel Godoy'a yazdığı mektuplar, sarayın bu çalışmadan son derece hoşnut olduğunu gösterir; kraliçe, portrelerin kendilerine çok benzediğini ve Goya'nın işini beğendiklerini açıkça yazar.",
+      "Eser 1801'de tamamlandığında sarayda ne bir skandal koptu ne de Goya gözden düştü. Tam tersine, hem kraliyet çevresinden hem de İspanya'nın en zengin soylu ailelerinden yeni portre siparişleri almaya devam etti. Tablo kraliyet koleksiyonunda kaldı ve sonradan Prado Müzesi'ne geçti. Eğer kraliyet ailesi kendini aşağılanmış ya da alaya alınmış hissetseydi, bu dev tuval saray duvarında asılı kalmaz, Goya da unvanını ve yüksek maaşını koruyamazdı."
+     ],
+     "eserler": [
+      {
+       "sanatci": "francisco-de-goya",
+       "qid": "Q920030",
+       "bag": "1800–1801 arasında yapılan IV. Carlos ve Ailesi, Aranjuez'de hazırlanan bireysel yağlıboya etütlerin Madrid'de dev bir hanedan portresinde birleştirilmesiyle ortaya çıktı."
+      }
+     ]
+    },
+    {
+     "baslik": "Kraliçenin Merkezi, Velázquez'in Gölgesi ve Yüzünü Çeviren Gelin",
+     "yillar": "1778–1802",
+     "paragraflar": [
+      "IV. Carlos ve Ailesi'nin karşısında durduğunuzda ilk dikkatinizi çeken şey yerleşim düzenidir. Kompozisyonun tam ortasında Kral Dördüncü Carlos değil, Kraliçe María Luisa durur; sağ eliyle küçük kızı María Isabel'e, sol eliyle en küçük oğlu Francisco de Paula'ya uzanır. Kral hemen onun sağında, kırmızı ve gümüş nişanlarla süslü ceketiyle hafifçe yana kaymış hâldedir. Sol tarafta mavi giysili veliaht Prens Fernando, yani gelecekteki Yedinci Fernando öne çıkar; sağ tarafta ise kralın kardeşi Antonio Pascual ve diğer hanedan üyeleri sıralanır.",
+      "Sol arka planda, dev bir tuvalin arkasındaki karanlıktan izleyiciye bakan kişi Goya'nın kendisidir. Bu yerleşim, Goya'nın 1778'de gravürünü de yaptığı Diego Velázquez'in Nedimeler tablosuna açık bir saygı duruşudur. Ancak Velázquez kendini ışığın içinde ve hanedanla aynı sahnede gururla gösterirken, Goya daha geride, gölgenin içinde kalır. Üstelik bu onun Velázquez geleneğine ilk selamı değildi: 1783 ile 1784 yıllarında Arenas de San Pedro'da boyadığı Infante Don Luis'in Ailesi tablosunda da kendini sol köşede tuvalin başında, ışığı tek bir mumdan alan samimi bir saray sahnesinin içine yerleştirmişti.",
+      "Tablodaki en çok yanlış anlaşılan ayrıntılardan biri, Prens Fernando'nun hemen arkasında başını yana çevirip yüzünü gizleyen genç kadındır. Bazı popüler anlatılar bunu alaycı bir tuhaflık sanır; oysa sanat tarihçisi Edward J. Olszewski'nin 1999 tarihli çalışmasında açıkladığı gibi, 1800 yılında prensin evleneceği gelin henüz seçilmemişti. Goya gelecekteki gelin için bir yer ayırmış ve yüzünü bilinçli olarak gizlemişti; Fernando 1802'de Napolili María Antonia ile evlendiğinde de kimseden tabloyu değiştirme isteği gelmedi."
+     ],
+     "eserler": [
+      {
+       "sanatci": "francisco-de-goya",
+       "qid": "Q3826029",
+       "bag": "Goya, 1783–1784 tarihli Infante Don Luis'in Ailesi tablosunda da Velázquez'e selam göndererek kendini sol köşeye yerleştirmiş ve hanedan üyelerini süslemeden, olduğu gibi resmetmişti."
+      }
+     ]
+    },
+    {
+     "baslik": "Bakkal Ailesi Benzetmesi ve Karikatür Tartışması",
+     "yillar": "1843–2002",
+     "paragraflar": [
+      "Peki Goya'nın bu tabloyla kraliyet ailesinden gizlice intikam aldığı ya da onları alaya aldığı fikri ilk ne zaman ortaya çıktı? Belgeler bu yorumun Goya'nın kendi dönemine değil, on dokuzuncu yüzyıl ortasına ait olduğunu gösterir. Tablodaki kraliyet ailesini piyangodan büyük ikramiye kazanmış köşe başı bakkalının ailesine benzeten ünlü söz, Fransız yazar Théophile Gautier'ye atfedilir.",
+      "Bu çarpıcı benzetmeler ders kitaplarına ve rehberlere yerleşerek tabloyu bir saray hicvine dönüştürdü; ancak son dönem sanat tarihçileri bu okumayı ciddi biçimde sorguladı. Edward J. Olszewski 1999'da, Alisa Luxenberg ise 2002'de yayımladıkları araştırmalarda, bu tür benzetmelerin bağlamından koparıldığını ve on dokuzuncu yüzyıl bakışının 1800 yılına geriye dönük yüklendiğini gösterdi. Üstelik tablodaki yüzlerin alışılmadık ya da yorgun görünmesinin somut tıbbi ve yaşa bağlı nedenleri vardı.",
+      "Sol arkada yer alan yaşlı Infanta María Josefa, şakağındaki belirgin lekeyle resmedilmiştir ve tablo bittikten kısa süre sonra, 1801'de öldü. Sağda kucağında bebeğini tutan Infanta María Luisa Josefina da süslenmeden, olduğu gibi boyanmıştır. Goya burada kimseyi çirkinleştirmek için karikatüre başvurmadı; tam tersine, ipek kumaşları, altın işlemeleri ve mücevherleri göz kamaştırıcı bir ustalıkla boyarken yüzlerdeki yaşı, hastalığı ve yorgunluğu da silmedi. Bu bakış, Aydınlanma çağının doğayı ve insanı olduğu gibi görme ilkesinin saray portresine yansımasıydı."
+     ],
+     "eserler": [
+      {
+       "sanatci": "francisco-de-goya",
+       "qid": "Q920030",
+       "bag": "IV. Carlos ve Ailesi, on dokuzuncu yüzyılda Gautier ve Renoir'ın benzetmeleriyle hiciv diye okundu; oysa modern araştırmalar Goya'nın yaş, hastalık ve kumaş dokusunu aynı gerçekçilikle işlediğini gösterir."
+      }
+     ]
+    },
+    {
+     "baslik": "Los Caprichos'tan 1808 Çöküşüne: İktidarın Gerçek Eleştirisi",
+     "yillar": "1799–1808",
+     "paragraflar": [
+      "Goya'nın saraya ve topluma karşı eleştirel bir gözü olmadığı söylenemez; ancak o eleştiriyi kraliyet portresinin içine gizlenmiş kişisel bir intikamda değil, başka bir mecrada aramak gerekir. 1792–1793 yıllarında geçirdiği ağır hastalık sonucunda kalıcı olarak sağır kalan Goya, 6 Şubat 1799'da Madrid'de Los Caprichos adlı seksen gravürlük diziyi satışa çıkardı. Bu baskılarda cehaleti, batıl inançları, yozlaşmış din adamlarını ve iktidar suiistimallerini keskin bir dille eleştirdi; kısa süre sonra tepkilerden çekinerek diziyi satıştan çekti ve 1803'te bakır plakaları oğlu Javier'e ödenek bağlanması karşılığında krala devretti.",
+      "Bu karşılaştırma çok şey anlatır: Goya kişisel bir öç peşinde koşan gizli bir suikastçı değildi. Resmi siparişlerinde sarayın kurallarına, giysi görkemine ve hanedan beklentilerine uyuyor, ancak yüzleri yapay biçimde güzelleştirmeyi reddediyordu. Eleştirel ve karanlık düş gücünü ise gravür albümlerine ve özel resimlerine saklıyordu. İki dünya aynı sanatçının zihninde yan yana yaşıyordu.",
+      "Tarihin asıl ironisi ise tablo bittikten yalnızca yedi yıl sonra yaşandı. 17 Mart 1808'de Aranjuez Ayaklanması patlak verdi; Prens Fernando'nun yandaşları Başbakan Manuel Godoy'u devirdi ve Dördüncü Carlos'u oğlu lehine tahttan çekilmeye zorladı. İki ay sonra, Mayıs 1808'de Napolyon Bonapart hem eski kralı hem de yeni kral Yedinci Fernando'yu Fransa sınırındaki Bayonne'a çağırdı, ikisini de tahttan indirip İspanya tacını kardeşi Joseph Bonaparte'a verdi. Tabloda yan yana duran o aile, içeriden ve dışarıdan parçalanmıştı."
+     ],
+     "eserler": [
+      {
+       "sanatci": "francisco-de-goya",
+       "qid": "Q920030",
+       "bag": "1808'deki Aranjuez Ayaklanması ve Bayonne tahttan indirmeleriyle Bourbon hanedanı dağılınca, IV. Carlos ve Ailesi tablosu geriye dönük olarak yaklaşan çöküşün habercisi gibi okunmaya başladı."
+      }
+     ]
+    }
+   ],
+   "kapanis": [
+    "Francisco de Goya'nın IV. Carlos ve Ailesi tablosunda bir intikam ya da gizli alay aramak, 1808'de dağılan bir hanedanın sonunu bildiğimiz için geriye dönük kurduğumuz cazip bir hikâyedir. Oysa 1800 yazının belgeleri kraliçenin portrelerden memnun olduğunu, sanatçının birinci saray ressamı unvanını koruduğunu ve yüzlerdeki yorgunluğun alaydan çok acımasız bir gözlem gerçekçiliğinden doğduğunu gösterir. Goya bu aileyi karikatürize ederek değil, hiçbir kusuru saklamadan olduğu gibi boyayarak tarihe bıraktı; iktidarın kırılganlığını ise izleyici kendi gözleriyle okumaya devam ediyor."
+   ],
+   "kaynaklar": [
+    {
+     "baslik": "Museo Nacional del Prado — Goya in Times of War (Exhibition & Chronology)",
+     "adres": "https://www.museodelprado.es/en/whats-on/exhibition/goya-in-times-of-war/53c39859-eb62-4a16-9d26-063d43ddbfc0"
+    },
+    {
+     "baslik": "Museo Nacional del Prado — Goya: Censo de ejemplares de la primera edición de los Caprichos, 1799",
+     "adres": "https://www.museodelprado.es/museo/publicacion/goya-censo-de-ejemplares-de-la-primera-edicion-de/9b939dad-5d06-f77f-160f-1b620e900762"
+    },
+    {
+     "baslik": "Smarthistory — Francisco Goya, The Family of Charles IV",
+     "adres": "https://smarthistory.org/francisco-goya-the-family-of-charles-iv/"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — These 5 Goya Paintings Range from Horrifying to Regal (Family of Carlos IV)",
+     "adres": "https://www.britannica.com/list/these-5-goya-paintings-range-from-horrifying-to-regal"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Francisco Goya Biography",
+     "adres": "https://www.britannica.com/biography/Francisco-Goya"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Revolt of Aranjuez",
+     "adres": "https://www.britannica.com/topic/Revolt-of-Aranjuez"
+    },
+    {
+     "baslik": "Fundación Goya en Aragón — The Family of Charles IV (La familia de Carlos IV, Catalogue Entry)",
+     "adres": "https://fundaciongoyaenaragon.es/eng/obra/la-familia-de-carlos-iv/355"
+    },
+    {
+     "baslik": "Fondazione Magnani-Rocca — The Family of the Infante Don Luis by Goya",
+     "adres": "https://www.magnanirocca.it/en/the-family-of-the-infante-don-luis-by-goya/"
+    },
+    {
+     "baslik": "InfoGoya (University of Zaragoza) — Biographical and Pictorial Chronology of Goya",
+     "adres": "https://goya.unizar.es/InfoGoya/Life/Cronologia.html"
+    },
+    {
+     "baslik": "Alberti's Window — Rethinking the Family of Charles IV (Olszewski 1999 & Luxenberg 2002)",
+     "adres": "https://albertis-window.com/2009/03/rethinking-the-family-of-charles-iv-2/"
+    }
+   ],
+   "kelime": 1071,
+   "model": "gemini-4-neon (Gemini uygulaması, Görev)",
+   "denetci": "Gemini + Claude",
+   "olusturma": "2026-11-28"
+  },
+  "cokusler-rembrandt-iflas": {
+   "dizi": "cokusler",
+   "baslik": "Rembrandt'ın İflası: Bir Ev, Üç Yüz Altmış Üç Kalem ve Son On Yıl",
+   "alt_baslik": "1656'daki mal devri gerçekten bir bitiş miydi, yoksa Amsterdam'ın en parlak ustasının en özgür tablolarını doğuran kırılma mı",
+   "sanatcilar": [
+    "rembrandt-van-rijn"
+   ],
+   "giris": [
+    "25 Temmuz 1656 sabahı, Amsterdam'daki Sint-Antoniesbreestraat üzerindeki büyük tuğla evin kapısı çalındı. İçeri giren kişi yeni bir portre siparişi veren zengin bir tüccar değil, Amsterdam Terk Edilmiş ve Müflis Mülkler Odası'nın sekreteri Frans Bruijningh idi. İki gün boyunca evin on üç odasını tek tek dolaştı; duvarlardaki tablolardan antik büstlere, Japon miğferinden deniz kabuklarına kadar üç yüz altmış üç satırlık uzun bir mal listesi çıkardı. Elli yaşındaki Rembrandt van Rijn, bir zamanlar şehrin en çok kazanan ressamıyken, borç hapsinden kurtulmak için tüm varlığını alacaklılarına devretmek zorunda kalmıştı.",
+    "Bu kırılma çoğu zaman basit bir efsaneye bağlanır: güya 1642'de boyadığı Gece Devriyesi beğenilmediği için müşteri kaybetmiş, ardından da anlaşılmayan bir sanatçı olarak yoksulluğa sürüklenmişti. Oysa Amsterdam arşivleri bambaşka, çok daha somut bir hikâye anlatır: ödenemeyen bir ev borcu, durmayan bir koleksiyon tutkusu, deniz savaşının vurduğu bir ekonomi, değişen sanat zevki ve bütün bu daralmanın içinde şaşırtıcı biçimde derinleşen bir geç dönem ustalığı."
+   ],
+   "bolumler": [
+    {
+     "baslik": "1639'daki Büyük Ev, Koleksiyon Tutkusu ve Gece Devriyesi Efsanesi",
+     "yillar": "1639–1654",
+     "paragraflar": [
+      "1631'de Leiden'den Amsterdam'a taşınan Rembrandt, kısa sürede şehrin en çok aranan portre ve tarih ressamı oldu. 1634'te varlıklı bir aileden gelen Saskia van Uylenburgh ile evlendi ve 1639'da Sint-Antoniesbreestraat üzerinde, bugün Rembrandthuis Müzesi olarak bilinen gösterişli evi on üç bin florine satın aldı. Ancak evin bedelinin üçte birinden azını peşin ödedi, kalanını taksitlere böldü. Üstelik bu devasa borç sürerken bir yandan da durmadan nadir nesneler topluyordu: İtalyan ustaların gravürleri, klasik alçı büstler, zırhlar, silahlar, mercanlar, egzotik deniz kabukları ve başka ressamların tabloları evin sanat odasını özel bir müzeye dönüştürdü.",
+      "Rembrandt'ın çöküşünü tek bir tabloya, 1642 tarihli Gece Devriyesi'ne bağlayan popüler anlatı ise belgelerle uyuşmaz. Yüzbaşı Frans Banninck Cocq'un milis bölüğü için yaptığı bu dev grup portresinin reddedildiğine ya da müşterileri kızdırdığına dair döneme ait hiçbir kayıt yoktur; tam tersine, bölük üyeleri ücreti ödedi ve tablo on yıllarca lonca salonunda asılı kaldı. Yine de 1642 yılı Rembrandt için ağır bir kişisel kırılmaydı: eşi Saskia o yıl haziran ayında öldü ve arkasında dokuz aylık oğulları Titus'u bıraktı.",
+      "1650'lerin başında mali dengeyi bozan şey tek bir olay değil, birkaç etkenin aynı anda üst üste binmesiydi. 1652 ile 1654 yılları arasındaki Birinci İngiliz-Hollanda Savaşı deniz ticaretini sarstı ve Amsterdam'da lüks tüketim ile sanat piyasasını daralttı. 1653'te evin eski sahibi Christoffel Thijs, on dört yıldır ödenmeyen sekiz bin dört yüz yetmiş florinlik kalan borcu tahsil etmek için harekete geçti. Aynı yıllarda Amsterdamlı müşterilerin zevki de değişiyordu: Rembrandt'ın karanlık ve pürüzlü üslubu yerine, eski öğrencileri Govert Flinck ve Ferdinand Bol'un daha parlak, pürüzsüz ve klasikçi üslubu moda olmaya başlamıştı. 1653'te Sicilyalı soylu Don Antonio Ruffo için boyadığı Homeros'un Büstüyle Aristoteles, tam da Amsterdam'da modasının geçtiği bu dönemde yurt dışından gelen önemli bir siparişti."
+     ],
+     "eserler": [
+      {
+       "sanatci": "rembrandt-van-rijn",
+       "qid": "Q219831",
+       "bag": "1642 tarihli Gece Devriyesi'nin Rembrandt'ın kariyerini bitirdiği iddiası belgelerle desteklenmez; tablo beğenildi, ücreti ödendi ve on yıllarca sergilendi."
+      },
+      {
+       "sanatci": "rembrandt-van-rijn",
+       "qid": "Q2404992",
+       "bag": "1653'te Sicilyalı soylu Don Antonio Ruffo için yapılan Homeros'un Büstüyle Aristoteles, Amsterdam'da pürüzsüz üslup öne çıkarken Rembrandt'ın uluslararası itibarının sürdüğünü gösterir."
+      }
+     ]
+    },
+    {
+     "baslik": "Cessio Bonorum, 1656 Envanteri ve Müzayedeler",
+     "yillar": "1656–1658",
+     "paragraflar": [
+      "14 Temmuz 1656'da Rembrandt, Hollanda Yüksek Mahkemesi'ne başvurarak cessio bonorum, yani alacaklılara gönüllü mal devri talep etti. Bu hukuki yol, dönemin dilinde sıradan ve yüz kızartıcı iflastan farklıydı: borcunu kötü niyet olmadan ödeyemeyen kişiyi borç hapishanesinden koruyor, tüm mal varlığının satılarak alacaklılara dağıtılmasını sağlıyordu. Mahkeme 8 Ağustos 1656'da başvuruyu onayladı ve süreci Amsterdam'daki Terk Edilmiş ve Müflis Mülkler Odası'na devretti. Ancak bu karar kalan borçları silmiyordu; satıştan artan borçlar hukuken sürmeye devam etti.",
+      "25 ve 26 Temmuz 1656'da çıkarılan üç yüz altmış üç satırlık envanter, bugün sanat tarihçileri için olağanüstü değerde bir atölye haritasıdır. Listede Raffaello ve Michelangelo baskıları, Hercules Seghers tabloları, bir Japon miğferi, yüzlerce gravür, alçı kalıplar ve Rembrandt'ın kendi yarım kalmış resimleri kayıtlıdır. Bu liste yalnızca savurganlığı değil, hiç yurt dışına çıkmamış bir ressamın dünyayı atölyesine nasıl taşıdığını da gösterir; çünkü o zırhlar ve kumaşlar, tarih tablolarının doğrudan çalışma gereçleriydi.",
+      "1657 ve 1658 yıllarında Amsterdam'daki Keizerskroon hanında düzenlenen müzayedelerde bu dev koleksiyon parça parça satıldı; ancak piyasa durgun olduğu için satışlar beklenen geliri getirmedi. Şubat 1658'de Sint-Antoniesbreestraat'taki büyük ev de açık artırmayla el değiştirdi. Rembrandt, hayat arkadaşı Hendrickje Stoffels, oğlu Titus ve küçük kızları Cornelia ile birlikte şehrin batısında, daha mütevazı bir mahalle olan Rozengracht üzerindeki kiralık bir eve taşındı."
+     ],
+     "eserler": [
+      {
+       "sanatci": "rembrandt-van-rijn",
+       "qid": "Q1170480",
+       "bag": "1658'de evini kaybetmesine rağmen Rembrandt dışlanmadı; 1662'de kentin en saygın kurumlarından biri için Manifaturacılar Loncası Sendikleri tablosunu boyadı."
+      }
+     ]
+    },
+    {
+     "baslik": "Hendrickje ile Titus'un Şirketi ve Sendikler Siparişi",
+     "yillar": "1660–1665",
+     "paragraflar": [
+      "Mal devrinden sonra Rembrandt'ın karşısında büyük bir hukuki engel vardı: kendi adına tablo satarsa, alacaklılar gelire el koyabilirdi; ayrıca Amsterdam Aziz Luka Ressamlar Loncası da iflas etmiş ustaların ticaretini kısıtlıyordu. Aralık 1660'ta Hendrickje Stoffels ile o sırada on dokuz yaşındaki Titus, bu kilidi açan akıllı bir çözüm kurdu. İkisi resmi bir sanat ticareti ortaklığı kurdular ve Rembrandt'ı kendi şirketlerinin çalışanı olarak sözleşmeye bağladılar. Anlaşmaya göre Rembrandt'ın barınma ve geçim giderlerini şirket karşılayacak, ürettiği tüm resimlerin satış hakkı da doğrudan ortaklığa ait olacaktı.",
+      "Bu hukuki kalkan sayesinde Rembrandt fırçasını bırakmak zorunda kalmadı ve Amsterdam'ın prestijli siparişlerinden tamamen kopmadı. 1661'de yeni Belediye Sarayı için Batavyalıların Komplosu üzerinde çalıştı; 1662'de ise Amsterdam kumaş kalitesini denetleyen beş yetkiliyi betimleyen Manifaturacılar Loncası Sendikleri tablosunu tamamladı. Masanın etrafındaki beş adamın aniden içeri giren izleyiciye doğru başlarını çevirdiği bu canlı sahne, mali çöküş yaşayan bir ustanın mesleki gücünden hiçbir şey kaybetmediğini açıkça kanıtlar.",
+      "Ne var ki evin içindeki kayıplar mali darbelerden çok daha ağır oldu. Rembrandt, Saskia'nın vasiyetindeki mali şartlar yüzünden Hendrickje ile resmen evlenememişti; ama yıllarca atölyeyi ve evi ayakta tutan oydu. Temmuz 1663'te Amsterdam'ı vuran salgın sırasında Hendrickje hayatını kaybetti. Rembrandt bu kayıpla birlikte yalnızca en yakın desteğini değil, şirketinin de direğini yitirdi."
+     ],
+     "eserler": [
+      {
+       "sanatci": "rembrandt-van-rijn",
+       "qid": "Q766782",
+       "bag": "1665–1669 arasına tarihlenen Yahudi Gelin, Rembrandt'ın kalın boya katmanları ve palet bıçağıyla ulaştığı geç dönem özgürlüğünün en güçlü örneklerinden biridir."
+      }
+     ]
+    },
+    {
+     "baslik": "Kalın Boyanın Özgürlüğü, Son Kayıplar ve Westerkerk",
+     "yillar": "1665–1669",
+     "paragraflar": [
+      "Hayatının son on yılında Rembrandt'ın tekniği kökten değişti. Gençlik yıllarındaki ince ayrıntıların ve pürüzsüz yüzeylerin yerini, kalın boya katmanları, geniş fırça darbeleri, palet bıçağı dokunuşları ve hatta fırçanın ters ucuyla kazınmış çizgiler aldı. Rijksmuseum'daki Yahudi Gelin tablosunda, İshak'ın elini Rebeka'nın göğsüne koyduğu o sessiz yakınlıkta altın sarısı kol kumaşı neredeyse kabartma bir heykel gibi yükselir. İki yüzyıl sonra bu tablonun karşısında duran Vincent van Gogh, önünde bir parça kuru ekmekle iki hafta oturabilmek için ömrünün on yılını verebileceğini söyleyecekti.",
+      "Eylül 1668'de Rembrandt son büyük sarsıntıyı yaşadı: henüz yirmi altı yaşındaki oğlu Titus, evlendikten yalnızca birkaç ay sonra vebadan öldü. Aynı dönemde, 1668 civarında tamamladığı ve bugün Sankt-Peterburg'daki Ermitaj Müzesi'nde bulunan Müsrif Oğulun Dönüşü, yaşlı ustanın bütün ömrünün süzülmüş özeti gibidir. Yırtık giysiler içinde diz çöken oğlunun omuzlarına ellerini koyan yaşlı babanın yüzünde ne öfke ne de gösteriş vardır; karanlığın içinden yalnızca sıcak bir kırmızı pelerin ve sessiz bir bağışlama yükselir.",
+      "Rembrandt 4 Ekim 1669'da, altmış üç yaşında Rozengracht'taki kiralık evinde öldü; geride kızı Cornelia ve Titus'un birkaç ay önce doğan bebeği Titia kaldı. Dört gün sonra, 8 Ekim'de Westerkerk kilisesinde kiralık ve taşsız bir mezara gömüldü. Bu ayrıntı sıkça onun tamamen unutulmuş bir yoksul cenazesiyle gömüldüğü biçiminde yorumlanır; oysa kilise defterinde tabutun on altı taşıyıcı tarafından götürüldüğü yazılıdır. Yine de mezarın tam yeri zamanla kayboldu ve bugünkü anıt plaket ancak 1906'da yerleştirildi."
+     ],
+     "eserler": [
+      {
+       "sanatci": "rembrandt-van-rijn",
+       "qid": "Q512755",
+       "bag": "1668 civarında, oğlu Titus'un ölümünün yaşandığı dönemde tamamlanan Müsrif Oğulun Dönüşü, Rembrandt'ın geç dönemindeki sade ışık ve derin insan gözleminin zirvesidir."
+      }
+     ]
+    }
+   ],
+   "kapanis": [
+    "Rembrandt'ın 1656'daki mali çöküşü ne kibrinin cezasıydı ne de çağının gerisinde kalmış bir sanatçının dramı. Ödenmeyen bir ev borcu, durmayan bir koleksiyon tutkusu, savaşın daralttığı bir ekonomi ve değişen şehir zevki bir araya gelerek onu büyük evinden çıkardı. Ama Rozengracht'taki o dar odalarda boyası kalınlaştı, ışığı içeriden yanmaya başladı; maddi olarak kaybettiği yıllarda Avrupa resim tarihinin en kalıcı tablolarını ortaya çıkardı."
+   ],
+   "kaynaklar": [
+    {
+     "baslik": "Rijksmuseum — Isaac and Rebecca, Known as 'The Jewish Bride' (SK-C-216)",
+     "adres": "https://www.rijksmuseum.nl/en/collection/object/Isaac-and-Rebecca-Known-as-The-Jewish-Bride--019c1265e6dbf108d4587ab2b7c02c66"
+    },
+    {
+     "baslik": "Rijksmuseum — The Night Watch (Militia Company of District II)",
+     "adres": "https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544"
+    },
+    {
+     "baslik": "The Metropolitan Museum of Art — Aristotle with a Bust of Homer (1653)",
+     "adres": "https://www.metmuseum.org/art/collection/search/437394"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Rembrandt (Biography by Ernst van de Wetering)",
+     "adres": "https://www.britannica.com/biography/Rembrandt-van-Rijn"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — How did Rembrandt's unpaid house debt contribute to his financial problems?",
+     "adres": "https://www.britannica.com/biography/How-did-Rembrandts-unpaid-house-debt-contribute-to-his-financial-problems"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — How did the First Anglo-Dutch War affect Rembrandt's finances?",
+     "adres": "https://www.britannica.com/biography/How-did-the-First-Anglo-Dutch-War-affect-Rembrandts-finances"
+    },
+    {
+     "baslik": "Rembrandt's Money (Prof. Bob Wessels) — RM24011: Rembrandt's Insolvency (Cessio Bonorum & Creditors)",
+     "adres": "https://www.rembrandtsmoney.com/rm24011-rembrandts-insolvency/"
+    },
+    {
+     "baslik": "Rembrandt Research Project — The 1656 Inventory",
+     "adres": "https://www.rembrandtresearchproject.org/the-1656-inventory/"
+    },
+    {
+     "baslik": "Museum Het Rembrandthuis — The House in Which Rembrandt Lived and Worked",
+     "adres": "https://www.rembrandthuis.nl/en/plan-your-visit/the-house-in-which-rembrandt-lived-and-worked/"
+    },
+    {
+     "baslik": "Museum Het Rembrandthuis — Titus van Rijn",
+     "adres": "https://www.rembrandthuis.nl/en/titus-van-rijn/"
+    },
+    {
+     "baslik": "Bob Wessels — R.I.P. Rembrandt, 4 October 1669 (Westerkerk Burial Record)",
+     "adres": "https://bobwessels.nl/blog/2019-10-doc2-r-i-p-rembrandt-4-october-1669/"
+    }
+   ],
+   "kelime": 1110,
+   "model": "gemini-4-neon (Gemini uygulaması, Görev)",
+   "denetci": "Gemini + Claude",
+   "olusturma": "2026-11-28"
+  },
+  "cokusler-frans-hals": {
+   "dizi": "cokusler",
+   "baslik": "Frans Hals'ın Yaşlılığı: Belediye Maaşı, İki Grup Portresi ve Yirmi Yedi Siyah",
+   "alt_baslik": "Haarlem'in en canlı portre ustası neden geçim sıkıntısı çekti ve seksenini aşmışken boyadığı iki dev tuval neden yüzyıllarca yanlış okundu",
+   "sanatcilar": [
+    "frans-hals"
+   ],
+   "giris": [
+    "1664 yılında, Hollanda'nın Haarlem kentinde seksenini aşmış bir ressam iki dev tuvalin başında sabırla çalışıyordu. Frans Hals, bir zamanlar kentin en varlıklı bira üreticilerini, kumaş tüccarlarını, belediye yöneticilerini ve milis subaylarını gülümseyen canlı yüzlerle boyamıştı; ama artık geçimini sağlamak için Haarlem belediyesinden yıllık iki yüz florin maaş ve yakacak yardımı alıyordu. Önünde duran iki büyük sipariş, kentin Yaşlı Erkekler Yardımevi'nin erkek ve kadın yöneticilerinin resmi grup portreleriydi.",
+    "Yüzyıllar boyunca bu iki tablo dramatik bir masal eşliğinde anlatıldı: güya Hals içki düşkünlüğü yüzünden düşkünler evine sığınmış, oradaki katı yöneticilerden öç almak için onları sarhoş, soğuk ve acımasız yüzlerle resmetmişti. Oysa Haarlem arşivleri ve Frans Hals Müzesi'nin araştırmaları bambaşka bir gerçek ortaya koyar: Hals o yardımevinde hiç yaşamadı, borçlarının arkasında kalabalık bir aile ile değişen sanat zevki vardı ve o yaşlı fırça, iki yüzyıl sonra modern resmin kapısını aralayacaktı."
+   ],
+   "bolumler": [
+    {
+     "baslik": "Haarlem'in Canlı Fırçası ve Kalabalık Evin Ağırlığı",
+     "yillar": "1582–1649",
+     "paragraflar": [
+      "1582 ya da 1583 yılında Anvers'te doğan Frans Hals, 1585'te kentin İspanyol ordusunun eline geçmesinin ardından ailesiyle birlikte kuzeye, Haarlem'e göç etti ve ömrünün geri kalanını neredeyse hiç ayrılmadan burada geçirdi. 1610'da Haarlem Aziz Luka Ressamlar Loncası'na girdi ve kısa sürede portre sanatına yepyeni bir canlılık getirdi. 1624 tarihli Gülen Şövalye tablosunda yirmi altı yaşındaki varlıklı bir gencin işlemeli ceketini, hafifçe kıvrılan bıyığını ve kendinden emin bakışını öyle diri bir ışıkla kurdu ki, dönemin tanığı Theodorus Schrevelius onun fırçasıyla doğaya meydan okuduğunu yazdı.",
+      "1620'lerde ve 1630'larda Hals, Haarlem'in milis bölükleri, kent yöneticileri, din adamları ve varlıklı burjuvaları için yüze yakın tekil portre ve görkemli grup portreleri yaptı. Aynı dönemde, yaklaşık 1640 civarına tarihlenen Malle Babbe gibi gündelik yaşam figürlerinde, omzunda baykuşuyla kahkaha atan kadını hızlı ve görünür fırça darbeleriyle tuvale geçirdi. Ancak 1718'de biyografi yazarı Arnold Houbraken'in bu neşeli meyhane sahnelerine bakarak uydurduğu içkici ve sorumsuz ressam imgesi belgelerle çelişir; Hals Aziz Georgius milis bölüğünün saygın bir üyesiydi, 1644'te lonca yöneticisi oldu ve 1649'da filozof René Descartes'ın portresini yaptı.",
+      "Peki bu kadar saygın ve üretken bir usta neden neredeyse bütün ömrü boyunca borçla boğuştu? Belgeler bunun ahlaki bir çöküşten değil, somut geçim koşullarından kaynaklandığını gösterir. Hals ilk eşi Anneke Harmensdr'den üç, 1617'de evlendiği ikinci eşi Lysbeth Reyniersdr'den ise on bir çocuk sahibi oldu; toplam on dört çocuklu dev bir haneyi geçindirmek zorundaydı ve oğullarından beşi de ressam oldu. Üstelik on yedinci yüzyıl Hollanda'sında portre ressamlarının aldığı ücretler, bu büyüklükte bir aileyi rahatça beslemeye çoğu zaman yetmiyordu."
+     ],
+     "eserler": [
+      {
+       "sanatci": "frans-hals",
+       "qid": "Q965124",
+       "bag": "1624 tarihli Gülen Şövalye, Hals'ın erken ve orta dönemindeki canlı renkleri, ince işlenmiş kumaşları ve tek bir bakışla karakter kurma gücünü gösterir."
+      },
+      {
+       "sanatci": "frans-hals",
+       "qid": "Q474198",
+       "bag": "Yaklaşık 1640 tarihli Malle Babbe, görünür ve serbest fırça darbeleriyle Hals'ın anlık ifadeyi yakalayan yenilikçi tekniğinin en çarpıcı örneklerindendir."
+      }
+     ]
+    },
+    {
+     "baslik": "Fırıncı Borçları, 1654 Haczi ve Belediye Maaşı",
+     "yillar": "1650–1664",
+     "paragraflar": [
+      "1650 yılından sonra Frans Hals'ın maddi durumu hızla ağırlaştı. Bunun tek nedeni büyük ailesi değildi; Hollanda sanat piyasasında müşteri zevki de kökten değişiyordu. Varlıklı aileler artık Hals'ın keskin, görünür ve pürüzlü fırça darbeleri yerine, İngiltere'de Anthony van Dyck'ın yaygınlaştırdığı daha pürüzsüz, cilalı, soğukkanlı ve zarif saray portresi üslubunu tercih ediyordu. Hals'ın aldığı sipariş sayısı belirgin biçimde düştü ve geçmişten beri süren küçük gıda, et, ekmek ve kira borçları birikerek mahkeme kapılarına dayandı.",
+      "1652 ile 1654 yılları arasında fırıncı Jan Ykess, uzun süredir ödenmeyen ekmek borcu yüzünden Hals'ın mallarına haciz koydurdu. İcra memurunun evi gezerek çıkardığı liste, yaşlı ustanın evinin ne kadar sade ve dar bir hâle geldiğini çıplak biçimde belgeler: evde yalnızca üç şilte ve yastık, bir dolap, bir masa ve beş tablo bulunuyordu. Ne görkemli bir koleksiyon ne de birikmiş bir servet vardı; eldeki son eşyalar da borç karşılığı açık artırmada satıldı.",
+      "Haarlem kenti ise kendi yaşlı ustasını tamamen yüzüstü bırakmadı. 1661'de ilerlemiş yaşı nedeniyle Aziz Luka Loncası'nın yıllık aidatından muaf tutuldu. 1662'de belediyeden yardım almaya başladı; yakacak olarak turba ve odun desteği sağlandı. 1664 yılında ise Haarlem belediyesi ona yıllık iki yüz florin tutarında düzenli bir ödenek bağladı. Dönemin koşullarında bir kentin bir ressama düzenli maaş bağlaması son derece nadir görülen bir durumdu ve Hals'ın yoksulluğuna rağmen kent nezdinde hâlâ saygın bir usta olarak görüldüğünü kanıtlıyordu."
+     ],
+     "eserler": [
+      {
+       "sanatci": "frans-hals",
+       "qid": "Q16166017",
+       "bag": "1664 tarihli Yaşlı Erkekler Yardımevi'nin Yöneticileri, belediyenin düzenli maaş bağladığı dönemde seksenini aşmış ustanın hâlâ büyük kamusal siparişler alabildiğini gösterir."
+      }
+     ]
+    },
+    {
+     "baslik": "Yardımevi Efsanesi ve Yüz Felci Tartışması",
+     "yillar": "1664",
+     "paragraflar": [
+      "1664 civarında tamamladığı Yaşlı Erkekler Yardımevi'nin Yöneticileri ile Yaşlı Erkekler Yardımevi'nin Kadın Yöneticileri, sanat tarihinin en yoğun tartışılan geç dönem eserlerindendir. On dokuzuncu yüzyılda pek çok eleştirmen, siyahlar içindeki bu ciddi yüzlere bakarak çarpıcı bir hikâye kurdu: Hals güya yoksulluktan bu düşkünler evine yerleşmiş, katı yöneticilere öfkelendiği için de erkek yöneticilerden birini sarhoş, kadın yöneticileri ise sert ve acımasız göstermişti.",
+      "Frans Hals Müzesi'nin arşiv araştırmaları bu efsanenin ilk yarısını kesin olarak çürütür: Frans Hals, Yaşlı Erkekler Yardımevi'nde hiçbir zaman yaşamadı. Karışıklığı büyüten bir ayrıntı da şudur: 1913'ten beri Frans Hals Müzesi bizzat o eski yardımevi binasında hizmet vermektedir. Eserler bir intikam değil, kurumun saygın bir ustaya verdiği resmi grup portresi siparişleriydi ve tablolar yüzyıllar boyunca bu yapının duvarlarında korundu.",
+      "Sağdan ikinci erkek yöneticinin hafifçe yana yatmış şapkası, asimetrik gülümsemesi ve tuhaf bakışı üzerine yürütülen sarhoşluk iddiası ise günümüzde hâlâ tartışmalıdır; ancak Frans Hals Müzesi ve modern sanat tarihçilerinin büyük bölümü bunun sarhoşluk değil, modelin gerçek hayatta geçirdiği bir yüz felcinin dürüstçe resmedilmesi olduğunu savunur. Aynı biçimde, yaşlı kadın yöneticilerin kemikli elleri, koyu kıyafetleri ve yorgun yüzleri de bir alay değil, seksen iki yaşındaki bir ustanın yaşlılığı süslemeden, olduğu gibi kavrayan sade ve ağırbaşlı bakışıdır."
+     ],
+     "eserler": [
+      {
+       "sanatci": "frans-hals",
+       "qid": "Q5971284",
+       "bag": "Yaşlı Erkekler Yardımevi'nin Kadın Yöneticileri, siyah kumaşlar, beyaz yakalar ve sert ışığın içinde Hals'ın yaşlılık dönemindeki en sade ve cesur fırça ekonomisini sergiler."
+      }
+     ]
+    },
+    {
+     "baslik": "Sint-Bavokerk'teki Mezar ve Yirmi Yedi Siyahın Keşfi",
+     "yillar": "1666–1885",
+     "paragraflar": [
+      "Frans Hals, Ağustos 1666'nın sonunda seksen üç ya da seksen dört yaşında Haarlem'de öldü. 1 Eylül 1666'da kentin en büyük ve en prestijli kilisesi olan Sint-Bavokerk'in koro bölümüne gömüldü. Bu mezar yeri, onun toplumsal saygınlığını son gününe kadar koruduğunu gösterir; ancak ardında hiçbir maddi birikim ya da mal varlığı kalmamıştı. Ölümünün ardından dul eşi Lysbeth Reyniersdr geçim sıkıntısı nedeniyle kentten yoksul yardımı istemek zorunda kaldı ve ömrünün son yıllarını belediye desteğiyle geçirdi.",
+      "Ölümünden sonraki iki yüzyıl boyunca Hals'ın adı büyük ölçüde gölgede kaldı ve tabloları çok düşük fiyatlara el değiştirdi. On sekizinci yüzyılın pürüzsüz, cilalı ve akademik sanat anlayışı, onun özellikle son dönemindeki geniş, kaba ve bitmemiş gibi duran fırça darbelerini tembellik, acelecilik ya da yaşlılık zaafı saydı. Oysa Hals, daralmış siyah, beyaz ve gri paletinin içinde olağanüstü bir ton zenginliği kurmuş, yalnızca birkaç geniş fırça vuruşuyla eldivenleri, yakaları ve yorgun bakışları ayağa kaldırmıştı.",
+      "Büyük dönüşüm on dokuzuncu yüzyılın ikinci yarısında geldi. 1865'te Gülen Şövalye'nin rekor fiyata satılmasının ardından, Fransız sanat eleştirmeni Théophile Thoré-Bürger 1868'de Gazette des Beaux-Arts dergisinde yayımladığı iki kapsamlı makaleyle Frans Hals'ı Avrupa'ya yeniden tanıttı. Kısa süre sonra Gustave Courbet, Édouard Manet, Claude Monet, John Singer Sargent ve James Whistler gibi ressamlar, onun serbest fırçasını yakından görmek için Haarlem'e yolculuk yapmaya başladı. Ekim 1885'te kardeşi Theo'ya mektup yazan Vincent van Gogh ise bu geç dönem ustalığını tek bir cümlede özetledi: Frans Hals'ta en az yirmi yedi ayrı siyah tonu vardır."
+     ],
+     "eserler": [
+      {
+       "sanatci": "frans-hals",
+       "qid": "Q16166017",
+       "bag": "On sekizinci yüzyılda kaba ve bitmemiş sayılan bu serbest fırça darbeleri, 1868'den sonra Manet, Courbet ve Van Gogh gibi modern ressamlar için doğrudan bir esin kaynağına dönüştü."
+      }
+     ]
+    }
+   ],
+   "kapanis": [
+    "Frans Hals'ın son yılları ne bir ayyaşın hazin sonu ne de düşkünler evinden alınan bir öç hikâyesiydi. On dört çocuklu bir ailenin ağır geçim yükü, düşük portre ücretleri ve değişen piyasa zevki onu belediye maaşına ve yakacak desteğine muhtaç bıraktı. Ama seksenini aşmışken eline fırçayı aldığında renkleri sadeleştirdi, vuruşlarını özgürleştirdi ve yaşlılığın ağır sükûnetini yirmi yedi farklı siyahın içinde modern resme miras bıraktı."
+   ],
+   "kaynaklar": [
+    {
+     "baslik": "Frans Hals Museum — Regents of the Old Men's Alms House (ca. 1664)",
+     "adres": "https://franshalsmuseum.nl/en/collection/regents-of-the-old-men-s-alms-house"
+    },
+    {
+     "baslik": "Frans Hals Museum — Regentesses of the Old Men's Alms House",
+     "adres": "https://franshalsmuseum.nl/en/collection/regentesses-of-the-old-men-s-alms-house"
+    },
+    {
+     "baslik": "Rijksmuseum — 10 Things About Frans Hals",
+     "adres": "https://www.rijksmuseum.nl/en/story/frans-hals-10"
+    },
+    {
+     "baslik": "The Metropolitan Museum of Art — Frans Hals (1582/83–1666) by Walter Liedtke",
+     "adres": "https://www.metmuseum.org/essays/frans-hals-158283-1666"
+    },
+    {
+     "baslik": "The Wallace Collection — The Laughing Cavalier (1624)",
+     "adres": "https://www.wallacecollection.org/explore/collection/search-the-collection/laughing-cavalier/"
+    },
+    {
+     "baslik": "Städel Museum — Frans Hals Biography (Digital Collection)",
+     "adres": "https://sammlung.staedelmuseum.de/en/person/hals-frans"
+    },
+    {
+     "baslik": "Nineteenth-Century Art Worldwide — Frans Hals and the Moderns (Thoré-Bürger, Manet, Van Gogh)",
+     "adres": "https://www.19thc-artworldwide.org/spring19/quodbach-reviews-frans-hals-and-the-moderns-hals-meets-manet-singer-sargent-van-gogh"
+    },
+    {
+     "baslik": "Google Arts & Culture / Frans Hals Museum — Regents of the Old Men's Alms House (Facial Paralysis & Almshouse Myth)",
+     "adres": "https://artsandculture.google.com/asset/regents-of-the-old-men-s-alms-house-frans-hals/PgFyDj6nLAmfjQ?hl=en"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Frans Hals: Later Life and Works",
+     "adres": "https://www.britannica.com/biography/Frans-Hals/Later-life-and-works"
+    },
+    {
+     "baslik": "WebExhibits / Van Gogh Letters — Vincent van Gogh to Theo van Gogh, October 1885 (27 Blacks)",
+     "adres": "https://www.webexhibits.org/vangogh/letter/15/428.htm"
+    }
+   ],
+   "kelime": 1091,
+   "model": "gemini-4-neon (Gemini uygulaması, Görev)",
+   "denetci": "Gemini + Claude",
+   "olusturma": "2026-11-28"
+  },
+  "cokusler-david-surgun": {
+   "dizi": "cokusler",
+   "baslik": "Jacques-Louis David'in Brüksel Sürgünü: Kapanan Paris, Açılan Atölye",
+   "alt_baslik": "Devrimin ve İmparatorluğun baş ressamı 1816 yasasıyla Fransa'dan nasıl sürüldü ve Brüksel'deki son on yıl bir çöküş müydü, yoksa ustalığın yeni bir biçimi mi",
+   "sanatcilar": [
+    "jacques-louis-david"
+   ],
+   "giris": [
+    "27 Ocak 1816'da, altmış yedi yaşındaki Jacques-Louis David eşi Marguerite Charlotte ile birlikte Brüksel'e yerleşti. Yalnızca birkaç yıl önce Fransa'nın en güçlü ve etkili sanatçısı, İmparator Napolyon Bonapart'ın birinci ressamı ve bütün Avrupa'dan Paris'e gelen yüzlerce öğrencinin ustasıydı. Ama Bourbon monarşisinin 12 Ocak 1816'da çıkardığı yasa, 1793'te Kral On Altıncı Louis'nin idamına oy veren ve Yüz Gün sırasında Napolyon'u destekleyen eski milletvekillerini Fransa topraklarından sürmüştü.",
+    "David bir daha ülkesine hiç dönemedi; 29 Aralık 1825'te Brüksel'de öldüğünde Fransa hükümeti naaşının bile sınırdan geçmesine izin vermedi. Ancak bu on yıllık sürgün, çoğu zaman sanıldığı gibi kırılmış ve üretimi durmuş bir ustanın sönüşü değildi. Brüksel'de atölyesini yeniden açtı, yeni bir kuşak yetiştirdi, Paris'teki sergileri sarsan son bir dev tuval boyadı ve geride yanıtı kolay olmayan bir soru bıraktı: siyasi sürgün bir sanatçıyı ne kadar düşürebilir?"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Devrimin Fırçası: İdam Oyu, Marat ve Thermidor Hapishaneleri",
+     "yillar": "1789–1795",
+     "paragraflar": [
+      "1748 Paris doğumlu Jacques-Louis David, 1774'te Prix de Rome ödülünü kazanıp İtalya'da antik heykelleri inceledikten sonra, daha Fransız Devrimi başlamadan önce Horatiusların Yemini ile Avrupa resminin yönünü değiştirmişti. 1789'dan sonra ise sanatla siyasetin sınırını tamamen kaldırdı. Eylül 1792'de Paris'ten Ulusal Konvansiyon'a milletvekili seçildi, Jakoben saflarda Maximilien Robespierre'in yanında yer aldı ve Ocak 1793'te Kral On Altıncı Louis'nin ölümüne oy verdi. Aynı yıl içinde kendisini yetiştiren Kraliyet Akademisi'nin kapatılmasında başrolü oynadı, devrim bayramlarını ve cenaze törenlerini tasarladı.",
+      "13 Temmuz 1793'te devrimci gazeteci Jean-Paul Marat banyosunda Charlotte Corday tarafından bıçaklanınca, Konvansiyon ertesi gün onun anısına bir tablo yapma görevini David'e verdi. Üç aydan kısa sürede tamamlanan Marat'nın Ölümü, neoklasik soğukkanlılığı sarsıcı bir gerçekçilikle birleştirdi. Boş ve karanlık duvarın altında küvetine yığılmış Marat'nın elinde hâlâ tüy kalemi, ahşap sandığın üzerinde ise bir dul kadına yardım gönderilmesini isteyen not durur; David siyasal bir cinayeti laik bir şehitlik anıtına dönüştürmüştü.",
+      "Siyasi güçle iç içe geçmenin bedeli ilk kez 1794 yazında geldi. Temmuz 1794'te Robespierre devrilip giyotine gönderilince David de tutuklandı; 1794 ve 1795 yıllarında iki kez hapse atıldı ve mahkemede bundan sonra kişilere değil ilkelere bağlanacağını savundu. Bu zor aylarda, siyasi görüşleri yüzünden kendisinden boşanmış olan eşi Marguerite Charlotte Pécoul yeniden yanına döndü ve 1796'da tekrar evlendiler. 1795 genel affıyla özgürlüğüne kavuşan David, Louvre'daki atölyelerinde yeniden yüzlerce öğrenci yetiştirmeye başladı."
+     ],
+     "eserler": [
+      {
+       "sanatci": "jacques-louis-david",
+       "qid": "Q636537",
+       "bag": "1793 tarihli Marat'nın Ölümü, David'in Fransız Devrimi'ndeki siyasi bağlılığının en çarpıcı görsel belgesidir; ressam bu tabloyu 1816'da Brüksel sürgününe de yanında götürdü."
+      }
+     ]
+    },
+    {
+     "baslik": "İmparatorluğun Birinci Ressamı ve Yüz Gün'ün Bedeli",
+     "yillar": "1804–1816",
+     "paragraflar": [
+      "Devrimci cumhuriyetçilikten imparatorluk görkemine geçiş, David'in yaşamındaki en büyük ve en çok tartışılan dönemeçlerden biri oldu. 1797'de genç general Napolyon Bonapart ile tanıştı; Napolyon 1804'te imparator ilan edildiğinde onu İmparatorluğun Birinci Ressamı atadı. 1805 ile 1807 arasında tamamladığı, altı metreden yüksek ve neredeyse on metre genişliğindeki Napolyon'un Taç Giyme Töreni, Notre-Dame Katedrali'ndeki töreni yüzlerce figürle, kadife ve altın parıltısıyla ölümsüzleştirdi. David burada Napolyon'un tacı kendi başına koyduğu anı değil, diz çöken İmparatoriçe Joséphine'e taç giydirdiği daha uzlaştırıcı ve törensel anı seçti.",
+      "1812'de, artık imparatorun gözünden biraz düşmeye başladığı bir dönemde, İskoç soylu Marki Douglas'ın özel siparişiyle İmparator Napolyon Tuileries'deki Çalışma Odasında tablosunu boyadı. Duvar saatinde sabah dördü on üç geçeyi gösteren bu portrede mumlar neredeyse erimiş, imparatorun saçları dağılmış, manşetleri çözülmüş ve çorapları gevşemiştir; masanın üzerinde ise Fransız Medeni Kanunu'nun rulosu durur. Napolyon bu resim için poz bile vermemişti ama David, yorgun bir gece işçisi ile kudretli bir devlet adamı imgesini olağanüstü bir ayrıntı ustalığıyla birleştirdi.",
+      "Napolyon'un 1814'teki ilk yenilgisinden sonra David bir süre Paris'te sessizce kalabildi. Ancak Mart 1815'te Napolyon Elba sürgününden dönüp Yüz Gün dönemini başlatınca, David imparatorun yanında saf tuttu ve yeni anayasal ek belgeye destek verdi. Waterloo yenilgisinin ardından tahta kesin olarak dönen Kral On Sekizinci Louis, 12 Ocak 1816'da ünlü af yasasını çıkardı: bu yasa, 1793'te kralın idamına oy verip 1815'te Napolyon'u yeniden destekleyenleri süresiz sürgüne gönderiyordu. David artık Fransa'da kalamazdı."
+     ],
+     "eserler": [
+      {
+       "sanatci": "jacques-louis-david",
+       "qid": "Q1231009",
+       "bag": "1805–1807 arasında yapılan Napolyon'un Taç Giyme Töreni, David'in imparatorluk düzenindeki en yüksek resmi konumunu ve dev boyutlu sahne kurma gücünü gösterir."
+      },
+      {
+       "sanatci": "jacques-louis-david",
+       "qid": "Q1313605",
+       "bag": "1812 tarihli İmparator Napolyon Tuileries'deki Çalışma Odasında, David'in iktidar imgesini sabaha karşı yanan mumlar ve yasa metinleriyle kurduğu en incelikli portrelerinden biridir."
+      }
+     ]
+    },
+    {
+     "baslik": "Brüksel Atölyesi, Reddedilen Teklifler ve Mitolojiye Dönüş",
+     "yillar": "1816–1824",
+     "paragraflar": [
+      "Brüksel'e yerleşen David, kendisi gibi sürgün edilmiş eski Fransız cumhuriyetçileri ve Napolyon yanlılarıyla dolu bir çevre buldu; ama yalnızca siyasi dostlarına değil, Avrupa'nın dört bir yanından gelen soylulara da portreler yaptı. Eski devrimci Emmanuel-Joseph Sieyès'in 1817 tarihli sade portresi ile Napolyon'un yeğenleri Zénaïde ve Charlotte Bonaparte'ın 1821 tarihli ikili portresi, yaşlı ustanın psikolojik gözlem gücünden hiçbir şey yitirmediğini gösterir. Aynı zamanda Brüksel'de yeni bir atölye açtı; öğrencisi François-Joseph Navez başta olmak üzere Belçika neoklasik resminin temellerini attı.",
+      "Sürgün yıllarında önüne iki önemli kapı açıldı ve David ikisini de geri çevirdi. Prusya Kralı Üçüncü Friedrich Wilhelm, ona Berlin'e gelip Prusya sarayının birinci ressamı olmasını teklif etti; David yabancı bir monarkın hizmetine girmeyi reddederek Brüksel'de kaldı. Paris'teki eski öğrencileri ve dostları ise Kral On Sekizinci Louis'ye bir af dilekçesi yazarsa Fransa'ya dönebileceğini bildirdiler; ancak David geçmişinden özür dilemeyi ya da krallıktan merhamet istemeyi kabul etmedi.",
+      "Paris'in kamusal meydanları ve devlet siparişleri ona kapanınca, David'in resmindeki konular da kökten değişti. Artık yurtsever yeminler ya da askeri zaferler değil, antik mitoloji, duyusallık ve insan ilişkilerinin incelikleri öne çıkıyordu. Flaman resminin ve özellikle Rubens'in zengin renk anlayışının da etkisiyle daha parlak bir palet kurdu; 1817'de Aşk ve Psykhe, 1818'de Telemakhos ve Eukharis'in Vedası gibi eserler yaptı. 1822 ile 1824 yılları arasında ise yetmiş altı yaşında son büyük tarih tablosunu tamamladı: Venüs Tarafından Silahsızlandırılan Mars."
+     ],
+     "eserler": [
+      {
+       "sanatci": "jacques-louis-david",
+       "qid": "Q835286",
+       "bag": "1822–1824 arasında Brüksel'de tamamlanan Venüs Tarafından Silahsızlandırılan Mars, David'in sürgünde kamusal kahramanlıktan mitolojik bir vedaya yönelişini gösteren üç metrelik son büyük tuvalidir."
+      }
+     ]
+    },
+    {
+     "baslik": "1824 Paris Sergisi, Bölünen Mezar ve Sürgünün Bilançosu",
+     "yillar": "1824–1882",
+     "paragraflar": [
+      "Üç metreyi aşan yüksekliğiyle Venüs Tarafından Silahsızlandırılan Mars, hiçbir resmi sipariş olmadan, tümüyle ustanın kendi kararıyla yapılmıştı; bulutların üzerinde silahlarını Venüs'e ve Üç Güzellere bırakan savaş tanrısı Mars, yıllarca devrim ve imparatorluk savaşlarını boyamış yaşlı ustanın kahramanlık diline bir vedası gibiydi. David 1824'te bu dev tuvali Paris'te ücretli bir özel sergiye gönderdi. Aynı yıl Paris Salonu'nda Eugène Delacroix'nın Sakız Adası Katliamı sergileniyor ve Romantizm hızla yükseliyordu; bazı eleştirmenler David'in soğuk pürüzsüzlüğünü eski moda buldu, alaycı taşlama baskıları yapıldı, ama pek çok izleyici de yetmiş beşini aşmış sürgün bir ustanın teknik iddiasına hayran kaldı.",
+      "1825 yılında, Brüksel'de bir tiyatro çıkışında kendisine çarpan at arabası yaşlı ressamın zaten kırılganlaşan sağlığını ağır biçimde sarstı. 29 Aralık 1825'te, yetmiş yedi yaşında Brüksel'deki evinde hayatını kaybetti. Cenaze töreninde dört bine yakın kişi tabutunun arkasından yürüdü ve Belçika basını onu saygıyla uğurladı. Ancak Fransa hükümeti, 1816 yasasını gerekçe göstererek naaşının ülkeye getirilmesine izin vermedi. David'in bedeni Brüksel'de kaldı ve 1882'de Evere Mezarlığı'na taşındı; ailesi ise yalnızca kalbini Paris'e götürerek Père-Lachaise Mezarlığı'na gömebildi.",
+      "Bugün Jacques-Louis David'in son on yılına baktığınızda, tek kelimelik bir çöküş yargısı yetersiz kalır. Siyasi güç ve devlet siparişleri açısından kesin bir kopuş yaşamıştı; ne Louvre'daki eski atölyelerine ne de Paris'teki kamusal sahneye dönebildi. Üstelik Fransa'da yeni kuşak, Romantizmin renkli fırtınasına doğru akıyordu. Ama Brüksel'de ürettiği sade portreler, yetiştirdiği Belçikalı öğrenciler ve Paris'e gönderdiği son dev tuval, sürgünün bir sessizlik değil, başka bir dilde süren kararlı ve üretken bir ustalık dönemi olduğunu gösterir."
+     ],
+     "eserler": [
+      {
+       "sanatci": "jacques-louis-david",
+       "qid": "Q636537",
+       "bag": "David'in torunu 1893'te Marat'nın Ölümü tablosunu, Fransa'nın reddettiği dedesine kucak açan Brüksel'deki Belçika Kraliyet Güzel Sanatlar Müzesi'ne bağışladı."
+      }
+     ]
+    }
+   ],
+   "kapanis": [
+    "Jacques-Louis David'in Brüksel yılları, sanatın iktidarla kurduğu bağ koptuğunda geriye ne kaldığını gösteren çarpıcı bir örnektir. 1816 yasası onu Paris'ten, Louvre'dan, devlet siparişlerinden ve ölümünde bile anavatan toprağından ayırdı; ama elinden fırçasını, atölyesini ve çalışma disiplinini alamadı. Bedeninin Brüksel'de, kalbinin Paris'te yatması gibi, son on yılı da iki gerçek arasında durur: siyasi bir düşüş ve sınır dışında kendi kurallarıyla süren bir ustalık."
+   ],
+   "kaynaklar": [
+    {
+     "baslik": "National Gallery of Art, Washington — The Emperor Napoleon in His Study at the Tuileries (1812)",
+     "adres": "https://www.nga.gov/artworks/46114-emperor-napoleon-his-study-tuileries"
+    },
+    {
+     "baslik": "Royal Museums of Fine Arts of Belgium — The Death of Marat (1793)",
+     "adres": "https://fine-arts-museum.be/en/exhibitions/the-death-of-marat"
+    },
+    {
+     "baslik": "The Metropolitan Museum of Art — Jacques Louis David: Radical Draftsman (Artist in Exile, 1816–25)",
+     "adres": "https://www.metmuseum.org/exhibitions/jacques-louis-david-radical-draftsman/visiting-guide"
+    },
+    {
+     "baslik": "The Clark Art Institute — Jacques-Louis David: Portraits in Exile (1816–1825)",
+     "adres": "https://www.clarkart.edu/microsites/jacques-louis-david/portraits-in-exile"
+    },
+    {
+     "baslik": "ResearchGate — Jacques-Louis David: Empire to Exile (Prussian King's Offer)",
+     "adres": "https://www.researchgate.net/publication/281252440_Jacques-Louis_David_Empire_to_Exile"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Jacques-Louis David (Biography by Roy Donald McMullen)",
+     "adres": "https://www.britannica.com/biography/Jacques-Louis-David-French-painter"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — The Coronation of Napoleon",
+     "adres": "https://www.britannica.com/topic/The-Coronation-of-Napoleon"
+    },
+    {
+     "baslik": "Encyclopaedia Britannica — Hundred Days (French History)",
+     "adres": "https://www.britannica.com/event/Hundred-Days-French-history"
+    },
+    {
+     "baslik": "TheHistoryOfArt — Mars Being Disarmed by Venus by Jacques-Louis David (Brussels, Late Style & 1824 Reception)",
+     "adres": "https://www.thehistoryofart.org/jacques-louis-david/mars-being-disarmed-by-venus/"
+    },
+    {
+     "baslik": "Père-Lachaise Audio Guide — Jacques-Louis David (Division 56, Heart-Tomb & 1816 Law)",
+     "adres": "https://audioguide-perelachaise.com/en/tombe/jacques-louis-david/"
+    },
+    {
+     "baslik": "The Brussels Times — Hidden Belgium: The House Where Jacques-Louis David Died",
+     "adres": "https://www.brusselstimes.com/264744/hidden-belgium-the-house-where-jacques-louis-david-died"
+    }
+   ],
+   "kelime": 1093,
    "model": "gemini-4-neon (Gemini uygulaması, Görev)",
    "denetci": "Gemini + Claude",
    "olusturma": "2026-11-28"
