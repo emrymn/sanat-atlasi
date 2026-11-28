@@ -17,8 +17,8 @@ Emre'nin seçimi (2026-11-27). Sanatçı hikâyeleri tek bir hayatı anlatır; d
 | 8 | Ölümler (`olumler`) | Raphael (1520) · Caravaggio (1610) · Van Gogh (1890) |
 | 9 | Kıskançlık (`kiskanclik`) | Michelangelo ile Raphael · Manet ile Monet: karıştırılan iki ad (1865) · Vasari'nin kalemi |
 | 10 | Yalanlar ve Efsaneler (`efsaneler`) | Van Gogh'un kulağı · Sistine tavanı sırtüstü mü boyandı · Leonardo kralın kollarında mı öldü |
-| 11 | İntikam (`intikam`) | Son Yargı'da eşek kulaklı tören ustası · Caravaggio'nun düşmanları · Goya ve IV. Carlos'un ailesi |
-| 12 | Çöküşler (`cokusler`) | Rembrandt'ın iflası (1656) · Botticelli'nin son yılları · David'in sürgünü |
+| 11 | İntikam (`intikam`) | Son Yargı'da eşek kulaklı tören ustası · Bernini ve Costanza Bonarelli (1638) · Goya ve IV. Carlos'un ailesi |
+| 12 | Çöküşler (`cokusler`) | Rembrandt'ın iflası (1656) · Frans Hals'ın son yılları · David'in sürgünü |
 
 Bölüm listesi taslak; yazarken belgesi zayıf çıkan bölüm başkasıyla değişir.
 
