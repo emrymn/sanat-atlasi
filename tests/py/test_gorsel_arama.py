@@ -51,6 +51,16 @@ class Olculer(unittest.TestCase):
         self.assertFalse(ga.oran_uyar('temiz', (1100, 1000), 1.0))
         self.assertFalse(ga.oran_uyar('buyuk', (1000, 1000), None))
 
+    def test_cekim_ipucu(self):
+        self.assertTrue(ga.cekim_ipucu('Canon Canon EOS 5D Mark II', ''))
+        self.assertTrue(ga.cekim_ipucu('Apple iPhone 12', ''))
+        self.assertEqual(ga.cekim_ipucu('Phase One IQ180', ''), '')
+        self.assertEqual(ga.cekim_ipucu('Hasselblad H6D-100c', ''), '')
+        self.assertTrue(ga.cekim_ipucu('', 'IMG_4521.jpg'))
+        self.assertTrue(ga.cekim_ipucu('', 'Louvre_DSC01234.JPG'))
+        self.assertEqual(ga.cekim_ipucu('', 'Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project.jpg'), '')
+        self.assertEqual(ga.cekim_ipucu('', ''), '')
+
     def test_partiler_sirayi_korur(self):
         self.assertEqual(ga.partile(list(range(5)), 2), [[0, 1], [2, 3], [4]])
 

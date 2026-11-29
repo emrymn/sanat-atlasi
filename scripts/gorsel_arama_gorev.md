@@ -15,6 +15,9 @@ yazdığın yanlış bir aday zarar vermez, yalnız boşa gider.
 ```
 
 `simdiki_px`: elimizdeki en büyük kopyanın uzun kenarı. `simdiki_gorsel`: uygulamadaki görsel (1280 px); önce ona bak.
+`cekim_ipucu` doluysa görsel büyük olsa da müzede fotoğraf makinesiyle çekilmiş olabilir (EXIF ya da dosya adı).
+Bunlarda önce `simdiki_gorsel`e bak: gerçekten çerçeve, duvar, yansıma, eğiklik ya da soluk renk varsa `"temiz"` aday
+ara; görsel düz ve temizse (müzenin kendi çekimi gibi) atla.
 
 ## Ne arıyorsun
 

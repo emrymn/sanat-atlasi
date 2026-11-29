@@ -6,9 +6,11 @@ aransın; kaynak sınırı yok ("her yer", kişisel kullanım: müze siteleri, G
 Arama Gemini'nin işi (Google'a erişimi var); indirme ve denetim bu betiğin. Tek tek elle indirme yok.
 
 Üç adım:
-  1. liste   Elimizdeki en büyük kopyası ZAYIF (3000 px) altında kalan görseller, küçükten büyüğe, 40'lık partilere
-             bölünür: gorsel_arama/parti-001.json … (eser, sanatçı, yıl, müze, şimdiki boy ve şimdiki görselin adresi).
-             --hepsi ile bütün görseller (kötü çekimleri de taramak için; çok uzun sürer).
+  1. liste   Elimizdeki en büyük kopyası ZAYIF (3000 px) altında kalan görseller ve büyük olsa da fotoğraf makinesi
+             çekimi gibi görünenler (EXIF'te tüketici makinesi/telefon markası ya da IMG_/DSC… dosya adı; müzelerin
+             Phase One/Hasselblad çekimleri ve taramalar sayılmaz), 40'lık partilere bölünür: gorsel_arama/parti-001.json
+             … (eser, sanatçı, yıl, müze, şimdiki boy, şimdiki görselin adresi, çekim ipucu). Önce küçükler.
+             --hepsi ile bütün görseller (ipucu olmayan kötü çekimler için; çok uzun sürer).
   2. Gemini  Her partiye bakıp aday adresleri gorsel_arama/adaylar/parti-001.json'a yazar (görev metni:
              scripts/gorsel_arama_gorev.md). Gemini hiçbir şey indirmez, depoya dokunmaz.
   3. indir   Adayları indirir ve yalnız bütün denetimlerden geçeni yerine koyar (aşağıda). Eski kopya
@@ -38,6 +40,7 @@ Yarıda kalırsa yeniden çalıştır: sonuçlar gorsel_arama/sonuc.json'da, den
 import html
 import json
 import math
+import re
 import shutil
 import subprocess
 import sys
@@ -65,7 +68,27 @@ TARAYICI = ('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.1
 BEKLE = 1.5
 
 
+# Fotoğraf makinesiyle (müzede, duvarda) çekilmiş görselin ipuçları. Müzelerin kendi çekimleri genelde orta format
+# arkalıklarla (Phase One, Hasselblad, Leaf, Sinar) ya da tarayıcıyla yapılır; bunlar çekim sayılmaz.
+MAKINELER = ('apple', 'canon', 'nikon', 'sony', 'panasonic', 'olympus', 'om digital', 'fujifilm', 'samsung', 'pentax',
+             'ricoh', 'leica', 'xiaomi', 'huawei', 'google', 'oneplus', 'motorola', 'lg', 'kodak', 'casio', 'sigma')
+PROFESYONEL = ('phase one', 'hasselblad', 'leaf', 'sinar', 'mamiya', 'scan', 'epson', 'creo', 'cruse')
+DOSYA_IPUCU = ('img_', 'dsc', 'dscn', 'dscf', 'p10', 'pxl_', 'photo', 'foto')
+
+
 # --- saf yardımcılar (tests/py/test_gorsel_arama.py sınar) ---------------------------------------------------------
+
+def cekim_ipucu(marka, dosya):
+    """Fotoğraf makinesi çekimi gibi mi? Neden metni ya da ''. marka: EXIF make + model; dosya: Commons dosya adı."""
+    m = (marka or '').lower()
+    kelimeler = set(re.findall(r'[a-z0-9]+', m))
+    if m and not any(p in m for p in PROFESYONEL) and any(k in m if ' ' in k else k in kelimeler for k in MAKINELER):
+        return f'EXIF: {marka.strip()}'
+    d = (dosya or '').lower().replace(' ', '_')
+    if any(d.startswith(k) or f'_{k}' in d for k in DOSYA_IPUCU):
+        return 'dosya adı makine çekimi gibi'
+    return ''
+
 
 def partile(isler, boy=PARTI):
     """[[...], ...] — sırayı bozmadan boy'luk gruplar."""
@@ -119,6 +142,16 @@ def oran_uyar(neden, boy, oran):
 
 # --- 1. liste ------------------------------------------------------------------------------------------------------
 
+def exif_marka(ad):
+    """gorseller_devasa/<ad>.jpg'nin EXIF'teki makine markası ve modeli ('' yoksa)."""
+    yol = db.HEDEF / f'{ad}.jpg'
+    if not yol.exists():
+        return ''
+    r = subprocess.run(['sips', '-g', 'make', '-g', 'model', str(yol)], capture_output=True, text=True)
+    degerler = [ln.split(':', 1)[1].strip() for ln in r.stdout.splitlines()[1:] if ':' in ln]
+    return ' '.join(v for v in degerler if v and v != '<nil>')
+
+
 def liste(hepsi_mi):
     hepsi = db.eserler()
     uzak = json.loads((KOK / 'data/gorsel_kaynagi.json').read_text())
@@ -136,7 +169,8 @@ def liste(hepsi_mi):
         if ad in bitti:
             continue
         m = db.mevcut_boy(ad)
-        if not hepsi_mi and m >= db.ZAYIF:
+        ipucu = cekim_ipucu(exif_marka(ad), g.get('d') or '')
+        if not hepsi_mi and m >= db.ZAYIF and not ipucu:
             continue
         e = eser_bilgisi.get(qid) or {}
         surum = uzak.get('b_surumler', {}).get(ad)
@@ -144,9 +178,10 @@ def liste(hepsi_mi):
             'ad': ad, 'sanatci': adlar.get(sid, sid), 'eser': baslik, 'yil': e.get('yil'), 'muze': e.get('muze') or '',
             'wikidata': qid or '', 'simdiki_px': m,
             'simdiki_gorsel': f"{uzak['adres']}/b/{ad}{'-' + surum if surum else ''}.jpg",
-            'commons_dosyasi': g.get('d') or '',
+            'commons_dosyasi': g.get('d') or '', 'cekim_ipucu': ipucu,
         })
-    isler.sort(key=lambda x: (x['simdiki_px'] or 0, x['sanatci'], x['eser']))
+    # önce küçükler (bulanık), sonra büyük ama çekim gibi görünenler
+    isler.sort(key=lambda x: (x['simdiki_px'] >= db.ZAYIF, x['simdiki_px'] or 0, x['sanatci'], x['eser']))
     KLASOR.mkdir(exist_ok=True)
     ADAYLAR.mkdir(exist_ok=True)
     for eski in KLASOR.glob('parti-*.json'):
@@ -154,6 +189,8 @@ def liste(hepsi_mi):
     partiler = partile(isler)
     for i, p in enumerate(partiler, 1):
         (KLASOR / f'parti-{i:03d}.json').write_text(json.dumps({'parti': i, 'eserler': p}, ensure_ascii=False, indent=1) + '\n')
+    print(f"Küçük ({db.ZAYIF} px altı): {sum(x['simdiki_px'] < db.ZAYIF for x in isler)} · "
+          f"büyük ama makine çekimi gibi: {sum(x['simdiki_px'] >= db.ZAYIF for x in isler)}")
     print(f'{len(isler)} görsel · {len(partiler)} parti ({PARTI}\'lık) → {KLASOR.relative_to(KOK)}/parti-NNN.json')
     print('Sıradaki adım: Gemini görevini (scripts/gorsel_arama_gorev.md) Gemini klasöründe başlat.')
 
