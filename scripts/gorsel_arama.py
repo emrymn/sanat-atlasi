@@ -26,6 +26,9 @@ yetmez, CLAUDE.md "Accuracy rule"):
     farklı olmalı,
   - "buyuk": elimizdekinden en az 1,25 kat ve en az 1600 px; "temiz": elimizdekinden küçük olmamalı ve en az 1600 px.
 Her eserde adaylar Gemini'nin yazdığı sırayla denenir; geçen ilki alınır.
+Oranı tutmayan ama yeterince büyük aday atılmaz (Emre: şimdiki görsel çerçeveli/kırpık olabilir): en büyüğü
+gorsel_arama/inceleme/'ye konur ve once-sonra.html'in altında şimdikiyle yan yana görünür. Beğenilenler
+`kabul AD …` (ya da `kabul hepsi`) ile alınır; o zaman data/gorsel_oranlari.json'daki oranı da yenilenir.
 
 İndirmede genel bir tarayıcı adı gönderilir (müze siteleri bot adına kapalı olabiliyor); kişisel bilgi gönderilmez.
 
@@ -35,7 +38,7 @@ Her eserde adaylar Gemini'nin yazdığı sırayla denenir; geçen ilki alınır.
   open gorsel_arama/once-sonra.html                 # değişenler: eskisi ve yenisi yan yana
 Sonra (daha_buyuk.py'deki gibi):
   python3 scripts/r2_yukle.py --10gb-ustu
-  git add gorseller/k data/daha_buyuk.json data/gorsel_kaynagi.json data/b_yenilenen.json
+  git add gorseller/k data/daha_buyuk.json data/gorsel_kaynagi.json data/b_yenilenen.json data/gorsel_oranlari.json
   git commit -m "Daha iyi görseller (Gemini, İş 174)" && git push
 Yarıda kalırsa yeniden çalıştır: sonuçlar gorsel_arama/sonuc.json'da, denenen adres yeniden indirilmez. İnemeyen
 adresler nedeniyle (403, zaman aşımı, sayfada görsel yok…) ayrıca tutulur; `indir --yeniden` onları da yeniden dener.
