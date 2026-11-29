@@ -63,6 +63,8 @@ KOK = db.KOK
 KLASOR = KOK / 'gorsel_arama'
 ADAYLAR = KLASOR / 'adaylar'
 SONUC = KLASOR / 'sonuc.json'
+INCELEME = KLASOR / 'inceleme'  # oranı tutmayan adaylar: Emre karşılaştırma sayfasında bakıp `kabul` ile alır
+ORANLAR = KOK / 'data/gorsel_oranlari.json'
 PARTI = 40
 ORAN_PAYI = {'buyuk': 0.03, 'temiz': 0.06}
 NEDENLER = tuple(ORAN_PAYI)
@@ -332,12 +334,34 @@ def kucukleri_yenile(ad):
             gecici.unlink(missing_ok=True)
 
 
+def yerine_koy(ad, yol, x, kayit):
+    """yol'daki görseli en büyük kopyanın yerine koyar (eskisi .onceki'de), 1280'lik ve 400'lüğü yeniden üretir."""
+    eski = db.HEDEF / f'{ad}.jpg'
+    if eski.exists():
+        db.ONCEKI.mkdir(parents=True, exist_ok=True)
+        yedek = db.ONCEKI / f'{ad}.jpg'
+        if not yedek.exists():
+            shutil.copyfile(eski, yedek)
+    shutil.move(str(yol), str(eski))
+    if x.get('kaynak') in BILINEN_KAYNAK and x['kaynak'] != 'commons':
+        kayit.kaynaklar[ad] = x['kaynak']  # altyazıda en büyük kopyanın kaynağı
+    else:
+        kayit.kaynaklar.pop(ad, None)
+    kucukleri_yenile(ad)  # uygulamanın çoğu yerde gösterdiği 1280'lik ve ızgaradaki 400'lük de yeni görselden
+    kayit.b_liste.add(ad)
+    kayit.adlar[ad] = 'gemini'
+
+
 def dene(ad, adaylar, kayit, oran, sonuc, yeniden=False):
-    """Adayları sırayla dener; geçen ilkini yerine koyar. Dönüş: durum ('degisti', 'ag', 'kucuk', 'oran', 'imza').
-    İnemeyen adresler `inemedi`de nedeniyle tutulur; yalnız --yeniden ile yeniden denenir."""
+    """Adayları sırayla dener; bütün denetimlerden geçen ilkini yerine koyar. Dönüş: durum ('degisti', 'ag', 'kucuk',
+    'oran', 'imza'). İnemeyen adresler `inemedi`de nedeniyle tutulur; yalnız --yeniden ile yeniden denenir.
+    Oranı tutmayan (ama yeterince büyük) aday atılmaz: gorsel_arama/inceleme/'ye konur (en büyüğü), Emre karşılaştırma
+    sayfasında bakıp `kabul` ile alabilir (eski görsel çerçeveli/kırpık olabilir; betik hangisinin doğru olduğunu
+    bilemez)."""
     onceki = sonuc.get(ad, {})
     denenen = set(onceki.get('denenen', []))
     inemedi = {} if yeniden else dict(onceki.get('inemedi', {}))
+    inceleme = onceki.get('inceleme')
     son = 'yok'
     for x in adaylar:
         if x['url'] in denenen or x['url'] in inemedi:
@@ -350,36 +374,58 @@ def dene(ad, adaylar, kayit, oran, sonuc, yeniden=False):
             inemedi[x['url']] = neden
             print(f'      inemedi ({neden}): {x["url"][:90]}', flush=True)
             continue
-        elif not boy_uyar(x['neden'], max(b), mevcut):
+        denenen.add(x['url'])
+        if not boy_uyar(x['neden'], max(b), mevcut):
             son = 'kucuk'
         elif not oran_uyar(x['neden'], b, oran):
             son = 'oran'
+            print(f'      oranı farklı: bizim {oran}, aday {b[0] / b[1]:.2f} ({b[0]}×{b[1]}) → incelemeye', flush=True)
+            if not inceleme or max(b) > max(inceleme['boy']):
+                INCELEME.mkdir(parents=True, exist_ok=True)
+                shutil.move(str(gecici), str(INCELEME / f'{ad}.jpg'))
+                inceleme = {'url': x['url'], 'sayfa': x['sayfa'], 'neden': x['neden'], 'kaynak': x['kaynak'],
+                            'boy': list(b), 'oran_bizim': oran, 'once': mevcut}
         elif not db.imza_uyar(ad, gecici):
             son = 'imza'
         else:
-            eski = db.HEDEF / f'{ad}.jpg'
-            if eski.exists():
-                db.ONCEKI.mkdir(parents=True, exist_ok=True)
-                yedek = db.ONCEKI / f'{ad}.jpg'
-                if not yedek.exists():
-                    shutil.copyfile(eski, yedek)
-            gecici.replace(eski)
-            if x['kaynak'] in BILINEN_KAYNAK and x['kaynak'] != 'commons':
-                kayit.kaynaklar[ad] = x['kaynak']  # altyazıda en büyük kopyanın kaynağı
-            else:
-                kayit.kaynaklar.pop(ad, None)
-            kucukleri_yenile(ad)  # uygulamanın çoğu yerde gösterdiği 1280'lik ve ızgaradaki 400'lük de yeni görselden
-            kayit.b_liste.add(ad)
-            kayit.adlar[ad] = 'gemini'
-            denenen.add(x['url'])
+            yerine_koy(ad, gecici, x, kayit)
+            (INCELEME / f'{ad}.jpg').unlink(missing_ok=True)
             sonuc[ad] = {'durum': 'degisti', 'url': x['url'], 'sayfa': x['sayfa'], 'neden': x['neden'],
                          'once': mevcut, 'sonra': max(b), 'denenen': sorted(denenen), 'inemedi': inemedi}
             return 'degisti'
         gecici.unlink(missing_ok=True)
-        denenen.add(x['url'])
-    if denenen or inemedi:
-        sonuc[ad] = {'durum': son, 'denenen': sorted(denenen), 'inemedi': inemedi}
+    if denenen or inemedi or inceleme:
+        sonuc[ad] = {'durum': son, 'denenen': sorted(denenen), 'inemedi': inemedi, 'v': 2}
+        if inceleme:
+            sonuc[ad]['inceleme'] = inceleme
     return son
+
+
+def kabul(adlar):
+    """İncelemedeki adayları alır: en büyük kopyanın yerine koyar ve uygulamadaki en/boy oranını yeniler."""
+    sonuc = db.oku(SONUC, {})
+    bekleyen = [ad for ad, s in sorted(sonuc.items()) if s.get('inceleme') and (INCELEME / f'{ad}.jpg').exists()]
+    if adlar == ['hepsi']:
+        adlar = bekleyen
+    bilinmeyen = [ad for ad in adlar if ad not in bekleyen]
+    if bilinmeyen:
+        sys.exit(f'İncelemede yok: {", ".join(bilinmeyen)} (bekleyenler: {", ".join(bekleyen) or "yok"})')
+    kayit = db.Kayit()
+    oran_dosyasi = json.loads(ORANLAR.read_text())
+    for ad in adlar:
+        s = sonuc[ad]
+        i = s.pop('inceleme')
+        yerine_koy(ad, INCELEME / f'{ad}.jpg', i, kayit)
+        g, y = i['boy']
+        oran_dosyasi['oranlar'][ad] = round(g / y, 2)
+        sonuc[ad] = {**s, 'durum': 'degisti', 'url': i['url'], 'sayfa': i['sayfa'], 'neden': i['neden'],
+                     'once': i.get('once'), 'sonra': max(g, y), 'elle': True}
+        print(f'   {ad}: alındı ({g}×{y}, oran {i["oran_bizim"]} → {round(g / y, 2)})')
+    ORANLAR.write_text(json.dumps(oran_dosyasi, ensure_ascii=False, separators=(',', ':')) + '\n')
+    kayit.yaz()
+    SONUC.write_text(json.dumps(sonuc, ensure_ascii=False, indent=1, sort_keys=True) + '\n')
+    once_sonra(sonuc)
+    print(f'{len(adlar)} görsel alındı. data/gorsel_oranlari.json da güncellendi (commit\'e ekle).')
 
 
 def once_sonra(sonuc):
@@ -394,10 +440,29 @@ def once_sonra(sonuc):
             f'<tr><td><img src="{html.escape(eski.as_uri()) if eski.exists() else ""}"><br>{s.get("once") or "?"} px</td>'
             f'<td><img src="{html.escape(yeni.as_uri())}"><br>{s.get("sonra")} px · {html.escape(s.get("neden", ""))}</td>'
             f'<td><code>{ad}</code><br><a href="{html.escape(s.get("sayfa") or s["url"])}">kaynak</a></td></tr>')
+    bekleyen = []
+    for ad, s in sorted(sonuc.items()):
+        i = s.get('inceleme')
+        aday = INCELEME / f'{ad}.jpg'
+        if not i or not aday.exists():
+            continue
+        simdiki = next((p for p in (db.HEDEF / f'{ad}.jpg', db.B / f'{ad}.jpg') if p.exists()), None)
+        g, y = i['boy']
+        bekleyen.append(
+            f'<tr><td><img src="{html.escape(simdiki.as_uri()) if simdiki else ""}"><br>şimdiki · {i.get("once") or "?"} px'
+            f' · oran {i.get("oran_bizim")}</td>'
+            f'<td><img src="{html.escape(aday.as_uri())}"><br>aday · {g}×{y} · oran {g / y:.2f}</td>'
+            f'<td><code>{ad}</code><br><a href="{html.escape(i.get("sayfa") or i["url"])}">kaynak</a></td></tr>')
+    komut = ('<p>Beğendiklerini almak için: <code>python3 scripts/gorsel_arama.py kabul AD AD …</code> '
+             '(hepsi için <code>kabul hepsi</code>)</p>')
     (KLASOR / 'once-sonra.html').write_text(
         '<!doctype html><meta charset="utf-8"><title>Önce · sonra</title><style>body{font:14px system-ui;background:#111;'
-        'color:#ddd}img{max-width:46vw;max-height:60vh}td{vertical-align:top;padding:8px}a{color:#c9a45c}</style>'
-        f'<h1>Değişen {len(satirlar)} görsel</h1><table>' + ''.join(satirlar) + '</table>\n')
+        'color:#ddd}img{max-width:46vw;max-height:60vh}td{vertical-align:top;padding:8px}a{color:#c9a45c}'
+        'code{user-select:all;background:#222;padding:2px 4px}</style>'
+        f'<h1>Değişen {len(satirlar)} görsel</h1><table>' + ''.join(satirlar) + '</table>'
+        f'<h1>İnceleme bekleyen {len(bekleyen)} görsel (oranı farklı)</h1>'
+        '<p>Aynı eser ama en/boy oranı uygulamadakinden farklı: biri çerçeveli, kenar boşluklu ya da kırpılmış olabilir. '
+        'Aday daha iyiyse al, değilse bırak.</p>' + komut + '<table>' + ''.join(bekleyen) + '</table>\n')
 
 
 def indir(yeniden=False):
@@ -414,6 +479,8 @@ def indir(yeniden=False):
     for s in sonuc.values():
         if 'inemedi' not in s and s.get('durum') != 'degisti':
             s['denenen'] = []  # eski kayıt (inemeyenler ayrı tutulmuyordu): hepsi yeniden denenir
+        if s.get('durum') == 'oran' and s.get('v') != 2:
+            s['denenen'] = []  # inceleme klasöründen önceki kayıt: oranı tutmayanlar bir kez daha inip incelemeye konur
     sayi = {}
     isler = [ad for ad in adaylar if sonuc.get(ad, {}).get('durum') != 'degisti']
     print(f'{len(adaylar)} eser için aday var · {len(isler)} tanesine bakılacak', flush=True)
@@ -434,7 +501,9 @@ def indir(yeniden=False):
     adlar = {'degisti': 'değişti', 'kucuk': 'aday küçük', 'oran': 'oranı farklı', 'imza': 'örtüşmüyor',
              'ag': 'inemedi', 'yok': 'yeni aday yok'}
     print('Bitti: ' + (' · '.join(f'{adlar.get(k, k)} {v}' for k, v in sayi.items()) or 'bakılacak aday yok'))
-    print(f'Karşılaştırma: open {(KLASOR / "once-sonra.html").relative_to(KOK)}')
+    bekleyen = sum(1 for s in sonuc.values() if s.get('inceleme'))
+    print(f'Karşılaştırma: open {(KLASOR / "once-sonra.html").relative_to(KOK)}'
+          + (f' · oranı farklı {bekleyen} aday incelemede (sayfanın altında)' if bekleyen else ''))
     print('Sonra: python3 scripts/r2_yukle.py --10gb-ustu')
 
 
@@ -480,10 +549,15 @@ def yapistir(no):
 
 
 def main():
-    komutlar = ('liste', 'indir', 'kopyala', 'yapistir')
+    komutlar = ('liste', 'indir', 'kopyala', 'yapistir', 'kabul')
     if len(sys.argv) < 2 or sys.argv[1] not in komutlar:
-        sys.exit('Kullanım: python3 scripts/gorsel_arama.py liste [--hepsi] | kopyala N | yapistir N | indir [--yeniden]')
-    if sys.argv[1] == 'liste':
+        sys.exit('Kullanım: python3 scripts/gorsel_arama.py liste [--hepsi] | kopyala N | yapistir N | indir [--yeniden]'
+                 ' | kabul AD … | kabul hepsi')
+    if sys.argv[1] == 'kabul':
+        if len(sys.argv) < 3:
+            sys.exit('Hangi görseller? python3 scripts/gorsel_arama.py kabul AD AD … (ya da kabul hepsi)')
+        kabul([a.strip().lower() for a in sys.argv[2:]])
+    elif sys.argv[1] == 'liste':
         liste('--hepsi' in sys.argv)
     elif sys.argv[1] == 'indir':
         indir('--yeniden' in sys.argv)
