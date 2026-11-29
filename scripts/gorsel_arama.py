@@ -264,6 +264,11 @@ def gorsel_getir(url, sayfa=''):
     """Adresten görsel baytları ya da (None, neden). Adres sayfaysa (ya da reddedildiyse ve eserin sayfası
     biliniyorsa) sayfadaki ana görsel denenir."""
     url = adres_duzelt(url)
+    if urllib.parse.urlparse(url).netloc.endswith('wikimedia.org'):
+        # Wikimedia genel tarayıcı adıyla hızlı gelen isteği 429'la keser (Emre'nin ilk denemesi): Commons dosyaları
+        # yıllardır çalışan devasa_indir yolundan iner (kendi tanıtımı, istekler arası bekleme, 429'da geri çekilme)
+        veri = di.getir(url, 600)
+        return (veri, '') if veri else (None, 'wikimedia')
     veri, tur = getir(url, referer=sayfa or None)
     if veri is not None and not tur.startswith('text/'):
         return veri, ''
