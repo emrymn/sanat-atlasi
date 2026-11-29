@@ -37,12 +37,15 @@ class Olculer(unittest.TestCase):
     def test_buyuk_en_az_bir_ceyrek_ve_1600(self):
         self.assertTrue(ga.boy_uyar('buyuk', 2500, 2000))
         self.assertFalse(ga.boy_uyar('buyuk', 2400, 2000))
-        self.assertFalse(ga.boy_uyar('buyuk', 1500, 0))
+        self.assertFalse(ga.boy_uyar('buyuk', 1500, 1300))
+        self.assertTrue(ga.boy_uyar('buyuk', 1500, 550))   # küçük görselde 1600 şartı yok
+        self.assertFalse(ga.boy_uyar('buyuk', 650, 550))   # ama yine 1,25 kat
 
     def test_temiz_kuculmesin(self):
         self.assertTrue(ga.boy_uyar('temiz', 2000, 2000))
         self.assertFalse(ga.boy_uyar('temiz', 1900, 2000))
-        self.assertFalse(ga.boy_uyar('temiz', 1500, 1000))
+        self.assertFalse(ga.boy_uyar('temiz', 1500, 1300))
+        self.assertTrue(ga.boy_uyar('temiz', 1100, 1000))
 
     def test_oran_payi_nedene_gore(self):
         self.assertTrue(ga.oran_uyar('buyuk', (1020, 1000), 1.0))
