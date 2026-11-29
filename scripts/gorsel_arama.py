@@ -1,0 +1,341 @@
+#!/usr/bin/env python3
+"""Gemini'nin (Google aramasıyla) bulduğu daha iyi görselleri kendiliğinden indirir ve doğrular (İş 174).
+
+Emre'nin kararı (2026-11-29): bulanık/küçük ve kötü çekilmiş (çerçeve, yansıma, soluk) görseller için daha iyisi
+aransın; kaynak sınırı yok ("her yer", kişisel kullanım: müze siteleri, Google Arts & Culture, WikiArt da olur).
+Arama Gemini'nin işi (Google'a erişimi var); indirme ve denetim bu betiğin. Tek tek elle indirme yok.
+
+Üç adım:
+  1. liste   Elimizdeki en büyük kopyası ZAYIF (3000 px) altında kalan görseller, küçükten büyüğe, 40'lık partilere
+             bölünür: gorsel_arama/parti-001.json … (eser, sanatçı, yıl, müze, şimdiki boy ve şimdiki görselin adresi).
+             --hepsi ile bütün görseller (kötü çekimleri de taramak için; çok uzun sürer).
+  2. Gemini  Her partiye bakıp aday adresleri gorsel_arama/adaylar/parti-001.json'a yazar (görev metni:
+             scripts/gorsel_arama_gorev.md). Gemini hiçbir şey indirmez, depoya dokunmaz.
+  3. indir   Adayları indirir ve yalnız bütün denetimlerden geçeni yerine koyar (aşağıda). Eski kopya
+             gorseller_devasa/.onceki/ altında saklanır (1280'lik ve 400'lük de .onceki/b, .onceki/k); geri almak
+             için oradan geri kopyalanır. 1280'lik ve 400'lük her değişende yeni görselden yeniden üretilir.
+
+Denetimler (scripts/daha_buyuk.py ile aynı ölçüler; aday "doğru eser" olduğunu kendisi kanıtlamalı, Gemini'nin sözü
+yetmez, CLAUDE.md "Accuracy rule"):
+  - küçük hâli uygulamadakiyle örtüşmeli: fark karması ≤ 12/64 ve renkli (başka eser, ayrıntı, kesik çekim geçmez),
+  - en/boy oranı uygulamadakinden en çok %3 (neden "buyuk") ya da %6 (neden "temiz": çerçevesiz/kırpık daha temiz çekim)
+    farklı olmalı,
+  - "buyuk": elimizdekinden en az 1,25 kat ve en az 1600 px; "temiz": elimizdekinden küçük olmamalı ve en az 1600 px.
+Her eserde adaylar Gemini'nin yazdığı sırayla denenir; geçen ilki alınır.
+
+İndirmede genel bir tarayıcı adı gönderilir (müze siteleri bot adına kapalı olabiliyor); kişisel bilgi gönderilmez.
+
+Çalıştır (depo kökünde, macOS: görsel işleme için hazır gelen `sips`):
+  python3 scripts/gorsel_arama.py liste             # partileri yazar
+  caffeinate -i python3 scripts/gorsel_arama.py indir   # adayları indirir, denetler, yerine koyar
+  open gorsel_arama/once-sonra.html                 # değişenler: eskisi ve yenisi yan yana
+Sonra (daha_buyuk.py'deki gibi):
+  python3 scripts/r2_yukle.py --10gb-ustu
+  git add gorseller/k data/daha_buyuk.json data/gorsel_kaynagi.json data/b_yenilenen.json
+  git commit -m "Daha iyi görseller (Gemini, İş 174)" && git push
+Yarıda kalırsa yeniden çalıştır: sonuçlar gorsel_arama/sonuc.json'da, denenen adres yeniden indirilmez.
+"""
+import html
+import json
+import math
+import shutil
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import daha_buyuk as db  # noqa: E402  eserler, mevcut_boy, imza_uyar, b_yenile, Kayit
+import devasa_indir as di  # noqa: E402  boyut, EN_BUYUK, KALITE
+
+KOK = db.KOK
+KLASOR = KOK / 'gorsel_arama'
+ADAYLAR = KLASOR / 'adaylar'
+SONUC = KLASOR / 'sonuc.json'
+PARTI = 40
+ORAN_PAYI = {'buyuk': 0.03, 'temiz': 0.06}
+NEDENLER = tuple(ORAN_PAYI)
+# Görüntüleyicinin altyazısında adı yazan kaynaklar (js/gorsel.js KAYNAK_ADI); öteki kaynaklar altyazıda yazılmaz
+BILINEN_KAYNAK = {'commons', 'met', 'aic', 'cma', 'nga', 'rijks', 'yuag', 'smk'}
+TARAYICI = ('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 '
+            '(KHTML, like Gecko) Version/17.0 Safari/605.1.15')
+BEKLE = 1.5
+
+
+# --- saf yardımcılar (tests/py/test_gorsel_arama.py sınar) ---------------------------------------------------------
+
+def partile(isler, boy=PARTI):
+    """[[...], ...] — sırayı bozmadan boy'luk gruplar."""
+    return [isler[i:i + boy] for i in range(0, len(isler), boy)]
+
+
+def aday_dogrula(x):
+    """Gemini'nin yazdığı bir aday kaydını düzeltir ya da None: ad (16 hex), http(s) adresi, neden buyuk|temiz."""
+    if not isinstance(x, dict):
+        return None
+    ad = str(x.get('ad', '')).strip().lower()
+    url = str(x.get('url', '')).strip()
+    neden = str(x.get('neden', 'buyuk')).strip().lower()
+    if len(ad) != 16 or any(c not in '0123456789abcdef' for c in ad):
+        return None
+    if urllib.parse.urlparse(url).scheme not in ('http', 'https'):
+        return None
+    if neden not in NEDENLER:
+        neden = 'buyuk'
+    kaynak = str(x.get('kaynak', '')).strip().lower()
+    return {'ad': ad, 'url': url, 'neden': neden, 'kaynak': kaynak if kaynak in BILINEN_KAYNAK else 'diger',
+            'sayfa': str(x.get('sayfa', '')).strip(), 'not': str(x.get('not', '')).strip()[:300]}
+
+
+def adaylari_oku(metinler):
+    """Aday dosyalarının metinleri → {ad: [aday, ...]} (dosya ve dosya içi sırası korunur, aynı adres bir kez)."""
+    sonuc = {}
+    for metin in metinler:
+        try:
+            j = json.loads(metin)
+        except ValueError:
+            continue
+        liste = j.get('adaylar', []) if isinstance(j, dict) else j
+        for x in liste if isinstance(liste, list) else []:
+            a = aday_dogrula(x)
+            if a and all(a['url'] != b['url'] for b in sonuc.get(a['ad'], [])):
+                sonuc.setdefault(a['ad'], []).append(a)
+    return sonuc
+
+
+def boy_uyar(neden, yeni, mevcut):
+    """Yeni uzun kenar yeterli mi? buyuk: 1,25 kat ve 1600 px; temiz: küçülmez ve 1600 px."""
+    if neden == 'temiz':
+        return bool(yeni) and yeni >= db.EN_AZ and yeni >= (mevcut or 0)
+    return db.yeterince_buyuk(yeni, mevcut)
+
+
+def oran_uyar(neden, boy, oran):
+    return bool(oran) and bool(boy) and abs(math.log((boy[0] / boy[1]) / oran)) <= ORAN_PAYI[neden]
+
+
+# --- 1. liste ------------------------------------------------------------------------------------------------------
+
+def liste(hepsi_mi):
+    hepsi = db.eserler()
+    uzak = json.loads((KOK / 'data/gorsel_kaynagi.json').read_text())
+    adlar = {s['id']: s['ad'] for s in json.loads((KOK / 'data/sanatcilar.json').read_text())}
+    eser_bilgisi = {}
+    for sid, v in json.loads((KOK / 'data/eserler_onbellek.json').read_text())['sanatcilar'].items():
+        for e in v['eserler']:
+            if e.get('qid'):
+                eser_bilgisi.setdefault(e['qid'], e)
+    bitti = {ad for ad, s in db.oku(SONUC, {}).items() if s.get('durum') == 'degisti'}
+    isler = []
+    for n, (ad, (g, qid, sid, baslik)) in enumerate(sorted(hepsi.items()), 1):
+        if n % 500 == 0:
+            print(f'   boyutlara bakılıyor: {n}/{len(hepsi)}', flush=True)
+        if ad in bitti:
+            continue
+        m = db.mevcut_boy(ad)
+        if not hepsi_mi and m >= db.ZAYIF:
+            continue
+        e = eser_bilgisi.get(qid) or {}
+        surum = uzak.get('b_surumler', {}).get(ad)
+        isler.append({
+            'ad': ad, 'sanatci': adlar.get(sid, sid), 'eser': baslik, 'yil': e.get('yil'), 'muze': e.get('muze') or '',
+            'wikidata': qid or '', 'simdiki_px': m,
+            'simdiki_gorsel': f"{uzak['adres']}/b/{ad}{'-' + surum if surum else ''}.jpg",
+            'commons_dosyasi': g.get('d') or '',
+        })
+    isler.sort(key=lambda x: (x['simdiki_px'] or 0, x['sanatci'], x['eser']))
+    KLASOR.mkdir(exist_ok=True)
+    ADAYLAR.mkdir(exist_ok=True)
+    for eski in KLASOR.glob('parti-*.json'):
+        eski.unlink()
+    partiler = partile(isler)
+    for i, p in enumerate(partiler, 1):
+        (KLASOR / f'parti-{i:03d}.json').write_text(json.dumps({'parti': i, 'eserler': p}, ensure_ascii=False, indent=1) + '\n')
+    print(f'{len(isler)} görsel · {len(partiler)} parti ({PARTI}\'lık) → {KLASOR.relative_to(KOK)}/parti-NNN.json')
+    print('Sıradaki adım: Gemini görevini (scripts/gorsel_arama_gorev.md) Gemini klasöründe başlat.')
+
+
+# --- 3. indir ------------------------------------------------------------------------------------------------------
+
+def getir(url, deneme=3):
+    """İçerik ya da None. Genel tarayıcı adıyla, istekler arasında BEKLE sn."""
+    for i in range(deneme):
+        time.sleep(BEKLE)
+        try:
+            u = urllib.parse.quote(url, safe=":/?&=%!,~+;@$'()*#")
+            req = urllib.request.Request(u, headers={'User-Agent': TARAYICI, 'Accept': 'image/*,*/*;q=0.8'})
+            with urllib.request.urlopen(req, timeout=300) as y:
+                tur = y.headers.get('Content-Type', '')
+                veri = y.read()
+            if tur.startswith('text/'):
+                return None  # görsel değil, sayfa
+            return veri
+        except urllib.error.HTTPError as e:
+            if e.code in (400, 401, 403, 404, 410):
+                return None
+        except Exception:  # noqa: BLE001  ağ kopması, zaman aşımı
+            pass
+        time.sleep(10 * (i + 1))
+    return None
+
+
+def indir_ve_cevir(url, cikti):
+    """devasa_indir.indir ile aynı: 4096'dan büyükse küçültür, asla büyütmez, JPEG'e çevirir. (g, y) ya da None."""
+    veri = getir(url)
+    if not veri:
+        return None
+    ham = cikti.with_suffix('.ham')
+    ham.write_bytes(veri)
+    ozgun = di.boyut(ham)
+    if not ozgun:
+        ham.unlink(missing_ok=True)
+        return None
+    if max(ozgun) <= di.EN_BUYUK and veri[:2] == b'\xff\xd8':
+        ham.replace(cikti)
+        return ozgun
+    komut = ['sips', '-s', 'format', 'jpeg', '-s', 'formatOptions', di.KALITE]
+    if max(ozgun) > di.EN_BUYUK:
+        komut += ['-Z', str(di.EN_BUYUK)]
+    r = subprocess.run(komut + [str(ham), '--out', str(cikti)], capture_output=True)
+    ham.unlink(missing_ok=True)
+    b = di.boyut(cikti) if not r.returncode and cikti.exists() else None
+    if not b or max(b) > max(ozgun):
+        cikti.unlink(missing_ok=True)
+        return None
+    return b
+
+
+def kucukleri_yenile(ad):
+    """1280'liği (gorseller/b) ve 400'lüğü (gorseller/k) yeni en büyük kopyadan yeniden üretir; eskileri
+    gorseller_devasa/.onceki/{b,k}/ altında saklanır. (daha_buyuk.b_yenile yalnız 1280'den küçük 1280'liği yeniler;
+    burada daha temiz çekim de gelebildiği için her zaman yenilenir.)"""
+    kaynak = db.HEDEF / f'{ad}.jpg'
+    for klasor, boy, kalite in ((db.B, 1280, '82'), (db.K, 400, '75')):
+        hedef = klasor / f'{ad}.jpg'
+        if hedef.exists():
+            (db.ONCEKI / klasor.name).mkdir(parents=True, exist_ok=True)
+            yedek = db.ONCEKI / klasor.name / f'{ad}.jpg'
+            if not yedek.exists():
+                shutil.copyfile(hedef, yedek)
+        klasor.mkdir(parents=True, exist_ok=True)
+        gecici = klasor / f'{ad}.yeni'
+        komut = ['sips', '-s', 'format', 'jpeg', '-s', 'formatOptions', kalite]
+        b = di.boyut(kaynak)
+        if b and max(b) > boy:
+            komut += ['-Z', str(boy)]  # asla büyütmez
+        r = subprocess.run(komut + [str(kaynak), '--out', str(gecici)], capture_output=True)
+        if not r.returncode and gecici.exists():
+            gecici.replace(hedef)
+        else:
+            gecici.unlink(missing_ok=True)
+
+
+def dene(ad, adaylar, kayit, oran, sonuc):
+    """Adayları sırayla dener; geçen ilkini yerine koyar. Dönüş: durum ('degisti', 'ag', 'kucuk', 'oran', 'imza')."""
+    onceki = sonuc.get(ad, {})
+    denenen = set(onceki.get('denenen', []))
+    son = 'yok'
+    for x in adaylar:
+        if x['url'] in denenen:
+            continue
+        mevcut = db.mevcut_boy(ad)
+        gecici = db.HEDEF / f'{ad}.aday'
+        b = indir_ve_cevir(x['url'], gecici)
+        if not b:
+            son = 'ag'  # inemedi ya da görsel değil; bu adres yeniden denenmez
+        elif not boy_uyar(x['neden'], max(b), mevcut):
+            son = 'kucuk'
+        elif not oran_uyar(x['neden'], b, oran):
+            son = 'oran'
+        elif not db.imza_uyar(ad, gecici):
+            son = 'imza'
+        else:
+            eski = db.HEDEF / f'{ad}.jpg'
+            if eski.exists():
+                db.ONCEKI.mkdir(parents=True, exist_ok=True)
+                yedek = db.ONCEKI / f'{ad}.jpg'
+                if not yedek.exists():
+                    shutil.copyfile(eski, yedek)
+            gecici.replace(eski)
+            if x['kaynak'] in BILINEN_KAYNAK and x['kaynak'] != 'commons':
+                kayit.kaynaklar[ad] = x['kaynak']  # altyazıda en büyük kopyanın kaynağı
+            else:
+                kayit.kaynaklar.pop(ad, None)
+            kucukleri_yenile(ad)  # uygulamanın çoğu yerde gösterdiği 1280'lik ve ızgaradaki 400'lük de yeni görselden
+            kayit.b_liste.add(ad)
+            kayit.adlar[ad] = 'gemini'
+            denenen.add(x['url'])
+            sonuc[ad] = {'durum': 'degisti', 'url': x['url'], 'sayfa': x['sayfa'], 'neden': x['neden'],
+                         'once': mevcut, 'sonra': max(b), 'denenen': sorted(denenen)}
+            return 'degisti'
+        gecici.unlink(missing_ok=True)
+        denenen.add(x['url'])
+    if denenen:
+        sonuc[ad] = {'durum': son, 'denenen': sorted(denenen)}
+    return son
+
+
+def once_sonra(sonuc):
+    """Değişenleri eskisi (.onceki) ve yenisi yan yana gösteren yerel sayfa."""
+    satirlar = []
+    for ad, s in sorted(sonuc.items()):
+        if s.get('durum') != 'degisti':
+            continue
+        eski = db.ONCEKI / f'{ad}.jpg'
+        yeni = db.HEDEF / f'{ad}.jpg'
+        satirlar.append(
+            f'<tr><td><img src="{html.escape(eski.as_uri()) if eski.exists() else ""}"><br>{s.get("once") or "?"} px</td>'
+            f'<td><img src="{html.escape(yeni.as_uri())}"><br>{s.get("sonra")} px · {html.escape(s.get("neden", ""))}</td>'
+            f'<td><code>{ad}</code><br><a href="{html.escape(s.get("sayfa") or s["url"])}">kaynak</a></td></tr>')
+    (KLASOR / 'once-sonra.html').write_text(
+        '<!doctype html><meta charset="utf-8"><title>Önce · sonra</title><style>body{font:14px system-ui;background:#111;'
+        'color:#ddd}img{max-width:46vw;max-height:60vh}td{vertical-align:top;padding:8px}a{color:#c9a45c}</style>'
+        f'<h1>Değişen {len(satirlar)} görsel</h1><table>' + ''.join(satirlar) + '</table>\n')
+
+
+def indir():
+    if subprocess.run(['which', 'sips'], capture_output=True).returncode:
+        sys.exit('sips bulunamadı (macOS gerekir).')
+    adaylar = adaylari_oku(p.read_text() for p in sorted(ADAYLAR.glob('*.json')))
+    if not adaylar:
+        sys.exit(f'{ADAYLAR.relative_to(KOK)}/ içinde aday yok. Önce Gemini görevini çalıştır.')
+    for p in db.HEDEF.glob('*.aday'):
+        p.unlink()  # yarıda kalmış indirme
+    oranlar = json.loads((KOK / 'data/gorsel_oranlari.json').read_text())['oranlar']
+    kayit = db.Kayit()
+    sonuc = db.oku(SONUC, {})
+    sayi = {}
+    isler = [ad for ad in adaylar if sonuc.get(ad, {}).get('durum') != 'degisti']
+    print(f'{len(adaylar)} eser için aday var · {len(isler)} tanesine bakılacak', flush=True)
+    for n, ad in enumerate(isler, 1):
+        d = dene(ad, adaylar[ad], kayit, oranlar.get(ad), sonuc)
+        sayi[d] = sayi.get(d, 0) + 1
+        if d == 'degisti':
+            s = sonuc[ad]
+            print(f'   {ad}: {s["once"] or "?"} → {s["sonra"]} px ({s["neden"]})', flush=True)
+        kayit.yaz()
+        SONUC.write_text(json.dumps(sonuc, ensure_ascii=False, indent=1, sort_keys=True) + '\n')
+        if n % 20 == 0:
+            print(f'   {n}/{len(isler)} · {sayi}', flush=True)
+    once_sonra(sonuc)
+    adlar = {'degisti': 'değişti', 'kucuk': 'aday küçük', 'oran': 'oranı farklı', 'imza': 'örtüşmüyor',
+             'ag': 'inemedi', 'yok': 'yeni aday yok'}
+    print('Bitti: ' + (' · '.join(f'{adlar.get(k, k)} {v}' for k, v in sayi.items()) or 'bakılacak aday yok'))
+    print(f'Karşılaştırma: open {(KLASOR / "once-sonra.html").relative_to(KOK)}')
+    print('Sonra: python3 scripts/r2_yukle.py --10gb-ustu')
+
+
+def main():
+    if len(sys.argv) < 2 or sys.argv[1] not in ('liste', 'indir'):
+        sys.exit('Kullanım: python3 scripts/gorsel_arama.py liste [--hepsi] | indir')
+    if sys.argv[1] == 'liste':
+        liste('--hepsi' in sys.argv)
+    else:
+        indir()
+
+
+if __name__ == '__main__':
+    main()
