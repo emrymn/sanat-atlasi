@@ -13,6 +13,8 @@ Arama Gemini'nin işi (Google'a erişimi var); indirme ve denetim bu betiğin. T
              --hepsi ile bütün görseller (ipucu olmayan kötü çekimler için; çok uzun sürer).
   2. Gemini  Her partiye bakıp aday adresleri gorsel_arama/adaylar/parti-001.json'a yazar (görev metni:
              scripts/gorsel_arama_gorev.md). Gemini hiçbir şey indirmez, depoya dokunmaz.
+             Dosyaya erişemeyen web Gemini (gemini.google.com) için: `kopyala N` görev + partiyi panoya koyar,
+             cevabı kopyalayınca `yapistir N` adayları dosyaya yazar.
   3. indir   Adayları indirir ve yalnız bütün denetimlerden geçeni yerine koyar (aşağıda). Eski kopya
              gorseller_devasa/.onceki/ altında saklanır (1280'lik ve 400'lük de .onceki/b, .onceki/k); geri almak
              için oradan geri kopyalanır. 1280'lik ve 400'lük her değişende yeni görselden yeniden üretilir.
@@ -365,13 +367,61 @@ def indir():
     print('Sonra: python3 scripts/r2_yukle.py --10gb-ustu')
 
 
+# --- web Gemini için: kopyala / yapıştır ---------------------------------------------------------------------------
+
+def json_ayikla(metin):
+    """Gemini'nin cevabından JSON'u çıkarır (```json … ``` bloğu ya da ilk { … son }). Bulamazsa None."""
+    m = re.search(r'```(?:json)?\s*(.*?)```', metin, re.S)
+    aday = m.group(1) if m else metin[metin.find('{'):metin.rfind('}') + 1] if '{' in metin else ''
+    try:
+        return json.loads(aday)
+    except ValueError:
+        return None
+
+
+def kopyala(no):
+    """Görev metni + partiyi panoya koyar (gemini.google.com'a yapıştırmak için)."""
+    parti = KLASOR / f'parti-{no:03d}.json'
+    if not parti.exists():
+        sys.exit(f'{parti.relative_to(KOK)} yok (önce: python3 scripts/gorsel_arama.py liste)')
+    gorev = (KOK / 'scripts/gorsel_arama_gorev.md').read_text()
+    gorev = gorev.split('## Çıktı')[0]  # dosya yazma kısmı web'de geçersiz
+    metin = (gorev + '\n## Çıktı\n\nDosya yazamazsın: cevabının sonunda tek bir ```json bloğu ver, biçimi '
+             '{"adaylar": [{"ad": …, "url": …, "sayfa": …, "kaynak": …, "neden": "buyuk" ya da "temiz", "not": …}]}. '
+             'Aday bulamadığın eseri yazma. Bir esere en çok 3 aday, en iyisi önce.\n\n## Parti\n\n```json\n'
+             + parti.read_text() + '```\n')
+    subprocess.run(['pbcopy'], input=metin.encode(), check=True)
+    print(f'Parti {no} panoda ({len(metin)} karakter). gemini.google.com\'a yapıştır; cevabı kopyalayınca:')
+    print(f'  python3 scripts/gorsel_arama.py yapistir {no}')
+
+
+def yapistir(no):
+    """Panodaki Gemini cevabından adayları gorsel_arama/adaylar/parti-NNN.json'a yazar."""
+    metin = subprocess.run(['pbpaste'], capture_output=True, text=True).stdout
+    j = json_ayikla(metin)
+    adaylar = adaylari_oku([json.dumps(j)]) if j is not None else {}
+    if not adaylar:
+        sys.exit('Panoda geçerli aday bulunamadı. Gemini\'nin cevabını (json bloğu dahil) kopyaladığından emin ol.')
+    ADAYLAR.mkdir(parents=True, exist_ok=True)
+    liste = [a for v in adaylar.values() for a in v]
+    (ADAYLAR / f'parti-{no:03d}.json').write_text(json.dumps({'adaylar': liste}, ensure_ascii=False, indent=1) + '\n')
+    print(f'Parti {no}: {len(adaylar)} esere {len(liste)} aday yazıldı. Sıradaki: python3 scripts/gorsel_arama.py kopyala {no + 1}')
+
+
 def main():
-    if len(sys.argv) < 2 or sys.argv[1] not in ('liste', 'indir'):
-        sys.exit('Kullanım: python3 scripts/gorsel_arama.py liste [--hepsi] | indir')
+    komutlar = ('liste', 'indir', 'kopyala', 'yapistir')
+    if len(sys.argv) < 2 or sys.argv[1] not in komutlar:
+        sys.exit('Kullanım: python3 scripts/gorsel_arama.py liste [--hepsi] | kopyala N | yapistir N | indir')
     if sys.argv[1] == 'liste':
         liste('--hepsi' in sys.argv)
-    else:
+    elif sys.argv[1] == 'indir':
         indir()
+    else:
+        try:
+            no = int(sys.argv[2])
+        except (IndexError, ValueError):
+            sys.exit(f'Parti numarası gerekli: python3 scripts/gorsel_arama.py {sys.argv[1]} 1')
+        (kopyala if sys.argv[1] == 'kopyala' else yapistir)(no)
 
 
 if __name__ == '__main__':

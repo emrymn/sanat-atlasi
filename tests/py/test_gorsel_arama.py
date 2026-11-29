@@ -61,6 +61,11 @@ class Olculer(unittest.TestCase):
         self.assertEqual(ga.cekim_ipucu('', 'Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project.jpg'), '')
         self.assertEqual(ga.cekim_ipucu('', ''), '')
 
+    def test_json_ayikla(self):
+        self.assertEqual(ga.json_ayikla('Buldum:\n```json\n{"adaylar": []}\n```\nBitti.'), {'adaylar': []})
+        self.assertEqual(ga.json_ayikla('önce {"adaylar": [1]} sonra'), {'adaylar': [1]})
+        self.assertIsNone(ga.json_ayikla('hiç json yok'))
+
     def test_partiler_sirayi_korur(self):
         self.assertEqual(ga.partile(list(range(5)), 2), [[0, 1], [2, 3], [4]])
 
