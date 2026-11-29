@@ -141,10 +141,16 @@ def adaylari_oku(metinler):
 
 
 def boy_uyar(neden, yeni, mevcut):
-    """Yeni uzun kenar yeterli mi? buyuk: 1,25 kat ve 1600 px; temiz: küçülmez ve 1600 px."""
+    """Yeni uzun kenar yeterli mi? buyuk: 1,25 kat ve 1600 px; temiz: küçülmez ve 1600 px.
+    Elimizdeki 1280 px'ten küçükse 1600 px şartı aranmaz (Emre: 550 px'lik görsele 1500 px'lik aday da büyük kazanç;
+    uygulamanın çoğu yerde gösterdiği 1280'lik ondan yeniden üretilir. 1600 altındaki en büyük kopyayı r2_yukle zaten
+    yüklemez, 1280'lik yüklenir)."""
+    if not yeni:
+        return False
+    en_az = db.EN_AZ if (mevcut or 0) >= 1280 else 0
     if neden == 'temiz':
-        return bool(yeni) and yeni >= db.EN_AZ and yeni >= (mevcut or 0)
-    return db.yeterince_buyuk(yeni, mevcut)
+        return yeni >= en_az and yeni >= (mevcut or 0)
+    return yeni >= en_az and yeni >= (mevcut or 0) * db.KAT
 
 
 def oran_uyar(neden, boy, oran):
@@ -385,6 +391,7 @@ def dene(ad, adaylar, kayit, oran, sonuc, yeniden=False):
         denenen.add(x['url'])
         if not boy_uyar(x['neden'], max(b), mevcut):
             son = 'kucuk'
+            print(f'      aday küçük: {max(b)} px (bizimki {mevcut or "?"} px)', flush=True)
         elif not oran_uyar(x['neden'], b, oran):
             son = 'oran'
             print(f'      oranı farklı: bizim {oran}, aday {b[0] / b[1]:.2f} ({b[0]}×{b[1]}) → incelemeye', flush=True)
@@ -403,7 +410,7 @@ def dene(ad, adaylar, kayit, oran, sonuc, yeniden=False):
             return 'degisti'
         gecici.unlink(missing_ok=True)
     if denenen or inemedi or inceleme:
-        sonuc[ad] = {'durum': son, 'denenen': sorted(denenen), 'inemedi': inemedi, 'v': 2}
+        sonuc[ad] = {'durum': son, 'denenen': sorted(denenen), 'inemedi': inemedi, 'v': 3}
         if inceleme:
             sonuc[ad]['inceleme'] = inceleme
     return son
@@ -487,8 +494,10 @@ def indir(yeniden=False):
     for s in sonuc.values():
         if 'inemedi' not in s and s.get('durum') != 'degisti':
             s['denenen'] = []  # eski kayıt (inemeyenler ayrı tutulmuyordu): hepsi yeniden denenir
-        if s.get('durum') == 'oran' and s.get('v') != 2:
+        if s.get('durum') == 'oran' and (s.get('v') or 0) < 2:
             s['denenen'] = []  # inceleme klasöründen önceki kayıt: oranı tutmayanlar bir kez daha inip incelemeye konur
+        if s.get('durum') == 'kucuk' and (s.get('v') or 0) < 3:
+            s['denenen'] = []  # 1600 px şartı küçük görsellerde kalktı: "küçük" diye bırakılanlar bir kez daha denenir
     sayi = {}
     isler = [ad for ad in adaylar if sonuc.get(ad, {}).get('durum') != 'degisti']
     print(f'{len(adaylar)} eser için aday var · {len(isler)} tanesine bakılacak', flush=True)

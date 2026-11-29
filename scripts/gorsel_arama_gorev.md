@@ -29,23 +29,31 @@ Aynı eserin (aynı tablo, aynı yüz; kopyası, atölye versiyonu, gravürü de
 
 Şimdiki görsel zaten iyi ve büyük bir kaynaktan geliyorsa o eseri atla. Bulamadığın eseri yazma.
 
-Her yere bakabilirsin. Öncelik sırası (genelde en büyük ve en temiz olanlar):
-1. Eserin kendi müzesinin sitesi / açık erişim koleksiyonu (Met, Rijksmuseum, National Gallery of Art, Getty,
-   Mauritshuis, Louvre, Prado, Uffizi, National Gallery London, Orsay, Belvedere, Kunsthistorisches, Ermitaj …)
-2. Wikimedia Commons'taki daha büyük dosya (özellikle "Google Art Project" yüklemeleri)
-3. Google Arts & Culture
-4. WikiArt ve öteki kaynaklar
+Her yere bakabilirsin, ama **önce eserin kendi müzesine bak**: müzeler genelde en büyük ve en temiz çekimi
+(çerçevesiz, düz ışıkta) verir. Commons'taki dosya çoğu zaman ya bizdekinin aynısı ya da müzeden alınmış küçük bir
+kopyadır. Sıra:
+1. Eserin bulunduğu müzenin koleksiyon sitesi / açık erişim (Met, Rijksmuseum, National Gallery of Art, Getty,
+   Mauritshuis, Louvre, Prado, Uffizi, National Gallery London, Orsay, Belvedere, Kunsthistorisches, Ermitaj,
+   Art Institute of Chicago, Cleveland, Yale, Kimbell, Städel, Gemäldegalerie, Alte Pinakothek, Brera …).
+   Eserin müzesi girdideki `muze` alanında.
+2. Google Arts & Culture (müzenin kendi yüklediği yüksek çözünürlüklü çekim).
+3. Wikimedia Commons'taki daha büyük dosya (özellikle "Google Art Project" yüklemeleri).
+4. WikiArt ve öteki kaynaklar.
+Aynı esere farklı kaynaklardan 2–3 aday ver: biri müzeden, biri Commons'tan gibi. Betik sırayla dener.
 
-## Adres kuralı (önemli)
+## Adres kuralı
 
-`url` **doğrudan görsel dosyasının** adresi olmalı (tarayıcıda açınca yalnız resim gelir, sayfa değil) ve sitenin
-verdiği **en büyük** boy olmalı. Örnekler:
+En iyisi `url`'nin **doğrudan görsel dosyasının** adresi olması (tarayıcıda açınca yalnız resim gelir) ve sitenin
+verdiği **en büyük** boyu göstermesi. Örnekler:
 - Commons: `https://upload.wikimedia.org/wikipedia/commons/a/ab/Dosya.jpg` (küçük resim `/thumb/` adresi değil)
 - Met: `https://images.metmuseum.org/CRDImages/…/original/….jpg`
-- NGA / IIIF müzeleri: `…/full/max/0/default.jpg` (ya da `/full/full/0/default.jpg`)
+- NGA ve IIIF kullanan müzeler (Getty, Yale, Kimbell, Brooklyn, Rijksmuseum…): `…/full/max/0/default.jpg`
 - Google Arts & Culture: sayfadaki görselin `lh3.ggpht.com` / `lh3.googleusercontent.com` adresi, sonuna `=s0`
   (ya da `=w4000`) eklenmiş
 - WikiArt: `uploads*.wikiart.org/…jpg` (sonundaki `!Large.jpg` gibi ek olmadan)
+
+**Doğrudan dosya adresini bulamazsan müzenin eser sayfasının adresini `url`'ye yazman da olur**: betik sayfadaki ana
+görseli kendisi bulur. Yalnız sayfa gerçekten o eserin sayfası olsun (arama sonucu ya da koleksiyon listesi değil).
 
 Eserin sayfasını da `sayfa` alanına yaz (kontrol için).
 
