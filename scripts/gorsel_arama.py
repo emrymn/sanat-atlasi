@@ -68,6 +68,7 @@ BILINEN_KAYNAK = {'commons', 'met', 'aic', 'cma', 'nga', 'rijks', 'yuag', 'smk'}
 TARAYICI = ('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 '
             '(KHTML, like Gecko) Version/17.0 Safari/605.1.15')
 BEKLE = 1.5
+ZAMAN_ASIMI = 60  # sn; bağlantı bu kadar sessiz kalırsa aday inemedi sayılır
 
 
 # Fotoğraf makinesiyle (müzede, duvarda) çekilmiş görselin ipuçları. Müzelerin kendi çekimleri genelde orta format
@@ -199,14 +200,15 @@ def liste(hepsi_mi):
 
 # --- 3. indir ------------------------------------------------------------------------------------------------------
 
-def getir(url, deneme=3):
-    """İçerik ya da None. Genel tarayıcı adıyla, istekler arasında BEKLE sn."""
+def getir(url, deneme=2):
+    """İçerik ya da None. Genel tarayıcı adıyla, istekler arasında BEKLE sn. Yanıt vermeyen sunucuda uzun beklenmez
+    (ZAMAN_ASIMI sn, bir kez yeniden): bir aday inmezse sıradakine geçilir."""
     for i in range(deneme):
         time.sleep(BEKLE)
         try:
             u = urllib.parse.quote(url, safe=":/?&=%!,~+;@$'()*#")
             req = urllib.request.Request(u, headers={'User-Agent': TARAYICI, 'Accept': 'image/*,*/*;q=0.8'})
-            with urllib.request.urlopen(req, timeout=300) as y:
+            with urllib.request.urlopen(req, timeout=ZAMAN_ASIMI) as y:
                 tur = y.headers.get('Content-Type', '')
                 veri = y.read()
             if tur.startswith('text/'):
@@ -217,7 +219,7 @@ def getir(url, deneme=3):
                 return None
         except Exception:  # noqa: BLE001  ağ kopması, zaman aşımı
             pass
-        time.sleep(10 * (i + 1))
+        time.sleep(5)
     return None
 
 
@@ -350,11 +352,14 @@ def indir():
     isler = [ad for ad in adaylar if sonuc.get(ad, {}).get('durum') != 'degisti']
     print(f'{len(adaylar)} eser için aday var · {len(isler)} tanesine bakılacak', flush=True)
     for n, ad in enumerate(isler, 1):
+        print(f'   [{n}/{len(isler)}] {ad}: {len(adaylar[ad])} aday deneniyor…', flush=True)
         d = dene(ad, adaylar[ad], kayit, oranlar.get(ad), sonuc)
         sayi[d] = sayi.get(d, 0) + 1
         if d == 'degisti':
             s = sonuc[ad]
-            print(f'   {ad}: {s["once"] or "?"} → {s["sonra"]} px ({s["neden"]})', flush=True)
+            print(f'      değişti: {s["once"] or "?"} → {s["sonra"]} px ({s["neden"]})', flush=True)
+        else:
+            print(f'      alınmadı ({d})', flush=True)
         kayit.yaz()
         SONUC.write_text(json.dumps(sonuc, ensure_ascii=False, indent=1, sort_keys=True) + '\n')
         if n % 20 == 0:
