@@ -66,6 +66,23 @@ class Olculer(unittest.TestCase):
         self.assertEqual(ga.json_ayikla('önce {"adaylar": [1]} sonra'), {'adaylar': [1]})
         self.assertIsNone(ga.json_ayikla('hiç json yok'))
 
+    def test_adres_duzelt(self):
+        self.assertEqual(ga.adres_duzelt('https://commons.wikimedia.org/wiki/File:A_b.jpg'),
+                         'https://commons.wikimedia.org/wiki/Special:FilePath/A_b.jpg')
+        self.assertEqual(ga.adres_duzelt('https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/A_b.jpg/1280px-A_b.jpg'),
+                         'https://upload.wikimedia.org/wikipedia/commons/a/ab/A_b.jpg')
+        self.assertEqual(ga.adres_duzelt('https://uploads8.wikiart.org/images/x/y.jpg!Large.jpg'),
+                         'https://uploads8.wikiart.org/images/x/y.jpg')
+        self.assertEqual(ga.adres_duzelt('https://images.metmuseum.org/a/original/b.jpg'),
+                         'https://images.metmuseum.org/a/original/b.jpg')
+
+    def test_sayfadan_gorsel(self):
+        h = '<head><meta property="og:image" content="/img/full.jpg?w=4000&amp;q=9"></head>'
+        self.assertEqual(ga.sayfadan_gorsel(h, 'https://muze.org/eser/1'), 'https://muze.org/img/full.jpg?w=4000&q=9')
+        h2 = '<meta content="https://x/y.jpg" name="twitter:image">'
+        self.assertEqual(ga.sayfadan_gorsel(h2, 'https://a/'), 'https://x/y.jpg')
+        self.assertIsNone(ga.sayfadan_gorsel('<p>yok</p>', 'https://a/'))
+
     def test_partiler_sirayi_korur(self):
         self.assertEqual(ga.partile(list(range(5)), 2), [[0, 1], [2, 3], [4]])
 

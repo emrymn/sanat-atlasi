@@ -37,7 +37,10 @@ Sonra (daha_buyuk.py'deki gibi):
   python3 scripts/r2_yukle.py --10gb-ustu
   git add gorseller/k data/daha_buyuk.json data/gorsel_kaynagi.json data/b_yenilenen.json
   git commit -m "Daha iyi görseller (Gemini, İş 174)" && git push
-Yarıda kalırsa yeniden çalıştır: sonuçlar gorsel_arama/sonuc.json'da, denenen adres yeniden indirilmez.
+Yarıda kalırsa yeniden çalıştır: sonuçlar gorsel_arama/sonuc.json'da, denenen adres yeniden indirilmez. İnemeyen
+adresler nedeniyle (403, zaman aşımı, sayfada görsel yok…) ayrıca tutulur; `indir --yeniden` onları da yeniden dener.
+Adres bir sayfaysa (ya da sunucu reddederse ve eserin sayfası biliniyorsa) sayfadaki ana görsel (og:image) denenir;
+Commons dosya sayfası ve küçük resim adresleri özgün dosyaya çevrilir.
 """
 import html
 import json
@@ -68,6 +71,7 @@ BILINEN_KAYNAK = {'commons', 'met', 'aic', 'cma', 'nga', 'rijks', 'yuag', 'smk'}
 TARAYICI = ('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 '
             '(KHTML, like Gecko) Version/17.0 Safari/605.1.15')
 BEKLE = 1.5
+ZAMAN_ASIMI = 60  # sn; bağlantı bu kadar sessiz kalırsa aday inemedi sayılır
 
 
 # Fotoğraf makinesiyle (müzede, duvarda) çekilmiş görselin ipuçları. Müzelerin kendi çekimleri genelde orta format
@@ -199,42 +203,98 @@ def liste(hepsi_mi):
 
 # --- 3. indir ------------------------------------------------------------------------------------------------------
 
-def getir(url, deneme=3):
-    """İçerik ya da None. Genel tarayıcı adıyla, istekler arasında BEKLE sn."""
-    for i in range(deneme):
+def getir(url, referer=None, deneme=2):
+    """(içerik, tür) ya da (None, neden). Genel tarayıcı adıyla, istekler arasında BEKLE sn; Referer olarak eserin
+    sayfası (yoksa sitenin kökü) gider (bazı müze sunucuları başka yerden gelen isteği 403'le geri çevirir). Yanıt
+    vermeyen sunucuda uzun beklenmez (ZAMAN_ASIMI sn, bir kez yeniden)."""
+    neden = 'ag'
+    for _ in range(deneme):
         time.sleep(BEKLE)
         try:
             u = urllib.parse.quote(url, safe=":/?&=%!,~+;@$'()*#")
-            req = urllib.request.Request(u, headers={'User-Agent': TARAYICI, 'Accept': 'image/*,*/*;q=0.8'})
-            with urllib.request.urlopen(req, timeout=300) as y:
-                tur = y.headers.get('Content-Type', '')
-                veri = y.read()
-            if tur.startswith('text/'):
-                return None  # görsel değil, sayfa
-            return veri
+            p = urllib.parse.urlparse(u)
+            req = urllib.request.Request(u, headers={
+                'User-Agent': TARAYICI, 'Accept': 'image/avif,image/webp,image/*,text/html;q=0.8,*/*;q=0.5',
+                'Accept-Language': 'en-US,en;q=0.9', 'Referer': referer or f'{p.scheme}://{p.netloc}/'})
+            with urllib.request.urlopen(req, timeout=ZAMAN_ASIMI) as y:
+                return y.read(), y.headers.get('Content-Type', '')
         except urllib.error.HTTPError as e:
+            neden = str(e.code)
             if e.code in (400, 401, 403, 404, 410):
-                return None
-        except Exception:  # noqa: BLE001  ağ kopması, zaman aşımı
-            pass
-        time.sleep(10 * (i + 1))
+                return None, neden
+        except Exception as e:  # noqa: BLE001  ağ kopması, zaman aşımı
+            neden = type(e).__name__
+        time.sleep(5)
+    return None, neden
+
+
+def adres_duzelt(url):
+    """Bilinen küçük resim / sayfa adreslerini özgün görsel adresine çevirir."""
+    p = urllib.parse.urlparse(url)
+    if p.netloc.endswith('commons.wikimedia.org') and '/wiki/' in p.path:
+        ad = p.path.split('/wiki/', 1)[1]
+        for onek in ('File:', 'Dosya:', 'Datei:', 'Fichier:'):
+            if ad.startswith(onek):
+                return 'https://commons.wikimedia.org/wiki/Special:FilePath/' + ad[len(onek):]
+    m = re.match(r'(https?://upload\.wikimedia\.org/wikipedia/[^/]+)/thumb/(\w/\w\w/[^/]+)/[^/]+$', url)
+    if m:
+        return f'{m.group(1)}/{m.group(2)}'
+    if 'wikiart.org' in p.netloc:
+        return re.sub(r'![A-Za-z]+\.(jpe?g|png)$', '', url)
+    return url
+
+
+def sayfadan_gorsel(metin, taban):
+    """Bir HTML sayfasındaki ana görselin adresi (og:image, twitter:image, image_src) ya da None."""
+    for desen in (r'<meta[^>]+(?:property|name)=["\'](?:og:image(?::secure_url)?|twitter:image(?::src)?)["\'][^>]*>',
+                  r'<link[^>]+rel=["\']image_src["\'][^>]*>'):
+        for etiket in re.findall(desen, metin, re.I):
+            m = re.search(r'(?:content|href)=["\']([^"\']+)["\']', etiket, re.I)
+            if m:
+                return urllib.parse.urljoin(taban, html.unescape(m.group(1)))
     return None
 
 
-def indir_ve_cevir(url, cikti):
-    """devasa_indir.indir ile aynı: 4096'dan büyükse küçültür, asla büyütmez, JPEG'e çevirir. (g, y) ya da None."""
-    veri = getir(url)
+def gorsel_getir(url, sayfa=''):
+    """Adresten görsel baytları ya da (None, neden). Adres sayfaysa (ya da reddedildiyse ve eserin sayfası
+    biliniyorsa) sayfadaki ana görsel denenir."""
+    url = adres_duzelt(url)
+    veri, tur = getir(url, referer=sayfa or None)
+    if veri is not None and not tur.startswith('text/'):
+        return veri, ''
+    kaynak_sayfa = (url, veri) if veri is not None else (sayfa, None)
+    if not kaynak_sayfa[0]:
+        return None, tur  # tur burada hata nedeni
+    metin = kaynak_sayfa[1]
+    if metin is None:
+        metin, t = getir(kaynak_sayfa[0])
+        if metin is None or not t.startswith('text/'):
+            return None, tur or 'sayfa'
+    ic = sayfadan_gorsel(metin.decode('utf-8', 'replace'), kaynak_sayfa[0])
+    if not ic:
+        return None, 'sayfada görsel yok'
+    veri, t = getir(adres_duzelt(ic), referer=kaynak_sayfa[0])
+    if veri is None or t.startswith('text/'):
+        return None, t if veri is None else 'sayfa'
+    return veri, ''
+
+
+def indir_ve_cevir(url, cikti, sayfa=''):
+    """devasa_indir.indir ile aynı: 4096'dan büyükse küçültür, asla büyütmez, JPEG'e çevirir. ((g, y), '') ya da
+    (None, neden)."""
+    veri, neden = gorsel_getir(url, sayfa)
     if not veri:
-        return None
+        return None, neden
     ham = cikti.with_suffix('.ham')
     ham.write_bytes(veri)
     ozgun = di.boyut(ham)
     if not ozgun:
         ham.unlink(missing_ok=True)
-        return None
+        return None, 'görsel değil'
+
     if max(ozgun) <= di.EN_BUYUK and veri[:2] == b'\xff\xd8':
         ham.replace(cikti)
-        return ozgun
+        return ozgun, ''
     komut = ['sips', '-s', 'format', 'jpeg', '-s', 'formatOptions', di.KALITE]
     if max(ozgun) > di.EN_BUYUK:
         komut += ['-Z', str(di.EN_BUYUK)]
@@ -243,8 +303,8 @@ def indir_ve_cevir(url, cikti):
     b = di.boyut(cikti) if not r.returncode and cikti.exists() else None
     if not b or max(b) > max(ozgun):
         cikti.unlink(missing_ok=True)
-        return None
-    return b
+        return None, 'çevrilemedi'
+    return b, ''
 
 
 def kucukleri_yenile(ad):
@@ -272,19 +332,24 @@ def kucukleri_yenile(ad):
             gecici.unlink(missing_ok=True)
 
 
-def dene(ad, adaylar, kayit, oran, sonuc):
-    """Adayları sırayla dener; geçen ilkini yerine koyar. Dönüş: durum ('degisti', 'ag', 'kucuk', 'oran', 'imza')."""
+def dene(ad, adaylar, kayit, oran, sonuc, yeniden=False):
+    """Adayları sırayla dener; geçen ilkini yerine koyar. Dönüş: durum ('degisti', 'ag', 'kucuk', 'oran', 'imza').
+    İnemeyen adresler `inemedi`de nedeniyle tutulur; yalnız --yeniden ile yeniden denenir."""
     onceki = sonuc.get(ad, {})
     denenen = set(onceki.get('denenen', []))
+    inemedi = {} if yeniden else dict(onceki.get('inemedi', {}))
     son = 'yok'
     for x in adaylar:
-        if x['url'] in denenen:
+        if x['url'] in denenen or x['url'] in inemedi:
             continue
         mevcut = db.mevcut_boy(ad)
         gecici = db.HEDEF / f'{ad}.aday'
-        b = indir_ve_cevir(x['url'], gecici)
+        b, neden = indir_ve_cevir(x['url'], gecici, x['sayfa'])
         if not b:
-            son = 'ag'  # inemedi ya da görsel değil; bu adres yeniden denenmez
+            son = 'ag'
+            inemedi[x['url']] = neden
+            print(f'      inemedi ({neden}): {x["url"][:90]}', flush=True)
+            continue
         elif not boy_uyar(x['neden'], max(b), mevcut):
             son = 'kucuk'
         elif not oran_uyar(x['neden'], b, oran):
@@ -308,12 +373,12 @@ def dene(ad, adaylar, kayit, oran, sonuc):
             kayit.adlar[ad] = 'gemini'
             denenen.add(x['url'])
             sonuc[ad] = {'durum': 'degisti', 'url': x['url'], 'sayfa': x['sayfa'], 'neden': x['neden'],
-                         'once': mevcut, 'sonra': max(b), 'denenen': sorted(denenen)}
+                         'once': mevcut, 'sonra': max(b), 'denenen': sorted(denenen), 'inemedi': inemedi}
             return 'degisti'
         gecici.unlink(missing_ok=True)
         denenen.add(x['url'])
-    if denenen:
-        sonuc[ad] = {'durum': son, 'denenen': sorted(denenen)}
+    if denenen or inemedi:
+        sonuc[ad] = {'durum': son, 'denenen': sorted(denenen), 'inemedi': inemedi}
     return son
 
 
@@ -335,7 +400,7 @@ def once_sonra(sonuc):
         f'<h1>Değişen {len(satirlar)} görsel</h1><table>' + ''.join(satirlar) + '</table>\n')
 
 
-def indir():
+def indir(yeniden=False):
     if subprocess.run(['which', 'sips'], capture_output=True).returncode:
         sys.exit('sips bulunamadı (macOS gerekir).')
     adaylar = adaylari_oku(p.read_text() for p in sorted(ADAYLAR.glob('*.json')))
@@ -346,15 +411,21 @@ def indir():
     oranlar = json.loads((KOK / 'data/gorsel_oranlari.json').read_text())['oranlar']
     kayit = db.Kayit()
     sonuc = db.oku(SONUC, {})
+    for s in sonuc.values():
+        if 'inemedi' not in s and s.get('durum') != 'degisti':
+            s['denenen'] = []  # eski kayıt (inemeyenler ayrı tutulmuyordu): hepsi yeniden denenir
     sayi = {}
     isler = [ad for ad in adaylar if sonuc.get(ad, {}).get('durum') != 'degisti']
     print(f'{len(adaylar)} eser için aday var · {len(isler)} tanesine bakılacak', flush=True)
     for n, ad in enumerate(isler, 1):
-        d = dene(ad, adaylar[ad], kayit, oranlar.get(ad), sonuc)
+        print(f'   [{n}/{len(isler)}] {ad}: {len(adaylar[ad])} aday deneniyor…', flush=True)
+        d = dene(ad, adaylar[ad], kayit, oranlar.get(ad), sonuc, yeniden)
         sayi[d] = sayi.get(d, 0) + 1
         if d == 'degisti':
             s = sonuc[ad]
-            print(f'   {ad}: {s["once"] or "?"} → {s["sonra"]} px ({s["neden"]})', flush=True)
+            print(f'      değişti: {s["once"] or "?"} → {s["sonra"]} px ({s["neden"]})', flush=True)
+        else:
+            print(f'      alınmadı ({d})', flush=True)
         kayit.yaz()
         SONUC.write_text(json.dumps(sonuc, ensure_ascii=False, indent=1, sort_keys=True) + '\n')
         if n % 20 == 0:
@@ -411,11 +482,11 @@ def yapistir(no):
 def main():
     komutlar = ('liste', 'indir', 'kopyala', 'yapistir')
     if len(sys.argv) < 2 or sys.argv[1] not in komutlar:
-        sys.exit('Kullanım: python3 scripts/gorsel_arama.py liste [--hepsi] | kopyala N | yapistir N | indir')
+        sys.exit('Kullanım: python3 scripts/gorsel_arama.py liste [--hepsi] | kopyala N | yapistir N | indir [--yeniden]')
     if sys.argv[1] == 'liste':
         liste('--hepsi' in sys.argv)
     elif sys.argv[1] == 'indir':
-        indir()
+        indir('--yeniden' in sys.argv)
     else:
         try:
             no = int(sys.argv[2])
