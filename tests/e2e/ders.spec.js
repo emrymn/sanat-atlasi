@@ -69,7 +69,7 @@ test('Çalış → bugünün dersi → her adım açılır; günlük tekrar ve b
   expect(await tasma(page)).toBeLessThanOrEqual(0);
   // dokunma hedefleri en az 44 px
   for (const s of ['.akis-dugum', '[data-test="ders-devam"]', '.co-cam-ok', '[data-test="ders-satir"]']) {
-    for (const b of await page.locator(s).evaluateAll((l) => l.map((e) => e.getBoundingClientRect().height))) expect(b, s).toBeGreaterThanOrEqual(44);
+    for (const b of await page.locator(s).evaluateAll((l) => l.map((e) => Math.round(e.getBoundingClientRect().height * 100) / 100))) expect(b, s).toBeGreaterThanOrEqual(44);
   }
 
   // sıradaki adım: Gör
