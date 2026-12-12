@@ -100,14 +100,26 @@ test('geri düğmesiyle dönünce liste kalınan yerde açılır; ileri gidişte
   // SC3: Galeri'nin ana ekranı artık tek ekran (bütün akımlar alttan çekmecede); uzun liste olarak akımın salonu
   await page.goto('./#/akim/Gotik');
   await expect(page.locator('a[href^="#/sanatci/"]').first()).toBeVisible();
-  // liste yüklenip sayfa uzayana kadar kaydırma 800'e ulaşmayabilir: her denemede yeniden kaydır
-  await expect.poll(async () => { await page.evaluate(() => window.scrollTo(0, 800)); return y(page); }).toBe(800);
+  // Akımın salonunda sanatçı listesi sayfanın ortasından başlar (görsellerin boyuna göre ~1700 px):
+  // kaydırma hedefi ilk sanatçı satırı ekranın üst yarısına gelecek biçimde hesaplanır.
+  // Liste yüklenip sayfa uzayana kadar hedefe ulaşılmayabilir: her denemede yeniden kaydır
+  let hedef = 0;
+  await expect
+    .poll(async () => {
+      hedef = await page.evaluate(() => {
+        const a = document.querySelector('a[href^="#/sanatci/"]');
+        return Math.round(a.getBoundingClientRect().top + scrollY - 300);
+      });
+      await page.evaluate((h) => window.scrollTo(0, h), hedef);
+      return hedef > 0 && (await y(page)) === hedef;
+    })
+    .toBe(true);
   await gorunenLink(page, 'a[href^="#/sanatci/"]');
   await expect(page).toHaveURL(/#\/sanatci\//);
   await expect.poll(() => y(page)).toBe(0);
   await page.locator('.ust .geri, .geri').first().click();
   await expect(page).toHaveURL(/#\/akim\/Gotik$/);
-  await expect.poll(() => y(page)).toBe(800);
+  await expect.poll(() => y(page)).toBe(hedef);
 });
 
 test('sekme çubuğu: başka sekmeden dönünce kalınan yer; açık sekmeye yeniden dokununca en başa', async ({ page, context }) => {
