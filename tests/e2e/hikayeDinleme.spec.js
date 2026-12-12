@@ -102,14 +102,15 @@ test('Yazının son 15 saniyesinde "Sıradaki · Burada dur"', async ({ page }) 
   await expect(tam(page)).toBeVisible();
 });
 
-test('Köprüler: sanatçı sayfasında hikâye kartı ve "Dizilerde"; okuma sonunda "Galeride"', async ({ page }) => {
+test('Köprüler: sanatçı sayfasında hikâye kartı ve "Temalarda"; okuma sonunda "Galeride"', async ({ page }) => {
   await page.goto('./#/sanatci/michelangelo');
   const kart = page.locator('[data-test="hk-kopru-kart"]');
   await expect(kart).toBeVisible();
   await expect(kart).toContainText('Michelangelo');
   await expect(page.locator('[data-test="hk-kopru-bolum"]').first()).toBeVisible();
-  await expect(page.locator('[data-test="hk-kopru-diziler"]')).toContainText('Dizilerde');
-  // Dinle: tam ekran bulunulan yerde
+  await expect(page.locator('[data-test="hk-kopru-diziler"]')).toContainText('Temalarda');
+  // Hikâyeyi dinle (SC6): tam ekran bulunulan yerde
+  await expect(kart.locator('[data-test="hk-kopru-dinle"]')).toHaveText(/^Hikâyeyi dinle · \d+ dk$/);
   await kart.locator('[data-test="hk-kopru-dinle"]').click();
   await expect(tam(page)).toBeVisible();
   await expect(page).toHaveURL(/#\/sanatci\/michelangelo$/);
@@ -137,5 +138,17 @@ test('Köprüler: Yolculuk durak penceresinde hikâyeler şeridi, Bugün’de g�
 
   await page.goto('./');
   const son = page.locator('[data-test="yur-son"]');
-  if (await son.count()) await expect(son.locator('[data-test="hk-kopru-kart"]')).toBeAttached();
+  if (await son.count()) {
+    // Günün sanatçısı tarihe bağlı; hikâyesi olmayan günde yer tutucu boş kalır. Yer tutucu dolunca, sanatçının
+    // hikâyesi olup olmadığı sitenin kendi çözücüsüyle (hikayeleriCoz) okunur ve kart ona göre beklenir.
+    const yer = son.locator('[data-hk-kopru="kart"]');
+    await expect(yer).toHaveAttribute('data-dolu', '1');
+    const sid = await yer.getAttribute('data-sid');
+    const varMi = await page.evaluate(async (sid) => {
+      const H = await import('./js/hikayeler.js');
+      const ham = await (await fetch('data/sanatci_hikayeleri.json')).json();
+      return H.hikayeleriCoz(ham).some((h) => h.id === sid);
+    }, sid);
+    await expect(son.locator('[data-test="hk-kopru-kart"]')).toHaveCount(varMi ? 1 : 0);
+  }
 });

@@ -58,6 +58,7 @@ import { imzaGoster } from '../imza.js';
 import { kunyeGoster } from '../kunye.js';
 import { konuKirpimlari, sanatciKirpimlari } from './tanimaKirpim.js';
 import { hareketAz } from '../gecis.js';
+import { DONEM_SEMBOLU, donemi, donemIkonu, akimYillari, akimDurumu, komsu, centikler, kart, eylemOpakligi, donemGruplari } from '../galeriKilavuzu.js';
 import { kartYeri, dizilerYeri, kopruleriDoldur } from './hikayeKopruleri.js';
 
 // ---------- Başyapıt yakın okumaları ----------
@@ -692,83 +693,93 @@ export function gozAtUst(etkin, donem = simdikiDonem()) {
     ).join('')}</nav></div>`;
 }
 
-// 1.76.3 (Emre): Galeri'nin ana ekranı = yeni üst bölüm (haplar) + Akımlar çarkı + bütün akımların dizini.
+// 1.76.3 (Emre): Galeri'nin ana ekranı = yeni üst bölüm (haplar) + Akımlar şeridi + bütün akımların dizini.
 // Başyapıtlar rafı ve Müze planı kalktı: Başyapıtlar, Konular ve Zaman haplarda; Koleksiyon aramanın yanındaki kalpte;
 // Karşılaştır Çalış'ta (Başka turlar).
-// İş 190 ("Işık", Emre tuvalde B'yi seçti): çark neredeyse düz bir ufuk çizgisi; yarıçap 700, komşu adlar ekranın
-// köşelerinde (700 · sin 12° ≈ 145 px). CSS'teki .cark-disk / .cark-halka / .cark-ad ölçüleri bu iki sayıya bağlı.
-const CARK_ADIM = 12; // çarkta iki akım arası açı (derece)
-const CARK_R = 700; // çarkın yarıçapı (px)
 let carkSon = 0;
-let dizinAcik = false; // Galeri'de "Bütün akımlar" dizini açık mı (Bütün akımlar / Gizle; İş 190: çarkın altında) // son bakılan akım: Galeri'ye dönünce çark orada durur
 
-// Sanatçıların çalışma yıllarından yüzyıllar: [{ y, acik }] (açık: o yüzyılda açık bir sanatçı var)
-function carkHtml(durumlar, acikSayi) {
-  return `<section class="cark" data-cark data-test="gz-akimlar" aria-label="Akımlar" data-gozcu>
-      <div class="cark-bas"><span class="etiket vurgu">Akımlar çarkı</span><small>${acikSayi} / ${durumlar.length} salon açık</small></div>
+// SC3 (uygulamanın GaleriAna.swift › KemerSalonlari'si): kemerin altında dönem simgesiyle yıllar ve "a / n sanatçı açık";
+// kartların altında sabit yerde tek dolu "Salona gir" (kilitliyse cam "N sanatçı · yakında" hapı), 52 px'lik ışık
+// kılavuzu (‹ önceki · dönem · sonraki ›) ve "Bütün akımlar · 28 salon" çekmecesi. Eski çark (01 / 28) kalktı.
+function carkHtml(durumlar) {
+  const n = durumlar.length;
+  return `<section class="cark gk-sahne" data-cark data-test="gz-akimlar" aria-label="Akımlar" data-gozcu>
       <ol class="cark-serit" data-cark-serit>${durumlar
         .map((a, i) => {
           const uyeler = d.sanatcilar.filter((x) => x.akim === a.ad);
+          const donem = donemi(d.akimSira[a.ad] ?? i);
+          const yil = akimYillari(uyeler);
           const ic = `<span class="cark-kemer"><span class="zaman-fon" data-zaman-fon aria-hidden="true"></span></span>
           <span class="cark-yazi">
-            <span class="etiket vurgu"><span aria-hidden="true">${String(i + 1).padStart(2, '0')} · </span>${kacis(akimYuzyillari(uyeler, { roma: true }))}</span><b>${kacis(a.ad)}</b>
-            <span class="sayi">${a.acik ? (a.acikSayisi === a.toplam ? `${a.toplam} sanatçının hepsi açık` : `${a.acikSayisi} / ${a.toplam} sanatçı açık`) : `<span class="kilit-notu">${ikon('kilit', 14)}Konu ${bulunmaEki(a.acilacagiKonu)} açılır</span>`}</span>
+            <span class="etiket gk-yil" data-test="gk-yil">${donemIkonu(donem, 14)}<span>${kacis(yil)}</span></span><b>${kacis(a.ad)}</b>
+            <span class="sayi" data-test="gk-durum">${a.acik ? '' : ikon('kilit', 13, 1.6)}${kacis(akimDurumu(a))}</span>
             <span class="onizleme" data-onizleme="${kacis(a.ad)}"></span>
-            ${a.acik ? `<span class="cark-gir" aria-hidden="true">Salona gir${ikon('ileri', 16, 1.8)}</span>` : ''}
           </span>`;
-          return `<li class="cark-oge${a.acik ? '' : ' kilitli'}" style="--i:${i};--akim:${akimRenk(a.ad)}" data-donem="${bolgeBul(d.akimSira[a.ad] ?? i).id}">${
+          return `<li class="cark-oge${a.acik ? '' : ' kilitli'}" style="--i:${i};--akim:${akimRenk(a.ad)}" data-donem="${donem}">${
             a.acik ? `<a class="zaman-kart" href="#/akim/${encodeURIComponent(a.ad)}">${ic}</a>` : `<div class="zaman-kart" aria-disabled="true">${ic}</div>`
           }</li>`;
         })
         .join('')}</ol>
-      <div class="cark-teker" data-cark-teker aria-hidden="true">
-        <span class="cark-disk"></span>
-        <span class="cark-halka" data-cark-halka></span>
-        <span class="cark-ibre"></span>
-        ${durumlar.map((a, i) => `<span class="cark-ad${a.acik ? '' : ' kilitli'}" data-cark-ad="${i}">${kacis(a.ad)}</span>`).join('')}
-        <span class="cark-sayac"><b data-cark-no>01</b><span>/ ${durumlar.length}</span><small>Çarkı parmağınla çevir</small></span>
+      <div class="gk-eylem" data-gk-eylem></div>
+      <div class="gk-kilavuz" data-gk-kilavuz role="group" aria-label="Akımlar çarkı">
+        <svg class="gk-cizim" viewBox="0 0 390 54" preserveAspectRatio="none" aria-hidden="true">
+          <defs><linearGradient id="gk-silinme" x1="0" x2="1" y1="0" y2="0">
+            <stop offset="0" style="stop-color:var(--pirinc);stop-opacity:0"/><stop offset=".22" style="stop-color:var(--pirinc);stop-opacity:.34"/>
+            <stop offset=".5" style="stop-color:var(--pirinc);stop-opacity:.72"/><stop offset=".78" style="stop-color:var(--pirinc);stop-opacity:.34"/>
+            <stop offset="1" style="stop-color:var(--pirinc);stop-opacity:0"/></linearGradient>
+          <radialGradient id="gk-hale"><stop offset="0" style="stop-color:var(--pirinc);stop-opacity:.45"/><stop offset="1" style="stop-color:var(--pirinc);stop-opacity:0"/></radialGradient></defs>
+          <path class="gk-yay" d="M 18 24 Q 195 4 372 24" stroke="url(#gk-silinme)"/>
+          <g class="gk-centikler" data-gk-centikler></g>
+          <circle cx="195" cy="14" r="11" fill="url(#gk-hale)"/><circle class="gk-isik" cx="195" cy="14" r="3"/>
+        </svg>
+        <div class="gk-satir">
+          <button type="button" class="gk-komsu onceki" data-gk-git="-1" data-test="gk-onceki">${ikon('geri', 13, 1.8)}<span></span></button>
+          <span class="gk-donem" data-gk-donem data-test="gk-donem"></span>
+          <button type="button" class="gk-komsu sonraki" data-gk-git="1" data-test="gk-sonraki"><span></span>${ikon('ileri', 13, 1.8)}</button>
+        </div>
+        <span class="ekran-disi" data-cark-no aria-live="polite"></span>
       </div>
+      <button type="button" class="gk-dizin-ac" data-dizin-ac data-test="akim-dizin-ac" aria-haspopup="dialog" aria-expanded="false" aria-controls="akim-dizin-liste">
+        <span>Bütün akımlar</span><span class="gk-salon">· ${n} salon</span>${ikon('asagi', 14, 1.8)}</button>
     </section>`;
 }
 
-// Galeri'nin ana ekranı ("Akımlar" hapı da buraya gelir): çark ve altında bütün akımların zaman sırasıyla dizini.
+// `AkimDizini`: alttan açılan cam çekmece; akımlar dönem dönem (dönem simgesi, "a / n açık"), satırda küçük kapak, ad,
+// yıllar · durum. Dokunulan akım şeritte ortaya gelir (uygulamadaki gibi; salona "Salona gir" ile girilir).
+function dizinHtml(durumlar) {
+  const gruplar = donemGruplari(durumlar, (a, i) => d.akimSira[a.ad] ?? i);
+  return `<dialog class="gk-cekmece" id="akim-dizin-liste" data-test="akim-dizin" aria-labelledby="gk-cekmece-baslik">
+      <div class="gk-cekmece-bas"><h2 id="gk-cekmece-baslik">Bütün akımlar</h2>
+        <button type="button" class="gk-cekmece-kapat" data-dizin-kapat aria-label="Kapat">${ikon('kapat', 18, 1.8)}</button></div>
+      <div class="gk-cekmece-ic">${gruplar
+        .map(
+          (g) => `<section class="gk-grup" aria-label="${kacis(BOLGELER.find((b) => b.id === g.donem)?.ad || '')}">
+          <div class="gk-grup-bas"><span>${donemIkonu(g.donem, 14)}${kacis(BOLGELER.find((b) => b.id === g.donem)?.ad || '')}</span>
+            <small>${g.oge.filter((x) => x.a.acik).length} / ${g.oge.length} açık</small></div>
+          <ol>${g.oge
+            .map(({ i, a }) => {
+              const yil = akimYillari(d.sanatcilar.filter((x) => x.akim === a.ad));
+              return `<li style="--akim:${akimRenk(a.ad)}"><button type="button" class="akim-dizin-satir${a.acik ? '' : ' kilitli'}" data-test="akim-dizin-satir" data-dizin-git="${i}">
+                <span class="gk-pul" data-gk-pul="${kacis(a.ad)}" aria-hidden="true"></span>
+                <span class="akim-dizin-yazi"><b>${kacis(a.ad)}</b><small>${kacis([yil, akimDurumu(a)].filter(Boolean).join(' · '))}</small></span>
+                ${ikon(a.acik ? 'ileri' : 'kilit', 16, 1.8)}</button></li>`;
+            })
+            .join('')}</ol></section>`,
+        )
+        .join('')}</div>
+    </dialog>`;
+}
+
+// Galeri'nin ana ekranı ("Akımlar" hapı da buraya gelir): kemer şeridi, ışık kılavuzu ve "Bütün akımlar" çekmecesi.
 export function gozAt() {
   const durumlar = akimDurumlari(d.akimlar, d.sanatcilar, islenen());
   gununRengi();
-  const acikSayi = durumlar.filter((a) => a.acik).length;
   ciz(`${gozAtUst('akimlar')}
-    ${carkHtml(durumlar, acikSayi)}
-    <section class="akim-dizin" data-test="akim-dizin" aria-label="Bütün akımlar">
-      <div class="gz-plan-bas"><button type="button" class="akim-dizin-ac" data-dizin-ac data-test="akim-dizin-ac" aria-expanded="${dizinAcik}" aria-controls="akim-dizin-liste"><span data-dizin-yazi>${dizinAcik ? 'Gizle' : 'Bütün akımlar'}</span>${ikon('asagi', 16, 1.8)}</button></div>
-      <ol id="akim-dizin-liste"${dizinAcik ? '' : ' hidden'}>${durumlar
-        .map((a, i) => {
-          const yy = akimYuzyillari(
-            d.sanatcilar.filter((x) => x.akim === a.ad),
-            { roma: true },
-          );
-          const ic = `<span class="akim-dizin-no" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
-            <span class="akim-dizin-yazi"><b>${kacis(a.ad)}</b><small>${kacis(yy)} · ${a.acik ? `${a.acikSayisi} / ${a.toplam} sanatçı açık` : `Konu ${bulunmaEki(a.acilacagiKonu)} açılır`}</small></span>
-            ${ikon(a.acik ? 'ileri' : 'kilit', 16, 1.8)}`;
-          return `<li style="--i:${i};--akim:${akimRenk(a.ad)}">${
-            a.acik
-              ? `<a class="akim-dizin-satir" href="#/akim/${encodeURIComponent(a.ad)}" data-test="akim-dizin-satir">${ic}</a>`
-              : `<div class="akim-dizin-satir kilitli" aria-disabled="true" data-test="akim-dizin-satir">${ic}</div>`
-          }</li>`;
-        })
-        .join('')}</ol>
-    </section>`);
+    ${carkHtml(durumlar)}
+    ${dizinHtml(durumlar)}`);
   onizlemeleriDoldur();
-  carkKur();
+  carkKur(durumlar);
   gorunceOynat();
-  // 1.81.0 (Emre): ekranda yalnız çark öne çıkar; dizin çarkın altındaki "Bütün akımlar" ile açılır (oturum boyunca hatırlanır)
-  const ac = ekran.querySelector('[data-dizin-ac]');
-  if (ac)
-    ac.addEventListener('click', () => {
-      dizinAcik = !dizinAcik;
-      ac.setAttribute('aria-expanded', String(dizinAcik));
-      ac.querySelector('[data-dizin-yazi]').textContent = dizinAcik ? 'Gizle' : 'Bütün akımlar';
-      ekran.querySelector('#akim-dizin-liste').hidden = !dizinAcik;
-    });
 }
 
 // İş 171: Karşılaştır kısayolu. En çok karıştırılan iki sanatçı varsa onlar; yoksa açık ilk iki akım.
@@ -804,52 +815,80 @@ export function karsilastirSecimi() {
   };
 }
 
-// Çark: kartlar yatay kayan bir şerit (parmakla doğal kaydırma, ortaya oturur); alttaki çark şeridin konumunu izler ve
-// parmakla çevrilince şeridi kaydırır. Ortadaki kart büyük, komşuları iki yanda soluk; adlar çarkın kenarında döner.
-function carkKur() {
+// Şerit: kemerler yatay kayar, ortaya oturur. Her karede kemerin yay üstündeki yeri (`kart`: ölçek, düşüş, eğim, yazının
+// sönmesi) ve kılavuzun çentikleri şeridin kesirli konumundan çizilir; seçili akım değişince eylem yuvası, dönem ve
+// komşular yenilenir. Kılavuzdaki ‹ › ve çekmecedeki satır şeridi o akıma kaydırır.
+function carkKur(durumlar) {
   const kok = ekran.querySelector('[data-cark]');
   if (!kok) return;
   const serit = kok.querySelector('[data-cark-serit]');
-  const teker = kok.querySelector('[data-cark-teker]');
-  const halka = kok.querySelector('[data-cark-halka]');
-  const no = kok.querySelector('[data-cark-no]');
   const ogeler = [...serit.children];
-  const adlar = [...teker.querySelectorAll('[data-cark-ad]')];
   const n = ogeler.length;
   if (!n) return;
+  const eylem = kok.querySelector('[data-gk-eylem]');
+  const centikG = kok.querySelector('[data-gk-centikler]');
+  const donemEl = kok.querySelector('[data-gk-donem]');
+  const no = kok.querySelector('[data-cark-no]');
+  const [onceki, sonraki] = kok.querySelectorAll('[data-gk-git]');
+  const aciklar = durumlar.map((a) => a.acik);
   const adim = () => (n > 1 ? ogeler[1].offsetLeft - ogeler[0].offsetLeft : ogeler[0].offsetWidth) || 1;
   const konum = () => Math.max(0, Math.min(n - 1, serit.scrollLeft / adim()));
+  const SVG = 'http://www.w3.org/2000/svg';
   let sonNo = -1;
+  const komsuYaz = (btn, h) => {
+    btn.hidden = false;
+    btn.style.visibility = h == null ? 'hidden' : '';
+    btn.disabled = h == null;
+    btn.dataset.hedef = h == null ? '' : String(h);
+    btn.querySelector('span').textContent = h == null ? '' : durumlar[h].ad;
+    btn.setAttribute('aria-label', h == null ? '' : `${btn === onceki ? 'Önceki' : 'Sonraki'} akım: ${durumlar[h].ad}`);
+  };
   const guncelle = () => {
     const p = konum();
+    const az = hareketAz();
     ogeler.forEach((li, i) => {
-      const u = Math.min(1, Math.abs(i - p));
-      li.style.setProperty('--k', u.toFixed(3));
+      const k = kart(i - p, az);
+      li.style.setProperty('--k', Math.min(1, Math.abs(i - p)).toFixed(3));
+      li.style.setProperty('--gk-olcek', k.olcek.toFixed(4));
+      li.style.setProperty('--gk-kayma', `${k.kayma.toFixed(2)}px`);
+      li.style.setProperty('--gk-aci', `${k.aci.toFixed(2)}deg`);
+      li.style.setProperty('--gk-op', k.opaklik.toFixed(3));
+      li.style.setProperty('--gk-yazi-op', k.yaziOpakligi.toFixed(3));
+      li.style.setProperty('--gk-yazi-y', `${k.yaziKaymasi.toFixed(2)}px`);
     });
-    adlar.forEach((el, i) => {
-      const a = (i - p) * CARK_ADIM;
-      const gorunur = Math.abs(a) <= 24;
-      el.style.visibility = gorunur ? 'visible' : 'hidden';
-      if (!gorunur) return;
-      el.style.transform = `rotate(${a.toFixed(2)}deg) translateY(${-(CARK_R + 40)}px)`;
-      el.style.opacity = (1 - Math.max(0, Math.abs(a) - 10) / 12).toFixed(2);
-      el.classList.toggle('secili', Math.abs(i - p) < 0.5);
-    });
-    halka.style.transform = `rotate(${(-(p * CARK_ADIM)).toFixed(2)}deg)`;
+    centikG.replaceChildren(
+      ...centikler(p).map((c) => {
+        const l = document.createElementNS(SVG, 'line');
+        l.setAttribute('x1', c.x.toFixed(2));
+        l.setAttribute('x2', c.x.toFixed(2));
+        l.setAttribute('y1', (c.y + 3).toFixed(2));
+        l.setAttribute('y2', (c.y + 8).toFixed(2));
+        l.setAttribute('stroke-opacity', (0.28 * c.opaklik).toFixed(3));
+        return l;
+      }),
+    );
+    eylem.style.setProperty('--gk-eylem-op', eylemOpakligi(p, aciklar).toFixed(3));
     const sira = Math.round(p);
-    if (sira !== sonNo) {
-      sonNo = sira;
-      carkSon = sira;
-      no.textContent = String(sira + 1).padStart(2, '0');
-      // 1.77.0: arka plandaki desen seçili akımın döneminin sembolleri (Emre: "her dönemin kendine uygun sembolleriyle")
-      const donem = ogeler[sira] && ogeler[sira].dataset.donem;
-      zeminDonemi(donem);
-      if (donem && kok.dataset.donem !== donem) {
-        kok.dataset.donem = donem;
-        kok.classList.remove('desen-gel');
-        void kok.offsetWidth;
-        kok.classList.add('desen-gel');
-      }
+    if (sira === sonNo) return;
+    sonNo = sira;
+    carkSon = sira;
+    const a = durumlar[sira];
+    kok.dataset.sira = String(sira);
+    no.textContent = `${sira + 1} / ${n}, ${a.ad}`;
+    eylem.innerHTML = a.acik
+      ? `<a class="gk-gir" href="#/akim/${encodeURIComponent(a.ad)}" data-test="gk-gir" aria-label="Salona gir, ${kacis(a.ad)}">Salona gir${ikon('ileri', 16, 2)}</a>`
+      : `<span class="gk-yakinda" data-test="gk-yakinda">${ikon('kilit', 14, 1.6)}${a.toplam} sanatçı · yakında</span>`;
+    const donem = ogeler[sira].dataset.donem;
+    donemEl.innerHTML = `${donemIkonu(donem, 14)}<span>${kacis(DONEM_SEMBOLU[donem].kisa)}</span>`;
+    komsuYaz(onceki, komsu(sira, -1, n));
+    komsuYaz(sonraki, komsu(sira, 1, n));
+    // 1.77.0: arka plandaki desen seçili akımın döneminin sembolleri (Emre: "her dönemin kendine uygun sembolleriyle")
+    zeminDonemi(donem);
+    if (donem && kok.dataset.donem !== donem) {
+      kok.dataset.donem = donem;
+      kok.classList.remove('desen-gel');
+      void kok.offsetWidth;
+      kok.classList.add('desen-gel');
     }
   };
   const git = (i, yumusak = true) => {
@@ -868,63 +907,77 @@ function carkKur() {
     },
     { passive: true },
   );
-  // çarkı çevirmek: parmağın altındaki ad parmakla birlikte gider; bırakınca en yakın akıma oturur (hızlı fırlatma ilerletir)
-  let b = null;
-  const oran = () => adim() / ((CARK_R * CARK_ADIM * Math.PI) / 180);
-  teker.addEventListener('pointerdown', (e) => {
-    b = { x: e.clientX, sl: serit.scrollLeft, t: performance.now(), sonX: e.clientX, sonT: performance.now(), hiz: 0, kaydi: false };
-    try {
-      teker.setPointerCapture(e.pointerId);
-    } catch (err) {
-      /* desteklenmiyor */
+  // kenardaki kemere dokununca önce o akım ortaya gelir (uygulamadaki gibi); ortadakine dokununca salona girilir
+  serit.addEventListener('click', (e) => {
+    const li = e.target.closest('.cark-oge');
+    if (!li) return;
+    const i = ogeler.indexOf(li);
+    if (i !== Math.round(konum())) {
+      e.preventDefault();
+      git(i);
     }
   });
-  teker.addEventListener('pointermove', (e) => {
-    if (!b) return;
-    const dx = e.clientX - b.x;
-    if (!b.kaydi && Math.abs(dx) < 6) return;
-    if (!b.kaydi) {
-      b.kaydi = true;
-      serit.classList.add('elde');
-    }
-    const simdi = performance.now();
-    b.hiz = (e.clientX - b.sonX) / Math.max(1, simdi - b.sonT);
-    b.sonX = e.clientX;
-    b.sonT = simdi;
-    serit.scrollLeft = b.sl - dx * oran();
+  for (const btn of [onceki, sonraki]) btn.addEventListener('click', () => btn.dataset.hedef !== '' && git(Number(btn.dataset.hedef)));
+  // klavye: kılavuz odaktayken ← → bir akım
+  kok.querySelector('[data-gk-kilavuz]').addEventListener('keydown', (e) => {
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    e.preventDefault();
+    git(Math.round(konum()) + (e.key === 'ArrowLeft' ? -1 : 1));
   });
-  const birak = (e) => {
-    if (!b) return;
-    const { kaydi, hiz } = b;
-    b = null;
-    if (kaydi) {
-      const hedef = Math.round(konum() - hiz * 2.2);
-      requestAnimationFrame(() => {
-        serit.classList.remove('elde');
-        git(hedef);
-      });
-      return;
-    }
-    // dokunuş: dokunulan ad ortaya gelir
-    const r = teker.getBoundingClientRect();
-    const sin = Math.max(-1, Math.min(1, (e.clientX - (r.left + r.width / 2)) / (CARK_R + 30)));
-    const kayma = Math.round((Math.asin(sin) * 180) / Math.PI / CARK_ADIM);
-    if (kayma) git(Math.round(konum()) + kayma);
-  };
-  teker.addEventListener('pointerup', birak);
-  teker.addEventListener('pointercancel', () => {
-    b = null;
-    serit.classList.remove('elde');
-    git(Math.round(konum()));
-  });
+  // "Bütün akımlar · 28 salon": alttan cam çekmece
+  const cekmece = ekran.querySelector('#akim-dizin-liste');
+  const ac = kok.querySelector('[data-dizin-ac]');
+  if (cekmece && ac) {
+    ac.addEventListener('click', () => {
+      pulleriDoldur(cekmece);
+      for (const s of cekmece.querySelectorAll('[data-dizin-git]')) s.classList.toggle('secili', Number(s.dataset.dizinGit) === Math.round(konum()));
+      if (!cekmece.open) cekmece.showModal();
+      ac.setAttribute('aria-expanded', 'true');
+    });
+    cekmece.addEventListener('close', () => ac.setAttribute('aria-expanded', 'false'));
+    cekmece.addEventListener('click', (e) => {
+      const satir = e.target.closest('[data-dizin-git]');
+      if (satir) {
+        cekmece.close();
+        git(Number(satir.dataset.dizinGit));
+        return;
+      }
+      if (e.target.closest('[data-dizin-kapat]') || e.target === cekmece) cekmece.close();
+    });
+  }
   // sayfa bellekten geri konunca (sekme değişimi) şeridin yatay konumu sıfırlanır: son bakılan akıma döner
+  // iki satıra düşen ad küçülür (uygulamada `minimumScaleFactor(0.7)`): yazı yuvası 100 px'te kalır, durum satırı binmez
+  const adlariSigdir = () =>
+    ogeler.forEach((li) => {
+      const b = li.querySelector('.cark-yazi b');
+      li.classList.remove('gk-uzun');
+      if (b && b.offsetHeight > 40) li.classList.add('gk-uzun');
+    });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => serit.isConnected && serit.offsetWidth && adlariSigdir());
   const yerles = () => {
     if (!serit.isConnected || !serit.offsetWidth) return;
+    adlariSigdir();
     if (carkSon > 0 && serit.scrollLeft < 2) serit.scrollLeft = Math.min(carkSon, n - 1) * adim();
     guncelle();
   };
   if (typeof IntersectionObserver === 'function') new IntersectionObserver((g) => g.some((x) => x.isIntersecting) && yerles()).observe(serit);
   yerles();
+}
+
+// Çekmecedeki küçük kapaklar (40 px): kemerin kapağıyla aynı eser; çekmece ilk açılınca bir kez
+function pulleriDoldur(cekmece) {
+  for (const el of cekmece.querySelectorAll('[data-gk-pul]:not([data-dolu])')) {
+    el.dataset.dolu = '1';
+    const kaynak = ekran.querySelector(`[data-onizleme="${CSS.escape(el.dataset.gkPul)}"]`)?.closest('.zaman-kart')?.querySelector('[data-zaman-fon] img');
+    if (kaynak) {
+      const img = document.createElement('img');
+      img.alt = '';
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.src = kaynak.currentSrc || kaynak.src;
+      el.append(img);
+    }
+  }
 }
 
 // Her akıma 3 çerçeveli küçük eser (açık sanatçılar önce); ilk eser kartın kemerini doldurur
@@ -1020,7 +1073,7 @@ export async function sanatciSayfasi(id) {
     ${onemli}${emin}
     </article>`);
   basyapitBaglariniDoldur(s.id);
-  kopruleriDoldur(ekran.querySelector('article')); // SB2 (Z4i): hikâyesi ve "Dizilerde"
+  kopruleriDoldur(ekran.querySelector('article')); // SB2 (Z4i): hikâyesi ve "Temalarda" (SC6)
   imzaGoster(s, ekran.querySelector('.isim-blok')); // İş 48: varsa ressamın gerçek imzası
   kunyeGoster(s, ekran.querySelector('.isim-blok')); // İş 49: portresi ve adının okunuşu
   const eserler = await eserSozu;

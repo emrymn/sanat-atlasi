@@ -1,8 +1,10 @@
 // SB1 · Hikâyeler sekmesi (uygulamada Z4b → Z4h; sitede yoktu). Davranış iPhone uygulamasının
 // NoraSanat/Ekranlar/Hikayeler/ kodundan (HikayelerSekmesi.swift, HikayeOkuma.swift, DiziSayfasi.swift), görünüş
 // TASARIM_DILI.md'den (tablo önce gelir, tek dolu düğme, cümle düzeninde küçük üst yazılar, hale ve dönem deseni).
-//   #/hikayeler            ana ekran: öne çıkanlar, Devam et, Diziler rafı, Bütün hikâyeler (Tümü · Dönem ·
-//                          Beğendiklerim · Sonra oku) iki sütunlu kapak ızgarası
+//   #/hikayeler            ana ekran: öne çıkanlar (sağ üstte arama ve Ben), Devam et, Temalar rafı, Dönemler (Dönem
+//                          rafları · Beğendiklerim · Sonra oku). SC4: uygulamadaki gibi (HikayelerSekmesi.swift,
+//                          DonemRaflari.swift); dönem rafları js/hikayeRaflari.js
+//   #/hikayeler/tumu, #/hikayeler/raf/<raf>   bütün hikâyeler (raf raf) ya da bir rafın tamamı: iki sütunlu ızgara
 //   #/hikaye/<sanatçı>     okuma: kapak, başlık, metin (eserler anlatıldığı yerde), sonda Beğen · Sonra oku · Paylaş,
 //                          daha fazla eser, bağlantılı yazılar, kaynaklar. Okuma yeri kaydedilir; dinlerken okunan
 //                          paragraf öne çıkar, söylenen kelimeler renkle ilerler (Z4f)
@@ -14,8 +16,9 @@ import { goruntuleyiciAc } from '../goruntuleyici.js';
 import { ikon } from '../tasarim.js';
 import { hareketAz } from '../gecis.js';
 import * as H from '../hikayeler.js';
+import * as R from '../hikayeRaflari.js';
 import * as S from '../hikayeSesi.js';
-import { d, ekran, ciz, cizimNo, guncelMi, git, bildir, gorselTercihi, notuIcin, sayfaZemini, zeminDonemi, ekranRengi, akimRenk, odaklariYukle } from './ortak.js';
+import { d, ekran, ust, ciz, cizimNo, guncelMi, git, bildir, gorselTercihi, notuIcin, sayfaZemini, zeminDonemi, ekranRengi, akimRenk, odaklariYukle } from './ortak.js';
 import * as D from './hikayeDeposu.js';
 import * as C from './hikayeCalar.js';
 import { tamEkrandaDinle } from './hikayeTamCalar.js';
@@ -72,13 +75,13 @@ function kutuHtml(h) {
 const izgaraHtml = (l) => `<div class="hk-izgara">${l.map(kutuHtml).join('')}</div>`;
 
 // ---------- ana ekran ----------
+// SC4: uygulamadaki gibi önce dönem rafları; bütün hikâyeler "Tümünü gör"de (#/hikayeler/tumu)
 const SUZGECLER = [
-  ['tumu', 'Tümü'],
-  ['donem', 'Dönem'],
+  ['raflar', 'Dönem rafları'],
   ['begendiklerim', 'Beğendiklerim'],
   ['sonra', 'Sonra oku'],
 ];
-let suzgec = 'tumu';
+let suzgec = 'raflar';
 
 function yukleniyorHtml() {
   return `<section class="hk-yukleniyor" data-test="hk-yukleniyor"><h1 tabindex="-1">Hikâyeler</h1><p class="ikincil">Yükleniyor…</p></section>`;
@@ -177,18 +180,40 @@ function diziKartiHtml(dz) {
 function dizilerHtml() {
   const l = H.diziSirala(depo.katalog, depo.yerler);
   if (!l.length) return '';
-  return `<section class="hk-bolum hk-diziler" data-test="hk-diziler" aria-label="Diziler">
-    <div class="hk-bolum-bas"><h2>Diziler</h2><span>${l.length} dizi</span></div>
+  // SC4: uygulamada "Temalar · 12 tema" (dizilerRafi)
+  return `<section class="hk-bolum hk-diziler" data-test="hk-diziler" aria-label="Temalar">
+    <div class="hk-bolum-bas"><h2>Temalar</h2><span>${l.length} tema</span></div>
     <div class="hk-yatay hk-dizi-serit">${l.map(diziKartiHtml).join('')}</div>
   </section>`;
 }
 
+// SC4 · dönem rafları (DonemRaflari.swift): her dönem yana kayan bir raf, 5'ten fazlaysa "Tümünü göster", altında
+// "Bu dönemin teması" köprüsü
+function raflar() {
+  const akimSira = (sid) => {
+    const s = D.sanatci(sid);
+    return s && s.akim != null && d.akimSira ? (d.akimSira[s.akim] ?? null) : null;
+  };
+  const bolumler = H.diziSirala(depo.katalog, depo.yerler).flatMap((dz) => H.diziBolumleri(depo.katalog, dz.id));
+  return R.gruplar({ hikayeler: depo.hikayeler, bolumler, akimSirasi: akimSira, dogum: D.dogum });
+}
+function rafHtml(g) {
+  const dz = g.tema && D.dizi(g.tema.dizi);
+  return `<section class="hk-raf" data-test="hk-raf" data-raf="${g.raf.id}" aria-labelledby="hk-raf-${g.raf.id}">
+    <div class="hk-raf-bas"><div><h3 id="hk-raf-${g.raf.id}">${kacis(g.raf.ad)}</h3><small>${kacis(g.raf.alt)}</small></div>${
+      g.hikayeler.length > R.RAFTA_EN_COK
+        ? `<a class="hk-raf-tumu" href="#/hikayeler/raf/${g.raf.id}" data-test="hk-raf-tumu" aria-label="${kacis(g.raf.ad)}: tümü, ${g.hikayeler.length} hikâye">Tümünü göster${ikon('ileri', 13, 2)}</a>`
+        : ''
+    }</div>
+    <div class="hk-yatay hk-raf-serit">${g.hikayeler.slice(0, R.RAFTA_EN_COK).map(kutuHtml).join('')}</div>
+    ${
+      g.tema
+        ? `<a class="hk-tema-kopru" href="${D.yaziAdresi(g.tema)}" data-test="hk-tema-kopru"><span><small>Bu dönemin teması · ${kacis(dz ? dz.ad : 'Tema')}</small><b>${kacis(g.tema.baslik)}</b></span>${ikon('ileri', 15, 2)}</a>`
+        : ''
+    }
+  </section>`;
+}
 function izgaraIcerik() {
-  if (suzgec === 'donem') {
-    return H.donemler(depo.hikayeler, D.dogum)
-      .map((g) => `<section class="hk-donem" data-test="hk-donem"><h3 class="hk-ust">${kacis(g.baslik)}</h3>${izgaraHtml(g.hikayeler)}</section>`)
-      .join('');
-  }
   if (suzgec === 'begendiklerim') {
     const l = H.begenilenler(depo.kitaplik, D.tumYazilar());
     return l.length ? izgaraHtml(l) : bosHtml('Henüz beğendiğin yazı yok.', 'Yazının sonundaki kalbe dokununca burada toplanır.');
@@ -197,9 +222,84 @@ function izgaraIcerik() {
     const l = H.sonraOkunacaklar(depo.kitaplik, D.tumYazilar(), depo.yerler);
     return l.length ? izgaraHtml(l) : bosHtml('Listen boş.', 'Yazının sonundaki “Sonra oku”ya dokununca burada toplanır.');
   }
-  return izgaraHtml(H.enYeni(depo.hikayeler));
+  return raflar().map(rafHtml).join('');
 }
 const bosHtml = (b, a) => `<div class="hk-bos" data-test="hk-bos"><b>${kacis(b)}</b><p>${kacis(a)}</p></div>`;
+
+// SC4: sağ üstte arama ve Ben (uygulamadaki aramaDugmesi + BenDugmesi; Ben sitede #/ilerleme)
+function ustDugmeler() {
+  return `<span class="hk-ust-dugmeler"><button type="button" class="hk-yuvarlak" data-hk-ara-ac data-test="hk-ara" aria-label="Ara" aria-haspopup="dialog">${ikon('ara', 19, 1.7)}</button><a class="hk-yuvarlak" href="#/ilerleme" data-test="hk-ben" aria-label="Ben: ilerleme ve ayarlar">${ikon('ben', 20, 1.5)}</a></span>`;
+}
+
+// SC4 · HikayeArama: tam ekran arama; yazı ya da sanatçı adıyla süzer, önce tema bölümleri
+function aramaHtml() {
+  return `<dialog class="hk-arama" data-hk-arama aria-label="Hikâyelerde ara">
+    <div class="hk-arama-ust"><label class="hk-arama-kutu">${ikon('ara', 18, 1.6)}<input type="search" data-hk-sorgu data-test="hk-sorgu" placeholder="Yazı veya sanatçı ara…" autocomplete="off" enterkeyhint="search" aria-label="Yazı veya sanatçı ara"></label>
+      <button type="button" class="hk-arama-vazgec" data-hk-ara-kapat>Vazgeç</button></div>
+    <div class="hk-arama-sonuc" data-hk-sonuc data-test="hk-arama-sonuc"></div>
+  </dialog>`;
+}
+function aramaSatiri(h, ust, alt) {
+  return `<a class="hk-arama-satir" href="${D.yaziAdresi(h)}" data-test="hk-arama-satir"><span class="hk-arama-kapak" data-hk-kapak="${kacis(h.id)}"></span><span>${ust ? `<small>${kacis(ust)}</small>` : ''}<b>${kacis(h.baslik)}</b><em>${kacis(alt)}</em></span></a>`;
+}
+function aramaSonucu(sorgu) {
+  const q = H.sade(sorgu);
+  const bolumler = q ? H.tumBolumler(depo.katalog).filter((b) => H.sade(b.baslik).includes(q) || H.sade(D.sanatciAdlari(b)).includes(q) || H.sade((D.dizi(b.dizi) || {}).ad).includes(q)) : [];
+  const yazilar = H.ara(H.enYeni(depo.hikayeler), sorgu, (h) => D.sanatciAdi(h.id));
+  const dk = (h) => `${H.okumaDakikasi(h.kelime)} dk okuma`;
+  const parca = [];
+  if (bolumler.length)
+    parca.push(`<h2 class="hk-ust">Tema bölümleri</h2>${bolumler.map((b) => aramaSatiri(b, `${(D.dizi(b.dizi) || {}).ad || 'Tema'} · ${b.bolumSirasi}. bölüm`, `${D.sanatciAdlari(b)} · ${dk(b)}`)).join('')}`);
+  parca.push(yazilar.map((h) => aramaSatiri(h, '', [D.satir(h).sanatci, D.satir(h).yillar, dk(h)].filter(Boolean).join(' · '))).join(''));
+  if (!bolumler.length && !yazilar.length) parca.push('<p class="hk-arama-bos" data-test="hk-arama-bos">Bu aramayla yazı yok.</p>');
+  return parca.join('');
+}
+function aramaKur(kok) {
+  const dlg = ekran.querySelector('[data-hk-arama]');
+  if (!dlg) return;
+  const girdi = dlg.querySelector('[data-hk-sorgu]');
+  const sonuc = dlg.querySelector('[data-hk-sonuc]');
+  const yaz = () => {
+    sonuc.innerHTML = aramaSonucu(girdi.value);
+    kapaklariDoldur(sonuc, 200);
+  };
+  girdi.addEventListener('input', yaz);
+  dlg.addEventListener('click', (e) => {
+    if (e.target.closest('[data-hk-ara-kapat]')) dlg.close();
+    else if (e.target.closest('.hk-arama-satir')) dlg.close();
+  });
+  kok.addEventListener('click', (e) => {
+    if (!e.target.closest('[data-hk-ara-ac]')) return;
+    girdi.value = '';
+    yaz();
+    dlg.showModal();
+    girdi.focus();
+  });
+}
+
+// SC4 · HikayeListeSayfasi: bir rafın tamamı ya da bütün hikâyeler (raf başlıklarıyla), iki sütunlu ızgara
+export async function hikayeListesi(rafId = null) {
+  const adres = rafId ? `#/hikayeler/raf/${rafId}` : '#/hikayeler/tumu';
+  if (!(await veriHazir(adres))) return;
+  const g = raflar();
+  const tek = rafId ? g.find((x) => x.raf.id === rafId) : null;
+  if (rafId && !tek) throw new Error('Bu raf bulunamadı.');
+  const baslik = tek ? tek.raf.ad : 'Bütün hikâyeler';
+  const alt = tek ? tek.raf.alt : `${depo.hikayeler.length} sanatçı hikâyesi, dönem sırasıyla`;
+  const gruplar = tek ? [{ ad: null, l: tek.hikayeler }] : g.map((x) => ({ ad: x.raf.ad, l: x.hikayeler }));
+  const ilk = gruplar[0] && gruplar[0].l[0];
+  ciz(`${sayfaZemini(ilk ? D.donemi(ilk) : '')}
+    ${ust(baslik, '#/hikayeler')}
+    <div class="hk-liste-sayfa" data-test="hk-liste">
+      <p class="hk-liste-alt">${kacis(alt)}</p>
+      ${gruplar
+        .map(
+          (x) => `${x.ad ? `<div class="hk-liste-grup"><h2>${kacis(x.ad)}</h2><span>${x.l.length}</span></div>` : ''}${izgaraHtml(x.l)}`,
+        )
+        .join('')}
+    </div>`);
+  kapaklariDoldur(ekran.querySelector('.hk-liste-sayfa'));
+}
 
 export async function hikayelerSayfasi() {
   if (!(await veriHazir('#/hikayeler'))) return;
@@ -207,18 +307,19 @@ export async function hikayelerSayfasi() {
   const ilk = one[0] || H.enYeni(depo.hikayeler)[0];
   ciz(`${sayfaZemini(ilk ? D.donemi(ilk) : '')}
     <div class="hk-ana" data-hk-ana>
-      <header class="hk-ana-ust"><h1 tabindex="-1">Hikâyeler</h1></header>
+      <header class="hk-ana-ust"><h1 tabindex="-1">Hikâyeler</h1>${ustDugmeler()}</header>
       ${vitrinHtml(one)}
       <span class="hk-gozcu" data-hk-gozcu aria-hidden="true"></span>
       ${devamHtml()}
       ${dizilerHtml()}
-      <section class="hk-bolum hk-butun" data-test="hk-butun" aria-label="Bütün hikâyeler">
-        <div class="hk-bolum-bas"><h2>Bütün hikâyeler</h2><span>${depo.hikayeler.length} yazı</span></div>
+      <section class="hk-bolum hk-butun" data-test="hk-butun" aria-label="Dönemler">
+        <div class="hk-bolum-bas"><h2>Dönemler</h2><a class="hk-tumunu-gor" href="#/hikayeler/tumu" data-test="hk-tumunu-gor">Tümünü gör${ikon('ileri', 13, 2)}</a></div>
         <div class="hk-suzgec" role="tablist" aria-label="Süzgeç">${SUZGECLER.map(([k, ad]) => `<button type="button" role="tab" data-hk-suzgec="${k}" data-test="hk-suzgec-${k}" aria-selected="${k === suzgec}">${ad}</button>`).join('')}</div>
         <div data-hk-izgara data-test="hk-izgara">${izgaraIcerik()}</div>
       </section>
-      <div class="bsy-cubuk hk-ana-cubuk" data-hk-cubuk inert><span class="bsy-cubuk-dugme" aria-hidden="true"></span><b>Hikâyeler</b><span class="bsy-cubuk-dugme" aria-hidden="true"></span></div>
-    </div>`);
+      <div class="bsy-cubuk hk-ana-cubuk" data-hk-cubuk inert><b>Hikâyeler</b>${ustDugmeler()}</div>
+    </div>
+    ${aramaHtml()}`);
   const kok = ekran.querySelector('[data-hk-ana]');
   kapaklariDoldur(kok);
   kolajlariDoldur(kok);
@@ -238,6 +339,7 @@ export async function hikayelerSayfasi() {
     });
     goz.observe(kok.querySelector('[data-hk-gozcu]'));
   }
+  aramaKur(kok);
   kok.addEventListener('click', (ev) => {
     const s = ev.target.closest('[data-hk-suzgec]');
     if (s) {
