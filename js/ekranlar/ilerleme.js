@@ -2,21 +2,26 @@
 import { kacis } from '../yardimci.js';
 import { acikSanatcilar, akimDurumlari, yeniAcilanlar } from '../kilit.js';
 import { gorulduMu } from '../leitner.js';
-import { kategori } from '../oturum.js';
+import { turAltYazisi } from '../oturum.js';
 import { ikon } from '../tasarim.js';
 import { bilinenAd } from '../adlar.js';
 import { karsilastirmaAdresi } from '../karsilastir.js';
 import { enCokKarisanlar } from '../ogrenme.js';
 import { SEVIYELER, seviyeKaydi } from '../seviye.js';
 import { takvimHtml, egriHtml, koleksiyonBagi } from './calisma.js';
-import { d, etiket, islenen, bugun, akimNoktasi, ust, gununRengi, ciz, ekran, kucukKareleriDoldur, kaydet, bildir, acikListe, akimRenk, tabloDugme } from './ortak.js';
+import { d, denemeIsareti, etiket, islenen, bugun, akimNoktasi, ust, gununRengi, ciz, ekran, kucukKareleriDoldur, kaydet, bildir, acikListe, akimRenk, tabloDugme } from './ortak.js';
 import { kutuDagilimi, akimIstatistigi, seviyeIziHtml, halkaHtml, kutuPipHtml } from './pano.js';
 import { hatalarBilgisi } from './pekistir.js';
+import { turBilgisi } from './bugun.js';
+import { konuBitirOnizle } from './konuBitir.js';
 import { gorselUrl, gorselYedek } from '../gorsel.js';
 
 // İş 28: kitaplıkta yalnız kapağı (resmi) olan kurs konuları; heykel, mimari ve eseri olmayan dersler gösterilmez
 export const kurs = () => d.kursKonulari || d.konular;
 const islenmis = (k) => kurs().filter((x) => k.has(x.no)).length;
+
+// SA1: Ben'deki tur düğmesinin başlığı (uygulamadaki BenPanosu.turBasligi)
+export const turBasligi = (tur) => (tur.tekrar ? 'Tekrar bekliyor' : tur.yeni ? 'Yeni kartlar' : 'Bugünün turu');
 
 // ---------- İlerleme ----------
 // Sık karıştırılan ikililer: yan yana karşılaştırmaya bağlantı
@@ -59,7 +64,7 @@ function siradakiKonuHtml(k, sayi) {
         <b>${kacis(konuBasligi(x))}</b>
         <small>${n ? `${n} sanatçı açılacak` : 'yeni sanatçı açılmaz'} · Konu ${x.no}</small>
       </div>
-      <button class="dugme siradaki-dugme isle-ince" type="button" data-konu-isle="${x.no}"><span class="isle-halka" aria-hidden="true">${ikon('dogru', 14, 2.2)}</span><span class="isle-yazi">İşlendi yap</span></button>
+      <button class="dugme siradaki-dugme isle-ince" type="button" data-konu-isle="${x.no}"><span class="isle-halka" aria-hidden="true">${ikon('dogru', 14, 2.2)}</span><span class="isle-yazi">Kursta bu konuyu bitirdim</span></button>
     </section>`;
 }
 
@@ -197,7 +202,9 @@ function parcalar() {
     bl.konular.push(konu);
   }
   const sayi = (no) => d.sanatcilar.filter((s) => s.konu === no).length;
-  const vade = acikSanatcilar(d.sanatcilar, k).filter((s) => kategori(d.ilerleme.skorlar, s.id, 'karisik', b) === 0).length;
+  // SA1 (uygulamadaki A2): Tekrar ve Yeni, Çalış'taki günlük turun sayıları (turBilgisi); düğme de o turun kartları
+  const tur = turBilgisi('karisik');
+  const vade = tur.tekrar;
   const yuzde = Math.round((100 * islenmis(k)) / (kurs().length || 1));
   return {
     ozet: `<p class="ozet-satir ekran-disi" data-parca="ozet">${islenmis(k)} / ${kurs().length} konu işlendi · ${acikSanatcilar(d.sanatcilar, k).length} sanatçı açık · ${vade} tekrar bekliyor</p>`,
@@ -208,9 +215,10 @@ function parcalar() {
       <dl class="ilr-sayilar">
         <div><dt>Sanatçı</dt><dd><span data-test="acik-sayi" data-say>${acik.length}</span><small>/${d.sanatcilar.length}</small></dd></div>
         <div><dt>Kalıcı</dt><dd>${dagilim.kalici}<small>${acik.length ? ` %${Math.round((100 * dagilim.kalici) / acik.length)}` : ''}</small></dd></div>
-        <div><dt>Tekrar</dt><dd>${vade}</dd></div>
+        <div><dt>Tekrar</dt><dd data-test="pano-tekrar">${tur.tekrar}</dd></div>
+        <div><dt>Yeni</dt><dd data-test="pano-yeni">${tur.yeni}</dd></div>
       </dl>
-      ${vade ? tabloDugme({ href: '#/pekistir/karisik', baslik: 'Tekrar bekliyor', alt: 'karışık turu başlat', sayi: vade, sinif: 'ilr-baslat', sanatciId: d.ilerleme.sonCalisilanlar?.[0] || '' }) : ''}
+      ${tur.toplam ? tabloDugme({ href: '#/pekistir/karisik', baslik: turBasligi(tur), alt: turAltYazisi(tur), sayi: tur.toplam, sinif: 'ilr-baslat', sanatciId: d.ilerleme.sonCalisilanlar?.[0] || '' }) : ''}
     </div>`,
     calisma: `<div data-parca="calisma">${takvimHtml(d.calismaGir)}${egriHtml(d.calismaGir)}${koleksiyonBagi()}</div>`,
     siradaki: `<div data-parca="siradaki">${siradakiKonuHtml(k, sayi)}</div>`,
@@ -270,7 +278,7 @@ export function ilerlemeSayfasi() {
   ciz(`<section class="ilr-sahne">
       ${eserDuvari()}
       <div class="pk-ust">${ust('Ben', '#/', {
-        sag: `<a class="ust-dugme" href="#/ayarlar" aria-label="Ayarlar">${ikon('ayarlar', 22, 1.4)}</a>`,
+        sag: `${denemeIsareti()}<a class="ust-dugme" href="#/ayarlar" aria-label="Ayarlar">${ikon('ayarlar', 22, 1.4)}</a>`,
       })}</div>
       ${p.pano}
     </section>
@@ -278,7 +286,7 @@ export function ilerlemeSayfasi() {
     ${p.calisma}
     ${p.siradaki}
     <h2 class="etiket bolum-baslik">Kurs konuları</h2>
-    <p class="kucuk ikincil" style="margin:-4px 0 10px">Bir konuya dokun, bitirdiysen “işlendi” yap; o konunun sanatçıları açılır.</p>
+    <p class="kucuk ikincil" style="margin:-4px 0 10px">Bir konuya dokun, kursta bitirdiysen “işlendi” yap; o konunun sanatçıları açılır.</p>
     ${p.kurs}
     ${p.alt}
     ${p.tanis}`);
@@ -331,6 +339,22 @@ function tanisKartiHtml() {
 // Tek konu işlendiyse ve yeni sanatçı açıldıysa kart (bildirim yerine)
 function tanisKartiAc(no, yeni) {
   d.tanisKarti = yeni.length ? { no, idler: yeni.map((s) => s.id), anahtar: Date.now() } : null;
+}
+
+// SA1: "1–N arası hepsi işlendi": değişecek konular (önceden işlenmişler hariç) ve açılacak yeni sanatçı sayısı
+export function topluIsleme(son, konular = d.konular, islenenler = d.ilerleme.islenen, sanatcilar = d.sanatcilar) {
+  const k = new Set(islenenler);
+  const nolar = konular.filter((x) => x.no <= son && !k.has(x.no)).map((x) => x.no);
+  const yeni = yeniAcilanlar(sanatcilar, islenenler, [...k, ...nolar]).length;
+  return { nolar, yeni };
+}
+export function topluIslemeSorusu(son, { nolar, yeni }) {
+  return [
+    `1–${son} arası işlensin mi?`,
+    `${nolar.length} konu işlendi sayılacak (${nolar.join(', ')}).`,
+    yeni ? `${yeni} yeni sanatçı tekrar sırana girecek.` : 'Yeni sanatçı açılmayacak.',
+    'Önceden işlenmiş konulara dokunulmaz.',
+  ].join('\n');
 }
 
 // Konuları işlendi / işlenmedi yapar; yeni açılan sanatçıları bildirir
@@ -389,11 +413,11 @@ export function olaylariBagla() {
     const kd = e.target.closest('[data-konu-kadar]');
     if (kd) {
       const son = Number(kd.dataset.konuKadar);
+      // SA1 (uygulamadaki A1): önce onay; yalnız henüz işlenmemiş konular sayılır ve kayda gider
+      const t = topluIsleme(son);
+      if (!t.nolar.length || !confirm(topluIslemeSorusu(son, t))) return;
       d.tanisKarti = null;
-      konuIsaretle(
-        d.konular.filter((x) => x.no <= son).map((x) => x.no),
-        true,
-      );
+      konuIsaretle(t.nolar, true);
       yenile(HEPSI);
       odakla(`[data-konu="${son}"]`);
       return;
@@ -417,7 +441,7 @@ export function olaylariBagla() {
 
   ekran.addEventListener('click', (e) => {
     const b = e.target.closest('[data-konu-isle]');
-    if (!b || b.classList.contains('doldu')) return;
+    if (!b || b.classList.contains('doldu') || b.dataset.soruluyor) return;
     const no = Number(b.dataset.konuIsle);
     const isle = () => {
       konuIsaretle(no, true, { kartla: true });
@@ -426,12 +450,19 @@ export function olaylariBagla() {
       d.siradakiGecti = false;
       odakla('[data-konu-isle]');
     };
-    // düğme önce soldan sağa dolar ve "İşlendi" olur, sonra sıradaki konu gelir (hareket azaltma açıksa beklemeden)
-    if (!b.classList.contains('isle-ince') || matchMedia('(prefers-reduced-motion: reduce)').matches) return isle();
-    b.classList.add('doldu');
-    b.querySelector('.isle-yazi').textContent = 'İşlendi';
-    setTimeout(() => {
-      if (b.isConnected) isle();
-    }, 520);
+    // SA1: önce önizleme (bu konuyla sıraya girecek sanatçılar); "Evet, bitirdim"de düğme soldan sağa dolar ve "Bitirdin"
+    // olur, sonra sıradaki konu gelir (hareket azaltma açıksa beklemeden)
+    const x = kurs().find((y) => y.no === no);
+    b.dataset.soruluyor = '1';
+    konuBitirOnizle(no, x ? konuBasligi(x) : '').then((evet) => {
+      delete b.dataset.soruluyor;
+      if (!evet || !b.isConnected) return;
+      if (!b.classList.contains('isle-ince') || matchMedia('(prefers-reduced-motion: reduce)').matches) return isle();
+      b.classList.add('doldu');
+      b.querySelector('.isle-yazi').textContent = 'Bitirdin';
+      setTimeout(() => {
+        if (b.isConnected) isle();
+      }, 520);
+    });
   });
 }

@@ -5,14 +5,14 @@ import { devasaAdresleri, devasaSuz, suzulduMu, telefonAdresleri, telefonToplamB
 import { cihazdakiElleOdaklar, ELLE_ANAHTAR, cihazdakiGununResimleri, gununResmiKoy, gorselAdi } from '../gorsel.js';
 import { sanatciEserleri } from '../eserler.js';
 import { goruntuleyiciAc } from '../goruntuleyici.js';
-import { yedekMetni, yedekCoz, yedekYarimOturum, TEMALAR, gelistiriciAc, gelistiriciKapat, kayitKilidiniAc, HAREKETLER, HAREKET_AD, YAZILAR, YAZI_AD } from '../depo.js';
+import { yedekCoz, yedekYarimOturum, TEMALAR, gelistiriciAc, gelistiriciKapat, kayitKilidiniAc, HAREKETLER, HAREKET_AD, YAZILAR, YAZI_AD } from '../depo.js';
 import { idbKoy } from '../idb.js';
 import { kayitGecerliMi } from '../devam.js';
 import { acikListe, bugun, d, gununRengi, ciz, ust, TEMA_AD, ekran, kaydet, temaUygula, gununId, gununHavuzu, gununResimleriYukle, kotuler, gunduzOrnekPaleti } from './ortak.js';
 import { GUNDUZ_RENKLERI, GUNDUZ_RENK_AD, VARSAYILAN_GUNDUZ_RENGI } from '../gunduzRenk.js';
 import { baskaSanatci } from '../gunun.js';
 import { bilinenAd } from '../adlar.js';
-import { yedekTarihiYaz } from './bugun.js';
+import { yedekDosyaKaydet, yedekMetniBugunlu } from './bugun.js';
 import { yarimSil } from './pekistir.js';
 import { SURUM } from '../surum.js';
 import { egimVar, izinGerekli, egimIzni, izinVarMi } from '../egim.js';
@@ -67,6 +67,12 @@ function gunduzRengiBolumu(a) {
         </div>
         <p>Gündüz temasında zemin, kartlar, sekme çubuğu ve çarkın rengi. Günün resmi: renkler her gün o günün tablosundan seçilir. Nötr kâğıt: eski sade Gündüz.</p>
       </div>`;
+}
+
+// "bugün", "dün", "3 gün önce" (SA1)
+function sonYedekYazisi(t) {
+  const n = Math.round((Date.parse(bugun()) - Date.parse(t)) / 864e5);
+  return n <= 0 ? 'bugün' : n === 1 ? 'dün' : `${n} gün önce`;
 }
 
 export function ayarlarSayfasi() {
@@ -125,9 +131,10 @@ export function ayarlarSayfasi() {
         <progress id="devasa-cubuk" max="1" value="0" hidden></progress>
         <p class="mesaj" id="devasa-mesaj" aria-live="polite"></p>
       </div>` : ''}
-      <div class="ayar"><b>Yedekle</b>
-        <p>İlerlemen panoya kopyalanır ve aşağıda görünür. Notlar uygulamasına yapıştırıp sakla.</p>
-        <button class="dugme" type="button" data-yedekle>${pgDisk('muhur', 'okra')}Yedekle</button>
+      <div class="ayar" data-test="yedek"><b>Yedekle</b>
+        <p>İlerlemen bir dosyaya kaydedilir; iPhone’da açılan pencerede “Dosyalar’a Kaydet”i seç. <span data-test="son-yedek">${d.ilerleme.sonYedek ? `Son yedek: ${kacis(sonYedekYazisi(d.ilerleme.sonYedek))}.` : 'Henüz dosya yedeği yok.'}</span></p>
+        <button class="dugme" type="button" data-yedek-dosya data-test="yedek-dosya">${pgDisk('muhur', 'okra')}Dosya olarak kaydet</button>
+        <button class="dugme ince" type="button" data-yedekle data-test="yedek-pano">Metni panoya kopyala</button>
         <textarea id="yedek-cikti" readonly hidden aria-label="Yedek metni"></textarea>
         <p class="mesaj" id="yedek-mesaj" aria-live="polite"></p>
       </div>
@@ -617,9 +624,23 @@ export function olaylariBagla() {
       return;
     }
     if (e.target.closest('[data-surum-denetle]')) return surumDenetle();
+    if (e.target.closest('[data-yedek-dosya]')) {
+      const m = document.getElementById('yedek-mesaj');
+      try {
+        if ((await yedekDosyaKaydet()) !== 'kaydedildi') return;
+        m.className = 'mesaj tamam';
+        m.textContent = 'Yedek dosyaya kaydedildi.';
+        const son = ekran.querySelector('[data-test="son-yedek"]');
+        if (son) son.textContent = `Son yedek: ${sonYedekYazisi(d.ilerleme.sonYedek)}.`;
+      } catch (err) {
+        m.className = 'mesaj hata';
+        m.textContent = `Dosya kaydedilemedi (${err.message}). Metni panoya kopyalayıp sakla.`;
+      }
+      return;
+    }
     if (e.target.closest('[data-yedekle]')) {
-      yedekTarihiYaz();
-      const metin = yedekMetni(d.ilerleme, d.yarim);
+      // SA1: pano ikincil yol; "son yedek" tarihini yazmaz
+      const metin = yedekMetniBugunlu();
       const ta = document.getElementById('yedek-cikti');
       const m = document.getElementById('yedek-mesaj');
       ta.hidden = false;

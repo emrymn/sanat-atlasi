@@ -18,7 +18,10 @@ async function yarimiBitir(page) {
   await page.goto('./#/pekistir');
   await expect(page.getByRole('heading', { name: 'Çalış', exact: true })).toBeVisible();
   const bitir = page.locator('[data-yarim-bitir]');
-  if (await bitir.count()) await bitir.click();
+  if (await bitir.count()) {
+    page.once('dialog', (dl) => dl.accept()); // SA1: silme onayı
+    await bitir.click();
+  }
   await expect(page.locator('[data-test="devam-kart"]')).toHaveCount(0);
 }
 

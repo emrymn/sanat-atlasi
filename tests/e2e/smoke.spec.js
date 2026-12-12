@@ -176,7 +176,7 @@ test('Ayarlar: yedekle → geri yükle gidiş-dönüşü', async ({ page, contex
   await page.getByRole('radio', { name: 'Gündüz' }).check();
   await expect(page.locator('html')).toHaveAttribute('data-tema', 'gunduz');
   const asil = await ilerleme(page);
-  await page.getByRole('button', { name: 'Yedekle', exact: true }).click();
+  await page.locator('[data-test="yedek-pano"]').click();
   await expect(page.locator('#yedek-mesaj')).not.toBeEmpty();
   const yedek = await page.locator('#yedek-cikti').inputValue();
   expect(JSON.parse(yedek).ilerleme.islenen).toEqual(asil.islenen);

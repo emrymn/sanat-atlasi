@@ -76,7 +76,7 @@ test('Ö4: "Bilmiyorum" yanlış sayılır; karıştırılan ikiliye yazılmaz, 
   expect(i.gunluk.kart).toBe(1);
 });
 
-test('D6: İlerleme Türkçe konu adları ve Sıradaki konu; İşlendi yap bir sonrakine geçer', async ({ page }) => {
+test('D6: İlerleme Türkçe konu adları ve Sıradaki konu; "Kursta bu konuyu bitirdim" önizlemeyle bir sonrakine geçer', async ({ page }) => {
   await page.goto('./#/ilerleme');
   const kart = page.locator('[data-test="siradaki-konu"]');
   await expect(kart).toBeVisible();
@@ -91,15 +91,25 @@ test('D6: İlerleme Türkçe konu adları ve Sıradaki konu; İşlendi yap bir s
   // Türkçe kısa başlık; özgün İngilizce ad listede küçük satırda
   const tr = await page.evaluate((no) => window.__atlas.konularTr.konular[String(no)], no);
   await expect(kart).toContainText(tr);
-  // önce düğme dolar ve "İşlendi" olur, sonra sıradaki konu gelir; dolu hâl yarım saniye sürdüğü için tıklamayla
-  // aynı anda okunur (yavaş makinede ayrı bir beklemeyle kaçabiliyordu)
-  const dolu = await kart.locator('[data-konu-isle]').evaluate((b) => {
-    b.click();
-    return { doldu: b.classList.contains('doldu'), yazi: b.textContent.trim() };
+  // SA1: önce önizleme (konunun sanatçıları); "Evet, bitirdim"de düğme dolar ve "Bitirdin" olur, sonra sıradaki konu
+  // gelir; dolu hâl yarım saniye sürdüğü için tıklamayla aynı anda okunur
+  await kart.locator('[data-konu-isle]').click();
+  const onizleme = page.locator('[data-test="konu-bitir"]');
+  await expect(onizleme).toContainText(`Konu ${no}`);
+  const n = await page.evaluate((no) => window.__atlas.sanatcilar.filter((s) => s.konu === no).length, no);
+  await expect(onizleme.locator('[data-test="konu-bitir-sanatcilar"] li')).toHaveCount(n);
+  const dolu = await page.evaluate(() => {
+    document.querySelector('[data-test="konu-bitir-evet"]').click();
+    return new Promise((r) =>
+      queueMicrotask(() => {
+        const b = document.querySelector('[data-konu-isle]');
+        r({ doldu: b.classList.contains('doldu'), yazi: b.textContent.trim() });
+      }),
+    );
   });
-  expect(dolu).toEqual({ doldu: true, yazi: 'İşlendi' });
+  expect(dolu).toEqual({ doldu: true, yazi: 'Bitirdin' });
   await expect(kart.locator('.siradaki-no')).toHaveText(String(sonraki));
-  await expect(kart.locator('[data-konu-isle]')).toHaveText('İşlendi yap');
+  await expect(kart.locator('[data-konu-isle]')).toHaveText('Kursta bu konuyu bitirdim');
   const i = await ilerleme(page);
   expect(i.islenen).toContain(no);
   // kitaplıkta konuya dokununca konu kartı: Türkçe başlık ve özgün ad
@@ -109,8 +119,7 @@ test('D6: İlerleme Türkçe konu adları ve Sıradaki konu; İşlendi yap bir s
   await expect(konuKarti).toContainText('Giotto, Dante and the Arena Chapel');
 });
 
-test('İ3: 14 günden eski yedekte Bugün’de hatırlatma; Yedekle panoya kopyalar ve satır kalkar', async ({ page, context }) => {
-  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+test('İ3: 14 günden eski yedekte Bugün’de hatırlatma; Dosyaya kaydet dosya indirir ve satır kalkar', async ({ page }) => {
   await page.goto('./');
   await page.waitForFunction(() => localStorage.getItem('sanat-atlasi:ilerleme'));
   // henüz cevap yok: hatırlatma yok
@@ -124,10 +133,11 @@ test('İ3: 14 günden eski yedekte Bugün’de hatırlatma; Yedekle panoya kopya
   await page.reload();
   const satir = page.locator('[data-test="yedek-hatirlat"]');
   await expect(satir).toContainText(/Son yedek \d+ gün önce/);
-  await satir.getByRole('button', { name: 'Yedekle' }).click();
-  await expect(satir).toContainText('panoya kopyalandı');
-  const pano = await page.evaluate(() => navigator.clipboard.readText());
-  expect(JSON.parse(pano).uygulama).toBe('sanat-atlasi');
+  const [indirme] = await Promise.all([page.waitForEvent('download'), satir.getByRole('button', { name: 'Dosyaya kaydet' }).click()]);
+  await expect(satir).toContainText('dosyaya kaydedildi');
+  expect(indirme.suggestedFilename()).toMatch(/^sanat-atlasi-yedek-\d{4}-\d{2}-\d{2}\.json$/);
+  const { readFile } = await import('node:fs/promises');
+  expect(JSON.parse(await readFile(await indirme.path(), 'utf8')).uygulama).toBe('sanat-atlasi');
   const i = await ilerleme(page);
   expect(i.sonYedek).toBe(i.gunluk.tarih);
   await page.reload();
@@ -182,6 +192,22 @@ test('İlerleme kitaplığı: değişiklik sayfayı baştan çizmez; "buraya kad
   await page.locator(`[data-kurs-konu="${hedef}"]`).click();
   const kadar = page.locator('[data-test="konu-kadar"]');
   await expect(kadar).toBeVisible();
+  // SA1: onay yalnız işlenmemiş konuları sayar; Vazgeç (ilk pencere) hiçbir şeyi değiştirmez
+  const onceIsl = (await ilerleme(page)).islenen;
+  const beklenen = await page.evaluate((h) => {
+    const isl = new Set(window.__atlas.ilerleme.islenen);
+    return window.__atlas.konular.filter((k) => k.no <= h && !isl.has(k.no)).map((k) => k.no);
+  }, hedef);
+  const sorular = [];
+  page.on('dialog', (dl) => {
+    sorular.push(dl.message());
+    return sorular.length === 1 ? dl.dismiss() : dl.accept();
+  });
+  await kadar.click();
+  await expect.poll(() => sorular.length).toBe(1);
+  expect(sorular[0]).toContain(`1–${hedef} arası işlensin mi?`);
+  expect(sorular[0]).toContain(`${beklenen.length} konu işlendi sayılacak (${beklenen.join(', ')})`);
+  expect((await ilerleme(page)).islenen).toEqual(onceIsl);
   await kadar.click();
   const sonuc = await page.evaluate((h) => {
     const d = window.__atlas;

@@ -203,17 +203,45 @@ export function anaSayfa() {
 
 
 // ---------- Yedek hatırlatması (İ3) ----------
-// Yedek metni ekrana ya da panoya verildiği an "son yedek" bugündür (metnin içinde de bugünün tarihi olsun diye önce yazılır)
+// "Son yedek" bugün: SA1 sonrası yalnız dosya kaydı tamamlanınca çağrılır (yedekDosyaKaydet)
 export function yedekTarihiYaz() {
   d.ilerleme.sonYedek = bugun();
   kaydet();
 }
 
+// SA1 (uygulamadaki A1): yedeğin asıl yolu dosya; "son yedek" yalnız dosya kaydı tamamlanınca yazılır (pano yazmaz).
+// Metnin içindeki son yedek yine bugünün tarihi (yedekten geri yüklenince hatırlatma hemen gelmesin).
+export const yedekMetniBugunlu = () => yedekMetni({ ...d.ilerleme, sonYedek: bugun() }, d.yarim);
+// Dönen: 'kaydedildi' | 'vazgecildi'. Paylaşma penceresi (iPhone: "Dosyalar’a Kaydet") varsa o, yoksa indirme.
+// İndirmenin bittiği bilinemez: tıklama kaydedildi sayılır.
+export async function yedekDosyaKaydet() {
+  const metin = yedekMetniBugunlu();
+  const ad = `sanat-atlasi-yedek-${bugun()}.json`;
+  const dosya = typeof File === 'function' ? new File([metin], ad, { type: 'application/json' }) : null;
+  if (dosya && typeof navigator.canShare === 'function' && navigator.canShare({ files: [dosya] })) {
+    try {
+      await navigator.share({ files: [dosya], title: 'Sanat Atlası yedeği' });
+    } catch (e) {
+      if (e && e.name === 'AbortError') return 'vazgecildi';
+      throw e;
+    }
+  } else {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([metin], { type: 'application/json' }));
+    a.download = ad;
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+  }
+  yedekTarihiYaz();
+  return 'kaydedildi';
+}
+
 function yedekHatirlatHtml() {
   const h = yedekHatirlatmasi(d.ilerleme, bugun());
   if (!h) return '';
-  const paylas = typeof navigator.share === 'function' ? '<button type="button" data-hizli-yedek="paylas">Paylaş</button>' : '';
-  return `<p class="yedek-hatirlat" data-test="yedek-hatirlat" aria-live="polite"><span>${kacis(h.metin)}</span><button type="button" data-hizli-yedek="kopyala">Yedekle</button>${paylas}</p>`;
+  return `<p class="yedek-hatirlat" data-test="yedek-hatirlat" aria-live="polite"><span>${kacis(h.metin)}</span><button type="button" data-hizli-yedek>Dosyaya kaydet</button></p>`;
 }
 
 // ---------- Yenilikler (T4) ----------
@@ -478,16 +506,12 @@ export function olaylariBagla() {
     const b = e.target.closest('[data-hizli-yedek]');
     if (!b) return;
     const satir = b.closest('.yedek-hatirlat');
-    yedekTarihiYaz();
-    const metin = yedekMetni(d.ilerleme, d.yarim);
     try {
-      if (b.dataset.hizliYedek === 'paylas') await navigator.share({ title: `Sanat Atlası yedeği · ${bugun()}`, text: metin });
-      else await navigator.clipboard.writeText(metin);
-      satir.innerHTML = `<span>${b.dataset.hizliYedek === 'paylas' ? 'Yedek paylaşıldı.' : 'Yedek panoya kopyalandı. Notlar’a yapıştırıp sakla.'}</span>`;
+      if ((await yedekDosyaKaydet()) !== 'kaydedildi') return;
+      satir.innerHTML = '<span>Yedek dosyaya kaydedildi.</span>';
       satir.classList.add('tamam');
     } catch (err) {
-      // pano izni yoksa ya da paylaşım iptal edildiyse Ayarlar'daki metin kutusu kalır
-      if (err && err.name === 'AbortError') return;
+      // dosya kaydedilemediyse Ayarlar'daki yedek bölümü (pano ve metin kutusu) kalır
       git('#/ayarlar');
     }
   });

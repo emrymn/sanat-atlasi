@@ -346,7 +346,7 @@ test('yedekle → geri yükle: ders ilerlemesi korunur', async ({ page, context 
   await expect(page.locator('[data-test="adim-ogren"] .ders-halka')).toHaveText('3/7');
 
   await page.goto('./#/ayarlar');
-  await page.getByRole('button', { name: 'Yedekle', exact: true }).click();
+  await page.locator('[data-test="yedek-pano"]').click();
   await expect(page.locator('#yedek-mesaj')).not.toBeEmpty();
   const yedek = await page.locator('#yedek-cikti').inputValue();
   expect(JSON.parse(yedek).ilerleme.dersler).toEqual(dersler);

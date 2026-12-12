@@ -12,6 +12,7 @@ import { bolumleriKur, bolumDurumlari, bolumAdi, kilitMetni, BOLUM_SORU, BOLUM_G
 import { bilinenAd } from '../adlar.js';
 import { haritaKur, sepyaSiniri, vakit, resimAdresi, nesneAdresi, yansimaAdresi, yolcuAdresi, yolcuYeri, yolcuYolu, yolcuPozu, cizgiUzunlugu, cizgideNokta, gorulenDogrula, resimYukleme, bolgeBul, BOLGELER, W, H, SEPYA_GECIS, ARA } from '../harita.js';
 import { kurs, konuBasligi, konuIsaretle } from './ilerleme.js';
+import { konuBitirOnizle } from './konuBitir.js';
 import { d, ekran, ciz, ust, islenen, kaydet, gununRengi, cizimNo, guncelMi, jsonGetir, kucukKareleriDoldur, kucukGorsel, enBilinen, notuIcin, gorselTercihi } from './ortak.js';
 import { goruntuleyiciAc } from '../goruntuleyici.js';
 import { surukleKapatKur } from '../surukleKapat.js';
@@ -643,7 +644,7 @@ function kursPenceresi() {
           ? `<div class="kurs-siradaki" data-test="kurs-siradaki"><span class="etiket">Sıradaki · Konu ${siradaki.no}</span>
         <b>${kacis(konuBasligi(siradaki))}</b>
         <small>${acilacak ? `${acilacak} sanatçı açılacak` : 'yeni sanatçı açılmaz'}</small></div>
-      <button class="hp-basla" type="button" data-harita-konu-isle="${siradaki.no}" data-test="kurs-isle">${ikon('dogru', 20, 2.2)}İşlendi yap</button>`
+      <button class="hp-basla" type="button" data-harita-konu-isle="${siradaki.no}" data-test="kurs-isle">${ikon('dogru', 20, 2.2)}Kursta bu konuyu bitirdim</button>`
           : '<p class="harita-pencere-durum">Bütün konular işlendi.</p>'
       }
       <div class="harita-pencere-dugmeler"><a class="dugme" href="#/ilerleme" data-test="kurs-hepsi">Bütün konular</a></div>
@@ -933,9 +934,15 @@ export function olaylariBagla() {
     }
     const isle = e.target.closest('[data-harita-konu-isle]');
     if (isle) {
-      // konu işlenir, harita yeni açılan duraklarla yeniden çizilir (olduğu yerde), panel yeni sıradakiyle yeniden açılır
-      konuIsaretle(Number(isle.dataset.haritaKonuIsle), true);
-      return void haritaSayfasi({ konumuKoru: true }).then(() => ekran.querySelector('[data-harita-pencere]') && pencereAc(kursPenceresi()));
+      // SA1: önce önizleme; "Evet, bitirdim"de konu işlenir, harita yeni açılan duraklarla yeniden çizilir (olduğu yerde),
+      // panel yeni sıradakiyle yeniden açılır
+      const no = Number(isle.dataset.haritaKonuIsle);
+      const x = kurs().find((y) => y.no === no);
+      return void konuBitirOnizle(no, x ? konuBasligi(x) : '').then((evet) => {
+        if (!evet) return;
+        konuIsaretle(no, true);
+        return haritaSayfasi({ konumuKoru: true }).then(() => ekran.querySelector('[data-harita-pencere]') && pencereAc(kursPenceresi()));
+      });
     }
     if (e.target.closest('[data-harita-kapat]')) {
       pencereKapat();
