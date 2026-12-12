@@ -12,12 +12,13 @@ test('Harita sekmesi: 9 dönem resmi, her bölüm bir durak, buradasın yolcusu,
   });
   await page.goto('./#/');
   await hazir(page);
-  // büyük Harita sekmesi ikinci sırada
+  // büyük Harita sekmesi üçüncü sırada
   const sekmeler = page.locator('#sekmeler a');
-  await expect(sekmeler).toHaveCount(4); // İş 171: Bugün · Yolculuk · Galeri · Çalış
-  await expect(sekmeler.nth(1)).toHaveAttribute('data-sekme', 'harita');
-  await expect(sekmeler.nth(2)).toHaveAttribute('data-sekme', 'gozat');
-  await sekmeler.nth(1).click();
+  await expect(sekmeler).toHaveCount(5); // SB1: Bugün · Hikâyeler · Yolculuk · Çalış · Galeri
+  await expect(sekmeler.nth(1)).toHaveAttribute('data-sekme', 'hikayeler');
+  await expect(sekmeler.nth(2)).toHaveAttribute('data-sekme', 'harita');
+  await expect(sekmeler.nth(4)).toHaveAttribute('data-sekme', 'gozat');
+  await sekmeler.nth(2).click();
   await expect(page).toHaveURL(/#\/harita$/);
   await expect(page.locator('[data-test="harita-bolge"]')).toHaveCount(9);
   // ilk kurulumda yalnız ilk durak açık: haritanın geri kalanı sepya

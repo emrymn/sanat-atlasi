@@ -92,6 +92,8 @@ export function uzakGorselleriAyarla(k) {
     bSurumler: surumOku(k && k.b_surumler),
   };
 }
+// SB2: hikâye seslerinin kökü de bu kova (data/ses_dizini.json `klasor`)
+export const uzakAdres = () => uzak.adres;
 const devasaYolu = (ad) => `${uzak.adres}/d/${ad}${uzak.surumler[ad] ? `-${uzak.surumler[ad]}` : ''}.jpg`;
 const buyukYolu = (ad) => `${uzak.adres}/b/${ad}${uzak.bSurumler[ad] ? `-${uzak.bSurumler[ad]}` : ''}.jpg`;
 // İş 60: Ayarlar'dan hepsini telefona indirmek için en büyük kopyaların adresleri ve toplam boyu (bayt; bilinmiyorsa 0).

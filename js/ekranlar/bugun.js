@@ -55,6 +55,7 @@ import { gosterilecekler, yenilikYazisi } from '../yenilikler.js';
 import { egimBaslat, egimVar, egimIzni, hareketKisik } from '../egim.js';
 import { imzaGoster } from '../imza.js';
 import { kunyeGoster, dinleEkle } from '../kunye.js';
+import { kartYeri, kopruleriDoldur } from './hikayeKopruleri.js';
 
 // Turda kaç kart gelecek (D1): oturumKur'un seçeceği kartların sayısı ve türleri; her yerde bu sayı gösterilir.
 // Eser listesi henüz bilinmeyen (önbellekte ve kursta eseri olmayan) sanatçılar sayılır; görselsiz çıkarlarsa tur biraz kısalır.
@@ -161,6 +162,7 @@ function yuruyusSonu(gs) {
         <a class="yur-karo" href="#/gunun" data-test="yur-sanatci"><span class="yur-karo-ust yur-harf" aria-hidden="true">${kacis([...kisa][0] || '')}</span><span class="yur-karo-alt"><span class="yur-karo-baslik">${kacis(kisa)}</span><small>Sanatçı sayfası ${ikon('ileri', 13, 1.8)}</small></span></a>
         <a class="yur-karo" href="#/sanatci/${encodeURIComponent(gs.id)}/eserler" data-test="yur-eserler"><span class="yur-karo-ust yur-kareler" aria-hidden="true">${kareler}</span><span class="yur-karo-alt"><span class="yur-karo-baslik">Bütün eserleri</span><small>Izgara, tam ekran ${ikon('ileri', 13, 1.8)}</small></span></a>
       </nav>
+      ${kartYeri(gs.id, { palet: 'bugun' })}
       <div class="yur-dinle" data-yur-dinle></div>
       <button class="yur-basa" type="button" data-yur-basa data-test="yur-basa"><span class="yur-basa-halka" aria-hidden="true">${ikon('cik', 20, 1.5)}</span><span>Başa dön</span></button>
     </div>`;
@@ -195,8 +197,8 @@ export function anaSayfa() {
     if (kayit) {
       yuruyusKur(gs, kayit, perde);
       eserKareleriDoldur(); // sondaki Bütün eserleri karosunun küçük resimleri
-    }
-    else gununKartGorseli(gs);
+      kopruleriDoldur(ekran.querySelector('[data-test="yur-son"]')); // SB2 (Z4i): günün sanatçısının hikâyesi
+    } else gununKartGorseli(gs);
     imzaGoster(gs, ekran.querySelector('.sahne-isim')); // İş 48: tablonun üstünde adın altında imza
   } else ekranRengi(null, null);
 }

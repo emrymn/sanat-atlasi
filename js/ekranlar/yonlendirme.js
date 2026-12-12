@@ -15,6 +15,7 @@ import { zamanSayfasi } from './zaman.js';
 import { koleksiyonSayfasi } from './koleksiyon.js';
 import { haritaSayfasi } from './harita.js';
 import { akimKarsilastirSayfasi } from './akim.js';
+import { hikayelerSayfasi, hikayeSayfasi, diziSayfasi, diziBolumSayfasi } from './hikayeler.js';
 
 // ---------- yönlendirme ----------
 const rotalar = [
@@ -57,6 +58,11 @@ const rotalar = [
   [/^#\/harita$/, () => haritaSayfasi(), 'harita'],
   [/^#\/gunun$/, () => gununSayfasi(null), 'bugun'],
   [/^#\/gunun\/(.+)$/, (id) => gununSayfasi(id), 'bugun'],
+  // SB1: Hikâyeler sekmesi; okurken sekme çubuğu yok (uygulamadaki gibi)
+  [/^#\/hikayeler$/, hikayelerSayfasi, 'hikayeler'],
+  [/^#\/hikaye\/([^/]+)$/, hikayeSayfasi, null],
+  [/^#\/dizi\/([^/]+)$/, diziSayfasi, 'hikayeler'],
+  [/^#\/dizi\/([^/]+)\/([^/]+)$/, diziBolumSayfasi, null],
 ];
 
 export function yonlendir() {
