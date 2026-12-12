@@ -5555,6 +5555,25 @@ main[data-hareket='cevap'] .secenekler.daralmis .secenek {
 .bilmiyorum:active {
   transform: scale(0.97);
 }
+/* SB3 (uygulamadaki B2): yanlış cevapta ipucunun ilk cümlesi düğmelerin hemen üstünde; 3 satırı aşarsa
+   ipucu kutusu gibi dokununca açılır */
+.alt-yaprak .ilk-ipucu {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 7px;
+  margin: 10px 2px 0;
+}
+.alt-yaprak .ilk-ipucu > .ikon {
+  margin-top: 3px;
+  color: var(--pirinc);
+}
+.alt-yaprak .ilk-ipucu .ipucu {
+  font-size: 15px;
+  color: var(--ink);
+}
+.alt-yaprak .ilk-ipucu::after {
+  grid-column: 2;
+}
 /* D3: yaprakta ipucu ilk hâlinde 3 satır; eser daha büyük kalır, tamamı dokununca */
 .alt-yaprak .ipucu {
   -webkit-line-clamp: 3;
@@ -17533,7 +17552,7 @@ a.akim-dizin-satir:active {
   color: var(--ink-3);
 }
 
-/* 1.76.3 · aramanın yanında küçük kalp: beğenilen eserler (Koleksiyon) */
+/* 1.76.3 · aramanın yanında küçük işaret: Koleksiyon (SB3: kalp yerine yer imi, dolu olan pirinç) */
 .gz-ust .arama-hapi {
   gap: 8px;
   padding: 0 14px;
@@ -17555,7 +17574,7 @@ a.akim-dizin-satir:active {
   transition: transform 0.12s ease;
 }
 .arama-kalp.dolu {
-  color: var(--wrong-ikon);
+  color: var(--pirinc);
 }
 .arama-kalp.dolu .ikon {
   fill: currentColor;

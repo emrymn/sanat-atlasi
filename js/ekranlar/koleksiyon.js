@@ -54,7 +54,7 @@ export async function koleksiyonSayfasi() {
             <ul class="koleksiyon-asilar">${duvarHtml(eserler)}</ul>
             <span class="sergi-isik" aria-hidden="true"></span>
           </section>`
-        : '<p class="ikincil okuma" data-test="koleksiyon-bos">Henüz eser işaretlemedin. Bir eseri büyütüp sağ üstteki işarete dokun.</p>'
+        : '<p class="ikincil okuma" data-test="koleksiyon-bos">Henüz eser işaretlemedin. Bir eseri büyütüp yer imine dokun.</p>'
     }`);
   const kutu = ekran.querySelector('[data-izgara]');
   if (!kutu) return;

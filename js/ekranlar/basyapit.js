@@ -183,6 +183,7 @@ export async function basyapitSayfasi(kodlu, { derin = false } = {}) {
     else if ('bsyKalp' in t.dataset) {
       const simdi = gorselTercihi().koleksiyon.degistir(durum.e);
       t.setAttribute('aria-pressed', String(!!simdi));
+      t.setAttribute('aria-label', simdi ? 'Koleksiyonumdan çıkar' : 'Koleksiyonuma ekle');
     } else if ('bsyKiyas' in t.dataset) {
       const k = durum.kiyaslar[Number(t.dataset.bsyKiyas)];
       const img = t.querySelector('img');
@@ -221,7 +222,8 @@ export async function basyapitSayfasi(kodlu, { derin = false } = {}) {
     );
     kutu.querySelector('.bsy-kapak-ust').insertAdjacentHTML(
       'beforeend',
-      `<button type="button" class="bsy-kalp" data-bsy-kalp aria-pressed="${gorselTercihi().koleksiyon.varMi(e) ? 'true' : 'false'}" aria-label="Koleksiyona ekle">${ikon('kalp', 21, 1.7)}</button>`,
+      // SB3: koleksiyon simgesi görüntüleyicideki gibi yer imi; kalp yalnız hikâye beğenisi
+      `<button type="button" class="bsy-kalp" data-bsy-kalp aria-pressed="${gorselTercihi().koleksiyon.varMi(e) ? 'true' : 'false'}" aria-label="${gorselTercihi().koleksiyon.varMi(e) ? 'Koleksiyonumdan çıkar' : 'Koleksiyonuma ekle'}">${ikon('isaret', 21, 1.7)}</button>`,
     );
     sayfa.querySelector('[data-bsy-cubuk-resim]').innerHTML = `<img alt="" decoding="async" src="${kacis(durum.src)}" data-yedek="${kacis(durum.yedek)}">`;
     if (bilinen) kutu.classList.toggle('dik', 1 / bilinen >= 1.05);

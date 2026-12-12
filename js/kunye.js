@@ -256,7 +256,8 @@ function dinleDugmesi(s, k) {
   b.className = 'dinle';
   b.dataset.test = 'dinle';
   b.setAttribute('aria-label', `${s.ad}: adı nasıl okunur, dinle`);
-  b.innerHTML = `${HOPARLOR}<span>Dinle</span>`;
+  // SB3 (uygulamadaki B1): "Adı dinle": neyin okunduğu düğmede yazar (hikâyenin "Dinle"siyle karışmasın)
+  b.innerHTML = `${HOPARLOR}<span>Adı dinle</span>`;
   b.addEventListener('click', (e) => {
     e.preventDefault();
     e.stopPropagation();
