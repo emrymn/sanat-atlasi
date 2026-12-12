@@ -89,6 +89,12 @@ const YOLLAR = {
   kemer: '<path d="M5 21V11a7 7 0 0 1 14 0v10"/><path d="M3 21h18"/><path d="M9.5 21v-9.5a2.5 2.5 0 0 1 5 0V21"/>',
   'zaman-cizgi': '<path d="M3 12h18M7 8v8M12 6v12M17 8v8"/>',
   kalp: '<path d="M12 20s-7-4.3-7-9.5A4 4 0 0 1 12 8a4 4 0 0 1 7 2.5c0 5.2-7 9.500-7 9.500z"/>',
+  // SB1 · Hikâyeler sekmesi: açık kitap (uygulamadaki Simge.hikayeler gibi) ve çaların simgeleri
+  'sekme-hikayeler': '<path d="M12 6.5C10.3 5.2 7.9 4.6 4 4.7v13.6c3.9-.1 6.3.5 8 1.8 1.7-1.3 4.1-1.9 8-1.8V4.7c-3.9-.1-6.3.5-8 1.8z"/><path d="M12 6.5v13.6"/>',
+  kulaklik: '<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3.5" y="14" width="4" height="6.5" rx="1.5"/><rect x="16.5" y="14" width="4" height="6.5" rx="1.5"/>',
+  oynat: '<path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/>',
+  duraklat: '<path d="M8.5 5.5v13M15.5 5.5v13" stroke-width="3"/>',
+  paylas: '<path d="M12 3.5v11"/><path d="m8 7.5 4-4 4 4"/><path d="M6 11.5H5v8.5h14v-8.5h-1"/>',
   'sekme-bugun': '<rect x="4" y="3.5" width="16" height="17" rx="1.5"/><rect x="7.5" y="7" width="9" height="10"/>',
   'sekme-harita': '<path d="M6 20c0-4 12-4 12-8s-12-4-12-8"/><circle cx="6" cy="20" r="1.4"/><circle cx="6" cy="4" r="1.4"/>',
   'sekme-gozat': '<rect x="3.5" y="4" width="7.5" height="9"/><rect x="13.5" y="4" width="7" height="5.5"/><rect x="13.5" y="12" width="7" height="8"/><rect x="3.5" y="15.5" width="7.5" height="4.5"/>',

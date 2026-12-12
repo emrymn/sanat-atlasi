@@ -2,7 +2,7 @@
 // - Uygulama kabuğu ve data/*.json: önce önbellek (sürümlü; SURUM değişince yenilenir)
 // - Wikimedia, müze ve WikiArt görselleri: bayatken-yeniden-doğrula, ~700 MB üst sınır, en eski kullanılan silinir (LRU)
 // - Wikidata API/SPARQL: önce ağ, olmazsa önbellek
-const SURUM = '1.92.0';
+const SURUM = '1.93.0';
 const KABUK = `atlas-kabuk-${SURUM}`;
 const RESIM = 'atlas-resim-2'; // eski 'atlas-resim' hata yanıtları içerebilir; activate'te silinir
 const WIKIDATA = 'atlas-wikidata';
@@ -43,6 +43,11 @@ const KABUK_DOSYALARI = [
   'js/ekranlar/dersVerisi.js',
   'js/guncelleme.js',
   'js/hikaye.js',
+  'js/hikayeler.js',
+  'js/hikayeSesi.js',
+  'js/ekranlar/hikayeler.js',
+  'js/ekranlar/hikayeDeposu.js',
+  'js/ekranlar/hikayeCalar.js',
   'js/ekranlar/ayarlar.js',
   'js/ekranlar/hizliAyar.js',
   'js/ekranlar/konuBitir.js',
@@ -161,6 +166,9 @@ const ISTEGE_BAGLI = [
   'data/eser_duzeltmeleri.json',
   'data/eser_ayrintilari.json',
   'data/eser_hikayeleri.json',
+  'data/sanatci_hikayeleri.json', // SB1: Hikâyeler sekmesi
+  'data/diziler.json',
+  'data/ses_dizini.json',
   'data/yuruyus.json',
   'data/yuruyus_odak.json',
   'data/ders_kaynaklari.json', // 1.79.0: dersler çevrimdışı da açılsın
@@ -249,6 +257,8 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(istek.url);
   // Palet çıkarmak için CORS ile istenen görseller önbellekteki opak yanıtı kullanamaz: doğrudan ağa gider
   if (istek.mode === 'cors' && istek.destination === 'image' && url.origin !== self.location.origin) return;
+  // SB1: hikâye sesleri (R2 ses/…): Safari sesi Range ile ister; görsel önbelleğine girmesin, doğrudan ağa gitsin
+  if (r2Mi(url) && url.pathname.startsWith('/ses/')) return;
   if (url.origin === self.location.origin && url.pathname.includes('/gorseller/ses/')) {
     // okunuş kayıtları: Safari sesi parça parça (Range) ister, 206 yanıtı bekler
     e.respondWith(sesYaniti(e));

@@ -245,12 +245,12 @@ test('yürüyüş: yatay kaydırma yok', async ({ page }) => {
   expect(tasma).toBeLessThanOrEqual(0);
 });
 
-// İş 171 (Tasarım B): 4 sekme, Çalış rozeti, Ben düğmesi
-test('sekme çubuğu: Bugün · Yolculuk · Galeri · Çalış; Çalış’ta bekleyen kart sayısı; Ben Bugün’ün sağ üstünden açılır', async ({ page }) => {
+// İş 171 (Tasarım B): 5 sekme (SB1: Hikâyeler), Çalış rozeti, Ben düğmesi
+test('sekme çubuğu: Bugün · Hikâyeler · Yolculuk · Çalış · Galeri; Çalış’ta bekleyen kart sayısı; Ben Bugün’ün sağ üstünden açılır', async ({ page }) => {
   await page.goto('./');
   const sekmeler = page.locator('#sekmeler a');
-  await expect(sekmeler).toHaveCount(4);
-  expect((await sekmeler.allTextContents()).map((t) => t.replace(/\d+/g, '').trim())).toEqual(['Bugün', 'Yolculuk', 'Galeri', 'Çalış']);
+  await expect(sekmeler).toHaveCount(5);
+  expect((await sekmeler.allTextContents()).map((t) => t.replace(/\d+/g, '').trim())).toEqual(['Bugün', 'Hikâyeler', 'Yolculuk', 'Çalış', 'Galeri']);
   for (const a of await sekmeler.all()) expect((await a.boundingBox()).height).toBeGreaterThanOrEqual(44);
   // rozet: bugünkü turun kart sayısı
   const rozet = page.locator('[data-test="sekme-rozet"]');

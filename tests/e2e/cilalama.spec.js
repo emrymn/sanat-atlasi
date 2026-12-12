@@ -847,8 +847,8 @@ test.describe('İş 71: sekme çubuğu dokunuşları', () => {
     const r = await nav.boundingBox();
     const linkler = page.locator('#sekmeler a');
     const kutu = async (i) => linkler.nth(i).boundingBox();
-    // Galeri (3.) sekmesinin hizasında, çubuğun üst kenar boşluğuna (bağlantının dışı)
-    const g = await kutu(2);
+    // Galeri (SB1'den beri 5.) sekmesinin hizasında, çubuğun üst kenar boşluğuna (bağlantının dışı)
+    const g = await kutu(4);
     await page.touchscreen.tap(g.x + g.width / 2, r.y + 2);
     await expect(page).toHaveURL(/#\/gozat$/);
     // 4. sekmenin sağ ucuna yakın, alt kenar boşluğuna: en yakını

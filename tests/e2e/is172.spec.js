@@ -49,7 +49,7 @@ test('Hızlı ayarlar: dil dört sekmede de var; perdeye dokununca kapanır; sek
     await page.locator(`#sekmeler a[data-sekme="${s}"]`).click();
     await expect(dil).toBeVisible();
   }
-  await expect(page.locator('#sekmeler a')).toHaveCount(4);
+  await expect(page.locator('#sekmeler a')).toHaveCount(5);
   await dil.click();
   await expect(page.locator('.hizli-yaprak')).toBeVisible();
   await page.locator('.hizli-perde').click({ position: { x: 30, y: 60 } });

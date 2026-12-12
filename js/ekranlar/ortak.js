@@ -518,11 +518,13 @@ export function gunduzOrnekPaleti(secim) {
 // ---------- sekme çubuğu ----------
 // İş 24: Göz At haritaya katıldı; büyük Harita sekmesi ikinci sırada
 // İş 171 (Tasarım B): 4 sekme, adı ne yaptığını söyler. Ben (#/ilerleme) sekme değil; Bugün'ün sağ üstündeki düğme.
+// SB1: Hikâyeler eklendi; sıra iPhone uygulamasındaki gibi (Z4f, Emre seçti): Bugün · Hikâyeler · Yolculuk · Çalış · Galeri
 const SEKMELER = [
   ['bugun', 'Bugün', '#/'],
+  ['hikayeler', 'Hikâyeler', '#/hikayeler'],
   ['harita', 'Yolculuk', '#/harita'],
-  ['gozat', 'Galeri', '#/gozat'],
   ['pekistir', 'Çalış', '#/pekistir'],
+  ['gozat', 'Galeri', '#/gozat'],
 ];
 // İş 76: sekmelerin ana sayfaları (geri yok)
 export const SEKME_ADRESLERI = SEKMELER.map(([, , h]) => h);
