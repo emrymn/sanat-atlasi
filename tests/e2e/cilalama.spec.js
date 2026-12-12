@@ -85,36 +85,29 @@ test('Pekiştir · Hatalarım boşken: başlık tek satır ("Pekiştir" üstte e
 
 // İş 51: geri dönünce ve sekmeye dönünce kaydırma yeri
 const y = (page) => page.evaluate(() => Math.round(window.scrollY));
-const gorunenLink = (page, secici) =>
-  page.evaluate((secici) =>
-    [...document.querySelectorAll(secici)]
-      .find((a) => {
-        const t = a.getBoundingClientRect().top;
-        return t > 100 && t < innerHeight - 140;
-      })
-      .click(), secici,
-  );
 
 test('geri düğmesiyle dönünce liste kalınan yerde açılır; ileri gidişte sayfa en baştan', async ({ page, context }) => {
   await agiHazirla(context);
   // SC3: Galeri'nin ana ekranı artık tek ekran (bütün akımlar alttan çekmecede); uzun liste olarak akımın salonu
   await page.goto('./#/akim/Gotik');
   await expect(page.locator('a[href^="#/sanatci/"]').first()).toBeVisible();
-  // Akımın salonunda sanatçı listesi sayfanın ortasından başlar (görsellerin boyuna göre ~1700 px):
-  // kaydırma hedefi ilk sanatçı satırı ekranın üst yarısına gelecek biçimde hesaplanır.
-  // Liste yüklenip sayfa uzayana kadar hedefe ulaşılmayabilir: her denemede yeniden kaydır
+  // Akımın salonunda sanatçı listesi sayfanın ortasından başlar (görsellerin boyuna göre ~1700 px) ve üstteki
+  // görseller yüklendikçe aşağı kayar: ilk sanatçı satırı ekranın ortasına getirilir, iki ölçüm arasında yeri
+  // değişmeyince (sayfa oturunca) kaydırma yeri hedef olarak alınır ve aynı satıra dokunulur
   let hedef = 0;
   await expect
     .poll(async () => {
-      hedef = await page.evaluate(() => {
-        const a = document.querySelector('a[href^="#/sanatci/"]');
-        return Math.round(a.getBoundingClientRect().top + scrollY - 300);
+      const once = await page.evaluate(() => {
+        document.querySelector('a[href^="#/sanatci/"]').scrollIntoView({ block: 'center' });
+        return Math.round(scrollY);
       });
-      await page.evaluate((h) => window.scrollTo(0, h), hedef);
-      return hedef > 0 && (await y(page)) === hedef;
+      await page.waitForTimeout(250);
+      hedef = await y(page);
+      const top = await page.evaluate(() => document.querySelector('a[href^="#/sanatci/"]').getBoundingClientRect().top);
+      return hedef > 0 && hedef === once && top > 100 && top < 844 - 140;
     })
     .toBe(true);
-  await gorunenLink(page, 'a[href^="#/sanatci/"]');
+  await page.evaluate(() => document.querySelector('a[href^="#/sanatci/"]').click());
   await expect(page).toHaveURL(/#\/sanatci\//);
   await expect.poll(() => y(page)).toBe(0);
   await page.locator('.ust .geri, .geri').first().click();
