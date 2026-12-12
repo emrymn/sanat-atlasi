@@ -109,6 +109,8 @@ const YOLLAR = {
   'sekme-harita': '<path d="M6 20c0-4 12-4 12-8s-12-4-12-8"/><circle cx="6" cy="20" r="1.4"/><circle cx="6" cy="4" r="1.4"/>',
   'sekme-gozat': '<rect x="3.5" y="4" width="7.5" height="9"/><rect x="13.5" y="4" width="7" height="5.5"/><rect x="13.5" y="12" width="7" height="8"/><rect x="3.5" y="15.5" width="7.5" height="4.5"/>',
   'sekme-pekistir': '<rect x="7" y="4" width="12" height="16" rx="1.5"/><path d="M7 7.5 4 8.3l2.6 10.7"/>',
+  // SC4: Hikâyeler'in üstündeki "Ben" (uygulamadaki HikayeIkon .ben)
+  ben: '<circle cx="12" cy="8.2" r="3.6"/><path d="M5.5 19.5c.8-3.6 3.3-5.3 6.5-5.3s5.7 1.7 6.5 5.3"/>',
   'sekme-ilerleme': '<rect x="5" y="4" width="14" height="17" rx="1.5"/><path d="M8.5 2.5v3M12 2.5v3M15.5 2.5v3"/><path d="M8 16c1.4-3.2 2.8-3.2 3.8 0s2.6 1.2 4.2-3"/>',
   // yolculuk haritası: katlanmış harita ve üstünde yol
   harita: '<path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5"/><path d="M15 6.5V20"/>',

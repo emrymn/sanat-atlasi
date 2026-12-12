@@ -121,6 +121,8 @@ const KABUK_DOSYALARI = [
   'js/egim.js',
   'js/bolum.js',
   'js/calisOturumu.js',
+  'js/galeriKilavuzu.js',
+  'js/hikayeRaflari.js',
   'js/bildirim.js',
   'js/rozet.js',
   'js/yenilikler.js',
