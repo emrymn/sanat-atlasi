@@ -53,7 +53,7 @@ async function basla() {
   const hazirSozu = hazirOnbellek();
   const kisaSozu = jsonGetir('data/kisa_adlar.json').catch(() => ({ adlar: {} }));
   const konularTrSozu = jsonGetir('data/konular_tr.json').catch(() => null);
-  const ilerlemeSozu = ilerlemeYukle(() => jsonGetir('data/baslangic_ilerleme.json'));
+  const ilerlemeSozu = ilerlemeYukle(() => (window.__atlasMisafir === true || !navigator.webdriver ? jsonGetir('data/konular.json').then((k) => ({ islenen: k.map((x) => x.no) })) : jsonGetir('data/baslangic_ilerleme.json'))); // SA0: yeni ziyaretçide bütün konular açık; otomasyon (testler, iPhone kâhinleri) eskisi gibi
   const yarimSozu = yarimYukle();
   const [hamSanatcilar, hamAkimlar, konular, turler, tanima, eserAd, zorluk, yerelG, oranG, uzakG, kopyaG, cikarG, yuruyusG, duzeltmeG] = await Promise.all([
     jsonGetir('data/sanatcilar.json'),

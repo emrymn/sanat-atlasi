@@ -23,7 +23,7 @@ from pathlib import Path
 from PIL import Image
 
 KOK = Path(__file__).resolve().parent.parent
-UA = 'SanatAtlasi/1.0 (personal study app; emreyaman0585@gmail.com)'
+UA = 'SanatAtlasi/1.0 (https://sanat-atlasi.pages.dev/; personal study app)'
 SES = KOK / 'gorseller' / 'ses'
 PORTRE = KOK / 'gorseller' / 'portre'
 # Portre sayfada adın arkasında 250×330 pt gösterilir (İş 49b); 2,4 kat yoğunluk için 600×792 px, kaynak 960 px küçük resim
