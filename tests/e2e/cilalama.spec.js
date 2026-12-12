@@ -85,44 +85,47 @@ test('Pekiştir · Hatalarım boşken: başlık tek satır ("Pekiştir" üstte e
 
 // İş 51: geri dönünce ve sekmeye dönünce kaydırma yeri
 const y = (page) => page.evaluate(() => Math.round(window.scrollY));
-const gorunenAkimLinki = (page) =>
-  page.evaluate(() =>
-    [...document.querySelectorAll('a[href^="#/akim/"]')]
-      .find((a) => {
-        const t = a.getBoundingClientRect().top;
-        return t > 100 && t < innerHeight - 140;
-      })
-      .click(),
-  );
 
 test('geri düğmesiyle dönünce liste kalınan yerde açılır; ileri gidişte sayfa en baştan', async ({ page, context }) => {
   await agiHazirla(context);
-  await page.goto('./#/gozat');
-  await expect(page.locator('a[href^="#/akim/"]').first()).toBeVisible();
-  await page.locator('[data-test="akim-dizin-ac"]').click(); // 1.81.0: dizin "Bütün akımlar" ile açılır; dönünce açık kalır
-  // dizin yüklenip sayfa uzayana kadar kaydırma 800'e ulaşmayabilir: her denemede yeniden kaydır
-  await expect.poll(async () => { await page.evaluate(() => window.scrollTo(0, 800)); return y(page); }).toBe(800);
-  await gorunenAkimLinki(page);
-  await expect(page).toHaveURL(/#\/akim\//);
+  // SC3: Galeri'nin ana ekranı artık tek ekran (bütün akımlar alttan çekmecede); uzun liste olarak akımın salonu
+  await page.goto('./#/akim/Gotik');
+  await expect(page.locator('a[href^="#/sanatci/"]').first()).toBeVisible();
+  // Akımın salonunda sanatçı listesi sayfanın ortasından başlar (görsellerin boyuna göre ~1700 px) ve üstteki
+  // görseller yüklendikçe aşağı kayar: ilk sanatçı satırı ekranın ortasına getirilir, iki ölçüm arasında yeri
+  // değişmeyince (sayfa oturunca) kaydırma yeri hedef olarak alınır ve aynı satıra dokunulur
+  let hedef = 0;
+  await expect
+    .poll(async () => {
+      const once = await page.evaluate(() => {
+        document.querySelector('a[href^="#/sanatci/"]').scrollIntoView({ block: 'center' });
+        return Math.round(scrollY);
+      });
+      await page.waitForTimeout(250);
+      hedef = await y(page);
+      const top = await page.evaluate(() => document.querySelector('a[href^="#/sanatci/"]').getBoundingClientRect().top);
+      return hedef > 0 && hedef === once && top > 100 && top < 844 - 140;
+    })
+    .toBe(true);
+  await page.evaluate(() => document.querySelector('a[href^="#/sanatci/"]').click());
+  await expect(page).toHaveURL(/#\/sanatci\//);
   await expect.poll(() => y(page)).toBe(0);
   await page.locator('.ust .geri, .geri').first().click();
-  await expect(page).toHaveURL(/#\/gozat$/);
-  await expect.poll(() => y(page)).toBe(800);
+  await expect(page).toHaveURL(/#\/akim\/Gotik$/);
+  await expect.poll(() => y(page)).toBe(hedef);
 });
 
 test('sekme çubuğu: başka sekmeden dönünce kalınan yer; açık sekmeye yeniden dokununca en başa', async ({ page, context }) => {
   await agiHazirla(context);
-  await page.goto('./#/gozat');
-  await expect(page.locator('a[href^="#/akim/"]').first()).toBeVisible();
-  await page.locator('[data-test="akim-dizin-ac"]').click(); // 1.81.0: dizin "Bütün akımlar" ile açılır; dönünce açık kalır
-  await page.evaluate(() => window.scrollTo(0, 800));
-  await expect.poll(() => y(page)).toBe(800);
+  // SC3: Galeri'nin ana ekranı artık tek ekran (bütün akımlar alttan çekmecede); uzun ana sayfa olarak Hikâyeler sekmesi
+  await page.goto('./#/hikayeler');
+  await expect.poll(async () => { await page.evaluate(() => window.scrollTo(0, 800)); return y(page); }).toBe(800);
   await page.locator('#sekmeler a[data-sekme="pekistir"]').click();
   await expect(page).toHaveURL(/#\/pekistir$/);
-  await page.locator('#sekmeler a[data-sekme="gozat"]').click();
-  await expect(page).toHaveURL(/#\/gozat$/);
+  await page.locator('#sekmeler a[data-sekme="hikayeler"]').click();
+  await expect(page).toHaveURL(/#\/hikayeler$/);
   await expect.poll(() => y(page)).toBe(800);
-  await page.locator('#sekmeler a[data-sekme="gozat"]').click();
+  await page.locator('#sekmeler a[data-sekme="hikayeler"]').click();
   await expect.poll(() => y(page)).toBe(0);
 });
 

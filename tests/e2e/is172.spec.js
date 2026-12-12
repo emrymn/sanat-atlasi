@@ -100,45 +100,53 @@ test('Galeri: ana ekranda raf ve müze planı yok; haplar bölümlere, yer imi K
   await expect(page).toHaveURL(/#\/(akim-)?karsilastir\//);
 });
 
-test('Çark resme yakın: ortadaki kemer ile çark aynı ekrana sığar (390×844)', async ({ page }) => {
+test('SC3 · Kemer, "Salona gir", ışık kılavuzu ve "Bütün akımlar" aynı ekrana sığar (390×844)', async ({ page }) => {
   await page.goto('./#/gozat');
   const cark = page.locator('[data-cark]');
   await expect(cark.locator('.cark-oge img').first()).toBeVisible();
   await cark.evaluate((el) => Promise.all(el.getAnimations({ subtree: true }).filter((a) => a.effect.getTiming().iterations !== Infinity).map((x) => x.finished)));
   const olcu = await page.evaluate(() => {
-    const k = document.querySelector('.cark-oge .cark-kemer').getBoundingClientRect();
-    const t = document.querySelector('[data-cark-teker]').getBoundingClientRect();
-    return { kemerUst: k.top, aralik: t.top - k.bottom, tekerAlt: t.bottom, sekme: document.querySelector('#sekmeler').getBoundingClientRect().top };
+    const r = (s) => document.querySelector(s).getBoundingClientRect();
+    return { kemerUst: r('.cark-oge .cark-kemer').top, kemerAlt: r('.cark-oge .cark-kemer').bottom, gir: r('[data-test="gk-gir"]'), kilavuz: r('[data-gk-kilavuz]'), dizin: r('[data-dizin-ac]'), sekme: r('#sekmeler').top };
   });
   expect(olcu.kemerUst).toBeGreaterThanOrEqual(0);
-  expect(olcu.tekerAlt).toBeLessThanOrEqual(olcu.sekme);
-  // İş 189: kemerle çark arasında tuvaldeki yazı bloğu (yüzyıl, 40 px ad, sayı, "Salona gir" düğmesi) var; çarkın üstündeki
-  // 48 px yalnız dönen adlar için boşluk. Kemer ve çark yine aynı ekranda (yukarıdaki iki denetim).
-  expect(olcu.aralik).toBeLessThan(190);
+  expect(olcu.dizin.bottom).toBeLessThanOrEqual(olcu.sekme);
+  // uygulamadaki sıra: kemer → yazı (100) → Salona gir (46) → kılavuz (52) → Bütün akımlar (44)
+  expect(olcu.gir.top).toBeGreaterThan(olcu.kemerAlt + 100);
+  expect(olcu.gir.height).toBe(46);
+  expect(olcu.kilavuz.top).toBeGreaterThanOrEqual(olcu.gir.bottom);
+  expect(olcu.kilavuz.height).toBe(52);
+  expect(olcu.dizin.top).toBeGreaterThanOrEqual(olcu.kilavuz.bottom);
+  expect(olcu.dizin.height).toBeGreaterThanOrEqual(44);
 });
 
-test('Akımlar çarkı: bütün akımlar tek şeritte; çark çevrilince sıradaki akım ortaya gelir, açık salona girilir', async ({ page }) => {
+test('SC3 · Akımlar şeridi: "✦ 1210–1427", "9 / 9 sanatçı açık"; kılavuzda ‹ önceki · dönem · sonraki ›; kenardaki kemer ortaya gelir, ortadakinden salona girilir', async ({ page }) => {
   await page.goto('./#/gozat');
   const cark = page.locator('[data-cark]');
   await expect(cark.locator('.cark-oge').first()).toBeVisible();
   expect(await cark.locator('.cark-oge').count()).toBeGreaterThan(10);
   expect(await cark.locator('.cark-oge.kilitli').count()).toBeGreaterThan(0);
-  // liste artık uzun değil: çark bölümü bir ekrandan kısa
+  // eski çark (01 / 28) yok
+  await expect(cark.locator('.cark-teker, .cark-sayac')).toHaveCount(0);
   expect((await cark.boundingBox()).height).toBeLessThan(760);
-  await cark.scrollIntoViewIfNeeded();
+  const ilk = cark.locator('.cark-oge').first();
+  await expect(ilk.locator('[data-test="gk-yil"]')).toHaveText(/^\d{3,4}–\d{4}$/);
+  await expect(ilk.locator('[data-test="gk-yil"] svg')).toHaveCount(1); // dönem simgesi
+  await expect(ilk.locator('[data-test="gk-durum"]')).toHaveText(/^\d+ \/ \d+ sanatçı açık$/);
+  await expect(cark.locator('.cark-oge.kilitli [data-test="gk-durum"]').first()).toHaveText(/^Konu \d+.* açılır$/);
   const no = cark.locator('[data-cark-no]');
-  await expect(no).toHaveText('01');
-  await expect(cark.locator('.cark-ad.secili')).toHaveText('Gotik');
-  // çarkı sola çevir
-  const teker = cark.locator('[data-cark-teker]');
-  await teker.scrollIntoViewIfNeeded();
-  const r = await teker.boundingBox();
-  await page.mouse.move(r.x + 260, r.y + 30);
-  await page.mouse.down();
-  for (let i = 1; i <= 10; i++) await page.mouse.move(r.x + 260 - i * 12, r.y + 30);
-  await page.mouse.up();
-  await expect(no).not.toHaveText('01');
-  // şerit tam bir karta oturur ve seçili ad o kartın adıdır
+  await expect(no).toHaveText(/^1 \/ \d+, Gotik$/);
+  await expect(page.locator('[data-test="gk-donem"]')).toHaveText('Orta Çağ');
+  await expect(page.locator('[data-test="gk-onceki"]')).toBeHidden();
+  const ikinci = await cark.locator('.cark-oge').nth(1).locator('b').textContent();
+  await expect(page.locator('[data-test="gk-sonraki"]')).toHaveText(ikinci);
+  await expect(page.locator('[data-test="gk-gir"]')).toHaveText('Salona gir');
+  // ışık kılavuzu: yay, çentikler, ışık
+  await expect(page.locator('[data-gk-centikler] line')).toHaveCount(24);
+  // sonraki › şeridi kaydırır; şerit tam bir karta oturur
+  await page.locator('[data-test="gk-sonraki"]').click();
+  await expect(no).toHaveText(new RegExp(`^2 / \\d+, ${ikinci}$`));
+  await expect(page.locator('[data-test="gk-onceki"]')).toHaveText('Gotik');
   await expect
     .poll(() =>
       page.evaluate(() => {
@@ -148,23 +156,33 @@ test('Akımlar çarkı: bütün akımlar tek şeritte; çark çevrilince sırada
       }),
     )
     .toBeLessThan(0.02);
-  await page.waitForTimeout(400); // yumuşak kaydırma bitsin
-  const sira = Number(await no.textContent());
-  expect(sira).toBeGreaterThan(1);
-  const ad = await cark.locator('.cark-oge').nth(sira - 1).locator('b').textContent();
-  await expect(cark.locator('.cark-ad.secili')).toHaveText(ad);
-  // çarktaki bir ada dokununca o akım ortaya gelir
-  await page.mouse.click(r.x + r.width / 2 - 115, r.y + 30);
-  await expect(no).toHaveText(String(sira - 1).padStart(2, '0'));
-  // başa dön ve ilk salona gir
+  // kilitli akımda dolu düğme yerine cam hap: "N sanatçı · yakında"
+  const k = await page.evaluate(() => [...document.querySelectorAll('.cark-oge')].findIndex((e) => e.classList.contains('kilitli')));
+  await page.evaluate((k) => {
+    const s = document.querySelector('[data-cark-serit]');
+    s.scrollTo({ left: (s.children[1].offsetLeft - s.children[0].offsetLeft) * k });
+  }, k);
+  await expect(page.locator('[data-test="gk-yakinda"]')).toHaveText(/^\d+ sanatçı · yakında$/);
+  await expect(page.locator('[data-test="gk-gir"]')).toHaveCount(0);
+  // başa dön; kenardaki kemere dokununca önce o akım ortaya gelir, salona girilmez
   await page.evaluate(() => document.querySelector('[data-cark-serit]').scrollTo({ left: 0 }));
-  await expect(no).toHaveText('01');
+  await expect(no).toHaveText(/^1 \//);
+  // (Playwright'ın tıklaması öğeyi önce görünüme kaydırır; kenardaki kemerin ekranda görünen ucuna fareyle dokunulur)
+  const kenar = await cark.locator('.cark-oge').nth(1).locator('.cark-kemer').boundingBox();
+  expect(kenar.x).toBeLessThan(390);
+  await page.mouse.click(Math.min(kenar.x + 20, 380), kenar.y + kenar.height / 2);
+  await expect(no).toHaveText(/^2 \//);
+  await expect(page).toHaveURL(/#\/gozat$/);
+  // ortadakine dokununca salona girilir
+  await page.locator('[data-test="gk-onceki"]').click();
+  await expect(no).toHaveText(/^1 \//);
+  await page.waitForTimeout(400); // yumuşak kaydırma bitsin
   await cark.locator('a.zaman-kart').first().click();
   await expect(page).toHaveURL(/#\/akim\//);
 });
 
 // ---------- 1.76.3 · Galeri alt sayfalarının üstü (Açılan hap) ve Akımlar sayfası ----------
-test('Akımlar hapı Galeri\'nin ana ekranına götürür; çark ve bütün akımların dizini orada', async ({ page }) => {
+test('Akımlar hapı Galeri\'nin ana ekranına götürür; şerit ve bütün akımların çekmecesi orada', async ({ page }) => {
   await page.goto('./#/basyapitlar');
   const haplar = page.locator('.bolumler a');
   await expect(haplar).toHaveCount(4);
@@ -173,28 +191,40 @@ test('Akımlar hapı Galeri\'nin ana ekranına götürür; çark ve bütün akı
   await expect(page).toHaveURL(/#\/gozat$/);
   await expect(page.locator('.bolumler a[aria-current="page"]')).toHaveAttribute('data-test', 'akimlar-giris');
   await expect(page.locator('#sekmeler a[data-sekme="gozat"]')).toHaveAttribute('aria-current', 'page');
-  // çark burada da çalışır
+  // şerit burada da çalışır
   const cark = page.locator('[data-cark]');
   await expect(cark.locator('.cark-oge').first()).toBeVisible();
-  await expect(cark.locator('[data-cark-no]')).toHaveText('01');
-  // dizin: her akım bir satır; açıklar bağlantı, kilitliler "Konu N'de açılır"
+  await expect(cark.locator('[data-cark-no]')).toHaveText(/^1 \//);
+  // SC3: "Bütün akımlar · 28 salon" alttan cam çekmece açar; akımlar dönem dönem, her akım bir satır
   const akimSayisi = await page.evaluate(() => window.__atlas.akimlar.length);
-  // 1.81.0: dizin kapalı gelir; çarkın altındaki "Bütün akımlar" açar (İş 190), "Gizle" kapatır
   const ac = page.locator('[data-test="akim-dizin-ac"]');
-  await expect(ac).toHaveText('Bütün akımlar');
-  await expect(page.locator('#akim-dizin-liste')).toBeHidden();
+  await expect(ac).toHaveText(`Bütün akımlar· ${akimSayisi} salon`);
+  const cekmece = page.locator('#akim-dizin-liste');
+  await expect(cekmece).toBeHidden();
   await ac.click();
-  await expect(ac).toHaveText('Gizle');
+  await expect(cekmece).toBeVisible();
   await expect(ac).toHaveAttribute('aria-expanded', 'true');
+  await expect(cekmece.locator('h2')).toHaveText('Bütün akımlar');
+  await expect(cekmece.locator('.gk-grup-bas').first()).toContainText('Orta Çağ');
+  await expect(cekmece.locator('.gk-grup-bas').first()).toContainText(/\d+ \/ \d+ açık/);
   const satirlar = page.locator('[data-test="akim-dizin-satir"]');
   await expect(satirlar).toHaveCount(akimSayisi);
-  expect(await page.locator('a[data-test="akim-dizin-satir"]').count()).toBeGreaterThan(0);
-  await expect(page.locator('div[data-test="akim-dizin-satir"]').first()).toContainText(/Konu \d+.* açılır/);
-  for (const k of await page.locator('a[data-test="akim-dizin-satir"]').evaluateAll((l) => l.map((e) => e.getBoundingClientRect().height))) expect(k).toBeGreaterThanOrEqual(44);
+  await expect(satirlar.first()).toHaveClass(/secili/);
+  await expect(page.locator('.akim-dizin-satir.kilitli').first()).toContainText(/Konu \d+.* açılır/);
+  for (const k of await satirlar.evaluateAll((l) => l.map((e) => e.getBoundingClientRect().height))) expect(k).toBeGreaterThanOrEqual(44);
   expect(await page.evaluate(() => document.scrollingElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
-  const ilk = page.locator('a[data-test="akim-dizin-satir"]').first();
-  const ad = await ilk.locator('b').textContent();
-  await ilk.click();
+  // satır şeridi o akıma kaydırır (uygulamadaki gibi); salona "Salona gir" ile girilir
+  const ucuncu = satirlar.nth(2);
+  const ad = await ucuncu.locator('b').textContent();
+  await ucuncu.click();
+  await expect(cekmece).toBeHidden();
+  await expect(ac).toHaveAttribute('aria-expanded', 'false');
+  await expect(cark.locator('[data-cark-no]')).toHaveText(new RegExp(`^3 / \\d+, ${ad}$`));
+  // kapat düğmesi
+  await ac.click();
+  await cekmece.locator('[data-dizin-kapat]').click();
+  await expect(cekmece).toBeHidden();
+  await page.locator('[data-test="gk-gir"]').click();
   await expect(page).toHaveURL(/#\/akim\//);
   await expect(page.locator('.ust h1')).toHaveText(ad);
 });
