@@ -3,7 +3,7 @@
 // (bu dosyada ders kapısı açık). 390×844 (playwright.config.js).
 import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
-import { agiHazirla, ilerleme } from './ortak.js';
+import { agiHazirla, ilerleme, ayarAc } from './ortak.js';
 
 const kaynak = JSON.parse(readFileSync(new URL('../../data/ders_kaynaklari.json', import.meta.url), 'utf8'));
 const yuruyus = JSON.parse(readFileSync(new URL('../../data/yuruyus.json', import.meta.url), 'utf8')).eserler;
@@ -365,6 +365,7 @@ test('yedekle → geri yükle: ders ilerlemesi korunur', async ({ page, context 
   await expect.poll(async () => (await ilerleme(page)) !== null).toBe(true);
   expect((await ilerleme(page)).dersler ?? {}).toEqual({});
   page.once('dialog', (d) => d.accept());
+  await ayarAc(page, 'geri-yukle'); // SA2: açılır satırda
   await page.locator('#yedek-girdi').fill(yedek);
   await page.getByRole('button', { name: 'Geri yükle' }).click();
   await expect(page.locator('#geri-mesaj')).toContainText('Yedek yüklendi');

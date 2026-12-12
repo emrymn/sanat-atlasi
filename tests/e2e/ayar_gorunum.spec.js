@@ -1,7 +1,7 @@
 // İş 144–150: Tuval yüz odağı, hareket ve yazı seçimi, elle odak
 import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
-import { agiHazirla, ilerleme } from './ortak.js';
+import { agiHazirla, ilerleme, ayarAc } from './ortak.js';
 
 const kur = (context, ayarlar = {}, ek = {}) =>
   context.addInitScript(
@@ -24,6 +24,7 @@ test('İş 148/149: hareket ve yazı boyutu Ayarlar’dan seçilir, html’e yaz
   await page.getByRole('radio', { name: 'Büyük' }).check();
   await expect(html).toHaveAttribute('data-yazi', 'buyuk');
   expect(await okuma()).toBe('17px');
+  await ayarAc(page, 'hareket'); // SA2: Hareket açılır satırda
   await page.getByRole('radio', { name: 'Sade' }).check();
   await expect(html).toHaveAttribute('data-hareket', 'sade');
   await page.getByRole('radio', { name: 'Kapalı' }).check();
@@ -109,6 +110,7 @@ test('İş 171: ana ekranın resmi yürüyüş eseridir, eski elle seçim etkile
   const bolum = page.locator('[data-test="gunun-resimleri"]');
   await expect(bolum).toContainText('Ana ekranın resimleri');
   await expect(bolum.locator('textarea')).toHaveCount(0);
+  await ayarAc(page, 'gelismis'); // SA2: Gelişmiş kapalı bölüm
   await expect(bolum.locator('[data-test="gunun-resmi-ac"]')).toBeVisible();
 });
 
@@ -123,6 +125,7 @@ test('İş 159/161/171: yürüyüş eserleri sırayla açılır, ortalananlar ve
   await context.route(/data\/yuruyus\.json/, (r) => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(ikisi) }));
   await context.route(/data\/gorsel_odak_elle\.json/, (r) => r.fulfill({ status: 200, contentType: 'application/json', body: '{"surum":1,"odak":{}}' }));
   await page.goto('./#/ayarlar');
+  await ayarAc(page, 'gelismis');
   await page.locator('[data-test="gunun-resmi-ac"]').click();
   await expect(page.locator('.gor-resim')).toBeVisible();
   await expect(page.locator('.gor-yazi')).toContainText('ana ekran resmi 1 / 2');
@@ -182,6 +185,7 @@ test('İş 163: Ayarlar’da bu cihazdaki elle odaklar silinir', async ({ page, 
   const bolum = page.locator('[data-test="elle-odak"]');
   await expect(bolum).toContainText('1 tablonun');
   page.once('dialog', (d) => d.accept());
+  await ayarAc(page, 'gelismis');
   await page.locator('[data-test="elle-odak-temizle"]').click();
   await expect(page.locator('[data-test="elle-odak"]')).toHaveCount(0);
   expect(await page.evaluate(() => localStorage.getItem('sanat-atlasi:odak-elle'))).toBeNull();

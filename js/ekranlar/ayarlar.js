@@ -1,8 +1,9 @@
-// Ayarlar: günlük kart, tema, çevrimdışı görsel indirme, yedekle ve geri yükle.
+// Ayarlar: günlük kart, tema, çevrimdışı görsel indirme, yedekle ve geri yükle. SA2: görünüş uygulamanın Ayarlar'ı.
 import { GUNLUK_YENI_SINIRI } from '../leitner.js';
 import { gosterilenGorseller } from '../eserler.js';
 import { devasaAdresleri, devasaSuz, suzulduMu, telefonAdresleri, telefonToplamBayt, tahminiBayt } from '../gorsel.js';
-import { cihazdakiElleOdaklar, ELLE_ANAHTAR, cihazdakiGununResimleri, gununResmiKoy, gorselAdi } from '../gorsel.js';
+import { cihazdakiElleOdaklar, ELLE_ANAHTAR, cihazdakiGununResimleri, gununResmiKoy, gorselAdi, gorselUrl, secilenGorsel } from '../gorsel.js';
+import { hareketAz } from '../gecis.js';
 import { sanatciEserleri } from '../eserler.js';
 import { goruntuleyiciAc } from '../goruntuleyici.js';
 import { yedekCoz, yedekYarimOturum, TEMALAR, gelistiriciAc, gelistiriciKapat, kayitKilidiniAc, HAREKETLER, HAREKET_AD, YAZILAR, YAZI_AD } from '../depo.js';
@@ -17,7 +18,7 @@ import { yarimSil } from './pekistir.js';
 import { SURUM } from '../surum.js';
 import { egimVar, izinGerekli, egimIzni, izinVarMi } from '../egim.js';
 import { titret, tik } from '../titresim.js';
-import { ikon, pgDisk } from '../tasarim.js';
+import { ikon } from '../tasarim.js';
 import { kacis } from '../yardimci.js';
 import { vadeSayisi, yarinVade } from '../gecmis.js';
 import { rozetDestekli, rozetYaz, rozetIzni } from '../rozet.js';
@@ -32,14 +33,65 @@ import { telefondaOlanlar, kaliciSil, kaliciYaz, eskileriTasi, PARCA, defterOku,
 // İş 126 (Emre: "küçük resmi indiri kaldırabiliriz, bir işe yaramıyor"): "Görselleri çevrimdışı indir" (pekiştirme
 // görsellerinin 1280'likleri) kaldırıldı; görseller açıldıkça zaten önbelleğe girer, en büyük kopyalar ayrı indirilir.
 
+// ---------- SA2 · görünüş uygulamanın Ayarlar'ı ----------
+// Kaynak: nora-sanat NoraSanat/Ekranlar/Ben/BenAyarlari.swift, BenAraclari.swift, BenCevrimdisi.swift, AyarParcalari.swift
+// (Z3x, nora-sanat #64); tasarım Neon'un "Yön 2 · Kompakt fihrist ve yapışkan bölüm şeridi" (nora-sanat dalı
+// neon/ayarlar-tasarim, tasarim/ayarlar/yon-2.html; Emre seçti). Yedi grup, üstte yapışkan bölüm şeridi (dokununca
+// gruba kayar, kaydırdıkça seçili grup değişir); her grup tek kart, simgeli satırlar. Ayarların davranışı ve kayıt
+// alanları eskisi gibi: yalnız yerleşim ve görünüş değişti.
+const GRUPLAR = [
+  { id: 'gorunus', serit: 'Görünüş' },
+  { id: 'calisma', serit: 'Çalışma' },
+  { id: 'hatirlatma', serit: 'Hatırlatma' },
+  { id: 'cevrimdisi', serit: 'Çevrimdışı', baslik: 'Görseller ve çevrimdışı' },
+  { id: 'yedek', serit: 'Yedek' },
+  { id: 'hakkinda', serit: 'Hakkında' },
+  { id: 'gelismis', serit: 'Gelişmiş' },
+];
+
+// Satır simgeleri (yon-2.html'in 24'lük çizgi simgeleri, 1.6 kontur; AyarParcalari.swift AyarSimge)
+const SIMGE = {
+  tema: '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>',
+  renk: '<circle cx="12" cy="12" r="9"/><circle cx="9" cy="10" r="1"/><circle cx="15" cy="10" r="1"/><circle cx="12" cy="15" r="1"/>',
+  yazi: '<path d="M4 19 9 5l5 14"/><path d="M6 14h6"/><path d="M16 19v-7"/><path d="M14 14h4"/>',
+  hareket: '<path d="M3 12c3-5 6-5 9 0s6 5 9 0"/>',
+  egim: '<rect x="8" y="3" width="8" height="18" rx="2"/><path d="M4.5 8.5a7.5 7.5 0 0 0 0 7"/><path d="M19.5 8.5a7.5 7.5 0 0 1 0 7"/>',
+  kart: '<rect x="4" y="5" width="12" height="15" rx="2"/><path d="M8 3h10a2 2 0 0 1 2 2v12"/>',
+  tanis: '<circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/>',
+  titresim: '<path d="M6 8v8"/><path d="M18 8v8"/><rect x="9" y="5" width="6" height="14" rx="1.5"/>',
+  gunun: '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="m4 16 5-5 4 4 3-3 4 4"/>',
+  rozet: '<rect x="4" y="4" width="16" height="16" rx="4"/><circle class="ay-rozet-nokta" cx="18" cy="6" r="3"/>',
+  indir: '<path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/>',
+  muhur: '<circle cx="12" cy="9.5" r="5.5"/><path d="M9 14.2 7.5 21l4.5-2.5 4.5 2.5-1.5-6.8"/>',
+  kumSaati: '<path d="M7 3.5h10M7 20.5h10M8 3.5c0 4 4 5.5 4 8.5s-4 4.5-4 8.5M16 3.5c0 4-4 5.5-4 8.5s4 4.5 4 8.5"/>',
+  yildiz: '<path d="M12 3 14.4 9.6 21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4Z"/>',
+  bilgi: '<circle cx="12" cy="12" r="9"/><path d="M12 16v-4"/><path d="M12 8h.01"/>',
+  kitap: '<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>',
+  kod: '<path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/>',
+};
+const cizgi = (ic, boy, kalinlik, sinif = '') =>
+  `<svg${sinif ? ` class="${sinif}"` : ''} width="${boy}" height="${boy}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${kalinlik}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic}</svg>`;
+const simge = (ad) => `<span class="ay-simge" aria-hidden="true">${cizgi(SIMGE[ad], 17, 1.6)}</span>`;
+const OK = cizgi('<path d="m6 9 6 6 6-6"/>', 16, 1.8, 'ay-ok');
+const ILERI = cizgi('<path d="m9 18 6-6-6-6"/>', 16, 1.8, 'ay-ok');
+
+// `.satir-govde`: ad 15 px, alt yazı 12.5/17.5 px --ink-2 (alt HTML olabilir)
+const govde = (ad, alt = '') => `<span class="ay-govde"><b class="ay-ad">${ad}</b>${alt ? `<small class="ay-alt">${alt}</small>` : ''}</span>`;
+// `.satir`: simge, ad + alt yazı, sağda denetim
+const satir = (s, ad, alt, sag = '', oz = '') => `<div class="ay-satir"${oz}>${s ? simge(s) : ''}${govde(ad, alt)}${sag}</div>`;
+// Simgeli anahtar satırı: bütün satır dokunulabilir (label), anahtar sitenin onay kutusu
+const anahtarSatiri = (s, ad, alt, girdi) => `<label class="ay-satir ay-anahtarli">${s ? simge(s) : ''}${govde(ad, alt)}${girdi}</label>`;
+// `.satir-btn` + `.cekmece`: dokununca altında açılan satır (sağda değer ve dönen ok); `tam`: çekmece simgenin altından başlar
+const acilir = (anahtar, s, ad, alt, deger, icerik, { tam = false, oz = '' } = {}) =>
+  `<details class="ay-acilir" data-ay-acilir="${anahtar}"${oz}><summary class="ay-satir">${simge(s)}${govde(ad, alt)}${deger ? `<span class="ay-deger">${deger}</span>` : ''}${OK}</summary><div class="ay-cekmece${tam ? ' tam' : ''}">${icerik}</div></details>`;
+
 // İ5: bildirilen görseller; JSON olarak kopyalanır (bir Claude oturumuna verilip gorsel_kararlari.json'a işletilir)
 function bildirimBolumu() {
   const b = d.ilerleme.bildirimler || [];
   const ilk = b.slice(0, 8);
-  return `<div class="ayar" data-test="bildirimler"><b>Bildirdiğim görseller</b>
-        <p>${b.length ? `${b.length} bildirim. Bildirilen görseller ve eserler pekiştirmede çıkmaz. Listeyi kopyalayıp bir Claude oturumuna ver; görsel kararlarına işlensin.` : 'Henüz bildirdiğin görsel yok. Eser görüntüleyicide ya da cevap yaprağında “⋯” ile bildirebilirsin.'}</p>
-        ${ilk.length ? `<ul class="bildir-liste">${ilk.map((x) => `<li>${kacis(x.baslik || x.a)}<small>${kacis(x.neden)} · ${kacis(x.t)}</small></li>`).join('')}${b.length > ilk.length ? `<li><small>ve ${b.length - ilk.length} bildirim daha</small></li>` : ''}</ul>` : ''}
-        ${b.length ? '<button class="dugme" type="button" data-bildirim-kopyala>JSON olarak kopyala</button> <button class="dugme" type="button" data-bildirim-temizle>Listeyi temizle</button>' : ''}
+  return `<div class="ay-arac" data-test="bildirimler">${govde('Bildirdiğim görseller', b.length ? `${b.length} bildirim. Bildirilen görseller ve eserler pekiştirmede çıkmaz. Listeyi kopyalayıp bir Claude oturumuna ver; görsel kararlarına işlensin.` : 'Henüz bildirdiğin görsel yok. Eser görüntüleyicide ya da cevap yaprağında “⋯” ile bildirebilirsin.')}
+        ${ilk.length ? `<ul class="ay-mini-liste">${ilk.map((x) => `<li>${kacis(x.baslik || x.a)}<small>${kacis(x.neden)} · ${kacis(x.t)}</small></li>`).join('')}${b.length > ilk.length ? `<li><small>ve ${b.length - ilk.length} bildirim daha</small></li>` : ''}</ul>` : ''}
+        ${b.length ? '<div class="ay-eylemler"><button class="ay-cam" type="button" data-bildirim-kopyala>JSON olarak kopyala</button><button class="ay-cam tehlike" type="button" data-bildirim-temizle>Listeyi temizle</button></div>' : ''}
         <textarea id="bildirim-cikti" readonly hidden aria-label="Bildirim listesi"></textarea>
         <p class="mesaj" id="bildirim-mesaj" aria-live="polite"></p>
       </div>`;
@@ -53,20 +105,66 @@ export function rozetiGuncelle(kapaniyor = false) {
   return rozetYaz(n);
 }
 
-// 1.77.0 · Gündüz rengi: günün resminden (otomatik) ya da hazır pigment paletleri; seçmek temayı Gündüz yapar
+// 1.77.0 · Gündüz rengi: günün resminden (otomatik) ya da hazır pigment paletleri; seçmek temayı Gündüz yapar.
+// SA2: pul, köşegenle ikiye bölünmüş band ve altın (uygulamanın `renkOrnegi`'si)
 function renkOrnegi(secim) {
   const p = gunduzOrnekPaleti(secim);
-  if (!p) return '<i class="renk-ornek notr" aria-hidden="true"></i>';
-  return `<i class="renk-ornek" aria-hidden="true" style="background:linear-gradient(135deg, ${p.band} 0 50%, ${p.altin} 50% 100%);box-shadow:0 0 0 2px ${p.surface}, 0 0 0 3px ${p.border}"></i>`;
+  if (!p) return '<i class="ay-pul notr" aria-hidden="true"></i>';
+  return `<i class="ay-pul" aria-hidden="true" style="background:linear-gradient(135deg, ${p.band} 0 50%, ${p.altin} 50% 100%)"></i>`;
 }
-function gunduzRengiBolumu(a) {
+const renkAdi = (a) => GUNDUZ_RENK_AD[a.gunduzRenk || VARSAYILAN_GUNDUZ_RENGI] || GUNDUZ_RENK_AD[VARSAYILAN_GUNDUZ_RENGI];
+const renkDegeri = (a) => `${renkOrnegi(a.gunduzRenk || VARSAYILAN_GUNDUZ_RENGI)}<span>${kacis(renkAdi(a))}</span>`;
+function gunduzRengiSatiri(a) {
   const secili = a.gunduzRenk || VARSAYILAN_GUNDUZ_RENGI;
-  return `<div class="ayar"><b id="gunduz-renk-etiket">Gündüz rengi</b>
-        <div class="parcali gunduz-renkleri" role="radiogroup" aria-labelledby="gunduz-renk-etiket" data-test="ayar-gunduz-renk">
+  return acilir(
+    'renk',
+    'renk',
+    '<span id="gunduz-renk-etiket">Gündüz rengi</span>',
+    'Gündüz temasının boya paleti',
+    `<span class="ay-renk-deger" data-ay-renk-deger>${renkDegeri(a)}</span>`,
+    `<div class="ay-renkler" role="radiogroup" aria-labelledby="gunduz-renk-etiket" data-test="ayar-gunduz-renk">
           ${GUNDUZ_RENKLERI.map((r) => `<label><input type="radio" name="gunduzRenk" value="${r}" ${secili === r ? 'checked' : ''}><span>${renkOrnegi(r)}${GUNDUZ_RENK_AD[r]}</span></label>`).join('')}
         </div>
-        <p>Gündüz temasında zemin, kartlar, sekme çubuğu ve çarkın rengi. Günün resmi: renkler her gün o günün tablosundan seçilir. Nötr kâğıt: eski sade Gündüz.</p>
-      </div>`;
+        <p class="ay-cekmece-not">Gündüz temasında zemin, kartlar, sekme çubuğu ve çarkın rengi. Günün resmi: renkler her gün o günün tablosundan seçilir. Nötr kâğıt: eski sade Gündüz. Bir renk seçince tema Gündüz’e geçer.</p>`,
+  );
+}
+
+// `.mini-parcali`: satır içi seçenekler (sitenin radyoları; seçili --ink zemin)
+const miniParcali = (ad, ad_id, ad_test, liste, adlar, secili) =>
+  `<div class="ay-mini" role="radiogroup" aria-labelledby="${ad_id}"${ad_test ? ` data-test="${ad_test}"` : ''}>${liste.map((t) => `<label><input type="radio" name="${ad}" value="${t}" ${secili === t ? 'checked' : ''}><span>${adlar[t]}</span></label>`).join('')}</div>`;
+
+// Hareket seçenekleri: ad ve kısa açıklama (uygulamanın AyarYazilari.hareketler'i)
+const HAREKET_ACIKLAMA = {
+  tam: 'Bütün geçişler ve süs hareketleri',
+  sade: 'Sayfa geçişleri ve cevap anı kalır; dönen, nefes alan, parlayan süsler durur',
+  kapali: 'Hiçbir şey hareket etmez',
+};
+
+// Görünüş kartının üstündeki canlı önizleme (uygulamanın AyarOnizlemesi'si): Arnolfini Portresi, Bodoni başlık,
+// Newsreader okuma metni. Tema, Gündüz rengi ve yazı boyu sayfanın kendisinden gelir; eğim açık ve hareket Tam ise
+// tablo yavaşça nefes alır.
+const onizlemeDurumu = (a) => `${a.tema === 'gunduz' ? renkAdi(a) : 'Gece'} · ${YAZI_AD[a.yazi] || YAZI_AD.standart}`;
+function onizleme(a) {
+  return `<div class="ay-onizleme${a.egim !== false ? ' nefes' : ''}" data-test="ayar-onizleme" aria-label="Önizleme, ${onizlemeDurumu(a)}">
+          <div class="ay-onizleme-resim" data-ay-onizleme-resim aria-hidden="true"></div>
+          <div class="ay-onizleme-metin">
+            <div class="ay-onizleme-ust"><span>Önizleme</span><span data-ay-durum>${onizlemeDurumu(a)}</span></div>
+            <b class="ay-onizleme-baslik">Arnolfini Portresi</b>
+            <p class="ay-onizleme-okuma">Arka duvardaki dışbükey aynada odanın eşiğinden bakan iki tanık seçilir.</p>
+          </div>
+        </div>`;
+}
+async function onizlemeResmi() {
+  const kutu = ekran.querySelector('[data-ay-onizleme-resim]');
+  const s = d.harita && d.harita.get('jan-van-eyck');
+  if (!kutu || !s) return;
+  try {
+    const e = (await sanatciEserleri(s)).find((x) => /arnolfini/i.test(x.baslik || ''));
+    const g = e && secilenGorsel(e, kotuler());
+    if (g && kutu.isConnected) kutu.innerHTML = `<img src="${kacis(gorselUrl(g, 400))}" alt="" decoding="async">`;
+  } catch {
+    /* önizlemenin resmi yoksa boş kutu */
+  }
 }
 
 // "bugün", "dün", "3 gün önce" (SA1)
@@ -75,102 +173,290 @@ function sonYedekYazisi(t) {
   return n <= 0 ? 'bugün' : n === 1 ? 'dün' : `${n} gün önce`;
 }
 
+// "2026-11-22…" → "22 Kasım" (bugünse "bugün", başka yılsa yılıyla; uygulamanın AyarYazilari.tarih'i)
+const AYLAR = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+function tarihYazisi(iso) {
+  const t = String(iso || '').slice(0, 10);
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(t);
+  if (!m) return t;
+  if (t === bugun()) return 'bugün';
+  return `${Number(m[3])} ${AYLAR[Number(m[2]) - 1]}${m[1] !== bugun().slice(0, 4) ? ` ${m[1]}` : ''}`;
+}
+
+// A2 (SA1): geliştirici modu açıkken en üstte durum kartı ve "Modu kapat"
+function gelistiriciKarti() {
+  const g = d.ilerleme.gelistirici;
+  if (!g) return '';
+  return `<div class="ay-gelistirici" data-test="gelistirici-karti">
+      ${simge('kod')}
+      <div class="ay-gelistirici-metin">
+        <div class="ay-gelistirici-bas"><b>Geliştirici modu açık</b><span class="deneme-isaret">DENEME</span></div>
+        <p>${g.tarih ? `Açılış: ${kacis(tarihYazisi(g.tarih))}. ` : ''}Bütün konular ve sanatçılar açık; bu sırada çözdüklerin sayılmaz. Kapatınca önceki ilerlemen geri gelir.</p>
+        <button class="ay-cam" type="button" data-gelistirici-kapat data-test="gelistirici-kapat">Modu kapat</button>
+      </div>
+    </div>`;
+}
+
+function grup(g, icerik) {
+  return `<section class="ay-grup" id="ay-${g.id}" data-ay-grup="${g.id}" aria-labelledby="ay-b-${g.id}">
+      <h2 class="ay-baslik" id="ay-b-${g.id}">${g.baslik || g.serit}</h2>
+      ${icerik}
+    </section>`;
+}
+
+function gorunusGrubu(a) {
+  const egimYazi = egimVar() ? 'Tuval’de ışık ve duvar sallantısı' : 'Bu tarayıcı hareket algılayıcısını desteklemiyor.';
+  return `<div class="ay-kart">
+        ${onizleme(a)}
+        ${satir('tema', '<span id="tema-etiket">Tema</span>', 'Kömür gece ya da sıcak kâğıt', miniParcali('tema', 'tema-etiket', '', TEMALAR, TEMA_AD, a.tema))}
+        <div class="ay-ayrac">${gunduzRengiSatiri(a)}</div>
+        <div class="ay-ayrac">${satir('yazi', '<span id="yazi-etiket">Yazı boyutu</span>', 'Okuma ve açıklama boyu', miniParcali('yazi', 'yazi-etiket', 'ayar-yazi', YAZILAR, YAZI_AD, a.yazi))}</div>
+        <div class="ay-ayrac">${acilir(
+          'hareket',
+          'hareket',
+          '<span id="hareket-etiket">Hareket</span>',
+          'Geçişler ve süs hareketleri',
+          `<span data-ay-hareket-deger>${HAREKET_AD[a.hareket] || HAREKET_AD.tam}</span>`,
+          `<div class="ay-secenekler" role="radiogroup" aria-labelledby="hareket-etiket" data-test="ayar-hareket">
+            ${HAREKETLER.map((t) => `<label class="ay-secenek"><input type="radio" name="hareket" value="${t}" ${a.hareket === t ? 'checked' : ''}><span class="ay-secenek-yazi"><b>${HAREKET_AD[t]}</b><small>${HAREKET_ACIKLAMA[t]}</small></span><i class="ay-tik" aria-hidden="true"></i></label>`).join('')}
+          </div>`,
+        )}</div>
+        <div class="ay-ayrac">
+          ${anahtarSatiri('egim', 'Eğince tablo oynasın', egimYazi, `<input class="anahtar" type="checkbox" role="switch" data-ayar-egim ${a.egim !== false ? 'checked' : ''} ${egimVar() ? '' : 'disabled'} aria-label="Telefonu eğince tablo oynasın">`)}
+          <div class="ay-ek">
+            <button class="ay-cam" type="button" data-egim-izin data-test="egim-izin" hidden>${ikon('hareket', 16, 1.6)} Hareket iznini ver</button>
+            <p class="mesaj" id="egim-mesaj" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+      ${egimVar() ? `<p class="ay-dipnot">Telefonu sağa sola çevirdikçe Tuval’deki günün tablosu hafifçe döner, ışık üstünden kayar; sergi duvarında ve Koleksiyonum’da tablolar ipinden sallanır, Atölye’deki deste yelpaze açılır.${izinGerekli() ? ' iPhone hareket izni ister ve uygulama kapanınca çoğu zaman unutur: o zaman Tuval’deki ya da buradaki düğmeyle yeniden ver.' : ''}</p>` : ''}`;
+}
+
+function calismaGrubu(a) {
+  return `<div class="ay-kart">
+        ${satir(
+          'kart',
+          '<span id="kart-etiket">Günlük kart sayısı</span>',
+          `Günde en çok ${GUNLUK_YENI_SINIRI} yeni sanatçı`,
+          `<div class="ay-adim" role="group" aria-labelledby="kart-etiket">
+            <button class="ay-adim-btn" type="button" data-kart="-5" aria-label="Azalt">−</button>
+            <output data-test="gunluk-kart">${a.gunlukKart}</output>
+            <button class="ay-adim-btn" type="button" data-kart="5" aria-label="Artır">+</button>
+          </div>`,
+        )}
+        <div class="ay-ayrac">${anahtarSatiri('tanis', 'Yeni sanatçıyla önce tanış', 'İlk sorudan önce 3 eser ve “Nasıl tanırım?” notu', `<input class="anahtar" type="checkbox" role="switch" data-ayar-tanisma ${a.tanisma !== false ? 'checked' : ''} aria-label="Yeni sanatçıyla önce tanış">`)}</div>
+        <div class="ay-ayrac">
+          ${anahtarSatiri('titresim', 'Titreşim', 'Cevaba dokununca hafif dokunuş', `<input class="anahtar" type="checkbox" role="switch" data-ayar-titresim data-test="ayar-titresim" ${a.titresim !== false ? 'checked' : ''} aria-label="Titreşim">`)}
+          <div class="ay-ek"><button class="ay-cam" type="button" data-titresim-dene data-test="titresim-dene">${tik(true)}Titreşimi dene</button></div>
+        </div>
+        <div class="ay-ayrac">
+          ${satir('gunun', 'Günün sanatçısı', `<span data-gunun-ad data-test="gunun-ad">${kacis(gununAdi())}</span>`, '<button class="ay-cam" type="button" data-gunun-degistir data-test="gunun-degistir" aria-label="Başka bir sanatçı getir">Değiştir</button>')}
+          <div class="ay-ek"><p class="mesaj" id="gunun-mesaj" aria-live="polite"></p></div>
+        </div>
+      </div>
+      <p class="ay-dipnot">Bir pekiştirme turundaki kart sayısı; yeni sanatçılar günde en çok ${GUNLUK_YENI_SINIRI}. Günün sanatçısını değiştirince gün boyunca o kalır, yarın yenisi kendiliğinden gelir. Titreşim iPhone’da iOS 18 ve sonrası ister (Ayarlar → Sesler ve Dokunuş → Sistem Dokunuşları açık olmalı); Android’de doğruda bir, yanlışta iki kez titrer.</p>`;
+}
+
+function hatirlatmaGrubu(a) {
+  const var_ = rozetDestekli();
+  return `<div class="ay-kart">
+        ${anahtarSatiri('rozet', 'Simge rozeti', var_ ? 'Ana ekranda bekleyen sayı' : 'Bu tarayıcı desteklemiyor', `<input class="anahtar" type="checkbox" role="switch" data-ayar-rozet ${a.rozet ? 'checked' : ''} ${var_ ? '' : 'disabled'} aria-label="Simge rozeti">`)}
+        <div class="ay-ek"><p class="mesaj" id="rozet-mesaj" aria-live="polite"></p></div>
+      </div>
+      <p class="ay-dipnot">${var_ ? 'Ana ekrandaki Atlas simgesinde tekrarı gelen sanatçı sayısı görünür. İzin ister; sayı uygulama kapanırken yarının sayısına ayarlanır.' : 'Simge rozeti için iOS 16.4+ ana ekran uygulaması gerekir.'}</p>`;
+}
+
+function cevrimdisiGrubu() {
+  if (!telefonAdresleri().length) return `<div class="ay-kart">${satir('indir', 'En büyük kopyalar', 'İndirilecek görsel yok')}</div>`;
+  return `<div data-test="devasa-indir">
+        <div class="ay-kart">
+          ${satir('indir', 'En büyük kopyalar', '<span id="devasa-ozet">Hesaplanıyor…</span>', '<span class="ay-deger pirinc" id="devasa-yuzde"></span>')}
+          <div class="ay-blok">
+            <progress class="ay-ilerleme" id="devasa-cubuk" max="1" value="0" aria-label="İndirme"></progress>
+            <div class="ay-eylemler">
+              <button class="ay-cam" type="button" data-devasa-indir>İndir</button>
+              <button class="ay-cam" type="button" data-devasa-durdur hidden>Durdur</button>
+              <button class="ay-cam tehlike" type="button" data-devasa-sil hidden>Telefondan sil</button>
+            </div>
+            <p class="mesaj" id="devasa-mesaj" aria-live="polite"></p>
+          </div>
+        </div>
+        <p class="ay-dipnot" id="devasa-bilgi">Hesaplanıyor…</p>
+      </div>`;
+}
+
+function yedekGrubu() {
+  return `<div data-test="yedek">
+        <div class="ay-kart">
+          ${satir('muhur', 'İlerleme yedeği', `<span data-test="son-yedek">${d.ilerleme.sonYedek ? `Son yedek: ${kacis(sonYedekYazisi(d.ilerleme.sonYedek))}.` : 'Henüz dosya yedeği yok.'}</span>`)}
+          <div class="ay-blok ust-yok">
+            <div class="ay-eylemler">
+              <button class="ay-birincil" type="button" data-yedek-dosya data-test="yedek-dosya">Dosya olarak kaydet</button>
+              <button class="ay-cam" type="button" data-yedekle data-test="yedek-pano">Metni panoya kopyala</button>
+            </div>
+            <textarea id="yedek-cikti" readonly hidden aria-label="Yedek metni"></textarea>
+            <p class="mesaj" id="yedek-mesaj" aria-live="polite"></p>
+          </div>
+          <div class="ay-ayrac">${acilir(
+            'geri-yukle',
+            'kumSaati',
+            'Yedeği geri yükle',
+            'Aldığın yedeğin metnini yapıştır',
+            '',
+            `<textarea id="yedek-girdi" aria-label="Geri yüklenecek yedek" placeholder='{"uygulama":"sanat-atlasi", …}'></textarea>
+            <div class="ay-eylemler"><button class="ay-cam" type="button" data-geri-yukle>Geri yükle</button></div>
+            <p class="mesaj" id="geri-mesaj" aria-live="polite"></p>`,
+            { tam: true },
+          )}</div>
+        </div>
+        <p class="ay-dipnot">İlerlemen bir dosyaya kaydedilir; iPhone’da açılan pencerede “Dosyalar’a Kaydet”i seç. Geri yüklenen yedek mevcut ilerlemenin yerine geçer.</p>
+      </div>`;
+}
+
+function hakkindaGrubu() {
+  const son = YENILIKLER[0] ? YENILIKLER[0].surum.replace(/\.0$/, '') : '';
+  return `<div class="ay-kart">
+        <button class="ay-satir ay-satir-dugme" type="button" data-yenilikler-ac data-test="yenilikler-ac">${simge('yildiz')}${govde('Yenilikler', 'Sürüm notları ve son eklenenler')}${son ? `<span class="ay-deger pirinc">${son}</span>` : ''}${ILERI}</button>
+        <div class="ay-ayrac" data-test="surum-denetle">
+          ${satir('bilgi', 'Sürüm', `Bu cihazda ${SURUM}`, '<button class="ay-cam" type="button" data-surum-denetle aria-label="Yeni sürüm var mı? Denetle">Denetle</button>')}
+          <div class="ay-ek"><p class="mesaj" id="surum-mesaj" aria-live="polite"></p></div>
+        </div>
+        <div class="ay-ayrac">${satir('kitap', 'Kaynaklar', 'Görseller: Wikimedia Commons, müze açık erişim koleksiyonları ve WikiArt · Eser listeleri: Wikidata')}</div>
+      </div>
+      <dialog class="ay-yaprak" data-yenilik-yaprak aria-labelledby="ay-yenilik-baslik">
+        <div class="ay-yaprak-bas">
+          <h2 id="ay-yenilik-baslik">Yenilikler</h2>
+          <button class="ay-yaprak-kapat" type="button" data-yaprak-kapat aria-label="Kapat">${cizgi('<path d="M18 6 6 18M6 6l12 12"/>', 18, 1.8)}</button>
+        </div>
+        <ul class="ay-yenilikler" data-test="yenilikler">${YENILIKLER.map((x) => `<li><b>${kacis(x.surum.replace(/\.0$/, ''))}</b><span class="ay-gizli"> · </span>${kacis(x.metin)}</li>`).join('')}</ul>
+      </dialog>`;
+}
+
+function gelismisGrubu() {
+  return `<div class="ay-kart">${acilir(
+    'gelismis',
+    'kod',
+    'Geliştirici ve bakım',
+    'Geliştirici modu, günlük, odaklar, bildirimler',
+    '',
+    `<label class="ay-arac ay-anahtarli">${govde('Geliştirici modu', 'Bütün konular, sanatçılar ve harita bölümleri açılır. Kapatınca açmadan önceki ilerlemen olduğu gibi geri gelir; mod açıkken çözdüklerin sayılmaz.')}
+          <input class="anahtar" type="checkbox" role="switch" data-ayar-gelistirici ${d.ilerleme.gelistirici ? 'checked' : ''} aria-label="Geliştirici modu"></label>
+        <p class="mesaj" id="gelistirici-mesaj" aria-live="polite"></p>
+        ${hataBolumu()}
+        ${bildirimBolumu()}
+        ${elleOdakBolumu()}
+        ${gununResmiBolumu()}`,
+    { tam: true, oz: ' data-test="gelismis"' },
+  )}</div>`;
+}
+
 export function ayarlarSayfasi() {
   const a = d.ilerleme.ayarlar;
   gununRengi();
-  ciz(`${ust('Ayarlar', '#/ilerleme')}
-    <div>
-      <div class="ayar"><b id="kart-etiket">Günlük kart sayısı</b>
-        <div class="adimlayici" role="group" aria-labelledby="kart-etiket">
-          <button class="dugme" type="button" data-kart="-5" aria-label="Azalt">−</button>
-          <output data-test="gunluk-kart">${a.gunlukKart}</output>
-          <button class="dugme" type="button" data-kart="5" aria-label="Artır">+</button>
-        </div>
-        <p>Bir pekiştirme turundaki kart sayısı. Günde en fazla ${GUNLUK_YENI_SINIRI} yeni sanatçı eklenir.</p>
-      </div>
-      <div class="ayar"><b id="tema-etiket">Tema</b>
-        <div class="parcali" role="radiogroup" aria-labelledby="tema-etiket">
-          ${TEMALAR.map((t) => `<label><input type="radio" name="tema" value="${t}" ${a.tema === t ? 'checked' : ''}><span>${TEMA_AD[t]}</span></label>`).join('')}
-        </div>
-      </div>
-      ${gunduzRengiBolumu(a)}
-      <div class="ayar"><b id="yazi-etiket">Yazı boyutu</b>
-        <div class="parcali" role="radiogroup" aria-labelledby="yazi-etiket" data-test="ayar-yazi">
-          ${YAZILAR.map((t) => `<label><input type="radio" name="yazi" value="${t}" ${a.yazi === t ? 'checked' : ''}><span>${YAZI_AD[t]}</span></label>`).join('')}
-        </div>
-        <p>Büyük: okuma metinleri, açıklamalar ve küçük yazılar bir boy büyür.</p>
-      </div>
-      <div class="ayar"><b id="hareket-etiket">Hareket</b>
-        <div class="parcali" role="radiogroup" aria-labelledby="hareket-etiket" data-test="ayar-hareket">
-          ${HAREKETLER.map((t) => `<label><input type="radio" name="hareket" value="${t}" ${a.hareket === t ? 'checked' : ''}><span>${HAREKET_AD[t]}</span></label>`).join('')}
-        </div>
-        <p>Sade: sayfa geçişleri ve cevap anı kalır; sürekli dönen, nefes alan, parlayan süs hareketleri durur. Kapalı: hiçbir şey hareket etmez.</p>
-      </div>
-      <div class="ayar"><label class="konu"><span class="metin"><b>Yeni sanatçıyla önce tanış</b><small>Bir sanatçı ilk kez sorulmadan önce en bilinen 3 eseri ve “Nasıl tanırım?” notu gösterilir.</small></span>
-        <input class="anahtar" type="checkbox" role="switch" data-ayar-tanisma ${a.tanisma !== false ? 'checked' : ''} aria-label="Yeni sanatçıyla önce tanış"></label></div>
-      <div class="ayar"><label class="konu"><span class="metin"><b>Simge rozeti</b><small>${rozetDestekli() ? 'Ana ekrandaki Atlas simgesinde tekrarı gelen sanatçı sayısı görünür. İzin ister; sayı uygulama kapanırken yarının sayısına ayarlanır.' : 'Bu tarayıcı simge rozetini desteklemiyor (iOS 16.4+ ana ekran uygulaması gerekir).'}</small></span>
-        <input class="anahtar" type="checkbox" role="switch" data-ayar-rozet ${a.rozet ? 'checked' : ''} ${rozetDestekli() ? '' : 'disabled'} aria-label="Simge rozeti"></label>
-        <p class="mesaj" id="rozet-mesaj" aria-live="polite"></p></div>
-      <div class="ayar"><label class="konu"><span class="metin"><b>Titreşim</b><small>Cevaba dokununca telefon hafifçe titrer. iPhone’da iOS 18 ve sonrası gerekir; Ayarlar → Sesler ve Dokunuş → Sistem Dokunuşları açık olmalı. Android’de doğruda bir, yanlışta iki kez titrer.</small></span>
-        <input class="anahtar" type="checkbox" role="switch" data-ayar-titresim data-test="ayar-titresim" ${a.titresim !== false ? 'checked' : ''} aria-label="Titreşim"></label>
-        <button class="dugme ince" type="button" data-titresim-dene data-test="titresim-dene">${tik(true)}Titreşimi dene</button></div>
-      <div class="ayar"><label class="konu"><span class="metin"><b>Telefonu eğince tablo oynasın</b><small>${egimVar() ? 'Tuval’deki günün tablosu telefonu sağa sola çevirdikçe, öne arkaya eğdikçe hafifçe döner, ışık üstünden kayar; sergi duvarında ve Koleksiyonum’da tablolar ipinden sallanır, Atölye’deki deste yelpaze açılır.' + (izinGerekli() ? ' iPhone hareket izni ister ve uygulama kapanınca çoğu zaman unutur: o zaman Tuval’deki ya da buradaki düğmeyle yeniden ver.' : '') : 'Bu tarayıcı hareket algılayıcısını desteklemiyor.'}</small></span>
-        <input class="anahtar" type="checkbox" role="switch" data-ayar-egim ${a.egim !== false ? 'checked' : ''} ${egimVar() ? '' : 'disabled'} aria-label="Telefonu eğince tablo oynasın"></label>
-        <button class="dugme ince" type="button" data-egim-izin data-test="egim-izin" hidden>${ikon('hareket', 18, 1.6)} Hareket iznini ver</button>
-        <p class="mesaj" id="egim-mesaj" aria-live="polite"></p></div>
-      <div class="ayar"><b>Günün sanatçısı</b>
-        <p>Bugün: <span data-gunun-ad data-test="gunun-ad">${kacis(gununAdi())}</span>. Başka biriyle değiştirebilirsin; gün boyunca o kalır, yarın yeni sanatçı kendiliğinden gelir.</p>
-        <button class="dugme ince" type="button" data-gunun-degistir data-test="gunun-degistir">Başka bir sanatçı getir</button>
-        <p class="mesaj" id="gunun-mesaj" aria-live="polite"></p>
-      </div>
-      ${telefonAdresleri().length ? `<div class="ayar" data-test="devasa-indir"><b>En büyük kopyaları telefona indir</b>
-        <p id="devasa-bilgi">Hesaplanıyor…</p>
-        <button class="dugme" type="button" data-devasa-indir>İndir</button>
-        <button class="dugme ince" type="button" data-devasa-durdur hidden>Durdur</button>
-        <button class="dugme ince" type="button" data-devasa-sil hidden>Telefondan sil</button>
-        <progress id="devasa-cubuk" max="1" value="0" hidden></progress>
-        <p class="mesaj" id="devasa-mesaj" aria-live="polite"></p>
-      </div>` : ''}
-      <div class="ayar" data-test="yedek"><b>Yedekle</b>
-        <p>İlerlemen bir dosyaya kaydedilir; iPhone’da açılan pencerede “Dosyalar’a Kaydet”i seç. <span data-test="son-yedek">${d.ilerleme.sonYedek ? `Son yedek: ${kacis(sonYedekYazisi(d.ilerleme.sonYedek))}.` : 'Henüz dosya yedeği yok.'}</span></p>
-        <button class="dugme" type="button" data-yedek-dosya data-test="yedek-dosya">${pgDisk('muhur', 'okra')}Dosya olarak kaydet</button>
-        <button class="dugme ince" type="button" data-yedekle data-test="yedek-pano">Metni panoya kopyala</button>
-        <textarea id="yedek-cikti" readonly hidden aria-label="Yedek metni"></textarea>
-        <p class="mesaj" id="yedek-mesaj" aria-live="polite"></p>
-      </div>
-      <div class="ayar"><b>Yedeği geri yükle</b>
-        <p>Daha önce aldığın yedeği buraya yapıştır. Mevcut ilerlemenin yerine geçer.</p>
-        <textarea id="yedek-girdi" aria-label="Geri yüklenecek yedek" placeholder='{"uygulama":"sanat-atlasi", …}'></textarea>
-        <button class="dugme" type="button" data-geri-yukle>${pgDisk('kum-saati', 'umbra')}Geri yükle</button>
-        <p class="mesaj" id="geri-mesaj" aria-live="polite"></p>
-      </div>
-      ${bildirimBolumu()}
-      ${hataBolumu()}
-      <div class="ayar"><label class="konu"><span class="metin"><b>Geliştirici modu</b><small>Bütün konular, sanatçılar ve harita bölümleri açılır. Kapatınca açmadan önceki ilerlemen olduğu gibi geri gelir; mod açıkken çözdüklerin sayılmaz.</small></span>
-        <input class="anahtar" type="checkbox" role="switch" data-ayar-gelistirici ${d.ilerleme.gelistirici ? 'checked' : ''} aria-label="Geliştirici modu"></label>
-        <p class="mesaj" id="gelistirici-mesaj" aria-live="polite"></p></div>
-      ${gununResmiBolumu()}
-      ${elleOdakBolumu()}
-      <div class="ayar" data-test="surum-denetle"><b>Sürüm</b>
-        <p>Bu cihazda ${SURUM}. Yeni sürüm kendiliğinden gelmezse buradan denetle.</p>
-        <button class="dugme ince" type="button" data-surum-denetle>Yeni sürüm var mı?</button>
-        <p class="mesaj" id="surum-mesaj" aria-live="polite"></p>
-      </div>
-      <div class="ayar"><b>Yenilikler</b>
-        <ul class="yenilik-liste" data-test="yenilikler">${YENILIKLER.map((x) => `<li>${kacis(yenilikYazisi(x))}</li>`).join('')}</ul>
-      </div>
+  const icerik = { gorunus: gorunusGrubu(a), calisma: calismaGrubu(a), hatirlatma: hatirlatmaGrubu(a), cevrimdisi: cevrimdisiGrubu(), yedek: yedekGrubu(), hakkinda: hakkindaGrubu(), gelismis: gelismisGrubu() };
+  ciz(`<div class="ayarlar">
+    ${ust('Ayarlar', '#/ilerleme', { sag: `<span class="ay-surum" aria-label="Sürüm ${SURUM}">${SURUM}</span>` })}
+    <div data-ay-gelistirici-yeri>${gelistiriciKarti()}</div>
+    <div class="ay-serit-sar" data-ay-serit-sar>
+      <nav class="ay-serit" data-ay-serit aria-label="Bölümler">
+        ${GRUPLAR.map((g, i) => `<button class="ay-sekme" type="button" data-ay-git="${g.id}"${i ? '' : ' aria-current="true"'}>${g.serit}</button>`).join('')}
+      </nav>
     </div>
-    <p class="alt-not">Sanat Atlası ${SURUM} · Görseller: Wikimedia Commons, müze açık erişim koleksiyonları ve WikiArt · Eser listeleri: Wikidata</p>`);
+    ${GRUPLAR.map((g) => grup(g, icerik[g.id])).join('')}
+  </div>`);
+  seritKur();
+  onizlemeResmi();
   devasaBilgisi();
   egimIzinDugmesi();
+}
+
+// ---------- Yapışkan bölüm şeridi ----------
+// Kaydırma gözcüsü: başlığı şeridin altına varmış son grup seçilidir. Sayfanın sonunda tepeye varamayan kısa gruplar
+// için dokunulan grup ekrandaysa seçili kalır, değilse ekranda başlığı görünen son grup (BenAyarlari.swift casus()).
+// Dokununca 0,7 sn kilitli: kayma sürerken seçim oynamasın.
+let seritKaldir = null;
+let seritKilit = 0;
+function seritKur() {
+  seritKaldir?.();
+  const sar = ekran.querySelector('[data-ay-serit-sar]');
+  if (!sar) return;
+  const serit = sar.querySelector('[data-ay-serit]');
+  const gruplar = [...ekran.querySelectorAll('[data-ay-grup]')];
+  const ust = (g) => g.querySelector('.ay-baslik').getBoundingClientRect().top;
+  const casus = () => {
+    if (!sar.isConnected) return seritKaldir?.();
+    const r = sar.getBoundingClientRect();
+    sar.classList.toggle('yapisik', r.top <= parseFloat(getComputedStyle(sar).top) + 0.5 && scrollY > 0);
+    if (performance.now() < seritKilit) return;
+    const sinir = r.bottom + 24;
+    let i = 0;
+    gruplar.forEach((g, j) => {
+      if (ust(g) <= sinir) i = j;
+    });
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) {
+      const gorunur = (j) => ust(gruplar[j]) < innerHeight - 40;
+      const secili = gruplar.findIndex((g) => g.dataset.ayGrup === serit.dataset.secili);
+      let son = -1;
+      gruplar.forEach((g, j) => gorunur(j) && (son = j));
+      if (secili > i && gorunur(secili)) i = secili;
+      else if (son > i) i = son;
+    }
+    seritSec(serit, gruplar[i].dataset.ayGrup);
+  };
+  addEventListener('scroll', casus, { passive: true });
+  addEventListener('resize', casus);
+  seritKaldir = () => {
+    removeEventListener('scroll', casus);
+    removeEventListener('resize', casus);
+    seritKaldir = null;
+  };
+  serit.dataset.secili = 'gorunus';
+  requestAnimationFrame(casus);
+}
+
+function seritSec(serit, id) {
+  if (serit.dataset.secili === id) return;
+  serit.dataset.secili = id;
+  let secilen = null;
+  for (const b of serit.querySelectorAll('[data-ay-git]')) {
+    const acik = b.dataset.ayGit === id;
+    if (acik) (b.setAttribute('aria-current', 'true'), (secilen = b));
+    else b.removeAttribute('aria-current');
+  }
+  // seçili sekme şeridin ortasına (yalnız şerit kayar, sayfa değil)
+  if (secilen) serit.scrollTo({ left: secilen.offsetLeft - (serit.clientWidth - secilen.offsetWidth) / 2, behavior: hareketAz() ? 'auto' : 'smooth' });
+}
+
+function gruba(id) {
+  const serit = ekran.querySelector('[data-ay-serit]');
+  const g = ekran.querySelector(`[data-ay-grup="${id}"]`);
+  if (!serit || !g) return;
+  seritSec(serit, id);
+  seritKilit = performance.now() + 700;
+  // grubun başlığı şeridin 16 px altına (.ay-grup scroll-margin-top)
+  g.scrollIntoView({ behavior: hareketAz() ? 'auto' : 'smooth', block: 'start' });
+}
+
+// Görünüş satırlarının sağ değerleri ve önizleme, ayar değişince (davranış değil, yalnız yazılar)
+function gorunusYazilari() {
+  const a = d.ilerleme.ayarlar;
+  const durum = ekran.querySelector('[data-ay-durum]');
+  if (durum) {
+    durum.textContent = onizlemeDurumu(a);
+    durum.closest('.ay-onizleme').setAttribute('aria-label', `Önizleme, ${onizlemeDurumu(a)}`);
+  }
+  const renk = ekran.querySelector('[data-ay-renk-deger]');
+  if (renk) renk.innerHTML = renkDegeri(a);
+  const hareket = ekran.querySelector('[data-ay-hareket-deger]');
+  if (hareket) hareket.textContent = HAREKET_AD[a.hareket] || HAREKET_AD.tam;
+  ekran.querySelector('.ay-onizleme')?.classList.toggle('nefes', a.egim !== false);
 }
 
 // İş 115: yerel hata günlüğü (js/hataGunlugu.js); kopyalanıp Claude'a gönderilir
 function hataBolumu() {
   const l = hatalariOku();
-  return `<div class="ayar" data-test="hata-gunlugu"><b>Hata günlüğü</b>
-        <p>${l.length ? `${l.length} kayıt (son: ${kacis(new Date(l[l.length - 1].z).toLocaleString('tr-TR'))}). Bir şey bozulursa kopyalayıp Claude’a gönder.` : 'Kayıtlı hata yok.'}</p>
-        ${l.length ? '<button class="dugme" type="button" data-hata-kopyala>Kopyala</button> <button class="dugme ince" type="button" data-hata-temizle>Temizle</button>' : ''}
+  return `<div class="ay-arac" data-test="hata-gunlugu">${govde('Hata günlüğü', l.length ? `${l.length} kayıt (son: ${kacis(new Date(l[l.length - 1].z).toLocaleString('tr-TR'))}). Bir şey bozulursa kopyalayıp Claude’a gönder.` : 'Kayıtlı hata yok.')}
+        ${l.length ? '<div class="ay-eylemler"><button class="ay-cam" type="button" data-hata-kopyala>Kopyala</button><button class="ay-cam tehlike" type="button" data-hata-temizle>Temizle</button></div>' : ''}
         <textarea id="hata-cikti" readonly hidden aria-label="Hata günlüğü"></textarea>
         <p class="mesaj" id="hata-mesaj" aria-live="polite"></p>
       </div>`;
@@ -227,6 +513,35 @@ async function telefondakiler() {
   }
 }
 
+// SA2: satırın özeti "n / N görsel · x / y GB", sağda yüzde (aşağı yuvarlanır: hepsi inmeden %100 yazmaz) ve 3 px
+// ilerleme çizgisi (süren pirinç, biten yeşil); uygulamanın CevrimdisiOzeti'si. Sürerken parçada inenler de sayılır.
+const binlik = (n) => n.toLocaleString('tr-TR');
+let devasaSonSayi = 0;
+function devasaOzeti(telefonda) {
+  if (telefonda !== undefined) devasaSonSayi = telefonda;
+  const ozet = document.getElementById('devasa-ozet');
+  if (!ozet) return;
+  const hepsi = telefonAdresleri().length;
+  const toplam = telefonToplamBayt();
+  const i = d.devasaIndirme;
+  const n = Math.min(hepsi, i ? Math.max(devasaSonSayi, i.onceden + i.biten - i.hata) : devasaSonSayi);
+  const oran = hepsi ? Math.min(1, n / hepsi) : 0;
+  const tamam = hepsi > 0 && n >= hepsi;
+  const bayt = i && !i.bitti && toplam ? Math.min(toplam, i.oncedenBayt + i.bitenBayt) : toplam * oran;
+  ozet.textContent = `${binlik(n)} / ${binlik(hepsi)} görsel${toplam ? ` · ${gb(bayt)} / ${gb(toplam)} GB` : ''}`;
+  const yuzde = document.getElementById('devasa-yuzde');
+  if (yuzde) {
+    yuzde.textContent = `%${tamam ? 100 : Math.min(99, Math.floor(oran * 100))}`;
+    yuzde.classList.toggle('tamam', tamam);
+  }
+  const cubuk = document.getElementById('devasa-cubuk');
+  if (cubuk) {
+    cubuk.max = hepsi || 1;
+    cubuk.value = n;
+    cubuk.classList.toggle('tamam', tamam);
+  }
+}
+
 async function devasaBilgisi() {
   const el = document.getElementById('devasa-bilgi');
   if (!el) return;
@@ -242,8 +557,12 @@ async function devasaBilgisi() {
     ? `Hepsi telefonda: ${hepsi.length} görsel (${ne})${toplam ? ` · ${gb(toplam)} GB` : ''}. Sayfalar ve görüntüleyici internet olmadan, telefondan açılır.`
     : `${ne}${toplam ? ` · toplam ${gb(toplam)} GB` : ''}. Telefonda: ${n} / ${hepsi.length}. İnince sayfalar ve görüntüleyici internet olmadan, telefondan açılır. Wi-Fi’de indir. Telefonu yormamak için ~${gb(PARCA * 3.3e6)} GB’lık parçalar hâlinde iner; her parçadan sonra uygulama (Ayarlar açıksa) kendini yenileyip sıradakine geçer. Kapatırsan, bir dahaki açışında kaldığı yerden kendiliğinden sürer (iPhone kapalı uygulamanın indirmesine izin vermiyor).`;
   const suruyor = !!(d.devasaIndirme && !d.devasaIndirme.bitti);
+  devasaOzeti(n);
   const indir = ekran.querySelector('[data-devasa-indir]');
-  if (indir) indir.hidden = hepsiVar && !suruyor;
+  if (indir) {
+    indir.hidden = hepsiVar && !suruyor;
+    indir.textContent = n > 0 && !hepsiVar ? 'İndirmeyi sürdür' : 'İndir';
+  }
   const sil = ekran.querySelector('[data-devasa-sil]');
   if (sil) sil.hidden = !n || suruyor;
   if (d.devasaIndirme) devasaGoster();
@@ -260,9 +579,7 @@ function devasaGoster() {
   const mesaj = document.getElementById('devasa-mesaj');
   if (!cubuk || !i) return;
   const suruyor = !i.bitti;
-  cubuk.hidden = false;
-  cubuk.max = i.toplam || 1;
-  cubuk.value = i.biten;
+  devasaOzeti(); // SA2: çizgi bütün listenin ilerlemesini gösterir (parçanınkini değil)
   // İş 120: indirme sürerken başka sayfaya geçilince (ya da Ayarlar kenardan kaydırılırken katmandayken) düğmeler
   // ekranda değil: çubuğun bulunduğu sayfada aranır, yoksa atlanır (hata indirmeyi yarıda kesip "sürüyor"da bırakıyordu)
   const kok = cubuk.closest('main, .sayfa-katman') || document;
@@ -487,8 +804,6 @@ async function devasaSil() {
   surdurIsareti(false);
   d.devasaIndirme = null;
   const m = document.getElementById('devasa-mesaj');
-  const cubuk = document.getElementById('devasa-cubuk');
-  if (cubuk) cubuk.hidden = true;
   if (m) {
     m.className = 'mesaj tamam';
     m.textContent = 'Silindi.';
@@ -499,6 +814,28 @@ async function devasaSil() {
 // Ekranın olay dinleyicileri; app.js özgün sırayla bir kez bağlar
 export function olaylariBagla() {
   ekran.addEventListener('click', async (e) => {
+    // SA2: bölüm şeridi, Yenilikler yaprağı, geliştirici kartının "Modu kapat"ı
+    const git = e.target.closest('[data-ay-git]');
+    if (git) return gruba(git.dataset.ayGit);
+    if (e.target.closest('[data-yenilikler-ac]')) {
+      const y = ekran.querySelector('[data-yenilik-yaprak]');
+      if (y && !y.open) y.showModal();
+      return;
+    }
+    const yaprak = e.target.closest('[data-yenilik-yaprak]');
+    if (yaprak && (e.target.closest('[data-yaprak-kapat]') || e.target === yaprak)) {
+      yaprak.close(); // kapat düğmesi ya da yaprağın dışı (dialog'un arka planı)
+      return;
+    }
+    if (e.target.closest('[data-gelistirici-kapat]')) {
+      if (!confirm('Geliştirici modu kapatılsın mı? Mod açılmadan önceki ilerlemen olduğu gibi geri gelir; mod açıkken çözdüklerin silinir.')) return;
+      const g = ekran.querySelector('[data-ayar-gelistirici]');
+      if (g && g.checked) {
+        g.checked = false;
+        g.dispatchEvent(new Event('change', { bubbles: true })); // anahtarla aynı yol
+      }
+      return;
+    }
     if (e.target.closest('[data-titresim-dene]')) {
       titret('dogru'); // Android; iPhone'da düğmedeki TIK titretir
       return;
@@ -597,7 +934,7 @@ export function olaylariBagla() {
       if (!confirm('Bildirim listesi silinsin mi? (Bildirilen görseller pekiştirmeden çıkmış olarak kalır.)')) return;
       d.ilerleme.bildirimler = [];
       kaydet();
-      ayarlarSayfasi();
+      ekran.querySelector('[data-test="bildirimler"]').outerHTML = bildirimBolumu(); // Gelişmiş açık kalsın
       return;
     }
     if (e.target.closest('[data-hata-kopyala]')) {
@@ -620,7 +957,7 @@ export function olaylariBagla() {
     }
     if (e.target.closest('[data-hata-temizle]')) {
       hatalariTemizle();
-      ayarlarSayfasi();
+      ekran.querySelector('[data-test="hata-gunlugu"]').outerHTML = hataBolumu(); // Gelişmiş açık kalsın
       return;
     }
     if (e.target.closest('[data-surum-denetle]')) return surumDenetle();
@@ -719,6 +1056,7 @@ export function olaylariBagla() {
       m.className = 'mesaj tamam';
       m.textContent = e.target.checked ? 'Açıldı: Tuval’de telefonu çevir.' : 'Kapatıldı.';
       egimIzinDugmesi();
+      gorunusYazilari();
       return;
     }
     if (e.target.matches('[data-ayar-gelistirici]')) {
@@ -740,6 +1078,9 @@ export function olaylariBagla() {
       kaydet();
       temaUygula();
       m.className = 'mesaj tamam';
+      const yer = ekran.querySelector('[data-ay-gelistirici-yeri]');
+      if (yer) yer.innerHTML = gelistiriciKarti(); // SA2: en üstteki durum kartı
+      gorunusYazilari(); // geri gelen ilerlemenin ayarları
       return;
     }
     if (e.target.matches('[data-ayar-tanisma]')) {
@@ -751,11 +1092,13 @@ export function olaylariBagla() {
       d.ilerleme.ayarlar[e.target.name] = e.target.value;
       kaydet();
       temaUygula();
+      gorunusYazilari();
     }
     if (e.target.name === 'tema' && TEMALAR.includes(e.target.value)) {
       d.ilerleme.ayarlar.tema = e.target.value;
       kaydet();
       temaUygula();
+      gorunusYazilari();
     }
     // Gündüz rengi seçmek temayı da Gündüz yapar (Gece'deyken renk seçilince boşa gitmesin)
     if (e.target.name === 'gunduzRenk' && GUNDUZ_RENKLERI.includes(e.target.value)) {
@@ -765,6 +1108,7 @@ export function olaylariBagla() {
       if (g) g.checked = true;
       kaydet();
       temaUygula();
+      gorunusYazilari();
     }
   });
 }
@@ -775,10 +1119,9 @@ function elleOdakBolumu() {
   const l = cihazdakiElleOdaklar();
   const n = Object.keys(l).length;
   if (!n && !d.ilerleme.gelistirici) return '';
-  return `<div class="ayar" data-test="elle-odak"><b>Elle odaklar</b>
-    <p>${n ? `Bu cihazda ${n} tablonun odağı elle işaretlendi.` : 'Henüz yok.'} Günün resimlerinde (ya da geliştirici modunda) bir eseri büyütüp “Odağı işaretle”ye dokun, sonra tablonun önemli noktasına. Kırpılan görseller (Galeri, Atölye, Tuval, Konular) o noktanın çevresinden kırpılır. Kalıcı olması için listeyi kopyalayıp Claude’a gönder; sitede kalıcı olunca bu cihazdakileri silebilirsin (sitedekiler geçerli kalır).</p>
+  return `<div class="ay-arac" data-test="elle-odak">${govde('Elle odaklar', `${n ? `Bu cihazda ${n} tablonun odağı elle işaretlendi.` : 'Henüz yok.'} Günün resimlerinde (ya da geliştirici modunda) bir eseri büyütüp “Odağı işaretle”ye dokun, sonra tablonun önemli noktasına. Kırpılan görseller (Galeri, Atölye, Tuval, Konular) o noktanın çevresinden kırpılır. Kalıcı olması için listeyi kopyalayıp Claude’a gönder; sitede kalıcı olunca bu cihazdakileri silebilirsin (sitedekiler geçerli kalır).`)}
     ${n ? `<textarea readonly aria-label="Elle odaklar" data-elle-odak-metin>${kacis(JSON.stringify({ surum: 1, odak: l }))}</textarea>
-    <div class="iki-dugme"><button class="dugme ince" type="button" data-elle-odak-kopyala>Kopyala</button><button class="dugme ince" type="button" data-elle-odak-temizle data-test="elle-odak-temizle">Bu cihazdakileri sil</button></div>` : ''}
+    <div class="ay-eylemler"><button class="ay-cam" type="button" data-elle-odak-kopyala>Kopyala</button><button class="ay-cam tehlike" type="button" data-elle-odak-temizle data-test="elle-odak-temizle">Bu cihazdakileri sil</button></div>` : ''}
     <p class="mesaj" id="elle-odak-mesaj" aria-live="polite"></p></div>`;
 }
 
@@ -788,9 +1131,8 @@ function gununResmiBolumu() {
   // İş 171: ana ekranın resmi yürüyüş eseridir (data/yuruyus.json); elle seçim kalktı. "Sırayla ortala" yürüyüş
   // eserlerini dönem sırasıyla açar: elle ortalanan odak (bu cihazda ya da depoda) açılış karesinde kullanılır.
   const n = d.yuruyus ? d.sanatcilar.filter((s) => d.yuruyus[s.id]).length : 0;
-  return `<div class="ayar" data-test="gunun-resimleri"><b>Ana ekranın resimleri</b>
-    <p>Ana ekranda günün ressamının yürüyüş eseri görünür${n ? ` (${n} eser)` : ''}. “Sırayla ortala” bu eserleri sırayla açar: “Odağı işaretle”ye dokun, sonra ekranın ortasına gelecek noktaya; çerçeve ana ekranın açılışında görünen alanı gösterir. Ortaladıkların aşağıdaki “Elle ortalanan tablolar” listesine girer.</p>
-    <button class="dugme" type="button" data-gunun-resmi-ac data-test="gunun-resmi-ac">Sırayla ortala</button>
+  return `<div class="ay-arac" data-test="gunun-resimleri">${govde('Ana ekranın resimleri', `Ana ekranda günün ressamının yürüyüş eseri görünür${n ? ` (${n} eser)` : ''}. “Sırayla ortala” bu eserleri sırayla açar: “Odağı işaretle”ye dokun, sonra ekranın ortasına gelecek noktaya; çerçeve ana ekranın açılışında görünen alanı gösterir. Ortaladıkların “Elle odaklar” listesine girer.`)}
+    <div class="ay-eylemler"><button class="ay-cam" type="button" data-gunun-resmi-ac data-test="gunun-resmi-ac">Sırayla ortala</button></div>
     <p class="mesaj" id="gunun-resmi-mesaj" aria-live="polite"></p></div>`;
 }
 

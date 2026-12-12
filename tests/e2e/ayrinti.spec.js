@@ -1,7 +1,7 @@
 // İş 151: rehberli eser incelemesi — başyapıt sayfasından görüntüleyiciye, noktalar, yakınlaşma, gezinme, bitiş
 import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
-import { agiHazirla } from './ortak.js';
+import { agiHazirla, ayarAc } from './ortak.js';
 
 const onbellek = JSON.parse(readFileSync(new URL('../../data/eserler_onbellek.json', import.meta.url), 'utf8'));
 const ilk = onbellek.sanatcilar['j-m-w-turner'].eserler[0];
@@ -148,9 +148,9 @@ test('sanatçı sayfasındaki eser ızgarasından açılan görüntüleyicide de
 test('akım sayfasındaki en bilinen eserlerden açılan görüntüleyicide de İncele var', async ({ page, context }) => {
   await agiHazirla(context);
   await page.goto('./#/ayarlar');
+  await ayarAc(page, 'gelismis'); // SA2: Gelişmiş kapalı bölüm
   const gel = page.locator('[data-ayar-gelistirici]');
-  await gel.scrollIntoViewIfNeeded();
-  await gel.check({ force: true });
+  await gel.check(); // SA2: sabit sekme çubuğunun altında kalmasın diye force yok (Playwright kaydırıp dener)
   await expect(page.locator('#gelistirici-mesaj')).toContainText('Açıldı');
   await page.goto('./#/akim/' + encodeURIComponent('Sembolizm'));
   const kart = page.locator('.akim-bolum [data-kimlik-eser]').first();

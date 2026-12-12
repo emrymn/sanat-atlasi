@@ -48,3 +48,10 @@ export async function agiHazirla(context, { tanisma = false, dersKapisi = false 
 export async function ilerleme(page) {
   return page.evaluate(() => JSON.parse(localStorage.getItem('sanat-atlasi:ilerleme')));
 }
+
+// SA2: Ayarlar'da kapalı açılır satırı açar (renk · hareket · geri-yukle · gelismis); açıksa dokunmaz
+export async function ayarAc(page, ad) {
+  const s = page.locator(`[data-ay-acilir="${ad}"]`);
+  await s.waitFor({ state: 'attached' });
+  if (!(await s.evaluate((e) => e.open))) await s.locator(':scope > summary').click();
+}

@@ -1,6 +1,6 @@
 // 1.77.0 · Renkli Gündüz: Ayarlar → Gündüz rengi; otomatikte palet günün tablosundan, saklanır; Nötr eski Gündüz
 import { test, expect } from '@playwright/test';
-import { agiHazirla, ilerleme } from './ortak.js';
+import { agiHazirla, ilerleme, ayarAc } from './ortak.js';
 
 test.beforeEach(async ({ context }) => {
   await agiHazirla(context);
@@ -16,6 +16,7 @@ test('Gündüz rengi: varsayılan Günün resmi; palet günün tablosundan yazı
   await page.goto('./#/ayarlar');
   const secim = page.locator('[data-test="ayar-gunduz-renk"]');
   await expect(secim.locator('input[value="otomatik"]')).toBeChecked();
+  await ayarAc(page, 'renk'); // SA2: Gündüz rengi açılır satırda
   for (const l of await secim.locator('label').all()) expect((await l.boundingBox()).height).toBeGreaterThanOrEqual(44);
   await page.locator('label', { has: page.locator('input[name="tema"][value="gunduz"]') }).click();
   await expect(page.locator('html')).toHaveAttribute('data-gunduz', 'otomatik');
@@ -36,6 +37,7 @@ test('Gündüz rengi: varsayılan Günün resmi; palet günün tablosundan yazı
 test('Gündüz rengi: sabit palet seçmek temayı Gündüz yapar ve kalıcıdır; Nötr kâğıt eski Gündüz’e döner; Gece temizler', async ({ page }) => {
   await page.goto('./#/ayarlar');
   const secim = page.locator('[data-test="ayar-gunduz-renk"]');
+  await ayarAc(page, 'renk'); // SA2: Gündüz rengi açılır satırda
   await secim.locator('label', { hasText: 'Safran' }).click();
   await expect(page.locator('html')).toHaveAttribute('data-tema', 'gunduz');
   await expect(page.locator('html')).toHaveAttribute('data-gunduz', 'safran');
@@ -51,6 +53,7 @@ test('Gündüz rengi: sabit palet seçmek temayı Gündüz yapar ve kalıcıdır
   await page.reload();
   await expect(page.locator('html')).toHaveAttribute('data-gunduz', 'safran');
   await page.goto('./#/ayarlar');
+  await ayarAc(page, 'renk'); // SA2: Gündüz rengi açılır satırda
   await page.locator('[data-test="ayar-gunduz-renk"] label', { hasText: 'Nötr kâğıt' }).click();
   await expect(page.locator('html')).not.toHaveAttribute('data-gunduz', /.*/);
   expect(await kok(page, '--bg')).toBe('');
@@ -68,6 +71,7 @@ test('Gündüz rengi: sabit palet seçmek temayı Gündüz yapar ve kalıcıdır
 
 test('Bugün: Gündüz’de tarihin gölgesi kâğıt renginde değil (beyaz hale yok)', async ({ page }) => {
   await page.goto('./#/ayarlar');
+  await ayarAc(page, 'renk'); // SA2: Gündüz rengi açılır satırda
   await page.locator('[data-test="ayar-gunduz-renk"] label', { hasText: 'Nötr kâğıt' }).click();
   await page.goto('./');
   const tarih = page.locator('.bugun-tarih');

@@ -1,6 +1,6 @@
 // SA1: Çalış · Ben · Kurs düzeltmeleri (iPhone uygulamasındaki A1 ve A2'nin site karşılığı)
 import { test, expect } from '@playwright/test';
-import { agiHazirla, ilerleme } from './ortak.js';
+import { agiHazirla, ilerleme, ayarAc } from './ortak.js';
 
 test.beforeEach(async ({ context }) => {
   await agiHazirla(context);
@@ -77,6 +77,7 @@ test('geliştirici modu: Ben ve Çalış başlığında DENEME', async ({ page }
   await page.goto('./#/ilerleme');
   await expect(page.locator('[data-test="deneme-isaret"]')).toHaveCount(0);
   await page.goto('./#/ayarlar');
+  await ayarAc(page, 'gelismis'); // SA2: Gelişmiş kapalı bölüm
   await page.locator('[data-ayar-gelistirici]').check();
   await expect(page.locator('#gelistirici-mesaj')).toContainText('Açıldı');
   await page.goto('./#/ilerleme');
