@@ -4,11 +4,11 @@
 // Eserler katalogdan (eserler_onbellek + Türkçe adlar; sanatciEserleri); bulunamayan eser gösterilmez. Dizi bölümlerinde
 // katalogda olmayan Commons dosyası kurs eserinden ya da dosya adından künyelenir (DiziKurallari.commonsEseri gibi).
 import { sanatciEserleri } from '../eserler.js';
-import { gorselAnahtari, uzakAdres } from '../gorsel.js';
-import { dosyaNormal, yillarYaz, notTemizle } from '../yardimci.js';
+import { gorselAnahtari, uzakAdres, gorselUrl, gorselYedek, secilenGorsel, gorselOdagi } from '../gorsel.js';
+import { dosyaNormal, yillarYaz, notTemizle, kacis } from '../yardimci.js';
 import * as H from '../hikayeler.js';
 import * as S from '../hikayeSesi.js';
-import { d, jsonGetir, akiminDonemi } from './ortak.js';
+import { d, jsonGetir, akiminDonemi, kotuler } from './ortak.js';
 
 const YER_ANAHTARI = 'sanat-atlasi:hikaye-yerleri';
 const KITAPLIK_ANAHTARI = 'sanat-atlasi:hikaye-kitapligi';
@@ -200,3 +200,13 @@ export async function digerEserler(h, enCok = 12) {
 
 // ---------- ses ----------
 export const sesKoku = () => uzakAdres();
+
+// ---------- görsel ----------
+// Eserin seçilen (yoksa ilk) görseli
+export const gorselSec = (e) => (e && (secilenGorsel(e, kotuler()) || e.gorseller[0])) || null;
+export function resimHtml(e, genislik, { tembel = true, sinif = '' } = {}) {
+  const g = gorselSec(e);
+  if (!g) return '';
+  const o = gorselOdagi(g);
+  return `<img${sinif ? ` class="${sinif}"` : ''} ${tembel ? 'loading="lazy" ' : ''}decoding="async" alt="" src="${kacis(gorselUrl(g, genislik))}" data-yedek="${kacis(gorselYedek(g))}"${o ? ` style="object-position:${o}"` : ''}>`;
+}

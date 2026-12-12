@@ -9,26 +9,21 @@
 //   #/dizi/<dizi>          dizi sayfası; #/dizi/<dizi>/<bölüm> bölümün okuması
 import { kacis } from '../yardimci.js';
 import { eserBaslik } from '../eserler.js';
-import { gorselUrl, gorselYedek, secilenGorsel, gorselOrani, gorselOdagi } from '../gorsel.js';
+import { gorselOrani } from '../gorsel.js';
 import { goruntuleyiciAc } from '../goruntuleyici.js';
 import { ikon } from '../tasarim.js';
 import { hareketAz } from '../gecis.js';
 import * as H from '../hikayeler.js';
 import * as S from '../hikayeSesi.js';
-import { d, ekran, ciz, cizimNo, guncelMi, git, bildir, kotuler, gorselTercihi, notuIcin, sayfaZemini, zeminDonemi, ekranRengi, akimRenk, odaklariYukle } from './ortak.js';
+import { d, ekran, ciz, cizimNo, guncelMi, git, bildir, gorselTercihi, notuIcin, sayfaZemini, zeminDonemi, ekranRengi, akimRenk, odaklariYukle } from './ortak.js';
 import * as D from './hikayeDeposu.js';
 import * as C from './hikayeCalar.js';
+import { tamEkrandaDinle } from './hikayeTamCalar.js';
 
 const { depo } = D;
 
 // ---------- küçük parçalar ----------
-const gorselSec = (e) => (e && (secilenGorsel(e, kotuler()) || e.gorseller[0])) || null;
-function resimHtml(e, genislik, { tembel = true, sinif = '' } = {}) {
-  const g = gorselSec(e);
-  if (!g) return '';
-  const o = gorselOdagi(g);
-  return `<img${sinif ? ` class="${sinif}"` : ''} ${tembel ? 'loading="lazy" ' : ''}decoding="async" alt="" src="${kacis(gorselUrl(g, genislik))}" data-yedek="${kacis(gorselYedek(g))}"${o ? ` style="object-position:${o}"` : ''}>`;
-}
+const { gorselSec, resimHtml } = D;
 // [data-hk-kapak="<yazı>"] kutularına yazının kapak eseri (geç gelir; eser listesi sanatçı başına bir kez hesaplanır)
 function kapaklariDoldur(kok, genislik = 400) {
   odaklariYukle();
@@ -269,10 +264,9 @@ export async function hikayelerSayfasi() {
   });
 }
 
-// "Dinle": yazı açılır ve kalınan yerden dinlenir (SB2'de tam ekran çalar)
+// "Dinle" (öne çıkanlar, Devam et'teki dinleme kartları): bulunulan yerde tam ekran çalar (SB2)
 export function dinlemeyiAc(h) {
-  git(D.yaziAdresi(h));
-  C.baslat(h);
+  tamEkrandaDinle(h);
 }
 
 // Öne çıkanlar: yatay sayfalar, noktalar; hareket azaltılmamışsa 8 sn'de bir sonraki (dokununca durur)
@@ -368,6 +362,17 @@ function sonHtml(h) {
     const bag = H.baglantilar(h, new Set(depo.hikayeler.map((x) => x.id)));
     if (bag.length) parcalar.push(`<section class="hk-son-bolum" data-test="hk-baglantilar"><h2 class="hk-ust">Bağlantılı yazılar</h2>${bag.map((b) => baglantiKarti(D.hikaye(b.id), b.iliski || D.sanatciAdi(b.id))).join('')}</section>`);
   }
+  // Z4i: "Galeride": sanatçının (dizide sanatçıların) Galeri sayfası
+  const galeride = (h.dizi ? h.sanatcilar : [h.id]).filter((sid) => d.harita && d.harita.get(sid));
+  if (galeride.length)
+    parcalar.push(
+      `<section class="hk-son-bolum hk-galeride" data-test="hk-galeride"><h2 class="hk-son-baslik">Galeride</h2><ul>${galeride
+        .map((sid) => {
+          const ad = D.sanatciAdi(sid);
+          return `<li><a href="#/sanatci/${encodeURIComponent(sid)}" data-test="hk-galeride-sanatci"><span class="hk-harf" aria-hidden="true">${kacis([...ad][0] || '')}</span><span><b>${kacis(ad)}</b><small>Sanatçı sayfası · eserleri, notları</small></span>${ikon('ileri', 15, 1.8)}</a></li>`;
+        })
+        .join('')}</ul></section>`,
+    );
   const k = H.kaynaklar(h);
   if (k.length)
     parcalar.push(`<section class="hk-son-bolum hk-kaynaklar" data-test="hk-kaynaklar"><h2 class="hk-ust">Kaynaklar</h2><ul>${k.map((x) => `<li><a href="${kacis(/^https?:\/\//i.test(x.adres) ? x.adres : '#')}" target="_blank" rel="noopener">${kacis(x.baslik)}</a></li>`).join('')}</ul></section>`);
@@ -551,16 +556,22 @@ function kulaklik(kok, h) {
   C.baslat(h, no > 0 ? { paragraf: no } : {});
 }
 
+// Yazının içindeki çalar (uygulamadaki `.ic-calar`): üstte ilerleme, bölüm adı (dokununca tam ekran) ve süre;
+// altta hız, −15, oynat, +15, kapat
 function icCalarHtml(c) {
-  const isaretler = S.bolumIsaretleri(c.hikaye, c.parcalar, c.sureler);
   const g = C.gecenSure();
   const t = C.toplamSure();
-  const i = isaretler[S.isaretSirasi(isaretler, g)];
   return `<span class="hk-ic-ilerleme" aria-hidden="true"><i style="width:${t ? ((g / t) * 100).toFixed(2) : 0}%"></i></span>
+    <div class="hk-ic-ust">
+      <button type="button" class="hk-ic-bolum" data-hk-tam aria-label="Tam ekran çalar: ${kacis(C.bolumBasligi())}" data-test="hk-tam-ac"><b>${kacis(C.bolumBasligi())}</b>${ikon('yukari', 14, 2.2)}</button>
+      <small data-hk-sure>${S.saat(g)} / ${S.saat(t)}${c.bekliyor ? ' · yükleniyor' : ''}</small>
+    </div>
     <div class="hk-ic-satir">
-      <span class="hk-ic-yazi"><b>${kacis(i ? i.ad : c.hikaye.baslik)}</b><small data-hk-sure>${S.saat(g)} / ${S.saat(t)}${c.bekliyor ? ' · yükleniyor' : ''}</small></span>
-      <button type="button" class="hk-ic-oynat" data-hk-oynat aria-label="${c.caliyor ? 'Duraklat' : 'Oynat'}" data-test="hk-oynat">${ikon(c.caliyor ? 'duraklat' : 'oynat', 22, 1.8)}</button>
-      <button type="button" class="hk-ic-kapat" data-hk-kapat aria-label="Dinlemeyi kapat" data-test="hk-kapat">${ikon('kapat', 18, 1.8)}</button>
+      <button type="button" class="hk-ic-hiz" data-hk-hiz aria-label="Hız ${S.hizYazisi(c.hiz)}" data-test="hk-hiz">${S.hizYazisi(c.hiz)}</button>
+      <button type="button" data-hk-geri aria-label="15 saniye geri">${ikon('geri-15', 24, 1.6)}</button>
+      <button type="button" class="hk-ic-oynat" data-hk-oynat aria-label="${c.caliyor ? 'Duraklat' : 'Oynat'}" data-test="hk-oynat">${ikon(c.caliyor ? 'duraklat' : 'oynat', 20, 1.8)}</button>
+      <button type="button" data-hk-ileri aria-label="15 saniye ileri">${ikon('ileri-15', 24, 1.6)}</button>
+      <button type="button" class="hk-ic-kapat" data-hk-kapat aria-label="Çaları kapat" data-test="hk-kapat">${ikon('kapat', 18, 1.8)}</button>
     </div>`;
 }
 
@@ -572,8 +583,13 @@ function calariBagla(kok, h) {
   if (calarAboneligi) calarAboneligi();
   const calarEl = kok.querySelector('[data-hk-ic-calar]');
   calarEl.addEventListener('click', (ev) => {
-    if (ev.target.closest('[data-hk-oynat]')) C.degistir();
-    else if (ev.target.closest('[data-hk-kapat]')) C.kapat();
+    const x = (q) => ev.target.closest(q);
+    if (x('[data-hk-oynat]')) C.degistir();
+    else if (x('[data-hk-kapat]')) C.kapat();
+    else if (x('[data-hk-tam]')) C.tamEkranSec(true);
+    else if (x('[data-hk-hiz]')) C.hizSec();
+    else if (x('[data-hk-geri]')) C.atla(-15);
+    else if (x('[data-hk-ileri]')) C.atla(15);
   });
   const guncelle = (c, neden) => {
     if (!kok.isConnected) return;
@@ -597,7 +613,15 @@ function calariBagla(kok, h) {
       if (cizgiEl) cizgiEl.style.width = `${t ? ((g / t) * 100).toFixed(2) : 0}%`;
       const sureEl = calarEl.querySelector('[data-hk-sure]');
       if (sureEl) sureEl.textContent = `${S.saat(g)} / ${S.saat(t)}`;
-    } else calarEl.innerHTML = icCalarHtml(c);
+    } else {
+      // yeniden çizilince odaktaki düğme odakta kalsın (klavye)
+      const od = document.activeElement && calarEl.contains(document.activeElement) ? [...document.activeElement.attributes].find((x) => x.name.startsWith('data-hk-')) : null;
+      calarEl.innerHTML = icCalarHtml(c);
+      if (od) {
+        const y = calarEl.querySelector(`[${od.name}]`);
+        if (y) y.focus({ preventScroll: true });
+      }
+    }
     // başlık ve bölüm başlıkları okunurken onlar öne çıkar
     const parca = c.parcalar && c.parcalar[c.sira];
     const yer = parca && parca.yer;

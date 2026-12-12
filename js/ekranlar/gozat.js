@@ -58,6 +58,7 @@ import { imzaGoster } from '../imza.js';
 import { kunyeGoster } from '../kunye.js';
 import { konuKirpimlari, sanatciKirpimlari } from './tanimaKirpim.js';
 import { hareketAz } from '../gecis.js';
+import { kartYeri, dizilerYeri, kopruleriDoldur } from './hikayeKopruleri.js';
 
 // ---------- Başyapıt yakın okumaları ----------
 let basyapitSozu = null;
@@ -1009,6 +1010,7 @@ export async function sanatciSayfasi(id) {
       <p class="meta">${kacis(yillarYaz(s))} · <span class="vurgu-yazi">${s.kaynak === 'ek' ? 'Kurs dışı' : `Kursta Konu ${s.konu}`}</span>${s.not_cikarilmadi ? ' <span class="rozet">taslak</span>' : ''}</p>
       ${acik || pekistirmedeMi(s) ? `<p class="seviye-satir" data-test="sanatci-seviye">${kacis(`${s.akim} dönemi: ${seviyeDurumu(seviyeKaydi(d.ilerleme, s.akim))}`)}</p>` : `<p class="mesaj-not">Bu sanatçı Konu ${s.konu} işlenince pekiştirmeye girer.</p>`}
     </div>
+    ${kartYeri(s.id)}${dizilerYeri(s.id)}
     <div class="eserler" id="eserler"><p class="ikincil kucuk">Eserler yükleniyor…</p></div>
     ${notBolumleri(s)}
     <div data-basyapit-bag="${kacis(s.id)}"></div>
@@ -1017,6 +1019,7 @@ export async function sanatciSayfasi(id) {
     ${onemli}${emin}
     </article>`);
   basyapitBaglariniDoldur(s.id);
+  kopruleriDoldur(ekran.querySelector('article')); // SB2 (Z4i): hikâyesi ve "Dizilerde"
   imzaGoster(s, ekran.querySelector('.isim-blok')); // İş 48: varsa ressamın gerçek imzası
   kunyeGoster(s, ekran.querySelector('.isim-blok')); // İş 49: portresi ve adının okunuşu
   const eserler = await eserSozu;

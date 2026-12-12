@@ -20,6 +20,7 @@ import { sanatciEserleri } from '../eserler.js';
 import { harfUygula, BOLGE_HARFLERI } from '../harfler.js';
 import { akimBilgisiBirlestir } from '../birlesme.js';
 import { dersKaynagi, dersBittiMi, dersAdresi } from './dersVerisi.js';
+import { seritYeri, kopruleriDoldur } from './hikayeKopruleri.js';
 
 // İş 90: öğrencinin ekrandaki boyu (pt; scripts/harita/yolcu_hazirla.py YOLCU_PT). İş 95: 80 → 96
 const YOLCU_H = 96;
@@ -746,6 +747,7 @@ function durakPenceresi(id) {
       ${basla}
       <ol class="hp2-liste" data-test="hp-tanis">${tanisSatirlari}</ol>
       ${x.acik ? `<ol class="hp2-liste" data-test="hp-sinav">${seviyeSatirlari}${ortaSatirlari}${akimSatiri}</ol>` : `<ol class="hp2-liste">${akimSatiri}</ol>`}
+      ${seritYeri(x.sanatcilar, { palet: 'harita' })}
     </div>`;
 }
 
@@ -804,6 +806,7 @@ function pencereAc(html) {
   kutu.querySelector('[data-harita-kapat]').focus({ preventScroll: true, focusVisible: false });
   kucukKareleriDoldur();
   kapakDoldur(kutu.querySelector('[data-kapak]'));
+  kopruleriDoldur(kutu); // SB2 (Z4i): durağın sanatçılarının hikâyeleri
 }
 
 function gorselBoyutu(src) {
@@ -866,6 +869,8 @@ export function olaylariBagla() {
   surukleKapatKur(ekran, () => ekran.querySelector('[data-test="harita"]') && ekran.querySelector('[data-harita-pencere]'), pencereKapat);
   ekran.addEventListener('click', (e) => {
     if (!ekran.querySelector('[data-test="harita"]')) return;
+    // SB2: şeritteki hikâyeye dokununca pencere kapanır, yazı Hikâyeler'de açılır
+    if (e.target.closest('.hk-serit-kutu')) return void pencereKapat();
     const durak = e.target.closest('[data-bolum]');
     if (durak) {
       const ac = () => {

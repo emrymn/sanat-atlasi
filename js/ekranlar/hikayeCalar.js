@@ -2,9 +2,20 @@
 // kaydı varsa R2'deki Fola kaydı (<kök>/ses/Fola/<anahtar>.mp3, kelime zamanları .json), yoksa ya da açılmazsa
 // tarayıcının Türkçe sesi (speechSynthesis), o da yoksa sessiz zamanlayıcı (yazı yine akar). Dinlemenin yeri okuma yerine
 // yazılır (her parçada ve 5 sn'de bir). Ekranlar `dinle(fn)` ile durumu izler.
+// SB2: bölüm işaretleri ve bölümler arası geçiş, sıradaki yazı ve otomatik geçiş, "Burada dur" (uygulamadaki B2),
+// tam ekran çaların açık olup olmadığı (küçük çalar o sırada gizlenir).
 import * as H from '../hikayeler.js';
 import * as S from '../hikayeSesi.js';
 import { depo, yer, yerYaz, sesKoku, sanatciAdlari, hikayeleriYukle } from './hikayeDeposu.js';
+
+const OTOMATIK_ANAHTARI = 'sanat-atlasi:hikaye-otomatik';
+function otomatikOku() {
+  try {
+    return localStorage.getItem(OTOMATIK_ANAHTARI) !== '0';
+  } catch {
+    return true;
+  }
+}
 
 export const c = {
   hikaye: null,
@@ -19,6 +30,12 @@ export const c = {
   kelime: -1,
   motor: '', // 'kayit' | 'ses' | 'sessiz'
   bitti: false,
+  isaretler: [], // bölüm başları ({ad, yillar, parca, bas, sure})
+  tamEkran: false,
+  // Yazı bitince sıradakine kendiliğinden geçilir (Bölümler'deki "Otomatik sonraki"; kalıcı)
+  otomatik: typeof localStorage === 'undefined' ? true : otomatikOku(),
+  // B2: "Burada dur": yalnız bu dinlemede sıradakine geçilmez (çalar kapanınca ya da başka yazı başlayınca sıfırlanır)
+  buradaDur: false,
 };
 
 const dinleyiciler = new Set();
@@ -40,6 +57,48 @@ export const toplamSure = () => c.sureler.reduce((t, x) => t + x, 0);
 export const gecenSure = () => S.gecen(c.sureler, c.sira, c.an);
 export const parcaParagrafi = () => S.parcaParagrafi(c.parcalar[c.sira]);
 export const acikMi = () => !!c.hikaye;
+export const isaretSirasi = () => S.isaretSirasi(c.isaretler, gecenSure());
+export const simdikiIsaret = () => c.isaretler[isaretSirasi()] || null;
+// Okunan parçanın bölüm başlığı (çaların üstündeki yazı)
+export function bolumBasligi() {
+  const h = c.hikaye;
+  if (!h) return '';
+  const p = c.parcalar[c.sira];
+  if (p && p.yer.tur === 'bolumBasligi') return h.bolumler[p.yer.no].baslik;
+  if (p && (p.yer.tur === 'baslik' || p.yer.tur === 'altBaslik')) return h.baslik;
+  const i = simdikiIsaret();
+  return i ? i.ad : h.baslik;
+}
+export const parcaMetni = () => (c.parcalar[c.sira] ? c.parcalar[c.sira].ham : '');
+// Sıradaki yazılar: dizi bölümüyse dizinin sonraki bitirilmemiş (dinlenebilir) bölümleri, değilse en yeni sırasındakiler
+export function siradaki() {
+  const h = c.hikaye;
+  if (!h) return [];
+  if (h.dizi) return H.diziSiradaki(depo.katalog, h.dizi, h.id, depo.yerler).filter((b) => S.dinlenebilir(b, depo.dizin));
+  return H.siradaki(depo.hikayeler, h.id, depo.yerler);
+}
+// B2: yazının son 15 saniyesinde (otomatik açık, "Burada dur" denmemişse) sıradaki yazı
+export function sonaYakinSiradaki() {
+  const t = toplamSure();
+  if (!c.hikaye || !c.caliyor || c.bitti || !c.otomatik || c.buradaDur || !(t > 0) || t - gecenSure() > 15) return null;
+  return siradaki()[0] || null;
+}
+export function buradaDurdur() {
+  c.buradaDur = true;
+  haber('durum');
+}
+export function otomatikSec(acik) {
+  c.otomatik = !!acik;
+  try {
+    localStorage.setItem(OTOMATIK_ANAHTARI, acik ? '1' : '0');
+  } catch {}
+  haber('durum');
+}
+export function tamEkranSec(acik) {
+  if (c.tamEkran === !!acik) return;
+  c.tamEkran = !!acik && !!c.hikaye;
+  haber('tam');
+}
 
 let ses = null; // HTMLAudioElement (tek)
 let saat = null;
@@ -245,6 +304,39 @@ function parcaBitti() {
   yeriKaydet(true);
   medyaDurumu();
   haber('bitti');
+  // otomatik sonraki: 2 sn sonra ("Burada dur" denmediyse)
+  const s = c.otomatik && !c.buradaDur ? siradaki()[0] : null;
+  if (s) {
+    const h = c.hikaye;
+    setTimeout(() => {
+      if (c.bitti && c.hikaye === h && !c.buradaDur) siradakineGec(s);
+    }, 2000);
+  }
+}
+
+// Sıradaki yazıya geç (çalarak; tam ekran açıksa açık kalır)
+export function siradakineGec(h = null) {
+  const s = h || siradaki()[0];
+  if (!s) return;
+  const tam = c.tamEkran;
+  baslat(s).then(() => tamEkranSec(tam));
+}
+export function bolumeGit(i) {
+  const x = c.isaretler[i];
+  if (!x) return;
+  git(x.bas);
+  if (!c.caliyor) oynat();
+}
+// Bölümün başından 3 sn'den fazla geçtiyse bölümün başına, değilse önceki bölüme
+export function oncekiBolum() {
+  const i = isaretSirasi();
+  const x = c.isaretler[i];
+  if (!x) return;
+  bolumeGit(gecenSure() - x.bas > 3 || i === 0 ? i : i - 1);
+}
+export function sonrakiBolum() {
+  const i = isaretSirasi() + 1;
+  if (c.isaretler[i]) bolumeGit(i);
 }
 
 // ---------- denetimler ----------
@@ -262,7 +354,9 @@ export async function baslat(h, { paragraf = null, sira = null, an = null } = {}
   c.hikaye = h;
   c.parcalar = S.parcalar(h);
   c.sureler = S.sureler(c.parcalar, depo.dizin);
+  c.isaretler = S.bolumIsaretleri(h, c.parcalar, c.sureler);
   c.bitti = false;
+  c.buradaDur = false;
   const y = yer(h.id);
   if (paragraf != null) {
     c.sira = S.paragrafinParcasi(paragraf, c.parcalar) ?? 0;
@@ -345,7 +439,7 @@ export function kapat() {
   yeriKaydet(c.bitti);
   durdurMotor();
   clearInterval(saat);
-  Object.assign(c, { hikaye: null, parcalar: [], sureler: [], sira: 0, an: 0, caliyor: false, bekliyor: false, akis: null, kelime: -1, motor: '', bitti: false });
+  Object.assign(c, { hikaye: null, parcalar: [], sureler: [], isaretler: [], sira: 0, an: 0, caliyor: false, bekliyor: false, akis: null, kelime: -1, motor: '', bitti: false, buradaDur: false, tamEkran: false });
   if (typeof navigator !== 'undefined' && navigator.mediaSession) navigator.mediaSession.metadata = null;
   haber('kapandi');
 }
@@ -360,6 +454,8 @@ function medyaKur() {
     m.setActionHandler('pause', duraklat);
     m.setActionHandler('seekbackward', () => atla(-15));
     m.setActionHandler('seekforward', () => atla(15));
+    m.setActionHandler('previoustrack', oncekiBolum);
+    m.setActionHandler('nexttrack', sonrakiBolum);
   } catch {}
 }
 function medyaDurumu() {
