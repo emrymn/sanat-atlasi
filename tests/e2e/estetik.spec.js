@@ -156,6 +156,7 @@ test('künye: sanatçı sayfasında arkada portre ve "Dinle"; imza onların alt�
   // portre adın arkasında, büyük ve silik (İş 49b)
   await expect(page.locator('.isim-blok.portreli > .portre-arka')).toHaveAttribute('alt', /Albrecht Dürer portresi/);
   await expect(ek.locator('[data-test="dinle"]')).toBeVisible();
+  await expect(ek.locator('[data-test="dinle"]')).toHaveText('Adı dinle'); // SB3
   // imza satırın altında
   await expect(page.locator('.isim-ek + .imza-kap')).toHaveCount(1);
   await ek.locator('[data-test="dinle"]').click();

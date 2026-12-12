@@ -95,6 +95,7 @@ import { bolgeBul } from '../harita.js';
 import { yonlendir } from './yonlendirme.js';
 import { sallanmaBaslat } from '../sallanma.js';
 import { dinleEkle } from '../kunye.js';
+import { akimiAciklarMi, akimiGizle, ilkIpucu } from '../ipucu.js';
 import { desteBaslat } from '../deste.js';
 import { cerceveTipi } from '../cerceve.js';
 import { titret, tik } from '../titresim.js';
@@ -822,15 +823,6 @@ function secenekDugmesi(deger, ad, i, cevap, dogruDeger, tur) {
   return `<button class="${sinif}" type="button" data-${tur}="${kacis(deger)}" ${cevap !== null ? 'disabled' : ''}>${tiki}<span class="harf">${HARFLER[i]}</span><span class="ad">${kacis(ad)}</span>${isaret}</button>`;
 }
 
-// Metin akımı ele veriyor mu? (karışık kartta 1. sorudan sonra akım gösterilmez)
-function akimiAciklarMi(metin, akim) {
-  const kucuk = (x) => x.toLocaleLowerCase('tr');
-  const m = kucuk(metin);
-  return kucuk(akim)
-    .split(/[\s()]+/)
-    .filter((w) => w.length >= 4)
-    .some((w) => m.includes(w.slice(0, 5)));
-}
 
 function ipucuMetni(s) {
   return taninma(s) || s.kurs_notu || s.anlatim || '';
@@ -1062,9 +1054,11 @@ function yaprakYerlestir() {
 }
 
 // İpucu sığmıyorsa dokununca tamamı açılır ("Devamı ↓" / "Kısalt ↑", Bugün'deki etiketlerle aynı desen)
+// SB3: "Sonraki"nin üstündeki ilk ipucu da (data-ipucu-ilk) aynı biçimde açılır
 function ipucuIsaretle(y) {
-  const p = y.querySelector('[data-ipucu]');
-  if (!p) return;
+  for (const p of y.querySelectorAll('[data-ipucu], [data-ipucu-ilk]')) ipucuKesikMi(p);
+}
+function ipucuKesikMi(p) {
   const metin = p.querySelector('.ipucu');
   const kesik = metin.scrollHeight > metin.clientHeight + 2;
   p.classList.toggle('kesik', kesik);
@@ -1269,7 +1263,8 @@ function kartGoster(o) {
       dogru = sanatciDogru;
       sonuc = dogru ? ['Doğru', ''] : k.cevapSanatci === BILMIYORUM ? ['Bilmiyorum', tekrarNotu] : ['Yanlış', tekrarNotu];
       bilgi = [s.ad, eserAdi(k.eser)];
-      not = karisik && akimiAciklarMi(ipucu, s.akim) ? '' : ipucu;
+      // karışıkta akım henüz söylenmez. SB3: eskiden ipucu bütünüyle gizlenirdi; artık yalnız akımı ele veren cümleler çıkar
+      not = karisik ? akimiGizle(ipucu, s.akim) : ipucu;
       if (!dogru && k.cevapSanatci && d.harita.has(k.cevapSanatci) && (k.karisanSayi || 0) >= KARISAN_ESIGI)
         karsilastirBag = karsiSeritHtml(s, d.harita.get(k.cevapSanatci), k.karisanSayi);
       if (!dogru && k.cevapSanatci && d.harita.has(k.cevapSanatci))
@@ -1297,6 +1292,14 @@ function kartGoster(o) {
       not = [komsular.length ? `Komşu akımlar: ${komsular.join(', ')}.` : '', ilkteGizlenen].filter(Boolean).join(' ');
       ileri = `<button class="dugme acik" type="button" data-sonraki>${sonrakiYazi}</button>`;
     }
+    // SB3 (uygulamadaki B2): yanlış ya da "bilmiyorum" cevabında ipucunun ilk cümlesi "Sonraki"nin hemen üstünde,
+    // kaydırmadan görünür; kalanı yaprağın ipucu kutusunda. Doğru cevapta ipucu eskisi gibi bütünüyle kutuda.
+    let ilkSatir = '';
+    if (!dogru && not) {
+      const p = ilkIpucu(not);
+      ilkSatir = `<div class="ipucu-kutu ilk-ipucu" data-ipucu-ilk data-test="ilk-ipucu">${ikon('ampul', 15, 1.7)}<p class="ipucu">${kacis(p.ilk)}</p></div>`;
+      not = p.kalan;
+    }
     const tumDogru = ikinci ? sanatciDogru && k.cevapAkim === s.akim : sanatciDogru;
     yaprak = `<section class="alt-yaprak" aria-live="polite">
       <p class="sonuc" data-test="sonuc" data-dogru="${ikinci || !karisik ? tumDogru : dogru}">${ikon(dogru ? 'dogru' : 'yanlis', 18, 2)}<b>${sonuc[0]}</b>${sonuc[1] ? `<span class="sonuc-not">${kacis(sonuc[1])}</span>` : ''}</p>
@@ -1308,6 +1311,7 @@ function kartGoster(o) {
       }
       ${karsilastirBag}
       ${yaprakAyrinti(`${kutuSatiri(skor(k.id)[ikinci ? 'akim' : 'sanatci'])}${seviyeSatiri(k)}<div data-yaprak-palet>${paletHtml(k.palet)}</div>${bildirimSatiriHtml(kaynakSatiri(k.eser, secilenGorsel(k.eser, kotuler())))}`)}
+      ${ilkSatir}
       <div class="yaprak-dugmeler"><a class="dugme" href="#/sanatci/${encodeURIComponent(s.id)}" aria-label="Sanatçı sayfası">${pgDisk('portre', 'umbra')}Sanatçı</a>${ileri}</div>
     </section>`;
   }
@@ -1796,13 +1800,13 @@ export function olaylariBagla() {
     if (e.target.closest('[data-salonlara]')) salonlaraIn = true;
   });
   ekran.addEventListener('click', (e) => {
-    const p = e.target.closest('[data-ipucu].kesik');
+    const p = e.target.closest('[data-ipucu].kesik, [data-ipucu-ilk].kesik');
     if (p) ipucuCevir(p);
   });
 
   ekran.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && ekran.querySelector('.kp-buyuk')) return kartpostalKapat();
-    const p = (e.key === 'Enter' || e.key === ' ') && e.target.closest?.('[data-ipucu].kesik');
+    const p = (e.key === 'Enter' || e.key === ' ') && e.target.closest?.('[data-ipucu].kesik, [data-ipucu-ilk].kesik');
     if (p) {
       e.preventDefault();
       ipucuCevir(p);

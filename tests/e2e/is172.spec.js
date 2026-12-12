@@ -60,7 +60,7 @@ test('Hızlı ayarlar: dil dört sekmede de var; perdeye dokununca kapanır; sek
 });
 
 // 1.76.3: Başyapıtlar rafı ve Müze planı kalktı; Galeri'nin ana ekranı haplar + çark + akım dizini
-test('Galeri: ana ekranda raf ve müze planı yok; haplar bölümlere, kalp Koleksiyon\'a götürür; Karşılaştır Çalış\'ta', async ({ page }) => {
+test('Galeri: ana ekranda raf ve müze planı yok; haplar bölümlere, yer imi Koleksiyon\'a götürür; Karşılaştır Çalış\'ta', async ({ page }) => {
   await page.goto('./#/gozat');
   await expect(page.locator('[data-test="gz-akimlar"]')).toHaveCount(1);
   await expect(page.locator('[data-test="gz-raf"], [data-test="gz-plan"], .gz-akim-serit, .gz-kisayol, ol.zaman')).toHaveCount(0);
