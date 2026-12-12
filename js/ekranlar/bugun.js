@@ -4,7 +4,7 @@ import { kacis } from '../yardimci.js';
 import { GUNLUK_YENI_SINIRI } from '../leitner.js';
 import { turOzeti, turAltYazisi } from '../oturum.js';
 import { sanatciEserleri, eserBaslik, yilSupheliMi } from '../eserler.js';
-import { gorselUrl, gorselYedek, secilenGorsel, gorselOdakNoktasi, kaplamaKaymasi, adlaOdak, yuruyusAdresleri, yuruyusEki } from '../gorsel.js';
+import { gorselUrl, gorselYedek, secilenGorsel, gorselOdakNoktasi, kaplamaKaymasi, adlaOdak, yuruyusAdresleri, yuruyusEki, gorselAdi } from '../gorsel.js';
 import { yuruyusAdimlari, yuruyusBaslat } from '../yuruyus.js';
 import { hareketAz } from '../gecis.js';
 import { baskaSanatci } from '../gunun.js';
@@ -56,6 +56,10 @@ import { egimBaslat, egimVar, egimIzni, hareketKisik } from '../egim.js';
 import { imzaGoster } from '../imza.js';
 import { kunyeGoster, dinleEkle } from '../kunye.js';
 import { kartYeri, kopruleriDoldur } from './hikayeKopruleri.js';
+import { paylasAc } from './bugunPaylas.js';
+import { dinleAc } from './dinleEkrani.js';
+import { noktaSirasi, sanatciYil as paylasSanatciYil } from '../paylasKarti.js';
+import { kaynak as dinlemeKaynagi } from '../dinleme.js';
 
 // Turda kaç kart gelecek (D1): oturumKur'un seçeceği kartların sayısı ve türleri; her yerde bu sayı gösterilir.
 // Eser listesi henüz bilinmeyen (önbellekte ve kursta eseri olmayan) sanatçılar sayılır; görselsiz çıkarlarsa tur biraz kısalır.
@@ -93,7 +97,7 @@ function turKarti(tur, g) {
 // İş 171: sanatçının yürüyüşü varsa (kayit) sayfa aşağı kayar: resmin içinde yürüyüş, sonra Hayatı ve günün işi.
 // Yürüyüşü olmayan sanatçıda (dosya yoksa) eskisi gibi tek ekran, kaydırma yok.
 const ustHtml = (tekrar) =>
-  `<div class="bugun-ust"><span class="etiket bugun-tarih" data-test="tekrar">${tekrar}</span><a class="bugun-ben" href="#/ilerleme" aria-label="Ben: ilerleme ve ayarlar">Ben</a></div>`;
+  `<div class="bugun-ust"><span class="etiket bugun-tarih" data-test="tekrar">${tekrar}</span><span class="bugun-ust-sag"><button class="bugun-paylas" type="button" data-bugun-paylas data-test="bugun-paylas" aria-label="Günün tablosunu paylaş" hidden>${ikon('paylas', 18, 1.6)}</button><a class="bugun-ben" href="#/ilerleme" aria-label="Ben: ilerleme ve ayarlar">Ben</a></span></div>`;
 // İş 174: yürüyüş eserinin yılı da sanatçının yaşamıyla çelişiyorsa gösterilmez (İş 143'teki eser listesi kuralı)
 const yuruyusYili = (gs, kayit) => (kayit && !yilSupheliMi(kayit.yil, gs) ? kayit.yil : null);
 function kapakHtml(gs, kayit) {
@@ -113,6 +117,7 @@ function kapakHtml(gs, kayit) {
                 ? `<button class="bugun-dugme" type="button" data-yur-hayata data-test="bugun-hayati">${ikon('in', 16, 1.6)}<span>Hayatı</span></button>`
                 : `<a class="bugun-dugme" href="#/gunun" data-test="bugun-hayati">${ikon('kitap', 16, 1.6)}<span>Hayatı</span></a>`
             }
+            <button class="bugun-dugme bugun-dinle" type="button" data-bugun-dinle data-test="bugun-dinle" aria-label="Dinleyerek bak" hidden>${ikon('kulaklik', 18, 1.6)}</button>
           </div>
         </div>`;
 }
@@ -277,6 +282,14 @@ async function gununKartGorseli(s) {
   );
   tuvalOdagi(kutu, kutu.querySelector('img'), g);
   bugunDugmeleri(s, e, kutu);
+  // SC5: yürüyüşü olmayan resimde kart Bugün'ün tablosundan; ayrıntı varsa ilki not kartına girer
+  const o = gorselOdakNoktasi(g) || [50, 40];
+  paylasBagla(kutu, () =>
+    ayrintiVeri().then(() => {
+      const a = ayrintiBulucu(e);
+      return { akim: s.akim, eser: eserBaslik(e), yil: e.tarih, nokta: (a && a.noktalar && a.noktalar[0]) || null, odak: o, kirp: null, adresler: [gorselUrl(g, 2000), url, gorselYedek(g)] };
+    }),
+  s);
 }
 
 // İş 171: yürüyüşlü Bugün. Resim data/yuruyus.json'daki görselden (R2'deki 1280'lik; varsa en büyük kopya arkadan
@@ -303,7 +316,18 @@ async function yuruyusKur(s, kayit, perde) {
     if (ev.target.closest('[data-yur-hayata]')) yur.suzul('hayat');
     else if (ev.target.closest('[data-yur-basa]')) yur.suzul('bas');
   });
-  eSozu.then((e) => e && kok.isConnected && bugunDugmeleri(s, e, kok, false));
+  eSozu.then((e) => e && kok.isConnected && bugunDugmeleri(s, e, kok, false, kayit));
+  // SC5: paylaş kartı yürüyüşün tablosundan; not kartında yürüyüşte o an açık nokta (adım 0 ve 1'de ilki)
+  paylasBagla(
+    kok,
+    () => {
+      const adim = Math.round(Number(kok.dataset.adim) || 0);
+      const i = noktaSirasi(adim, (kayit.noktalar || []).length);
+      const od = adlaOdak(kayit.gorsel) || [50, 40];
+      return { akim: s.akim, eser: yuruyusEserAdi(s.id, kayit), yil: yuruyusYili(s, kayit), nokta: i == null ? null : kayit.noktalar[i], odak: od, kirp: kayit.kirp, adresler: [adres.buyuk, adres.kucuk] };
+    },
+    s,
+  );
   dinleEkle(s, kok.querySelector('[data-yur-dinle]'));
   const { biyografiler } = await ekVeriYukle();
   const bio = biyografiler.sanatcilar[s.id];
@@ -315,9 +339,30 @@ async function yuruyusKur(s, kayit, perde) {
     .join('')}<small>Kaynak: ${kacis((bio.kaynak || {}).ad || '')}</small>`;
 }
 
+// SC5: sağ üstteki "Paylaş" (Ben'in solunda) günün tablosunun kartını açar (js/ekranlar/bugunPaylas.js). icerik():
+// { akim, eser, yil, nokta, odak ([x, y] yüzde), kirp, adresler } ya da onun sözü
+function paylasBagla(kok, icerik, s) {
+  const b = kok.querySelector('[data-bugun-paylas]');
+  if (!b) return;
+  b.hidden = false;
+  b.onclick = async () => {
+    const x = await icerik();
+    paylasAc({
+      tarih: bugun(),
+      akim: x.akim || '',
+      eser: x.eser || '',
+      sanatciYil: paylasSanatciYil(s.ad, x.yil),
+      nokta: x.nokta,
+      odak: { x: x.odak[0] / 100, y: x.odak[1] / 100 },
+      kirp: x.kirp,
+      adresler: x.adresler,
+    });
+  };
+}
+
 // Eserin adı ve yılı; resme dokununca tam ekran görüntüleyici. Hikâyesi ve İncele, veri gelince ve eserin kaydı varsa
 // görünür; dokununca görüntüleyici doğrudan hikâyeyle ya da rehberli incelemeyle açılır.
-function bugunDugmeleri(s, e, kutu, eserYaz = true) {
+function bugunDugmeleri(s, e, kutu, eserYaz = true, kayit = null) {
   const yazi = kutu.querySelector('[data-bugun-eser]');
   const eserYazisi = [eserBaslik(e), e.tarih].filter(Boolean).join(' · ');
   if (eserYaz && yazi && eserYazisi) {
@@ -335,6 +380,27 @@ function bugunDugmeleri(s, e, kutu, eserYaz = true) {
     b.onclick = () => ac(ek);
   };
   hikayeVeri().then(() => goster('[data-bugun-hikaye]', () => hikayeBulucu(e), { hikayeyeBasla: true }));
+  // SC5: "Dinleyerek bak" (uygulamadaki gibi hapların yanında yalnız simge; eser varsa hep görünür)
+  const dinle = kutu.querySelector('[data-bugun-dinle]');
+  if (dinle) {
+    dinle.hidden = false;
+    dinle.onclick = async () => {
+      await Promise.all([hikayeVeri(), ayrintiVeri()]);
+      const g = secilenGorsel(e, kotuler()) || e.gorseller[0];
+      // yürüyüşün noktaları yalnız aynı eserinse (DinlemeKurallari.yuruyusNoktalari: QID ya da görselin yerel adı)
+      const ayni = kayit && ((kayit.qid && kayit.qid === e.qid) || (kayit.gorsel && e.gorseller.some((x) => gorselAdi(x) === kayit.gorsel)));
+      const k = dinlemeKaynagi({
+        baslik: eserBaslik(e),
+        sanatci: s.ad,
+        tarih: e.tarih,
+        notMetni: notuIcin(s.id)(e),
+        ayrinti: ayrintiBulucu(e),
+        hikaye: hikayeBulucu(e),
+        yuruyus: ayni ? kayit.noktalar : [],
+      });
+      dinleAc({ kaynak: k, gorsel: gorselUrl(g, 2000), yedekAdres: gorselYedek(g) });
+    };
+  }
   ayrintiVeri().then(() => goster('[data-bugun-incele]', () => ayrintiBulucu(e), { incelemeyeBasla: true }));
 }
 

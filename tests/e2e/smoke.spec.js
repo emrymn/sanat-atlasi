@@ -14,7 +14,8 @@ test('ana sayfa → Göz At → sanatçı → eser tam ekran', async ({ page }) 
   await expect(page.getByRole('heading', { name: 'Galeri' })).toBeVisible();
   // kilitli akım gri ve "Konu N'de açılır" yazar
   await expect(page.getByText(/Konu \d+'(de|da|te|ta) açılır/).first()).toBeVisible();
-  await page.getByRole('link', { name: /yüzyıl Gotik/ }).click();
+  // SC3: kemerin altında dönem simgesiyle yıllar ("✦ 1210–1427"), yüzyıl yazısının yerinde
+  await page.getByRole('link', { name: /\d{4} Gotik/ }).click();
   await page.getByRole('link', { name: /Giotto/ }).click();
   await expect(page.getByRole('heading', { name: /Giotto/ })).toBeVisible();
   await expect(page.locator('.eser').first()).toBeVisible();
