@@ -87,7 +87,8 @@ test('Pekiştir · Karışık: 5 kart cevapla', async ({ page }) => {
     await expect(page.locator('[data-test="sonuc"]')).toBeVisible();
     await expect(page.getByRole('link', { name: /Sanatçı sayfası/ })).toBeVisible();
     await expect(page.locator('[data-test="akim-secenekleri"] .dogru')).toHaveCount(1);
-    await expect(page.locator('.alt-yaprak')).toContainText('Komşu akımlar');
+    // SC2: yanlışta ipucunun ilk cümlesi geçiş satırının üstünde, kalanı yaprakta (BolumSoruKarti)
+    await expect(page.locator('#uygulama')).toContainText('Komşu akımlar');
     const sonraki = page.locator('[data-sonraki]');
     await expect(sonraki).toBeInViewport();
     await sonraki.click();

@@ -99,6 +99,8 @@ import { akimiAciklarMi, akimiGizle, ilkIpucu } from '../ipucu.js';
 import { desteBaslat } from '../deste.js';
 import { cerceveTipi } from '../cerceve.js';
 import { titret, tik } from '../titresim.js';
+import { hareketAz } from '../gecis.js';
+import { aci as yelpazeAcisi, dusus as yelpazeDususu, noktalar as hapNoktalari, kalanlar as kalanSiklar, olcu as yelpazeOlcusu } from '../soruYelpazesi.js';
 
 // ---------- İş 24 · harita bölümleri ----------
 const BOLUM_SV_AD = { kolay: 'Kolay', orta: 'Orta', zor: 'Zor', tanitim: 'Tanıtım', 'tanitim-orta': 'Orta tanıtımı' };
@@ -786,15 +788,6 @@ export async function devamEt() {
   return kartCiz();
 }
 
-// A–D harfli seçenek; cevaptan sonra doğru yeşil ✓, seçilen yanlış kırmızı ×, kalanlar soluk
-// İş 171: turun ilerlemesi kart kart (parça parça çizgi): bitenler pirinç, şimdiki açık renk. Uzun turda (24'ten çok
-// kart) parçalar seçilemeyecek kadar incelir; o zaman eski tek çizgi.
-function turCubugu(ot, yuzde, oncekiYuzde) {
-  if (ot.toplam > 24) return `<div class="ince-cubuk" aria-hidden="true"><i style="width:${yuzde}%;--onceki:${oncekiYuzde}%"></i></div>`;
-  const parca = (i) => `<span class="${i < ot.konum ? 'tamam' : i === ot.konum ? 'simdi' : ''}"></span>`;
-  return `<div class="ince-cubuk parcali" aria-hidden="true">${Array.from({ length: ot.toplam }, (_, i) => parca(i)).join('')}</div>`;
-}
-
 // İş 171: cevaptan sonra Leitner kutusu altı nokta: kazanılan kutu dolar; yanında bir sonraki tekrarın ne zaman olduğu
 function kutuSatiri(sk) {
   if (!sk) return '';
@@ -807,22 +800,35 @@ function kutuSatiri(sk) {
   return `<div class="kutu-satir" data-test="kutu-satir"><span class="kutu-noktalar" role="img" aria-label="Tekrar kutusu: ${ARALIKLAR.length} kutudan ${kutu}.">${noktalar}</span><span>${yazi}</span></div>`;
 }
 
-function secenekDugmesi(deger, ad, i, cevap, dogruDeger, tur) {
-  let sinif = 'secenek';
-  let isaret = '';
-  if (cevap !== null) {
-    if (deger === dogruDeger) {
-      sinif += ' dogru';
-      isaret = `<span role="img" aria-label="Doğru cevap">${ikon('dogru', 20, 2)}</span>`;
-    } else if (deger === cevap) {
-      sinif += ' yanlis';
-      isaret = `<span role="img" aria-label="Senin cevabın, yanlış">${ikon('yanlis', 20, 2)}</span>`;
-    } else sinif += ' soluk';
-  }
-  const tiki = cevap === null ? tik(d.ilerleme.ayarlar.titresim !== false) : ''; // İş 106: iPhone'da dokununca tık
-  return `<button class="${sinif}" type="button" data-${tur}="${kacis(deger)}" ${cevap !== null ? 'disabled' : ''}>${tiki}<span class="harf">${HARFLER[i]}</span><span class="ad">${kacis(ad)}</span>${isaret}</button>`;
+// SC2 (uygulamadaki BolumSoruKarti `birlesikHap`): noktalar ve sayaç tek cam hapta; uzun turda ince çubuk
+function hapIci(ot, sonuc) {
+  const n = hapNoktalari(ot.toplam, ot.konum, sonuc);
+  if (!n) return `<span class="sk-cubuk" aria-hidden="true"><i style="width:${Math.round((100 * Math.min(ot.konum + 1, ot.toplam)) / ot.toplam)}%"></i></span>`;
+  return `<span class="sk-noktalar" aria-hidden="true">${n.map((x) => `<i class="${x}"></i>`).join('')}</span>`;
 }
 
+// El yelpazesindeki müze kartı (sik-5.html `.muze-kart`): elmas süs, ad, alt çizgi; ipucu yok (yıl, renk, harf)
+function yelpazeKarti(deger, ad, i, adet, tur) {
+  const tiki = tik(d.ilerleme.ayarlar.titresim !== false);
+  return `<button class="secenek sk-kart" type="button" data-${tur}="${kacis(deger)}" data-i="${i}" style="--aci:${yelpazeAcisi(i, adet)}deg;--y:${yelpazeDususu(i, adet)}px;--z:${i + 1}" aria-label="Şık ${i + 1}, ${kacis(ad)}">${tiki}<span class="sk-elmas" aria-hidden="true"></span><span class="ad">${kacis(ad)}</span><span class="sk-cizgi" aria-hidden="true"></span></button>`;
+}
+
+// Cevaptan sonra doğru ve seçilen kart düzleşip ters döner (`.yelpaze.cevapli`): mühür, ad, "Doğrusu" / "Seçtiğin"
+function donukKart(deger, ad, dogru, tur) {
+  return `<button class="secenek sk-arka ${dogru ? 'dogru' : 'yanlis'}" type="button" data-${tur}="${kacis(deger)}" disabled><span class="sk-muhur" role="img" aria-label="${dogru ? 'Doğru cevap' : 'Senin cevabın, yanlış'}">${ikon(dogru ? 'dogru' : 'yanlis', 14, 2.4)}</span><span class="ad">${kacis(ad)}</span><span class="sk-arka-not">${dogru ? 'Doğrusu' : 'Seçtiğin'}</span></button>`;
+}
+
+// Yelpazeli soruda cevap yaprağı sabit şık alanının altından gelir; eser küçülmez, ekran yaprağın başını gösterecek
+// kadar kayar: yaprağın ucu ekranın %80'inde (uygulamada `scrollTo("yaprak-ucu", anchor: 0.8)`, kartlar döndükten sonra)
+function yaprakBasiniGoster(y) {
+  const kaydir = () => {
+    if (!y.isConnected) return;
+    const tasma = y.getBoundingClientRect().top - window.innerHeight * 0.8;
+    if (tasma > 0) window.scrollBy({ top: tasma, behavior: hareketAz() ? 'auto' : 'smooth' });
+  };
+  if (hareketAz()) kaydir();
+  else setTimeout(kaydir, 520);
+}
 
 function ipucuMetni(s) {
   return taninma(s) || s.kurs_notu || s.anlatim || '';
@@ -1233,23 +1239,19 @@ function kartGoster(o) {
   const sira = Math.min(ot.konum + 1, ot.toplam);
   const yuzde = Math.round((100 * ot.konum) / ot.toplam);
   const cevap = ikinci ? k.cevapAkim : k.cevapSanatci;
-  // Cevaptan sonra (D3) yalnızca doğru ve seçilen seçenek kalır; eser ekranın üstünde görünür kalsın
-  const kalsin = (deger, dogruDeger) => cevap === null || deger === dogruDeger || deger === cevap;
-  const sinif = `secenekler${cevap !== null ? ' daralmis' : ''}`;
-  const secenekler = ikinci
-    ? `<div class="${sinif}" data-test="akim-secenekleri">${k.akimSecenekleri
-        .map((a, i) => (kalsin(a, s.akim) ? secenekDugmesi(a, a, i, k.cevapAkim, s.akim, 'akim') : ''))
-        .join('')}</div>`
-    : `<div class="${sinif}" data-test="sanatci-secenekleri">${k.secenekler
-        .map((id, i) => (kalsin(id, k.id) ? secenekDugmesi(id, d.harita.get(id).ad, i, k.cevapSanatci, k.id, 'sanatci') : ''))
-        .join('')}</div>`;
+  // SC2: soru ekranı uygulamadaki gibi (nora-sanat BolumSoruKarti.swift): Geniş Tuval + El Yelpazesi.
+  // Yolculuk'un bölüm turu da Çalış › Pekiştir'in bütün kipleri de bunu kullanır (PekistirmeEkrani.swift #110:
+  // `k.ters == nil` ise BolumSoruKarti); ters kart (tersGoster) eski düzende kalır.
+  // Sonuç satırı ve ileri düğmesi yaprağın üstündeki geçiş satırına çıkar; yaprakta "Sanatçı" kalır.
   const bilmiyorum = cevap === null ? `<button class="bilmiyorum" type="button" data-bilmiyorum data-test="bilmiyorum">${tik(d.ilerleme.ayarlar.titresim !== false)}Bilmiyorum</button>` : '';
 
   // Cevaptan sonra alttan gelen yaprak
   let yaprak = '';
+  let gecis = '';
   if (cevap !== null) {
     const sanatciDogru = k.cevapSanatci === k.id;
-    const sonrakiYazi = yaprakDugmeYazisi(ot.konum + 1 >= ot.toplam ? 'Turu bitir' : 'Sonraki kart');
+    // uygulamanın geçiş satırında kısa yazı: "Sonraki" (BolumSoruKarti `gecisYazisi`)
+    const sonrakiKisa = `${ot.konum + 1 >= ot.toplam ? 'Turu bitir' : 'Sonraki'}${ikon('ileri', 16, 2)}`;
     const tekrarNotu = 'bu kart 3–5 kart sonra yine gelecek';
     const ipucu = ipucuMetni(s);
     let dogru;
@@ -1270,8 +1272,8 @@ function kartGoster(o) {
       if (!dogru && k.cevapSanatci && d.harita.has(k.cevapSanatci))
         karsilastirBag += `<a class="karsilastir-bag" href="${karsilastirmaAdresi(s.id, k.cevapSanatci)}" data-test="karsilastir">${ikon('karsilastir', 18, 1.6)}<span>Karşılaştır: ${kacis(bilinenAd(s.ad, d.kisaAdlar[s.id]))} ↔ ${kacis(bilinenAd(d.harita.get(k.cevapSanatci).ad, d.kisaAdlar[k.cevapSanatci]))}</span></a>`;
       ileri = karisik
-        ? `<button class="dugme acik" type="button" data-ikinci>${yaprakDugmeYazisi('Hangi akım?')}</button>`
-        : `<button class="dugme acik" type="button" data-sonraki>${sonrakiYazi}</button>`;
+        ? `<button class="dugme acik" type="button" data-ikinci>Hangi akım?${ikon('ileri', 16, 2)}</button>`
+        : `<button class="dugme acik" type="button" data-sonraki>${sonrakiKisa}</button>`;
     } else {
       // 2. soru (akım): akım ve komşuları
       dogru = k.cevapAkim === s.akim;
@@ -1290,7 +1292,7 @@ function kartGoster(o) {
       if (!dogru && k.cevapAkim && k.cevapAkim !== BILMIYORUM && d.akimlar.some((a) => a.ad === k.cevapAkim))
         karsilastirBag = `<a class="karsilastir-bag" href="${akimKarsilastirmaAdresi(s.akim, k.cevapAkim)}" data-test="akim-karsilastir">${ikon('karsilastir', 18, 1.6)}<span>Karşılaştır: ${kacis(s.akim)} ↔ ${kacis(k.cevapAkim)}</span></a>`;
       not = [komsular.length ? `Komşu akımlar: ${komsular.join(', ')}.` : '', ilkteGizlenen].filter(Boolean).join(' ');
-      ileri = `<button class="dugme acik" type="button" data-sonraki>${sonrakiYazi}</button>`;
+      ileri = `<button class="dugme acik" type="button" data-sonraki>${sonrakiKisa}</button>`;
     }
     // SB3 (uygulamadaki B2): yanlış ya da "bilmiyorum" cevabında ipucunun ilk cümlesi "Sonraki"nin hemen üstünde,
     // kaydırmadan görünür; kalanı yaprağın ipucu kutusunda. Doğru cevapta ipucu eskisi gibi bütünüyle kutuda.
@@ -1301,8 +1303,9 @@ function kartGoster(o) {
       not = p.kalan;
     }
     const tumDogru = ikinci ? sanatciDogru && k.cevapAkim === s.akim : sanatciDogru;
-    yaprak = `<section class="alt-yaprak" aria-live="polite">
-      <p class="sonuc" data-test="sonuc" data-dogru="${ikinci || !karisik ? tumDogru : dogru}">${ikon(dogru ? 'dogru' : 'yanlis', 18, 2)}<b>${sonuc[0]}</b>${sonuc[1] ? `<span class="sonuc-not">${kacis(sonuc[1])}</span>` : ''}</p>
+    const sonucSatiri = `<p class="sonuc" data-test="sonuc" data-dogru="${ikinci || !karisik ? tumDogru : dogru}">${ikon(dogru ? 'dogru' : 'yanlis', 18, 2)}<b>${sonuc[0]}</b>${sonuc[1] ? `<span class="sonuc-not">${kacis(sonuc[1])}</span>` : ''}</p>`;
+    gecis = `${ilkSatir}<div class="sk-gecis" data-test="gecis-satiri">${sonucSatiri}${ileri}</div>`;
+    yaprak = `<section class="alt-yaprak sk-yaprak" aria-live="polite">
       <p class="bilgi"><b>${kacis(bilgi[0])}</b><i>${kacis(bilgi[1])}</i></p>
       ${
         not
@@ -1311,8 +1314,7 @@ function kartGoster(o) {
       }
       ${karsilastirBag}
       ${yaprakAyrinti(`${kutuSatiri(skor(k.id)[ikinci ? 'akim' : 'sanatci'])}${seviyeSatiri(k)}<div data-yaprak-palet>${paletHtml(k.palet)}</div>${bildirimSatiriHtml(kaynakSatiri(k.eser, secilenGorsel(k.eser, kotuler())))}`)}
-      ${ilkSatir}
-      <div class="yaprak-dugmeler"><a class="dugme" href="#/sanatci/${encodeURIComponent(s.id)}" aria-label="Sanatçı sayfası">${pgDisk('portre', 'umbra')}Sanatçı</a>${ileri}</div>
+      <div class="yaprak-dugmeler"><a class="dugme" href="#/sanatci/${encodeURIComponent(s.id)}" aria-label="Sanatçı sayfası">${pgDisk('portre', 'umbra')}Sanatçı</a></div>
     </section>`;
   }
 
@@ -1320,34 +1322,55 @@ function kartGoster(o) {
   const onceki = o.sonCizim;
   const adim = ikinci ? 2 : 1;
   const hareket = !onceki || onceki.konum !== ot.konum ? 'yeni-kart' : onceki.adim !== adim ? 'yeni-soru' : cevap !== null && !onceki.cevap ? 'cevap' : '';
-  const oncekiYuzde = onceki && onceki.konum !== ot.konum ? onceki.yuzde : yuzde;
   o.sonCizim = { konum: ot.konum, adim, cevap: cevap !== null, yuzde };
   const g = secilenGorsel(k.eser, kotuler()) || k.eser.gorseller[0];
-  ciz(
-    `<header class="soru-ust">
-      <button class="kapat" type="button" data-geri="#/pekistir" aria-label="Kapat">${ikon('kapat', 22, 1.7)}</button>
-      <span class="etiket">${kacis(kipKisa(o.kip, o.akim))}</span>
-      <span data-test="sayac">${sira} / ${ot.toplam}</span>
-    </header>
-    ${turCubugu(ot, yuzde, oncekiYuzde)}
-    ${seviyeHaplari(o)}
-    <div class="soru-sahne">
-      <span class="soru-isik" aria-hidden="true" style="background-image:url('${kacis(gorselUrl(g, 400))}')"></span>
-      <span class="hale-nefes" aria-hidden="true"></span>
-      <button class="soru-resim" type="button" data-buyut aria-label="Görseli büyüt">
-        <img decoding="async" alt="Sorulan eser" src="${kacis(gorselUrl(g, 800))}" data-test="soru-resim">
-        <span class="durum" data-durum>Yükleniyor…</span>
-      </button>
-    </div>
-    <div class="soru-baslik">
-      <h2 tabindex="-1">${ikinci ? 'Hangi akım?' : 'Bu eser kimin?'}</h2>
-      ${etiket(`${karisik ? `Soru ${ikinci ? 2 : 1} / 2` : 'Soru 1 / 1'} · ${SEVIYELER[k.seviye ?? 0].ad}`)}
-    </div>
-    ${secenekler}
-    ${bilmiyorum}
-    ${yaprak}`,
-    hareket,
-  );
+  {
+    // sağda pirinç seviye: bölümde bölümün seviyesi, Pekiştir'de kartın seviyesi (BolumSoruKarti `Seviye.bul(k.seviye).ad`)
+    const sv = (o.kip === 'bolum' && BOLUM_SV_AD[bolumBilgi(o.akim).sv]) || (k.seviye != null ? SEVIYELER[k.seviye].ad : '');
+    const liste = ikinci ? k.akimSecenekleri : k.secenekler;
+    const dogruDeger = ikinci ? s.akim : k.id;
+    const tur = ikinci ? 'akim' : 'sanatci';
+    const adi = (x) => (ikinci ? x : d.harita.get(x).ad);
+    const ol = yelpazeOlcusu(window.innerWidth, window.innerHeight, liste.map(adi));
+    ciz(
+      `<div class="sk-ekran" data-test="yelpaze-soru"${cevap !== null ? ' data-cevapli' : ''}>
+      <header class="soru-ust sk-ust">
+        <button class="kapat sk-cam" type="button" data-geri="#/pekistir" aria-label="Turdan çık">${ikon('kapat', 18, 1.7)}</button>
+        <span class="sk-hap" role="img" aria-label="Soru ${sira} / ${ot.toplam}">${hapIci(ot, cevap === null ? null : cevap === dogruDeger)}<span class="sk-sayac" data-test="sayac">${sira} / ${ot.toplam}</span></span>
+        <span class="sk-seviye" aria-label="Seviye: ${kacis(sv)}">${kacis(sv)}</span>
+        <span class="ekran-disi">${kacis(kipKisa(o.kip, o.akim))}</span>
+      </header>
+      ${seviyeHaplari(o)}
+      <div class="soru-sahne sk-tuval">
+        <span class="soru-isik" aria-hidden="true" style="background-image:url('${kacis(gorselUrl(g, 400))}')"></span>
+        <span class="hale-nefes" aria-hidden="true"></span>
+        <button class="soru-resim" type="button" data-buyut aria-label="${cevap === null ? 'Sorulan eser. Görseli büyüt' : 'Görseli büyüt'}">
+          <img decoding="async" alt="Sorulan eser" src="${kacis(gorselUrl(g, 800))}" data-test="soru-resim">
+          <span class="durum" data-durum>Yükleniyor…</span>
+        </button>
+      </div>
+      <div class="sk-deste">
+        <div class="soru-baslik sk-baslik">
+          <h2 tabindex="-1">${ikinci ? 'Hangi akım?' : 'Bu eser kimin?'}</h2>
+          ${karisik ? `<span class="sk-adim">Soru ${ikinci ? 2 : 1} / 2</span>` : ''}
+          ${bilmiyorum}
+        </div>
+        ${
+          cevap === null
+            ? `<div class="secenekler sk-yelpaze${ol.izgara ? ' sk-izgara' : ''}${ikinci ? ' sk-akim' : ''}" data-test="${tur}-secenekleri" style="--sk-kart-w:${ol.kartGenisligi}px;--sk-punto:${ol.punto}px">${liste
+                .map((x, i) => yelpazeKarti(x, adi(x), i, liste.length, tur))
+                .join('')}</div>`
+            : `<div class="secenekler sk-donuk" data-test="${tur}-secenekleri">${kalanSiklar(liste, dogruDeger, cevap)
+                .map((x) => donukKart(x, adi(x), x === dogruDeger, tur))
+                .join('')}</div>`
+        }
+        ${gecis}
+      </div>
+      </div>
+      ${yaprak}`,
+      hareket,
+    );
+  }
 
   // Renk: sorulan eserden. Cevaptan önce akım rengine düşülmez (ipucu olurdu): palet yoksa nötr kalır.
   if (k.palet === undefined)
@@ -1371,9 +1394,10 @@ function kartGoster(o) {
   karsiSeritDoldur();
   const y = ekran.querySelector('.alt-yaprak');
   if (y) {
-    y.querySelector('[data-sonraki],[data-ikinci]').focus({ preventScroll: true });
+    ekran.querySelector('[data-sonraki],[data-ikinci]').focus({ preventScroll: true });
     ipucuIsaretle(y);
-    yaprakYerlestir();
+    ipucuIsaretle(ekran.querySelector('.sk-deste'));
+    yaprakBasiniGoster(y);
   }
 
   // Sonraki kartı önceden hazırla, görselini yükle

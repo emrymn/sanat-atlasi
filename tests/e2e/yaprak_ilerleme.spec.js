@@ -19,11 +19,13 @@ test('D3: cevaptan sonra yalnızca doğru ve seçilen seçenek kalır, eser yapr
   await expect(secenekler).toHaveCount(2);
   await expect(page.locator('[data-test="sanatci-secenekleri"] .dogru')).toHaveCount(1);
   await expect(page.locator('[data-test="sanatci-secenekleri"] .yanlis')).toHaveCount(1);
-  // eser ve iki seçenek yaprağın üstünde, ekranda
+  // eser ve iki seçenek yaprağın üstünde. SC2: eser küçülmez; ekran yaprağın başını gösterecek kadar kayar
+  // (BolumSoruKarti `scrollTo("yaprak-ucu", anchor: 0.8)`), eserin bir kısmı ve iki kart ekranda kalır
   const yaprak = await page.locator('.alt-yaprak').boundingBox();
   const resim = await page.locator('[data-test="soru-resim"]').boundingBox();
   const son = await secenekler.last().boundingBox();
-  expect(resim.y).toBeGreaterThanOrEqual(0);
+  await expect(page.locator('[data-test="soru-resim"]')).toBeInViewport();
+  for (const k of await secenekler.all()) await expect(k).toBeInViewport();
   expect(resim.y + resim.height).toBeLessThanOrEqual(yaprak.y + 1);
   expect(resim.height).toBeGreaterThan(100);
   expect(son.y + son.height).toBeLessThanOrEqual(yaprak.y + 1);

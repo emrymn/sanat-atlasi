@@ -154,10 +154,11 @@ test.describe('Ö5 ve Ö9', () => {
     await expect(haplar.locator('[data-seviye-sec="1"]')).toHaveAttribute('aria-pressed', 'true');
     await expect(haplar.locator('.kilitli')).toHaveText(/Zor/);
     await expect(haplar.locator('[data-seviye-sec="2"]')).toHaveCount(0);
-    await expect(page.getByText(/Soru 1 \/ 1 · Orta/)).toBeVisible();
+    // SC2: seviye üst çubuğun sağında (BolumSoruKarti `Seviye.bul(k.seviye).ad`)
+    await expect(page.locator('.sk-ust .sk-seviye')).toHaveText('Orta');
 
     await haplar.locator('[data-seviye-sec="0"]').click();
-    await expect(page.getByText(/Soru 1 \/ 1 · Kolay/)).toBeVisible();
+    await expect(page.locator('.sk-ust .sk-seviye')).toHaveText('Kolay');
     await expect(haplar.locator('[data-seviye-sec="0"]')).toContainText('ısınma');
     const k = await simdikiKart(page);
     await page.locator(`[data-test="sanatci-secenekleri"] button[data-sanatci="${k.id}"]`).click();
@@ -167,7 +168,8 @@ test.describe('Ö5 ve Ö9', () => {
     // Orta'ya dönünce cevap yine pencereye yazılır
     await page.locator('[data-sonraki]').click();
     await haplar.locator('[data-seviye-sec="1"]').click();
-    await expect(page.getByText(/Soru 1 \/ 1 · Orta/)).toBeVisible();
+    // SC2: seviye üst çubuğun sağında (BolumSoruKarti `Seviye.bul(k.seviye).ad`)
+    await expect(page.locator('.sk-ust .sk-seviye')).toHaveText('Orta');
     const k2 = await simdikiKart(page);
     await page.locator(`[data-test="sanatci-secenekleri"] button[data-sanatci="${k2.id}"]`).click();
     await expect(page.locator('[data-test="seviye"]')).toBeAttached() // 1.80.0: seviye satırı "Ayrıntılar"ın altında;
