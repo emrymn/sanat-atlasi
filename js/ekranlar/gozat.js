@@ -1020,7 +1020,7 @@ export async function sanatciSayfasi(id) {
     ${onemli}${emin}
     </article>`);
   basyapitBaglariniDoldur(s.id);
-  kopruleriDoldur(ekran.querySelector('article')); // SB2 (Z4i): hikâyesi ve "Dizilerde"
+  kopruleriDoldur(ekran.querySelector('article')); // SB2 (Z4i): hikâyesi ve "Temalarda" (SC6)
   imzaGoster(s, ekran.querySelector('.isim-blok')); // İş 48: varsa ressamın gerçek imzası
   kunyeGoster(s, ekran.querySelector('.isim-blok')); // İş 49: portresi ve adının okunuşu
   const eserler = await eserSozu;
