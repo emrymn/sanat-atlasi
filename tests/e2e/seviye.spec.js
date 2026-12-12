@@ -46,7 +46,8 @@ test('seviyeler dönem başına: Kolay’da %80 olunca dönem Orta’ya geçer',
   // Her dönem Kolay'da 4 doğru cevaplı: bir doğru daha → 5/5 → Orta
   await seviyeleriAyarla(page, { s: 0, son: [1, 1, 1, 1] });
   await page.goto('./#/pekistir/donem/hepsi');
-  await expect(page.getByText(/Soru 1 \/ 1 · Kolay/)).toBeVisible();
+  // SC2: seviye Yolculuk'taki gibi üst çubuğun sağında, pirinç (BolumSoruKarti `Seviye.bul(k.seviye).ad`)
+  await expect(page.locator('.sk-ust .sk-seviye')).toHaveText('Kolay');
   const { id, akim } = await simdikiKart(page);
   await page.locator(`[data-test="sanatci-secenekleri"] button[data-sanatci="${id}"]`).click();
   await expect(page.locator('[data-test="seviye-gecti"]')).toContainText(`${akim} Orta seviyeye geçti`);
@@ -55,7 +56,7 @@ test('seviyeler dönem başına: Kolay’da %80 olunca dönem Orta’ya geçer',
   // Aynı dönemin sanatçıları artık Orta'da: şıklarda dönemin kendisinden kimse yok
   await yarimiBitir(page);
   await page.goto(`./#/pekistir/donem/${encodeURIComponent(akim)}`);
-  await expect(page.getByText(/Soru 1 \/ 1 · Orta/)).toBeVisible();
+  await expect(page.locator('.sk-ust .sk-seviye')).toHaveText('Orta');
   const akimlar = await page.evaluate(() => {
     const d = window.__atlas;
     return d.oturum.kart.secenekler.map((x) => d.harita.get(x).akim);

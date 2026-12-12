@@ -26547,6 +26547,8 @@ article > .hk-kopru-yer:not(:empty) {
   padding: 0 6px;
 }
 #uygulama .sk-ekran .sk-baslik h2 {
+  /* "Soru 1 / 2" başlığın hemen yanında; Bilmiyorum sağa yaslı (BolumSoruKarti `deste`: HStack + Spacer) */
+  flex: none;
   margin: 0;
   font: 400 22px/1.2 var(--serif);
   letter-spacing: -0.01em;
@@ -26933,13 +26935,4 @@ article > .hk-kopru-yer:not(:empty) {
 }
 :root[data-hareket='kapali'] #uygulama .sk-ekran .sk-kart:active {
   transform: translateY(var(--y)) rotate(var(--aci));
-}
-
-/* Pekiştir'in soru kartı (nora-sanat KartGorunumu.swift `gorselYuksekligi`: min(430, max(190, H − 430))): tablo üstte,
-   altında "Bu eser kimin?" ve "Soru 1 / 2 · Kolay", 2×2 A–D kartları ve "Bilmiyorum" kaydırmadan görünür */
-#uygulama .soru-sahne.sk-pk {
-  --soru-resim-h: clamp(190px, calc(100dvh - 430px - env(safe-area-inset-top) - env(safe-area-inset-bottom)), 430px);
-}
-#uygulama .seviye-haplar + .soru-sahne.sk-pk {
-  --soru-resim-h: clamp(190px, calc(100dvh - 474px - env(safe-area-inset-top) - env(safe-area-inset-bottom)), 430px);
 }

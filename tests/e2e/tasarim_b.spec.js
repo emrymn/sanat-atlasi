@@ -10,10 +10,11 @@ test('soru: parça parça ilerleme, şıklar başparmak bölgesinde ve en az 56 
   await page.goto('./#/pekistir/karisik');
   const sayac = await page.locator('[data-test="sayac"]').textContent();
   const toplam = Number(sayac.split('/')[1]);
-  // her kart bir parça; şimdiki işaretli
-  await expect(page.locator('.ince-cubuk.parcali span')).toHaveCount(toplam);
-  await expect(page.locator('.ince-cubuk.parcali span.simdi')).toHaveCount(1);
-  expect((await page.locator('.ince-cubuk.parcali span').first().boundingBox()).height).toBeLessThanOrEqual(4);
+  // her kart bir nokta; şimdiki işaretli. SC2 (#309 denetimi): ilerleme Yolculuk'taki gibi üstteki cam hapta
+  // (nora-sanat BolumSoruKarti `birlesikHap`), çizgi şeridi yok
+  await expect(page.locator('.sk-hap .sk-noktalar i')).toHaveCount(toplam);
+  await expect(page.locator('.sk-hap .sk-noktalar i.simdi')).toHaveCount(1);
+  expect((await page.locator('.sk-hap .sk-noktalar i').first().boundingBox()).height).toBeLessThanOrEqual(8);
   const siklar = page.locator('[data-test="sanatci-secenekleri"] .secenek');
   await expect(siklar).toHaveCount(4);
   for (const s of await siklar.all()) {
@@ -30,8 +31,8 @@ test('soru: parça parça ilerleme, şıklar başparmak bölgesinde ve en az 56 
   await expect(satir.locator('.kutu-noktalar i')).toHaveCount(6);
   await expect(satir.locator('.kutu-noktalar i.dolu')).toHaveCount(1);
   await expect(satir).toContainText('1. kutu · 1 gün sonra tekrar');
-  // ana düğme başparmak bölgesinde, en az 56 px
-  await expect.poll(async () => (await page.locator('[data-ikinci]').boundingBox()).height).toBeGreaterThanOrEqual(56); // giriş animasyonu bitince
+  // ana düğme geçiş satırında, dokunma hedefi en az 44 px (SC2: uygulamadaki kapsül 46 pt)
+  await expect.poll(async () => (await page.locator('[data-ikinci]').boundingBox()).height).toBeGreaterThanOrEqual(44); // giriş animasyonu bitince
   // akım sorusunda yanlış cevap: kutu boşalır
   await page.locator('[data-ikinci]').click();
   const akim = await page.evaluate(() => window.__atlas.harita.get(window.__atlas.oturum.kart.id).akim);

@@ -69,3 +69,47 @@ test('Yolculuk cevabı: eser küçülmez; doğru ve seçilen kart döner (Doğru
   await page.locator('[data-sonraki]').click();
   await expect(page.locator('[data-test="sayac"]')).toHaveText(/^2 \//);
 });
+
+// #309 denetimi: Çalış › Pekiştir de aynı ekran (nora-sanat PekistirmeEkrani.swift #110: ters olmayan kart BolumSoruKarti)
+test('Pekiştir sorusu: cam ×, nokta + sayaç hapı, pirinç seviye; "Soru 1 / 2" ve italik Bilmiyorum başlık satırında, yelpaze', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('./#/pekistir/karisik');
+  await expect(page.locator('[data-test="yelpaze-soru"]')).toBeVisible();
+  await expect(page.locator('.sk-ust .sk-cam')).toBeVisible();
+  await expect(page.locator('.sk-hap [data-test="sayac"]')).toHaveText(/^1 \/ \d+$/);
+  await expect(page.locator('.sk-seviye')).not.toHaveText('');
+  // eski üst şerit yok: görünür "Karışık" etiketi ve çizgi şeridi
+  await expect(page.locator('.soru-ust > .etiket')).toHaveCount(0);
+  await expect(page.locator('.ince-cubuk')).toHaveCount(0);
+  await expect(page.locator('.sk-baslik h2')).toHaveText('Bu eser kimin?');
+  await expect(page.locator('.sk-baslik .sk-adim')).toHaveText('Soru 1 / 2');
+  const h2 = await page.locator('.sk-baslik h2').boundingBox();
+  const b = await page.locator('.sk-baslik [data-test="bilmiyorum"]').boundingBox();
+  expect(Math.abs(h2.y + h2.height / 2 - (b.y + b.height / 2))).toBeLessThan(12);
+  expect(b.x).toBeGreaterThan(h2.x + h2.width);
+  expect(await page.locator('.sk-baslik [data-test="bilmiyorum"]').evaluate((e) => getComputedStyle(e).fontStyle)).toBe('italic');
+  await expect(page.locator('[data-test="sanatci-secenekleri"].sk-yelpaze .sk-kart')).toHaveCount(4);
+  expect(await page.evaluate(() => document.scrollingElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
+});
+
+test('Pekiştir cevabı Yolculuk cevabıyla aynı: mühürler, geçiş satırı; karışıkta "Hangi akım?" ile ikinci soru', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('./#/pekistir/karisik');
+  await expect(page.locator('[data-test="yelpaze-soru"]')).toBeVisible();
+  const dogru = await page.evaluate(() => window.__atlas.oturum.kart.id);
+  await page.locator(`[data-sanatci="${dogru}"]`).click();
+  await expect(page.locator('.sk-donuk .sk-arka.dogru')).toContainText('Doğrusu');
+  await expect(page.locator('[data-test="gecis-satiri"] [data-test="sonuc"]')).toHaveAttribute('data-dogru', 'true');
+  await expect(page.locator('[data-test="gecis-satiri"] [data-ikinci]')).toHaveText(/Hangi akım\?/);
+  await expect(page.locator('.alt-yaprak.sk-yaprak a[href^="#/sanatci/"]')).toHaveCount(1);
+  await page.locator('[data-ikinci]').click();
+  await expect(page.locator('.sk-baslik h2')).toHaveText('Hangi akım?');
+  await expect(page.locator('.sk-baslik .sk-adim')).toHaveText('Soru 2 / 2');
+  await expect(page.locator('[data-test="akim-secenekleri"] .sk-kart')).toHaveCount(4);
+  const akim = await page.evaluate(() => window.__atlas.harita.get(window.__atlas.oturum.kart.id).akim);
+  await page.locator(`[data-test="akim-secenekleri"] [data-akim="${akim}"]`).click();
+  await expect(page.locator('.sk-donuk .sk-arka.dogru')).toContainText('Doğrusu');
+  await expect(page.locator('[data-test="gecis-satiri"] [data-sonraki]')).toHaveCount(1);
+  await page.locator('[data-sonraki]').click();
+  await expect(page.locator('[data-test="sayac"]')).toHaveText(/^2 \//);
+});

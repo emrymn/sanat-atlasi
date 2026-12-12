@@ -27,28 +27,27 @@ test('D1: dönem satırındaki kart sayısı turun sayacıyla aynı', async ({ p
   await expect(page.locator('[data-test="sayac"]')).toHaveText(`1 / ${m[1]}`);
 });
 
-test('D4: soru görseli kalan yüksekliği doldurur, seçenekler 2×2, Bilmiyorum ekranda', async ({ page }) => {
-  await page.emulateMedia({ reducedMotion: 'reduce' }); // seçenekler sırayla kayarak gelir; konumlar hareket bitince ölçülür
+test('D4: soru görseli tuvali doldurur, şıklar yelpazede, Bilmiyorum ekranda', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' }); // şıklar sırayla gelir; konumlar hareket bitince ölçülür
   await page.goto('./#/pekistir/karisik');
+  // SC2 (#309 denetimi): Pekiştir de Yolculuk'un Geniş Tuval + El Yelpazesi ekranını kullanır
+  // (nora-sanat PekistirmeEkrani.swift #110: ters olmayan kart BolumSoruKarti)
+  await expect(page.locator('[data-test="yelpaze-soru"]')).toBeVisible();
   const secenekler = page.locator('[data-test="sanatci-secenekleri"] button');
   await expect(secenekler).toHaveCount(4);
+  await expect(page.locator('[data-test="sanatci-secenekleri"] .harf')).toHaveCount(0);
+  // yelpaze (ad sığmazsa iki sütunlu ızgara: SoruYelpazesi `izgara`); A–D harfi yok
+  await expect(page.locator('[data-test="sanatci-secenekleri"]')).toHaveClass(/sk-yelpaze/);
   const kutular = await Promise.all([0, 1, 2, 3].map((i) => secenekler.nth(i).boundingBox()));
-  // iki sütun: A ile B aynı satırda, C ile D altında
-  expect(Math.abs(kutular[0].y - kutular[1].y)).toBeLessThan(2);
-  expect(kutular[2].y).toBeGreaterThan(kutular[0].y + 20);
-  expect(kutular[1].x).toBeGreaterThan(kutular[0].x + 100);
-  // görsel için ayrılan yükseklik ekranın yarısından fazla ve seçenekler ekranda
-  const h = await page.evaluate(() => {
-    const olc = document.createElement('div');
-    olc.style.height = 'var(--soru-resim-h)';
-    document.querySelector('.soru-sahne').append(olc);
-    const y = olc.getBoundingClientRect().height;
-    olc.remove();
-    return y;
-  });
-  // SC2: uygulamadaki gibi (KartGorunumu.swift `gorselYuksekligi`: min(430, max(190, H − 430))); "Bilmiyorum" da ekranda
-  expect(h).toBe(844 - 430);
-  await expect(secenekler.nth(3)).toBeInViewport();
+  // tuval ekranın üçte birinden yüksek; tablo tuvalin içinde (oranı ne olursa olsun), şıkların üstünde
+  const tuval = await page.locator('.sk-tuval').boundingBox();
+  expect(tuval.height).toBeGreaterThan(844 / 3);
+  await expect(page.locator('[data-test="soru-resim"]')).toBeVisible();
+  const resim = await page.locator('[data-test="soru-resim"]').boundingBox();
+  expect(resim.y).toBeGreaterThanOrEqual(tuval.y - 1);
+  expect(resim.y + resim.height).toBeLessThanOrEqual(tuval.y + tuval.height + 1);
+  expect(resim.y + resim.height).toBeLessThanOrEqual(Math.min(...kutular.map((k) => k.y)));
+  for (const k of await secenekler.all()) await expect(k).toBeInViewport();
   await expect(page.locator('[data-test="bilmiyorum"]')).toBeInViewport({ ratio: 1 });
 });
 

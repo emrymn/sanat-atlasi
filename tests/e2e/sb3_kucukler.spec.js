@@ -27,8 +27,8 @@ test('yanlış ve "Bilmiyorum" cevabında ipucunun ilk cümlesi "Sonraki"nin hem
   const ilk = page.locator('[data-test="ilk-ipucu"]');
   await expect(ilk).toBeVisible();
   await expect(ilk).toBeInViewport();
-  // hemen altında düğmeler
-  expect(await ilk.evaluate((el) => el.nextElementSibling.classList.contains('yaprak-dugmeler'))).toBe(true);
+  // hemen altında geçiş satırı (SC2: sonuç ve "Sonraki" Yolculuk'taki gibi; BolumSoruKarti `gecisSatiri`)
+  expect(await ilk.evaluate((el) => el.nextElementSibling.classList.contains('sk-gecis'))).toBe(true);
   const [a, b] = await Promise.all([ilk.boundingBox(), page.locator('[data-sonraki]').boundingBox()]);
   expect(b.y - (a.y + a.height)).toBeLessThan(24);
   // ilk cümle ipucu kutusunda tekrar edilmez
