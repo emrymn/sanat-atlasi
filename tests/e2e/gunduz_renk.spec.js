@@ -46,10 +46,11 @@ test('Gündüz rengi: sabit palet seçmek temayı Gündüz yapar ve kalıcıdır
   expect(await kok(page, '--bg')).toBe('#f3e1b0');
   expect(await page.locator('meta[name="theme-color"]').getAttribute('content')).toBe('#f3e1b0');
   expect((await ilerleme(page)).ayarlar).toMatchObject({ tema: 'gunduz', gunduzRenk: 'safran' });
-  // İş 190: çarkın dolu diski yok (zemin görünür); paletin bandında değil, yalnız ince yay
+  // İş 190 → SC3: çarkın yerinde ışık kılavuzu; dolu zemini yok (zemin görünür), paletin bandında değil, yalnız ince yay
   await page.goto('./#/gozat');
-  await expect(page.locator('.cark-disk')).toBeVisible();
-  expect(await page.locator('.cark-disk').evaluate((el) => getComputedStyle(el).backgroundColor)).toBe('rgba(0, 0, 0, 0)');
+  await expect(page.locator('[data-gk-kilavuz]')).toBeVisible();
+  expect(await page.locator('[data-gk-kilavuz]').evaluate((el) => getComputedStyle(el).backgroundColor)).toBe('rgba(0, 0, 0, 0)');
+  expect(await page.locator('.gk-yay').evaluate((el) => getComputedStyle(el).fill)).toBe('none');
   await page.reload();
   await expect(page.locator('html')).toHaveAttribute('data-gunduz', 'safran');
   await page.goto('./#/ayarlar');
@@ -81,7 +82,7 @@ test('Bugün: Gündüz’de tarihin gölgesi kâğıt renginde değil (beyaz hal
   expect(golge).not.toContain('236, 232, 225');
 });
 
-test('Galeri: çarkın arkasında seçili akımın döneminin deseni; çark dönünce dönem değişir', async ({ page }) => {
+test('Galeri: şeridin arkasında seçili akımın döneminin deseni; şerit kayınca dönem değişir (kılavuzda da)', async ({ page }) => {
   await page.goto('./#/gozat');
   const cark = page.locator('[data-cark]');
   await expect(cark).toHaveAttribute('data-donem', 'ortacag');
@@ -97,5 +98,6 @@ test('Galeri: çarkın arkasında seçili akımın döneminin deseni; çark dön
     sr.scrollLeft = o.offsetLeft - (sr.clientWidth - o.offsetWidth) / 2;
   }, i);
   await expect(cark).toHaveAttribute('data-donem', 'ronesans');
+  await expect(page.locator('[data-test="gk-donem"]')).toHaveText('Rönesans');
   expect(await desen()).not.toBe(ilk);
 });
