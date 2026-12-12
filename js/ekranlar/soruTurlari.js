@@ -48,6 +48,9 @@ function konuAdaylari(konular) {
   return konular.filter((k) => konuEserleri(k, acik).length).map((k) => k.id);
 }
 
+// SC1: Çalış'ın "Derinleşmek istersen" tepsisindeki Bölüm turu kartının sayısı (0 → kart görünmez)
+export const bolumTuruSayisi = () => Math.min(d.ilerleme.ayarlar.gunlukKart, bolumAdaylari(bolumler()).length);
+
 // Menüdeki iki satır (Pekiştir): kart sayısıyla
 // İş 171 (Tasarım B): "Başka turlar" 2×2 ızgara. hatalar: Hatalarım karosu (varsa; js/ekranlar/pekistir.js verir)
 export function soruTurlariHtml(hatalar = '', atolye = false) {

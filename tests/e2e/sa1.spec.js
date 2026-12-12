@@ -85,7 +85,7 @@ test('geliştirici modu: Ben ve Çalış başlığında DENEME', async ({ page }
   await page.waitForTimeout(500);
   await page.screenshot({ path: test.info().outputPath('ben-deneme.png'), clip: { x: 0, y: 0, width: 390, height: 140 } });
   await page.goto('./#/pekistir');
-  await expect(page.locator('.ders-bas [data-test="deneme-isaret"]')).toHaveText('DENEME');
+  await expect(page.locator('.co-kapak-ust [data-test="deneme-isaret"]')).toHaveText('DENEME');
   await page.screenshot({ path: test.info().outputPath('calis-deneme.png'), clip: { x: 0, y: 0, width: 390, height: 160 } });
 });
 

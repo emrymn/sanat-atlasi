@@ -43,10 +43,10 @@ test('Çalış → bugünün dersi → her adım açılır; günlük tekrar ve b
   await expect(kart).toHaveAttribute('data-akim', bekleyen);
   expect(bekleyen).toBe('Gotik');
   // üç adım ve sonda harita (ders bitmeden kapalı)
-  await expect(kart.locator('.ders-adim')).toHaveCount(4);
+  await expect(kart.locator('.akis-dugum')).toHaveCount(4);
   await expect(kart.locator('[data-test="adim-harita"]')).toHaveClass(/kapali/);
   await expect(kart.locator('[data-test="adim-sina"]')).toHaveCount(0);
-  await expect(kart.locator('.ders-kapak-resim img')).toBeVisible();
+  await expect(page.locator('.co-kapak .ders-kapak-resim img')).toBeVisible();
   await expect(page.locator('[data-test="ders-konum"]')).toHaveText('Konu 11\'desin');
   // bekleyen tekrar kartları (Leitner) görünür: sayı sekme rozetiyle aynı
   const tekrar = page.locator('[data-test="karisik-dugme"]');
@@ -61,25 +61,23 @@ test('Çalış → bugünün dersi → her adım açılır; günlük tekrar ve b
   });
   await expect(satirlar).toHaveCount(acik.length);
   expect(await satirlar.evaluateAll((l) => l.map((x) => x.dataset.akim))).toEqual(acik);
-  await expect(satirlar.first().locator('.ders-cizgiler i')).toHaveCount(3);
+  await expect(satirlar.first().locator('.co-mini-cizgi i')).toHaveCount(3);
   await expect(page.locator('[data-test="ders-kilitli"]')).toContainText(/Konu \d+'[dt][ea] açılır/);
-  // eski turlar "Başka turlar" sekmesinde
-  await page.getByRole('tab', { name: 'Başka turlar' }).click();
-  await expect(page.getByRole('tabpanel', { name: 'Dersler', exact: true })).toBeHidden();
+  // SC1: eski turlar en altta, "Derinleşmek istersen" tepsisinde
   const izgara = page.locator('[data-test="ek-turlar"] .tur-izgara');
   for (const t of ['donem-turu', 'bolum-turu', 'konu-turu']) await expect(izgara.locator(`[data-test="${t}"]`)).toBeVisible();
   expect(await tasma(page)).toBeLessThanOrEqual(0);
-  await page.getByRole('tab', { name: 'Dersler', exact: true }).click();
   // dokunma hedefleri en az 44 px
-  for (const s of ['.ders-adim', '[data-test="ders-devam"]', '.ders-tekrar-git', '[data-test="ders-satir"]']) {
+  for (const s of ['.akis-dugum', '[data-test="ders-devam"]', '.co-cam-ok', '[data-test="ders-satir"]']) {
     for (const b of await page.locator(s).evaluateAll((l) => l.map((e) => e.getBoundingClientRect().height))) expect(b, s).toBeGreaterThanOrEqual(44);
   }
 
   // sıradaki adım: Gör
   const devam = page.locator('[data-test="ders-devam"]');
   await expect(devam).toHaveAttribute('data-adim', 'gor');
-  // 1.89.2 · B: kartın son satırı; başlık tek satır, alt yazıda adımın açıklaması, resimli kapsül yok
-  await expect(devam).toHaveClass(/ders-devam-satir/);
+  // SC1: ekrandaki tek dolu düğme; başlık tek satır, alt yazıda kalan süre ve ayrıntı, resimli kapsül yok
+  await expect(devam).toHaveClass(/co-asil-dugme/);
+  await expect(devam.locator('.co-asil-sol span')).toHaveText(/^~\d+ dk · \d+ ayrıntı kaldı$/);
   await expect(devam.locator('b')).toHaveText('Gör adımını aç');
   expect(await devam.locator('b').evaluate((e) => e.getClientRects().length === 1 && e.getBoundingClientRect().height < 30)).toBe(true);
   await expect(devam.locator('[data-ders-kapak]')).toHaveCount(0);
@@ -137,12 +135,12 @@ test('Gör: önce eserin tamamı, sonra ayrıntıdan ayrıntıya; ilerleme yazı
   // yarıda bırak: Çalış'ta Gör sürüyor; dönünce kaldığı ayrıntıdan
   await page.goto('./#/pekistir');
   await expect(page.locator('[data-test="adim-gor"]')).toHaveClass(/simdi/);
-  await expect(page.locator('[data-test="adim-gor"] .ders-halka')).toHaveText(`1/${toplam}`);
   await expect(page.locator('[data-test="ders-satir"]').first()).toHaveClass(/suruyor/);
-  // devam satırı: "Gör adımına devam", altında görülen ayrıntı sayısı; Gör çizgisi o kadar dolu
+  // SC1: devam düğmesi "Gör adımına devam", altında kalan süre ve ayrıntı; akış izi o kadar dolu
   await expect(page.locator('[data-test="ders-devam"] b')).toHaveText('Gör adımına devam');
-  await expect(page.locator('[data-test="ders-devam"] small')).toHaveText(`1 / ${toplam} ayrıntı · ${eserler.length} eser`);
-  expect(await page.locator('[data-test="adim-gor"] .ders-halka').evaluate((e) => e.style.getPropertyValue('--oran'))).toBe(`${Math.max(6, Math.round(100 / toplam))}%`);
+  await expect(page.locator('[data-test="ders-devam"] .co-asil-sol span')).toHaveText(new RegExp(`^~\\d+ dk · ${toplam - 1} ayrıntı kaldı$`));
+  expect(parseFloat(await page.locator('.akis-izi').evaluate((e) => e.style.getPropertyValue('--dolu')))).toBeGreaterThan(0);
+  await expect(page.locator('.co-yol-oge.bugun .co-mini-cizgi i').first()).toHaveAttribute('style', /--oran/);
   await page.locator('[data-test="ders-devam"]').click();
   await expect(gor).toHaveAttribute('data-nokta', '1');
 
@@ -343,7 +341,8 @@ test('yedekle → geri yükle: ders ilerlemesi korunur', async ({ page, context 
   await kayitDegistir(page, 'i.dersler = veri;', dersler);
   await page.goto('./#/pekistir');
   await expect(page.locator('[data-test="adim-gor"]')).toHaveClass(/bitti/);
-  await expect(page.locator('[data-test="adim-ogren"] .ders-halka')).toHaveText('3/7');
+  await expect(page.locator('[data-test="adim-ogren"]')).toHaveClass(/simdi/);
+  await expect(page.locator('[data-test="ders-devam"] .co-asil-sol span')).toHaveText(/^~\d+ dk · 4 özellik kaldı$/);
 
   await page.goto('./#/ayarlar');
   await page.locator('[data-test="yedek-pano"]').click();
@@ -373,7 +372,8 @@ test('yedekle → geri yükle: ders ilerlemesi korunur', async ({ page, context 
   // ekranda da: Gör tamam, Öğren kaldığı yerden (IV. özellik)
   await page.goto('./#/pekistir');
   await expect(page.locator('[data-test="adim-gor"]')).toHaveClass(/bitti/);
-  await expect(page.locator('[data-test="adim-ogren"] .ders-halka')).toHaveText('3/7');
+  await expect(page.locator('[data-test="adim-ogren"]')).toHaveClass(/simdi/);
+  await expect(page.locator('[data-test="ders-devam"] .co-asil-sol span')).toHaveText(/^~\d+ dk · 4 özellik kaldı$/);
   await expect(page.locator('[data-test="ders-devam"]')).toHaveAttribute('data-adim', 'ogren');
   await page.locator('[data-test="ders-devam"]').click();
   await expect(page.locator('[data-test="ders-adim-baslik"]')).toHaveText('Öğren · IV / VII');
@@ -394,8 +394,8 @@ test('Gör verisi olmayan ders iki adımla gösterilir; Gör adresi yürüyüş 
   await expect(page.locator('[data-test="ders-devam"]')).toHaveAttribute('data-adim', 'ogren');
   // listede de iki çizgi
   await page.goto('./#/pekistir');
-  await expect(page.locator('[data-test="ders-satir"][data-akim="Dada"] .ders-cizgiler i')).toHaveCount(2);
-  await expect(page.locator('[data-test="ders-satir"][data-akim="Gotik"] .ders-cizgiler i')).toHaveCount(3);
+  await expect(page.locator('[data-test="ders-satir"][data-akim="Dada"] .co-mini-cizgi i')).toHaveCount(2);
+  await expect(page.locator('[data-test="ders-satir"][data-akim="Gotik"] .co-mini-cizgi i')).toHaveCount(3);
   await expect(page.locator('[data-test="ders-kilitli"]')).toHaveCount(0);
   // Gör adresi elle açılırsa: yakında notu, yürüyüş yok
   await page.goto('./#/pekistir/ders/Dada/gor');
@@ -409,7 +409,6 @@ test('Gör verisi olmayan ders iki adımla gösterilir; Gör adresi yürüyüş 
 
 test('eski turlar “Başka turlar”da: Döneme göre sayfası karışık turu, günlük hedefi ve salonları tutar', async ({ page }) => {
   await page.goto('./#/pekistir');
-  await page.getByRole('tab', { name: 'Başka turlar' }).click();
   await page.locator('[data-test="ek-turlar"] [data-test="donem-turu"]').click();
   await expect(page).toHaveURL(/#\/pekistir\/donem$/);
   await expect(page.getByRole('heading', { name: 'Turlar' })).toBeVisible();
@@ -423,26 +422,25 @@ test('eski turlar “Başka turlar”da: Döneme göre sayfası karışık turu,
   await expect(page.locator('[data-test="bugunun-dersi"]')).toBeVisible();
 });
 
-test('Çalışma masası: klavye sekmeleri, görsel ızgara ve azaltılmış hareket', async ({ page }) => {
+test('SC1 · Hafıza ritmi: güne dokununca satırı değişir; dönem yolu ve azaltılmış hareket', async ({ page }) => {
   await page.goto('./#/pekistir');
-  const dersler = page.getByRole('tab', { name: 'Dersler', exact: true });
-  const turlar = page.getByRole('tab', { name: 'Başka turlar' });
-  await expect(dersler).toHaveAttribute('aria-selected', 'true');
-  await dersler.focus();
-  await page.keyboard.press('ArrowRight');
-  await expect(turlar).toBeFocused();
-  await expect(turlar).toHaveAttribute('aria-selected', 'true');
-  await expect(page.locator('#calis-dersler-panel')).toBeHidden();
-  await expect(page.locator('[data-test="bolum-turu"]')).toBeVisible();
-  await page.keyboard.press('Home');
-  await expect(dersler).toBeFocused();
-  await expect(page.locator('#calis-turlar-panel')).toBeHidden();
-  const kartlar = page.locator('[data-test="ders-satir"]');
-  const [ilk, ikinci] = await kartlar.evaluateAll((l) => l.slice(0, 2).map((e) => { const r = e.getBoundingClientRect(); return { x: Math.round(r.left), y: Math.round(r.top) }; }));
-  expect(ilk.y).toBe(ikinci.y);
-  expect(ikinci.x).toBeGreaterThan(ilk.x);
+  const ritim = page.locator('[data-test="yuk"] .co-ritim');
+  await expect(ritim.locator('[data-gun]')).toHaveCount(14);
+  await expect(ritim.locator('[data-gun="0"]')).toHaveAttribute('aria-pressed', 'true');
+  await expect(ritim.locator('[data-co-secim]')).toContainText(/^Bugün, \d+ \S+:/);
+  await ritim.locator('[data-gun="1"]').click();
+  await expect(ritim.locator('[data-gun="1"]')).toHaveAttribute('aria-pressed', 'true');
+  await expect(ritim.locator('[data-gun="0"]')).toHaveAttribute('aria-pressed', 'false');
+  await expect(ritim.locator('[data-co-secim]')).toContainText(/^Yarın, \d+ \S+:/);
+  for (const b of await ritim.locator('[data-gun]').evaluateAll((l) => l.map((e) => e.getBoundingClientRect().height))) expect(b).toBeGreaterThanOrEqual(44);
+  // dönem yolu: satırlar alt alta; bugünkü dersin mühürü pirinç halka
+  const satirlar = page.locator('[data-test="ders-satir"]');
+  const [ilk, ikinci] = await satirlar.evaluateAll((l) => l.slice(0, 2).map((e) => { const r = e.getBoundingClientRect(); return { x: Math.round(r.left), y: Math.round(r.top) }; }));
+  expect(ilk.x).toBe(ikinci.x);
+  expect(ikinci.y).toBeGreaterThan(ilk.y);
+  await expect(page.locator('.co-yol-oge.bugun [data-test="ders-satir"]')).toHaveAttribute('data-akim', 'Gotik');
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  expect(await kartlar.first().evaluate((e) => getComputedStyle(e.parentElement).animationName)).toBe('none');
+  expect(await page.locator('.co-kapak .ders-kapak-resim img').evaluate((e) => getComputedStyle(e).animationName)).toBe('none');
   expect(await tasma(page)).toBeLessThanOrEqual(0);
 });
 
@@ -453,7 +451,7 @@ test('temalar ve hareket: Gündüz’de okunur; Hareket “Kapalı”yken Gör�
   await expect(page.locator('html')).toHaveAttribute('data-tema', 'gunduz');
   await expect(page.locator('html')).toHaveAttribute('data-hareket', 'kapali');
   // devam satırının yazısı kartın zeminine, krem okun simgesi okun zeminine göre okunur (4,5:1 üstü), Gündüz ve Gece'de
-  const kontrast = (secici = '[data-test="ders-devam"] .ders-devam-yazi b') =>
+  const kontrast = (secici = '[data-test="ders-devam"] .co-asil-sol b') =>
     page.locator(secici).evaluate((el) => {
       const c = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
       const rgb = (r) => {
@@ -473,7 +471,7 @@ test('temalar ve hareket: Gündüz’de okunur; Hareket “Kapalı”yken Gör�
       return (a + 0.05) / (b + 0.05);
     });
   expect(await kontrast()).toBeGreaterThanOrEqual(4.5);
-  expect(await kontrast('[data-test="ders-devam"] .ders-devam-ok')).toBeGreaterThanOrEqual(4.5);
+  expect(await kontrast('[data-test="ders-devam"] svg')).toBeGreaterThanOrEqual(4.5);
   // Gör her temada koyu sahne; Hareket kapalıyken geçiş süresi yok
   await page.locator('[data-test="ders-devam"]').click();
   const gor = page.locator('[data-test="ders-gor"]');
@@ -485,7 +483,7 @@ test('temalar ve hareket: Gündüz’de okunur; Hareket “Kapalı”yken Gör�
   await kayitDegistir(page, 'i.ayarlar.tema = "gece"; i.ayarlar.hareket = "tam";');
   await page.goto('./#/pekistir');
   expect(await kontrast()).toBeGreaterThanOrEqual(4.5);
-  expect(await kontrast('[data-test="ders-devam"] .ders-devam-ok')).toBeGreaterThanOrEqual(4.5);
+  expect(await kontrast('[data-test="ders-devam"] svg')).toBeGreaterThanOrEqual(4.5);
 });
 
 test('1.89.1 · Gör geçişleri yumuşak: kamera yolda süzülür, yazı solup gelir, eserler çapraz solar', async ({ page, context }) => {

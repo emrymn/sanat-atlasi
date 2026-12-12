@@ -2,7 +2,7 @@
 // - Uygulama kabuğu ve data/*.json: önce önbellek (sürümlü; SURUM değişince yenilenir)
 // - Wikimedia, müze ve WikiArt görselleri: bayatken-yeniden-doğrula, ~700 MB üst sınır, en eski kullanılan silinir (LRU)
 // - Wikidata API/SPARQL: önce ağ, olmazsa önbellek
-const SURUM = '1.95.1';
+const SURUM = '1.95.2';
 const KABUK = `atlas-kabuk-${SURUM}`;
 const RESIM = 'atlas-resim-2'; // eski 'atlas-resim' hata yanıtları içerebilir; activate'te silinir
 const WIKIDATA = 'atlas-wikidata';
@@ -116,6 +116,7 @@ const KABUK_DOSYALARI = [
   'js/harita.js',
   'js/egim.js',
   'js/bolum.js',
+  'js/calisOturumu.js',
   'js/bildirim.js',
   'js/rozet.js',
   'js/yenilikler.js',

@@ -103,13 +103,12 @@ test.describe('Ö5 ve Ö9', () => {
       { a, b, c },
     );
     await page.reload();
-    // v0 Çalış düzeni: Hatalarım "Başka turlar" sekmesinde
-    await page.getByRole('tab', { name: 'Başka turlar' }).click();
+    // SC1: Hatalarım "Derinleşmek istersen" tepsisinin başında
     const satir = page.locator('[data-test="hatalar-satir"]');
     await expect(satir).toBeVisible();
     await expect(satir).toContainText('Hatalarım');
     await expect(satir).toContainText('1 karıştırılan ikili');
-    await expect(satir.locator('.hatalar-sayi')).toHaveText('3');
+    await expect(satir.locator('.co-hatalar-sayi')).toHaveText('3');
     await satir.click();
     await expect(page).toHaveURL(/#\/pekistir\/hatalar$/);
     const k1 = await simdikiKart(page);
