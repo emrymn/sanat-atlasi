@@ -51,8 +51,26 @@ import {
 } from './ortak.js';
 import { turBilgisi } from './bugun.js';
 import { durumlar as bolumDurumu, bolumler as tumBolumler } from './harita.js';
-import { devamKarti, devamResmiDoldur, hatalarSatiri } from './pekistir.js';
-import { soruTurlariHtml } from './soruTurlari.js';
+import { devamKarti, devamResmiDoldur, hatalarBilgisi } from './pekistir.js';
+import { bolumTuruSayisi } from './soruTurlari.js';
+import { karsilastirSecimi } from './gozat.js';
+import { gelecekYuk } from '../gecmis.js';
+import {
+  turDakikasi,
+  dersKalanDakika,
+  devamAltYazisi as kalanAltYazisi,
+  oturumDakikasi,
+  ritim,
+  haftaAraligi,
+  ritimSatiri,
+  yarinYazisi,
+  ritimNotu,
+  boncukCapi,
+  yolAltYazisi,
+  kilitliAltYazisi,
+  yolOzeti,
+  akimYayi,
+} from '../calisOturumu.js';
 import { dersKaynagi, dersAdresi } from './dersVerisi.js';
 
 export { dersKaynagi };
@@ -126,24 +144,6 @@ const adimAciklamasi = (b, adim) =>
       ? `Nasıl tanınır? ${b.ogren.length} özellik`
       : `Komşu dönemlerle ${b.ayirt.length} ikili`;
 
-// Adım halkaları (bugünün dersi kartı): biten yeşil ✓, süren altın halka ve "3/7", bekleyen sıra numarası; sonda harita
-// (ders bitince açılır)
-function adimHalkalari(b) {
-  const harita = b.durum.bitti
-    ? `<li><a class="ders-adim haritaya" href="#/harita" data-test="adim-harita" aria-label="Haritaya geç"><span class="ders-halka" aria-hidden="true">${ikon('harita', 16, 1.7)}</span><span class="ders-adim-ad" aria-hidden="true">Harita</span></a></li>`
-    : `<li><span class="ders-adim haritaya kapali" data-test="adim-harita" aria-label="Harita: ders bitince açılır"><span class="ders-halka" aria-hidden="true">${ikon('harita', 16, 1.7)}</span><span class="ders-adim-ad" aria-hidden="true">Harita</span></span></li>`;
-  return `<ol class="ders-adimlar" aria-label="Dersin adımları" style="--n:${b.adimlar.length + 1}">${b.durum.adimlar
-    .map((x, i) => {
-      const say = adimSayisi(b, x.adim);
-      const hal = x.bitti ? 'bitti' : x.adim === b.durum.siradaki ? 'simdi' : '';
-      const ic = x.bitti ? ikon('dogru', 16, 2.2) : say.yazi && hal === 'simdi' ? say.yazi : String(i + 1);
-      const okunus = x.bitti ? 'tamam' : say.yazi ? `sürüyor, ${say.yazi}` : 'bekliyor';
-      const oran = hal === 'simdi' ? ` style="--oran:${Math.max(6, Math.round((say.toplam ? say.gorulen / say.toplam : 0) * 100))}%"` : '';
-      return `<li><a class="ders-adim ${hal}" href="${dersAdresi(b.akim, x.adim)}" data-test="adim-${x.adim}" aria-label="${x.ad}: ${okunus}"><span class="ders-halka" aria-hidden="true"${oran}>${ic}</span><span class="ders-adim-ad" aria-hidden="true">${x.ad}</span></a></li>`;
-    })
-    .join('')}${harita}</ol>`;
-}
-
 // Üç (ya da iki) ince çizgi: dersler listesinde ve adım ekranlarının başında
 function adimCizgileri(b, simdiki = null) {
   const okunus = b.durum.adimlar.map((x) => `${x.ad} ${x.bitti ? 'tamam' : x.i > 0 ? 'sürüyor' : 'bekliyor'}`).join(', ');
@@ -204,59 +204,221 @@ const konuAraligi = (b) => {
 const dersKunyesi = (b) => [`${b.acik.length} sanatçı`, konuAraligi(b)].filter(Boolean).join(' · ');
 
 // ---------- Çalış'ın girişi ----------
-function bugunKarti(b) {
-  return `<section class="ders-bugun" data-test="bugunun-dersi" data-akim="${kacis(b.akim)}" aria-label="Bugünün dersi">
-      <a class="ders-bugun-kapak" href="${dersAdresi(b.akim)}" data-test="bugunun-dersi-ac">
-        <span class="ders-kapak-resim" data-ders-kapak="${kacis(b.akim)}" data-genislik="960" aria-hidden="true"></span>
-        <span class="ders-bugun-yazi"><span class="ders-etiket">Bugünün dersi</span><b>${kacis(b.akim)}</b><small>${kacis(dersKunyesi(b))}</small></span>
-      </a>
-      ${adimHalkalari(b)}
-      <div class="ders-bugun-alt">
-        ${b.durum.siradaki === 'gor' ? '' : `<p class="ders-davet">${davet(b)}</p>`}
-        ${devamDugmesi(b, 'ders-devam', true)}
-      </div>
+// SC1 · "Bugünün oturumu" (uygulamadaki gibi: nora-sanat NoraSanat/Ekranlar/Calis/CalisAnaGorunumu.swift, Z3u;
+// tasarım Neon'un "Yön 4", tasarim/calis/yon-4.html). Sıra: kenardan kenara kapak (16 sn yakınlaşma), bugünün dersi
+// (akış izi ve tek dolu düğme), ince iplikle bağlı günlük tekrar, 2×7 hafıza ritmi, dönem yolu (kronolojik omurga)
+// ve yolculuk ufku, en altta "Derinleşmek istersen" tepsisi. Kurallar js/calisOturumu.js'de.
+const OK_SAG = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>';
+const TIK = (n = 9) => `<svg width="${n}" height="${n}" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5"/></svg>`;
+const ustYazi = (t) => `<span class="co-ust-yazi">${t}</span>`;
+const bolumBasi = (ust, baslik, sag = [], id = '') =>
+  `<div class="co-bolum-bas"><div class="co-bolum-sol">${ustYazi(ust)}<h2${id ? ` id="${id}"` : ''}>${baslik}</h2></div>${sag.length ? `<span class="co-sag-not">${sag.map(kacis).join('<br>')}</span>` : ''}</div>`;
+
+function calisKapagi(b, dk) {
+  const konum = konumYazisi();
+  const hap =
+    dk > 0 || konum
+      ? `<span class="co-ozet-hap" aria-label="${[dk > 0 ? `Bugünün oturumu yaklaşık ${dk} dakika` : '', konum].filter(Boolean).join(', ')}">${dk > 0 ? `<b>~${dk} dk</b>` : ''}${dk > 0 && konum ? ' · ' : ''}<span data-test="ders-konum">${kacis(konum)}</span></span>`
+      : '';
+  const resim = b
+    ? `<a class="co-kapak-resim" href="${dersAdresi(b.akim)}" data-test="bugunun-dersi-ac" aria-label="${kacis(b.akim)} dersini aç"><span class="ders-kapak-resim" data-ders-kapak="${kacis(b.akim)}" data-genislik="960"></span></a>`
+    : '<span class="co-kapak-resim"></span>';
+  return `<section class="co-kapak" aria-label="Bugünün dersi kapağı">
+      ${resim}
+      <header class="co-kapak-ust"><h1 tabindex="-1">Çalış</h1>${denemeIsareti()}${hap}</header>
+      <span class="co-fisilti" data-co-fisilti hidden aria-hidden="true"><i class="nefes-nokta"></i><span></span></span>
     </section>`;
 }
 
-function tekrarKarti(tur, dersler = []) {
-  // 1.81.0: solda açık derslerin kapaklarından küçük bir deste; yelpaze gibi açılıp kapanır
+// Akış izi: Gör → Öğren → Ayırt et düğümleri tek hatta, sonda soluk Harita
+function akisIzi(b) {
+  const l = b.durum.adimlar;
+  const sutun = l.length + 1;
+  const sira = l.findIndex((x) => !x.bitti);
+  const si = sira < 0 ? l.length : sira;
+  const oran = si < l.length ? Math.min(1, Math.max(0, l[si].i)) : 0;
+  // dolgu: hattın başından (ilk düğüm) sıradaki düğüme, oradan adımın ilerlemesinin yarısı kadar
+  const dolu = Math.max(0, Math.min(1, (si + 0.5 * oran) / (sutun - 1)));
+  const dugum = (x) => {
+    const simdi = !x.bitti && x.adim === b.durum.siradaki;
+    const okunus = x.bitti ? 'tamam' : simdi ? 'sırada' : 'bekliyor';
+    return `<li><a class="akis-dugum ${x.bitti ? 'bitti' : simdi ? 'simdi' : ''}" href="${dersAdresi(b.akim, x.adim)}" data-test="adim-${x.adim}" aria-label="${x.ad}: ${okunus}"><span class="dugum-nokta" aria-hidden="true">${x.bitti ? TIK() : ''}</span><span class="dugum-ad" aria-hidden="true">${x.ad}</span></a></li>`;
+  };
+  const harita = b.durum.bitti
+    ? '<li><a class="akis-dugum ufuk simdi" href="#/harita" data-test="adim-harita" aria-label="Haritaya geç"><span class="dugum-nokta" aria-hidden="true"></span><span class="dugum-ad" aria-hidden="true">Harita</span></a></li>'
+    : '<li><span class="akis-dugum ufuk kapali" data-test="adim-harita" aria-label="Harita: ders bitince açılır"><span class="dugum-nokta" aria-hidden="true"></span><span class="dugum-ad" aria-hidden="true">Harita</span></span></li>';
+  return `<ol class="akis-izi" aria-label="Dersin adımları" style="--n:${sutun};--dolu:${(dolu * 100).toFixed(1)}%"><li class="akis-hat" aria-hidden="true"><span></span></li>${l.map(dugum).join('')}${harita}</ol>`;
+}
+
+function bugununOturumu(b, dk) {
+  const a = b.durum.siradaki || b.adimlar[0];
+  const suruyor = b.kayit[a].i > 0 && !b.durum.adimlar.find((x) => x.adim === a).bitti;
+  const baslik = !b.durum.siradaki ? 'Dersi yeniden aç' : suruyor ? `${ADIM_ADLARI[a]} adımına devam` : `${ADIM_ADLARI[a]} adımını aç`;
+  const alt = kalanAltYazisi(b, b.durum.siradaki ? adimAciklamasi(b, a) : '');
+  const kunye = dersKunyesi(b);
+  return `<section class="co-oturum" data-test="bugunun-dersi" data-akim="${kacis(b.akim)}" aria-label="Bugünün dersi">
+      <div class="co-oturum-bas">${ustYazi(dk > 0 ? `Bugünün dersi · ~${dk} dk` : 'Bugünün dersi')}${kunye ? `<span class="co-kunye">${kacis(kunye)}</span>` : ''}</div>
+      <h2 class="co-oturum-baslik"><a href="${dersAdresi(b.akim)}">${kacis(b.akim)}</a></h2>
+      ${akisIzi(b)}
+      ${b.durum.siradaki === 'gor' ? '' : `<p class="co-davet">${davet(b)}</p>`}
+      <a class="co-asil-dugme" href="${dersAdresi(b.akim, a)}" data-test="ders-devam" data-adim="${a}">
+        <span class="co-asil-sol"><b>${baslik}</b>${alt ? `<span>${kacis(alt)}</span>` : ''}</span>${OK_SAG}
+      </a>
+    </section>
+    <div class="co-bag" aria-hidden="true">Ardından günlük tekrar</div>`;
+}
+
+const tumuBittiKarti = () =>
+  `<section class="co-oturum bitti" data-test="bugunun-dersi" data-akim="">${ustYazi('Bugünün dersi')}<p class="co-davet">Açık derslerin hepsi tamam. Aşağıdan istediğini yeniden açabilir ya da günlük tekrarı yapabilirsin.</p></section>`;
+
+// Günlük tekrar durağı: solda açık derslerin kapaklarından küçük deste, altta tekrar/pekiştirme/yeni oranı
+function tekrarDuragi(tur, dersler) {
   const deste = dersler
     .slice(0, 3)
-    .map((x) => `<i data-ders-kapak="${kacis(x.akim)}"></i>`)
+    .map((x) => `<span data-ders-kapak="${kacis(x.akim)}" data-genislik="320"></span>`)
     .join('');
   const pek = tur.zayif + tur.diger;
-  const dk = Math.max(1, Math.round((tur.toplam * 20) / 60));
   const parca = [
-    ['tekrar', tur.tekrar],
-    ['pek', pek],
-    ['yeni', tur.yeni],
+    ['var(--pirinc)', tur.tekrar],
+    ['var(--ink-3)', pek],
+    ['var(--right)', tur.yeni],
   ].filter(([, n]) => n);
-  return `<a class="ders-tekrar tek-satir" href="#/pekistir/karisik" data-test="karisik-dugme" aria-label="Günlük tekrar: ${tur.toplam} kart, başlat">
-      <span class="ders-tekrar-govde">
-        ${deste ? `<span class="ders-deste" aria-hidden="true">${deste}</span>` : ''}
-        <span class="ders-tekrar-yazi"><span class="ders-tekrar-etiket">Günlük tekrar</span><span class="ders-tekrar-sayi"><b data-test="tur-sayi">${tur.toplam}</b> kart</span><small>${tur.toplam ? `<span>Yaklaşık ${dk} dk</span>` : ''}<span data-test="tur-alt">${kacis(turAltYazisi(tur))}</span></small></span>
-        <span class="ders-tekrar-git" aria-hidden="true">${ikon('ileri', 20, 1.8)}</span>
+  return `<a class="co-tekrar" href="#/pekistir/karisik" data-test="karisik-dugme" aria-label="Günlük tekrar: ${tur.toplam} kart, başlat">
+      ${deste ? `<span class="co-deste" aria-hidden="true">${deste}</span>` : ''}
+      <span class="co-tekrar-govde">
+        <span class="co-tekrar-bas">${ustYazi('Günlük tekrar')}<span class="co-tekrar-sayi"><b data-test="tur-sayi">${tur.toplam}</b> <small>kart</small></span></span>
+        <span class="co-tekrar-alt">${tur.toplam ? `Yaklaşık ${turDakikasi(tur.toplam)} dk<br>` : ''}<span data-test="tur-alt">${kacis(turAltYazisi(tur))}</span></span>
+        ${tur.toplam && parca.length ? `<span class="co-karisim" aria-hidden="true">${parca.map(([r, n]) => `<i style="flex-grow:${n};background:${r}"></i>`).join('')}</span>` : ''}
       </span>
-      ${parca.length ? `<span class="ders-tekrar-cubuk" aria-hidden="true">${parca.map(([cls, n]) => `<i class="k-${cls}" style="flex-grow:${n}"></i>`).join('')}</span>` : ''}
+      <span class="co-cam-ok" aria-hidden="true">${OK_SAG}</span>
     </a>`;
 }
 
-const HAL_AD = { bitti: 'Bitti', suruyor: 'Sürüyor', sirada: 'Sırada' };
-function dersSatiri(b, bugunku = null) {
-  const hal = dersHali(b.durum);
-  const bugun = b.akim === bugunku && hal !== 'bitti';
-  return `<li class="calis-belir"><a class="ders-satir ${hal}${bugun ? ' bugunku' : ''}" href="${dersAdresi(b.akim)}" data-test="ders-satir" data-akim="${kacis(b.akim)}">
-      <span class="calis-eser"><span class="ders-satir-resim" data-ders-kapak="${kacis(b.akim)}" data-genislik="640" aria-hidden="true"></span><span class="ders-satir-hal${bugun ? ' bugun' : ''}">${bugun ? 'Bugünün dersi' : HAL_AD[hal]}</span><span class="calis-satir-ok" aria-hidden="true">${ikon('ileri', 18, 1.6)}</span></span>
-      <span class="ders-satir-yazi"><b>${kacis(b.akim)}</b><small>${b.acik.length} sanatçı · ${b.adimlar.length} adım</small>${adimCizgileri(b, bugun ? b.durum.siradaki : null)}</span>
-    </a></li>`;
+// Hafıza ritmi: önümüzdeki 14 gün, iki satır (bu hafta / gelecek hafta); günün incisi kart sayısıyla büyür
+function hafizaRitmi() {
+  const b = bugun();
+  const gunluk = gelecekYuk(d.ilerleme.skorlar, acikListe().map((s) => s.id), b, 14);
+  const toplam = gunluk.reduce((t, n) => t + n, 0);
+  const gunler = ritim(gunluk, b);
+  const en = Math.max(0, ...gunluk);
+  const hucre = (g) => {
+    const cap = boncukCapi(g.n, en);
+    const sinif = ['co-gun', g.sira === 0 ? 'bugun' : '', g.dinlenme ? 'dinlenme' : ''].filter(Boolean).join(' ');
+    return `<button type="button" class="${sinif}" data-gun="${g.sira}" aria-pressed="${g.sira === 0}" aria-label="${g.ad}: ${g.n ? `${g.n} kart` : 'dinlenme günü'}">
+        <span class="co-gun-harf">${g.harf}</span><span class="co-inci-alan"><span class="co-inci" style="width:${cap}px;height:${cap}px">${g.n || ''}</span></span><span class="co-gun-no">${g.gun}</span>
+      </button>`;
+  };
+  // kart sayısını izleyen ince ritim eğrisi (0–100 genişlikte; çizgi kalınlığı ölçekten bağımsız)
+  const dalga = (l) => {
+    if (l.length < 2) return '';
+    const ust = Math.max(1, en);
+    const p = l.map((g, i) => [(i / (l.length - 1)) * 100, 30 - (g.n / ust) * 24]);
+    let yol = `M${p[0][0]} ${p[0][1].toFixed(1)}`;
+    for (let k = 1; k < p.length; k++) {
+      const mx = ((p[k - 1][0] + p[k][0]) / 2).toFixed(2);
+      yol += ` C${mx} ${p[k - 1][1].toFixed(1)} ${mx} ${p[k][1].toFixed(1)} ${p[k][0].toFixed(2)} ${p[k][1].toFixed(1)}`;
+    }
+    return `<svg class="co-dalga" viewBox="0 0 100 36" preserveAspectRatio="none" aria-hidden="true"><path d="${yol}"/></svg>`;
+  };
+  const hafta = (ad, l) =>
+    `<div class="co-hafta"><div class="co-hafta-etiket"><span>${ad}</span><span>${haftaAraligi(l)}</span></div><div class="co-hafta-izgara">${dalga(l)}${l.map(hucre).join('')}</div></div>`;
+  const ilk = ritimSatiri(gunler[0]);
+  const ozet = toplam ? `Bugün ${gunluk[0]} · yarın ${gunluk[1] || 0} · 14 günde ${toplam} sanatçı` : 'Tekrarı gelen sanatçı yok';
+  return `<section class="co-bolum" data-test="yuk" aria-labelledby="co-ritim-baslik">
+      ${bolumBasi('Önümüzdeki 14 gün', 'Hafıza ritmin', toplam ? ritimNotu(gunluk) : ['Tekrarı gelen sanatçı yok'], 'co-ritim-baslik')}
+      <div class="co-ritim" role="group" aria-label="Önümüzdeki 14 günün vadeli kart sayısı. ${ozet}">
+        ${hafta('Bu hafta', gunler.slice(0, 7))}
+        ${hafta('Gelecek hafta', gunler.slice(7, 14))}
+        <div class="co-ritim-alt">
+          <p class="co-ritim-secim" data-co-secim aria-live="polite"><b>${kacis(ilk.vurgu)}</b>${kacis(ilk.metin)}</p>
+          <p class="co-yarin"><span>Yarın seni bekleyen</span><strong>${kacis(yarinYazisi(gunluk))}</strong></p>
+        </div>
+      </div>
+    </section>`;
 }
-function kilitliSatir(a) {
-  return `<li><div class="ders-satir kilitli" data-test="ders-kilitli">
-      <span class="ders-satir-resim" aria-hidden="true">${ikon('kilit', 20, 1.6)}</span>
-      <span class="ders-satir-yazi"><b>${kacis(a.ad)}</b><small>${a.acilacagiKonu ? `Konu ${bulunmaEki(a.acilacagiKonu)} açılır` : 'Henüz açılmadı'}</small></span>
-    </div></li>`;
+function ritimSecimi() {
+  const kutu = ekran.querySelector('.co-ritim');
+  if (!kutu) return;
+  const gunler = ritim(gelecekYuk(d.ilerleme.skorlar, acikListe().map((s) => s.id), bugun(), 14), bugun());
+  kutu.addEventListener('click', (e) => {
+    const h = e.target.closest('[data-gun]');
+    if (!h) return;
+    for (const x of kutu.querySelectorAll('[data-gun]')) x.setAttribute('aria-pressed', String(x === h));
+    const s = ritimSatiri(gunler[Number(h.dataset.gun)]);
+    kutu.querySelector('[data-co-secim]').innerHTML = `<b>${kacis(s.vurgu)}</b>${kacis(s.metin)}`;
+  });
 }
 
+// Dönem yolu: dersler tek dikey zaman çizgisinde; biten yeşil mühür, bugünkü pirinç halka, en altta kilitli ilk ders
+const YOL_RENK = { bitti: 'var(--right)', bugun: 'var(--pirinc)', sirada: 'var(--border)', kilitli: 'color-mix(in srgb, var(--ink) 10%, transparent)' };
+const HAL_AD = { bitti: 'Bitti', suruyor: 'Sürüyor', sirada: 'Sırada' };
+function miniCizgiler(b) {
+  return `<span class="co-mini-cizgi" aria-hidden="true">${b.durum.adimlar
+    .map((x) => `<i class="${x.bitti ? 'bitti' : ''}"${!x.bitti && x.i > 0 ? ` style="--oran:${Math.round(Math.min(1, Math.max(0.06, x.i)) * 100)}%"` : ''}></i>`)
+    .join('')}</span>`;
+}
+function donemYolu(aciklar, kilitliler, bugunku, kaynak) {
+  const haller = aciklar.map((b) => (b.durum.bitti ? 'bitti' : b.akim === bugunku ? 'bugun' : 'sirada'));
+  const ilkKilitli = kilitliler[0];
+  if (ilkKilitli) haller.push('kilitli');
+  const cizgi = (i) => `--ust:${i > 0 ? YOL_RENK[haller[i]] : 'transparent'};--alt:${i + 1 < haller.length ? YOL_RENK[haller[i + 1]] : 'transparent'}`;
+  const muhur = (hal) => `<span class="co-muhur" aria-hidden="true">${hal === 'bitti' ? TIK() : hal === 'kilitli' ? ikon('kilit', 9, 2) : ''}</span>`;
+  const satir = (b, i) => {
+    const hal = haller[i];
+    const dh = dersHali(b.durum);
+    return `<li class="co-yol-oge ${hal}" style="${cizgi(i)}">${muhur(hal)}<a class="co-yol-satir ders-satir ${dh}" href="${dersAdresi(b.akim)}" data-test="ders-satir" data-akim="${kacis(b.akim)}">
+        <span class="co-yol-orta"><span class="co-yol-ust"><b>${kacis(b.akim)}</b><span class="co-yol-etiket">${hal === 'bugun' ? 'Bugün' : HAL_AD[dh]}</span></span>
+          <span class="co-yol-alt"><span>${kacis(yolAltYazisi(b))}</span>${hal === 'bitti' ? '' : miniCizgiler(b)}</span></span>
+        <span class="co-pul" data-ders-kapak="${kacis(b.akim)}" data-genislik="160" aria-hidden="true"></span>
+      </a></li>`;
+  };
+  const kilit = ilkKilitli
+    ? `<li class="co-yol-oge kilitli" style="${cizgi(haller.length - 1)}">${muhur('kilitli')}<div class="co-yol-satir" data-test="ders-kilitli"><span class="co-yol-orta"><b>${kacis(ilkKilitli.ad)}</b><span class="co-yol-alt">${kacis(kilitliAltYazisi(ilkKilitli, [...islenen()]))}</span></span></div></li>`
+    : '';
+  const yay = akimYayi(aciklar.map((b) => b.akim), kilitliler.map((a) => a.ad), bugunku);
+  const liste = aciklar.length
+    ? `<ol class="co-yol" data-test="ders-liste">${aciklar.map(satir).join('')}${kilit}</ol>${kilitliler.length > 1 ? `<p class="co-kalan">${kilitliler.length - 1} ders daha, konular işlendikçe açılacak.</p>` : ''}`
+    : `<p class="co-kalan" data-test="ders-yok">${kaynak ? 'Açık dönemlerin dersi henüz yok.' : 'Dersler yüklenemedi; bağlantı gelince yeniden dene.'}</p>`;
+  return `<section class="co-bolum" aria-labelledby="co-yol-baslik">
+      ${bolumBasi(`Dersler · ${aciklar.length} açık`, 'Dönem yolun', aciklar.length ? [yolOzeti(aciklar.map((b) => dersHali(b.durum)))] : [], 'co-yol-baslik')}
+      ${liste}
+      <a class="co-ufuk" href="#/harita" data-test="calis-yolculuk">
+        <span class="co-ufuk-ust"><span class="co-ufuk-yazi"><b>Bir sonraki durağın seni bekliyor.</b><span>Yolculuğunu haritada gör · ders bitince sınav açılır</span></span>${ikon('ileri', 18, 1.7)}</span>
+        ${yay ? akimYayiSvg(yay) : ''}
+      </a>
+    </section>`;
+}
+// Önceki → bugünkü → sonraki akım yayı (314 × 36)
+function akimYayiSvg(y) {
+  return `<span class="co-yay" aria-hidden="true"><svg viewBox="0 0 314 24" preserveAspectRatio="none" fill="none">
+      ${y.sonraki ? '<path d="M157 12 C 206 -2, 242 24, 296 10" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="3 4" vector-effect="non-scaling-stroke"/>' : ''}
+      ${y.onceki ? '<path d="M18 12 C 72 -2, 108 26, 157 12" stroke="var(--right)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>' : ''}
+    </svg>${y.onceki ? '<i class="co-yay-nokta onceki"></i>' : ''}<i class="co-yay-nokta bugun"></i>${y.sonraki ? `<i class="co-yay-nokta sonraki${y.sonrakiKilitli ? ' kilitli' : ''}"></i>` : ''}
+    <span class="co-yay-adlar"><span>${kacis(y.onceki || '')}</span><b>${kacis(y.bugunku)}</b><span>${kacis(y.sonraki || '')}</span></span></span>`;
+}
+
+// Derinleşmek istersen: Hatalarım şeridi ve 2×2 tepsi (Döneme göre, Bölüm turu, Konu turu, Karşılaştır)
+function baskaTurlar() {
+  const h = hatalarBilgisi();
+  const nb = bolumTuruSayisi();
+  const kars = karsilastirSecimi();
+  const kart = (href, test, ust, baslik, alt, ek = '') =>
+    `<a class="co-tepsi-kart" href="${href}" data-test="${test}"${ek}><span class="co-tepsi-ust" aria-hidden="true">${ust}</span><span class="co-tepsi-alt"><b>${baslik}</b><span>${alt}</span></span></a>`;
+  const svg = (ic) => `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ic}</svg>`;
+  const hatalar = h.idler.length
+    ? `<a class="co-hatalar" href="#/pekistir/hatalar" data-test="hatalar-satir"><span class="co-hatalar-sayi" aria-hidden="true">${h.idler.length}</span><span class="co-hatalar-yazi"><b>Hatalarım</b><span>~${turDakikasi(h.idler.length)} dk · ${[`${h.hatalilar.length} sanatçı`, h.ikililer.length ? `${h.ikililer.length} karıştırılan ikili` : ''].filter(Boolean).join(' · ')} · son 7 gün</span></span>${ikon('ileri', 18, 1.7)}</a>`
+    : '';
+  return `<section class="co-bolum" data-test="ek-turlar" aria-labelledby="co-turlar-baslik">
+      ${bolumBasi('Başka turlar', 'Derinleşmek istersen', ['Aynı eserlere', 'farklı sorularla'], 'co-turlar-baslik')}
+      ${hatalar}
+      <div class="co-tepsi tur-izgara">
+        ${kart('#/pekistir/donem', 'donem-turu', svg('<path d="M5.5 4.5h13M7 4.5V7h10V4.5M9 7v10M12 7v10M15 7v10M7 19.5V17h10v2.5M5.5 19.5h13"/>'), 'Döneme göre', 'Salon salon çalış', ' data-salonlara')}
+        ${nb ? kart('#/pekistir/bolum', 'bolum-turu', `<span class="sayi">${nb}</span>`, 'Bölüm turu', 'Hangi bölümde?') : ''}
+        ${kart('#/pekistir/ikonografi', 'konu-turu', svg('<rect x="5" y="3" width="14" height="18" rx="1.5"/><circle cx="12" cy="10" r="2.3"/><path d="M8 18c.6-2.2 2.2-3.3 4-3.3s3.4 1.1 4 3.3"/>'), 'Konu turu', 'İncil, mitoloji, tarih')}
+        ${kars ? kart(kars.href, 'gz-karsilastir', ikon('karsilastir', 18, 1.6), 'Karşılaştır', kars.alt) : ''}
+      </div>
+    </section>`;
+}
 // "Konu 11'desin": en son işlenen konu
 function konumYazisi() {
   const k = [...islenen()];
@@ -289,67 +451,39 @@ export async function dersMenusu() {
     adimlar: (ad) => aciklar.find((b) => b.akim === ad).adimlar,
   });
   const b = aciklar.find((x) => x.akim === bugunku);
-  const baslik = `${sayfaZemini(b ? akiminDonemi(b.akim) : simdikiDonem())}<header class="ders-bas"><h1 tabindex="-1">Çalış</h1>${denemeIsareti()}<span class="ders-konum" data-test="ders-konum">${kacis(konumYazisi())}</span></header>`;
-  if (!acikListe().length) {
-    ciz(`${baslik}${devamKarti()}<div class="bos-kutu"><p>Henüz açık sanatçı yok.</p><p class="kucuk ikincil"><a href="#/ilerleme">Ben</a> sayfasında işlediğin konuları işaretle.</p></div>`);
+  // kapak: bugünün dersinin; ders yoksa (hepsi bitti) ilk açık dersin
+  const kapakDersi = b || aciklar[0] || null;
+  const tur = turBilgisi('karisik');
+  const acikVar = acikListe().length > 0;
+  const dersDk = b ? dersKalanDakika(b) : 0;
+  const oturumDk = acikVar ? oturumDakikasi(dersDk, tur.toplam) : 0;
+  const zemin = sayfaZemini(kapakDersi ? akiminDonemi(kapakDersi.akim) : simdikiDonem());
+  if (!acikVar) {
+    ciz(`${zemin}<div class="co-ekran">${calisKapagi(null, 0)}<div class="co-ic">${devamKarti()}<div class="bos-kutu"><p>Henüz açık sanatçı yok.</p><p class="kucuk ikincil"><a href="#/ilerleme">Ben</a> sayfasında işlediğin konuları işaretle.</p></div></div></div>`);
+    calisCubugu();
     return devamResmiDoldur();
   }
-  const dersler = aciklar.length
-    ? `<section class="ders-liste-bolum" aria-label="Dersler">
-        <p class="calis-panel-not">${aciklar.length} açık ders · Her döneme bir eserden başla.</p>
-        <ul class="ders-liste" data-test="ders-liste">${aciklar.map((x) => dersSatiri(x, bugunku)).join('')}${kilitliler.length ? kilitliSatir(kilitliler[0]) : ''}</ul>
-        ${kilitliler.length > 1 ? `<p class="ders-kalan">${kilitliler.length - 1} ders daha, konular işlendikçe açılacak.</p>` : ''}
-      </section>`
-    : `<p class="ders-kalan" data-test="ders-yok">${kaynak ? 'Açık dönemlerin dersi henüz yok.' : 'Dersler yüklenemedi; bağlantı gelince yeniden dene.'}</p>`;
-  ciz(`${baslik}
-    ${devamKarti()}
-    ${b ? bugunKarti(b) : aciklar.length ? `<section class="ders-bugun bitti" data-test="bugunun-dersi" data-akim=""><div class="ders-bugun-alt"><span class="ders-etiket">Bugünün dersi</span><p class="ders-davet">Açık derslerin hepsi tamam. Aşağıdan istediğini yeniden açabilir ya da günlük tekrarı yapabilirsin.</p></div></section>` : ''}
-    <div class="calis-atolye" data-test="calis-atolye">
-      ${tekrarKarti(turBilgisi('karisik'), aciklar)}
-      <header class="calis-masa-bas"><h2>Çalışma masan</h2><p>Önce keşfet. Sonra kendini dene.</p></header>
-      <div class="calis-sekmeler" role="tablist" aria-label="Çalışma biçimi">
-        <button type="button" role="tab" id="calis-dersler-sekme" aria-controls="calis-dersler-panel" aria-selected="true" data-calis-sekme="dersler">${ikon('kitap', 18, 1.6)}<span>Dersler</span></button>
-        <button type="button" role="tab" id="calis-turlar-sekme" aria-controls="calis-turlar-panel" aria-selected="false" tabindex="-1" data-calis-sekme="turlar">${ikon('karsilastir', 18, 1.6)}<span>Başka turlar</span></button>
+  ciz(`${zemin}<div class="co-ekran" data-test="calis-atolye">
+      ${calisKapagi(kapakDersi, oturumDk)}
+      <div class="co-ic">
+        ${devamKarti()}
+        ${b ? bugununOturumu(b, dersDk) : aciklar.length ? tumuBittiKarti() : ''}
+        ${tekrarDuragi(tur, aciklar)}
+        ${hafizaRitmi()}
+        ${donemYolu(aciklar, kilitliler, bugunku, kaynak)}
+        ${baskaTurlar()}
       </div>
-      <div role="tabpanel" id="calis-dersler-panel" aria-labelledby="calis-dersler-sekme">${dersler}</div>
-      <div role="tabpanel" id="calis-turlar-panel" aria-labelledby="calis-turlar-sekme" hidden>${soruTurlariHtml(hatalarSatiri(), true)}</div>
-      <a class="calis-yolculuk" href="#/harita"><span>${ikon('harita', 20, 1.6)}</span><span><b>Bir sonraki durağın seni bekliyor.</b><small>Yolculuğunu haritada gör</small></span>${ikon('ileri', 18, 1.6)}</a>
     </div>`);
-  calisSekmeleri();
+  ritimSecimi();
   calisCubugu();
   kapaklariDoldur(kaynak);
   kucukKareleriDoldur();
   devamResmiDoldur();
 }
 
-function calisSekmeleri() {
-  const liste = ekran.querySelector('.calis-sekmeler');
-  const sekmeler = [...liste.querySelectorAll('[role="tab"]')];
-  const sec = (hedef) => {
-    for (const sekme of sekmeler) {
-      const secili = sekme === hedef;
-      sekme.setAttribute('aria-selected', String(secili));
-      sekme.tabIndex = secili ? 0 : -1;
-      ekran.querySelector(`#${sekme.getAttribute('aria-controls')}`).hidden = !secili;
-    }
-  };
-  liste.addEventListener('click', (e) => {
-    const hedef = e.target.closest('[role="tab"]');
-    if (hedef) sec(hedef);
-  });
-  liste.addEventListener('keydown', (e) => {
-    if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(e.key)) return;
-    e.preventDefault();
-    const i = sekmeler.indexOf(document.activeElement);
-    const hedef = e.key === 'Home' ? 0 : e.key === 'End' ? sekmeler.length - 1 : (i + (e.key === 'ArrowRight' ? 1 : -1) + sekmeler.length) % sekmeler.length;
-    sec(sekmeler[hedef]);
-    sekmeler[hedef].focus();
-  });
-}
-
 // İş 189: başlık ekrandan çıkınca üstte cam çubuk ("Çalış"); başyapıt sayfasındakiyle aynı (.bsy-cubuk)
 function calisCubugu() {
-  const h1 = ekran.querySelector('.ders-bas h1');
+  const h1 = ekran.querySelector('.co-kapak-ust h1');
   if (!h1 || !('IntersectionObserver' in window)) return;
   ekran.insertAdjacentHTML('beforeend', '<div class="bsy-cubuk calis-cubuk" data-calis-cubuk aria-hidden="true"><span></span><b>Çalış</b><span></span></div>');
   const cubuk = ekran.querySelector('[data-calis-cubuk]');
@@ -359,7 +493,6 @@ function calisCubugu() {
   });
   goz.observe(h1);
 }
-
 // [data-ders-kapak="<akım>"]: dersin temsilci eseri (Ayırt et için elle seçilen birinci eser); olmazsa açık ilk sanatçının
 // en bilinen eseri
 function kapaklariDoldur(kaynak) {
@@ -371,12 +504,19 @@ function kapaklariDoldur(kaynak) {
     const adaylar = (ders.ayirt[0] && ders.ayirt[0].eserler.kendi) || [];
     ilkEser(adaylar)
       .then(async (x) => {
-        if (x) return x.e;
+        if (x) return x;
         const s = acikListe().find((y) => y.akim === ders.akim);
-        return s ? enBilinen(await sanatciEserleri(s)) : null;
+        return s ? { e: enBilinen(await sanatciEserleri(s)), sid: s.id } : null;
       })
-      .then((e) => {
+      .then((x) => {
+        const e = x && x.e;
         if (e && e.gorseller && e.gorseller.length) odakliGorsel(el, e, genislik);
+        // SC1: Çalış kapağında eserin adı ve sanatçısı (nefes noktalı fısıltı)
+        const fisilti = el === buyukKapak && ekran.querySelector('[data-co-fisilti]');
+        if (e && fisilti) {
+          fisilti.querySelector('span').textContent = [eserBaslik(e), kisaAd(x.sid)].filter(Boolean).join(' · ');
+          fisilti.hidden = false;
+        }
         // 1.80.0: dolu düğmeler dersin kapak tablosunun rengini alır (büyük kapak: Çalış'ta bugünün dersi, ders sayfası)
         if (e && el === buyukKapak) ekranRengi(e, akimRenk(ders.akim));
       })
