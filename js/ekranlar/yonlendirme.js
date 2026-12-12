@@ -15,7 +15,7 @@ import { zamanSayfasi } from './zaman.js';
 import { koleksiyonSayfasi } from './koleksiyon.js';
 import { haritaSayfasi } from './harita.js';
 import { akimKarsilastirSayfasi } from './akim.js';
-import { hikayelerSayfasi, hikayeSayfasi, diziSayfasi, diziBolumSayfasi } from './hikayeler.js';
+import { hikayelerSayfasi, hikayeListesi, hikayeSayfasi, diziSayfasi, diziBolumSayfasi } from './hikayeler.js';
 
 // ---------- yönlendirme ----------
 const rotalar = [
@@ -60,6 +60,9 @@ const rotalar = [
   [/^#\/gunun\/(.+)$/, (id) => gununSayfasi(id), 'bugun'],
   // SB1: Hikâyeler sekmesi; okurken sekme çubuğu yok (uygulamadaki gibi)
   [/^#\/hikayeler$/, hikayelerSayfasi, 'hikayeler'],
+  // SC4: "Tümünü gör" ve rafın "Tümünü göster"i (uygulamadaki HikayeListeSayfasi)
+  [/^#\/hikayeler\/tumu$/, () => hikayeListesi(null), 'hikayeler'],
+  [/^#\/hikayeler\/raf\/([a-z-]+)$/, (id) => hikayeListesi(id), 'hikayeler'],
   [/^#\/hikaye\/([^/]+)$/, hikayeSayfasi, null],
   [/^#\/dizi\/([^/]+)$/, diziSayfasi, 'hikayeler'],
   [/^#\/dizi\/([^/]+)\/([^/]+)$/, diziBolumSayfasi, null],
