@@ -8,7 +8,7 @@ test.beforeEach(async ({ context }) => {
   await context.addInitScript(() => (window.__atlasSesYok = true));
 });
 
-test('Sekme sırası uygulamadaki gibi; Hikâyeler: vitrin, Diziler, ızgara', async ({ page }) => {
+test('Sekme sırası uygulamadaki gibi; Hikâyeler: vitrin, Temalar, dönem rafları', async ({ page }) => {
   await page.goto('./');
   const sekmeler = page.locator('#sekmeler a');
   await expect(sekmeler).toHaveCount(5);
@@ -18,17 +18,27 @@ test('Sekme sırası uygulamadaki gibi; Hikâyeler: vitrin, Diziler, ızgara', a
   await expect(sekmeler.nth(1)).toHaveAttribute('aria-current', 'page');
   await expect(page.locator('[data-test="hk-vitrin"]')).toBeVisible();
   await expect(page.locator('[data-test="hk-dizi-kart"]')).toHaveCount(12);
+  // SC4: ana ekranda dönem rafları (rafta en çok 5); bütün hikâyeler "Tümünü gör"de
+  const raflar = page.locator('[data-test="hk-raf"]');
+  expect(await raflar.count()).toBeGreaterThan(3);
+  for (const n of await raflar.evaluateAll((l) => l.map((r) => r.querySelectorAll('[data-test="hk-kutu"]').length))) expect(n).toBeLessThanOrEqual(5);
+  await page.locator('[data-test="hk-tumunu-gor"]').click();
+  await expect(page).toHaveURL(/#\/hikayeler\/tumu$/);
+  await expect(page.locator('.ust h1')).toHaveText('Bütün hikâyeler');
   await expect(page.locator('[data-test="hk-kutu"]')).toHaveCount(66);
+  await page.locator('.ust .geri').click();
+  await expect(page).toHaveURL(/#\/hikayeler$/);
   // Devam et şeridi yalnız yarım bırakılan yazı varken
   await expect(page.locator('[data-test="hk-devam"]')).toHaveCount(0);
 });
 
-test('Süzgeçler: Dönem başlıkları, Beğendiklerim ve Sonra oku boş/dolu', async ({ page }) => {
+test('Süzgeçler: Dönem rafları, Beğendiklerim ve Sonra oku boş/dolu', async ({ page }) => {
   await page.goto('./#/hikayeler');
-  await page.locator('[data-hk-suzgec="donem"]').click();
-  await expect(page.locator('[data-test="hk-donem"]').first()).toBeVisible();
-  expect(await page.locator('[data-test="hk-donem"]').count()).toBeGreaterThan(3);
-  await expect(page.locator('[data-test="hk-kutu"]')).toHaveCount(66);
+  // SC4: Dönem rafları seçili gelir (uygulamadaki gibi; eski "Tümü" ve "Dönem" Tümünü gör sayfasında, raf raf)
+  await expect(page.locator('[data-hk-suzgec]')).toHaveText(['Dönem rafları', 'Beğendiklerim', 'Sonra oku']);
+  await expect(page.locator('[data-hk-suzgec="raflar"]')).toHaveAttribute('aria-selected', 'true');
+  await expect(page.locator('[data-test="hk-raf"]').first()).toBeVisible();
+  expect(await page.locator('[data-test="hk-raf"]').count()).toBeGreaterThan(3);
   await page.locator('[data-hk-suzgec="begendiklerim"]').click();
   await expect(page.locator('[data-test="hk-bos"]')).toBeVisible();
   await expect(page.locator('[data-test="hk-kutu"]')).toHaveCount(0);
@@ -118,4 +128,65 @@ test('Diziler: dizi sayfası, bölüm listesi, bölüm okuma ve sıradaki bölü
   await expect(page).toHaveURL(/#\/dizi\/[^/]+\/[^/]+$/);
   await expect(page.locator('[data-test="hk-okuma"] .hk-p').first()).toBeVisible();
   await expect(page.locator('[data-test="hk-siradaki-bolum"] [data-test="hk-bag-kart"]').first()).toBeVisible();
+});
+
+// ---------- SC4 · Hikâyeler'in ana ekranı uygulamadaki gibi (HikayelerSekmesi.swift, DonemRaflari.swift) ----------
+test('SC4 · Kısa öne çıkanlar; sağ üstte arama ve Ben; önce Temalar, sonra Dönemler', async ({ page }) => {
+  await page.goto('./#/hikayeler');
+  await expect(page.locator('[data-test="hk-vitrin"]')).toBeVisible();
+  // kapak 276 px (390×844'te güvenli alan yok); Oku düğmesi ilk ekranın üst yarısının biraz altında
+  const kapak = await page.locator('.hk-vitrin-sayfa .hk-vitrin-resim').first().boundingBox();
+  expect(Math.round(kapak.height)).toBe(276);
+  const oku = await page.locator('[data-test="hk-vitrin-oku"]').first().boundingBox();
+  expect(oku.y + oku.height).toBeLessThan(470);
+  // Temalar başlığı ilk ekranda
+  const temalar = page.locator('[data-test="hk-diziler"]');
+  await expect(temalar.locator('h2')).toHaveText('Temalar');
+  await expect(temalar.locator('.hk-bolum-bas span')).toHaveText('12 tema');
+  expect((await temalar.locator('h2').boundingBox()).y).toBeLessThan(600);
+  // sıra: vitrin → Temalar → Dönemler
+  const sira = await page.evaluate(() => ['hk-vitrin', 'hk-diziler', 'hk-butun'].map((t) => document.querySelector(`[data-test="${t}"]`).getBoundingClientRect().top));
+  expect(sira).toEqual([...sira].sort((a, b) => a - b));
+  await expect(page.locator('[data-test="hk-butun"] h2')).toHaveText('Dönemler');
+  // sağ üstte arama ve Ben: 44 px, başlıkla aynı satırda
+  const ust = page.locator('.hk-ana-ust');
+  const ara = ust.locator('[data-test="hk-ara"]');
+  const ben = ust.locator('[data-test="hk-ben"]');
+  for (const b of [ara, ben]) {
+    const k = await b.boundingBox();
+    expect(Math.round(k.width)).toBe(44);
+    expect(k.x + k.width).toBeGreaterThan(300);
+  }
+  await expect(ben).toHaveAttribute('href', '#/ilerleme');
+  // arama: yazı ya da sanatçı adıyla süzer; önce tema bölümleri
+  await ara.click();
+  const sorgu = page.locator('[data-test="hk-sorgu"]');
+  await expect(sorgu).toBeFocused();
+  await sorgu.fill('vermeer');
+  await expect(page.locator('[data-test="hk-arama-satir"]').first()).toContainText('Vermeer');
+  await sorgu.fill('qqqzz');
+  await expect(page.locator('[data-test="hk-arama-bos"]')).toHaveText('Bu aramayla yazı yok.');
+  await sorgu.fill('vermeer');
+  await page.locator('[data-test="hk-arama-satir"]').first().click();
+  await expect(page).toHaveURL(/#\/(hikaye|dizi)\//);
+});
+
+test('SC4 · Dönem rafı: başlık ve alt yazı, en çok 5 kutu, "Tümünü göster" rafın sayfasını açar; "Bu dönemin teması" köprüsü', async ({ page }) => {
+  await page.goto('./#/hikayeler');
+  const raf = page.locator('[data-test="hk-raf"]').first();
+  await expect(raf.locator('h3')).toHaveText('Gotik ve Erken Rönesans');
+  await expect(raf.locator('.hk-raf-bas small')).toHaveText('İtalyan fresklerinden perspektifin doğuşuna');
+  const kopru = page.locator('[data-test="hk-tema-kopru"]').first();
+  await expect(kopru).toContainText(/^Bu dönemin teması · /);
+  const tumu = page.locator('[data-test="hk-raf-tumu"]').first();
+  const rafId = await tumu.evaluate((a) => a.closest('[data-raf]').dataset.raf);
+  const ad = await tumu.evaluate((a) => a.closest('[data-raf]').querySelector('h3').textContent);
+  await tumu.click();
+  await expect(page).toHaveURL(new RegExp(`#/hikayeler/raf/${rafId}$`));
+  await expect(page.locator('.ust h1')).toHaveText(ad);
+  expect(await page.locator('[data-test="hk-kutu"]').count()).toBeGreaterThan(5);
+  await page.locator('.ust .geri').click();
+  await expect(page).toHaveURL(/#\/hikayeler$/);
+  await kopru.click();
+  await expect(page).toHaveURL(/#\/dizi\/[^/]+\/[^/]+$/);
 });
