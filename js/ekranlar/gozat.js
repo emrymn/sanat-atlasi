@@ -668,11 +668,12 @@ let hapGecis = { i: -1, j: -1, t: 0 };
 let sonGozAtBolumu = -1; // -1: Galeri'nin ana ekranından (ya da dışarıdan) gelindi; hap kayarak değil, belirerek açılır
 // 1.76.3 (Emre tuvalde "C · Açılan hap"ı seçti): alt sayfalarda başlık ile arama aynı satırda; altında dört ikon hapı.
 // Etkin hap genişleyip adını ve alt yazısını gösterir; bölüm değişince eski hap kapanır, yenisi açılır (CSS: hap-ac / hap-kapan).
-// Aramanın yanındaki kalp Koleksiyon'a (beğenilen eserler) götürür.
+// Aramanın yanındaki yer imi Koleksiyon'a (işaretlenen eserler) götürür. SB3 (uygulamadaki B1): eser koleksiyonu her yerde
+// aynı yer imi (`isaret`); kalp yalnız hikâye beğenisi.
 export function gozAtUst(etkin, donem = simdikiDonem()) {
   const kol = (d.ilerleme.koleksiyon || []).length;
   const arama = `<a class="arama-hapi" href="#/ara" data-test="arama-hapi" aria-label="Sanatçı, eser, konu ara">${ikon('ara', 18, 1.6)}<span>Sanatçı, eser ara</span></a>
-    <a class="arama-kalp${kol ? ' dolu' : ''}" href="#/koleksiyon" data-test="gz-koleksiyon" aria-label="Beğendiklerin${kol ? ` (${kol} eser)` : ''}">${ikon('kalp', 20, 1.6)}</a>`;
+    <a class="arama-kalp${kol ? ' dolu' : ''}" href="#/koleksiyon" data-test="gz-koleksiyon" aria-label="Koleksiyonum${kol ? ` (${kol} eser)` : ', boş'}">${ikon('isaret', 20, 1.6)}</a>`;
   const i = GOZAT_BOLUMLERI.findIndex(([id]) => id === etkin);
   // Aynı bölüm yeniden çizilirse ("Yükleniyor…" → içerik) süren geçiş kaldığı yerden devam eder (eksi gecikme);
   // bitmişse haplar hareketsiz çizilir.
