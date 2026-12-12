@@ -4,7 +4,7 @@
 
 export const API = 'https://www.wikidata.org/w/api.php';
 export const SPARQL = 'https://query.wikidata.org/sparql';
-export const KULLANICI_AJANI = 'SanatAtlasi/1.0 (personal study app; emreyaman1024@gmail.com)';
+export const KULLANICI_AJANI = 'SanatAtlasi/1.0 (https://sanat-atlasi.pages.dev/; personal study app)';
 
 // İnsan (Q5) dışında kabul edilen "grup" türleri (ör. Limbourg kardeşler).
 export const GRUP_TURLERI = new Set([

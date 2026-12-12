@@ -27,7 +27,7 @@ from scipy.fft import dct
 
 KOK = Path(__file__).resolve().parents[1]
 ONBELLEK = KOK / 'scripts' / '.ham' / 'kopya_ozet.json'
-AJAN = 'SanatAtlasi/1.0 (personal study app; emreyaman1024@gmail.com)'
+AJAN = 'SanatAtlasi/1.0 (https://sanat-atlasi.pages.dev/; personal study app)'
 P_ESIK, D_ESIK = 12, 18  # 64 bitlik özetlerde en çok farklı bit
 # Özetleri yakın ama ayrı eserler (denetim görüntüsünden): bir serinin ayrı tabloları, benzer kompozisyonlu ayrı tablolar
 AYRI = {

@@ -17,7 +17,7 @@ from pathlib import Path
 
 KOK = Path(__file__).resolve().parent.parent
 HEDEF = KOK / 'gorseller'
-UA = 'SanatAtlasi/1.0 (personal study app; emreyaman0585@gmail.com)'
+UA = 'SanatAtlasi/1.0 (https://sanat-atlasi.pages.dev/; personal study app)'
 HAVUZ = 12
 BEKLE = 1.5
 

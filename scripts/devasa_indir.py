@@ -50,7 +50,7 @@ from pathlib import Path
 KOK = Path(__file__).resolve().parent.parent
 HEDEF = KOK / 'gorseller_devasa'
 BILGI = HEDEF / '.bilgi'
-UA = 'SanatAtlasi/1.0 (personal study app; emreyaman0585@gmail.com)'
+UA = 'SanatAtlasi/1.0 (https://sanat-atlasi.pages.dev/; personal study app)'
 EN_BUYUK = 4096
 COMMONS_BOY = 3840  # Wikimedia'nın standart küçük resim adımlarından biri: önbellekte hazır, daha az engel
 YETERLI = 3700  # Commons'taki bundan büyükse müze kopyası aranmaz
