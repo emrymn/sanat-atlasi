@@ -27,7 +27,7 @@ test('D1: dönem satırındaki kart sayısı turun sayacıyla aynı', async ({ p
   await expect(page.locator('[data-test="sayac"]')).toHaveText(`1 / ${m[1]}`);
 });
 
-test('D4: soru görseli kalan yüksekliği doldurur, seçenekler 2×2', async ({ page }) => {
+test('D4: soru görseli kalan yüksekliği doldurur, seçenekler 2×2, Bilmiyorum ekranda', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' }); // seçenekler sırayla kayarak gelir; konumlar hareket bitince ölçülür
   await page.goto('./#/pekistir/karisik');
   const secenekler = page.locator('[data-test="sanatci-secenekleri"] button');
@@ -46,8 +46,10 @@ test('D4: soru görseli kalan yüksekliği doldurur, seçenekler 2×2', async ({
     olc.remove();
     return y;
   });
-  expect(h).toBeGreaterThan(844 * 0.5);
+  // SC2: uygulamadaki gibi (KartGorunumu.swift `gorselYuksekligi`: min(430, max(190, H − 430))); "Bilmiyorum" da ekranda
+  expect(h).toBe(844 - 430);
   await expect(secenekler.nth(3)).toBeInViewport();
+  await expect(page.locator('[data-test="bilmiyorum"]')).toBeInViewport({ ratio: 1 });
 });
 
 test('D7: Giotto sayfasında büyük satır "Giotto", altında tam ad', async ({ page }) => {

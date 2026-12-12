@@ -26372,3 +26372,574 @@ article > .hk-kopru-yer:not(:empty) {
   flex-direction: column;
   gap: 2px;
 }
+
+/* ---------- SC2 · Soru ekranı uygulamadaki gibi ----------
+   Yolculuk'un bölüm turu: nora-sanat NoraSanat/Ekranlar/Yolculuk/BolumSoruKarti.swift (Z3y #68, #110) ve
+   Paketler/NoraCekirdek/.../Yolculuk/SoruYelpazesi.swift; tasarım Neon, dal `neon/soru-tasarim`: üst "Yön 3 · Geniş
+   Tuval" (tasarim/soru/yon-3.html `.ust-bar`, `.birlesik-hap`), şıklar "Şık 5 · El Yelpazesi" (sik-5.html `.yelpaze`,
+   `.muze-kart`, `.deste-bolge`, `.gecis-satir`). Eser kırpılmaz ve şık alanının sabit yüksekliğinden kalan alanın
+   tamamını kullanır; cevapta küçülmez, yaprak altından gelir. Kurallar: js/soruYelpazesi.js.
+   Pekiştir'in soru kartı (KartGorunumu.swift: A–D 2×2, altta "Bilmiyorum") en altta: tek ekrana sığar. */
+#uygulama .sk-ekran {
+  --sk-ust: 52px;
+  --sk-alt: 260px;
+  --sk-kart-w: clamp(84px, calc((100vw - 16px + 42px - 43px) / 4), 104px);
+  --sk-kart-h: 146px;
+  --sk-bindirme: 7px;
+  --sk-cam-kenar: color-mix(in srgb, var(--ink) 12%, transparent);
+  --sk-golge: var(--golge-rgb, var(--bg-rgb));
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: calc(100dvh - var(--ust-bosluk));
+  min-height: calc(var(--sk-ust) + var(--sk-alt) + 140px);
+  margin: 0 calc(-1 * (env(safe-area-inset-right) + var(--yan))) 0 calc(-1 * (env(safe-area-inset-left) + var(--yan)));
+  padding: 0 env(safe-area-inset-right) 0 env(safe-area-inset-left);
+}
+@media (max-height: 700px) {
+  #uygulama .sk-ekran {
+    --sk-alt: 228px;
+    --sk-kart-h: 126px;
+    --sk-bindirme: 6px;
+  }
+}
+
+/* Üst çubuk: cam ×, ortada noktalar ve sayaç tek cam hapta, sağda pirinç seviye */
+#uygulama .sk-ekran .sk-ust {
+  position: relative;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  height: var(--sk-ust);
+  margin: 0;
+  padding: 2px 16px 4px;
+}
+#uygulama .sk-ekran .sk-cam,
+#uygulama .sk-ekran .sk-hap {
+  border: 1px solid var(--border);
+  background: var(--overlay-btn);
+  -webkit-backdrop-filter: blur(24px) saturate(1.6);
+  backdrop-filter: blur(24px) saturate(1.6);
+}
+#uygulama .sk-ekran .sk-cam {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border-radius: 50%;
+  color: var(--ink);
+}
+#uygulama .sk-ekran .sk-hap {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+}
+.sk-noktalar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.sk-noktalar i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--ink) 24%, transparent);
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease;
+}
+.sk-noktalar i.gecildi {
+  background: var(--pirinc);
+}
+.sk-noktalar i.simdi {
+  background: var(--ink);
+  transform: scale(1.4);
+}
+.sk-noktalar i.dogru {
+  background: var(--right);
+  transform: scale(1.4);
+}
+.sk-noktalar i.yanlis {
+  width: 7px;
+  height: 7px;
+  background: none;
+  box-shadow: inset 0 0 0 1.6px var(--wrong);
+}
+.sk-cubuk {
+  width: 64px;
+  height: 3px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--ink) 22%, transparent);
+}
+.sk-cubuk i {
+  display: block;
+  height: 100%;
+  background: var(--pirinc);
+}
+#uygulama .sk-ekran .sk-sayac {
+  padding-left: 8px;
+  border-left: 1px solid var(--sk-cam-kenar);
+  font: 500 12px/1 var(--sans);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+  color: var(--ink-2);
+}
+.sk-seviye {
+  min-width: 44px;
+  text-align: right;
+  font: 600 13px/1 var(--sans);
+  color: var(--pirinc);
+  white-space: nowrap;
+}
+
+/* Tuval: eser kırpılmaz, kalan alanın tamamı; köşe 16 */
+#uygulama .sk-ekran .sk-tuval {
+  flex: 1 1 auto;
+  min-height: 140px;
+  margin: 0;
+}
+#uygulama .sk-ekran .sk-tuval .soru-resim {
+  position: absolute;
+  inset: 5px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#uygulama .sk-ekran .sk-tuval .soru-resim img {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 16px;
+}
+#uygulama .sk-ekran .sk-tuval .soru-resim img:not(.yuklendi) {
+  width: min(100%, 320px);
+  height: 100%;
+}
+#uygulama .sk-ekran .sk-tuval .hale-nefes {
+  inset: 4% 8%;
+}
+
+/* Şık alanı: sabit yükseklik (başlık satırı, yelpaze, geçiş satırı) */
+#uygulama .sk-ekran .sk-deste {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  height: var(--sk-alt);
+  padding: 6px 14px 18px;
+}
+#uygulama .sk-ekran .sk-baslik {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  height: 34px;
+  margin: 0;
+  padding: 0 6px;
+}
+#uygulama .sk-ekran .sk-baslik h2 {
+  margin: 0;
+  font: 400 22px/1.2 var(--serif);
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  color: var(--ink);
+}
+.sk-adim {
+  font: 600 12px/1 var(--sans);
+  color: var(--pirinc);
+  white-space: nowrap;
+}
+#uygulama .sk-ekran .sk-baslik .bilmiyorum {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin: -6px 0 -6px auto;
+  padding: 0 2px 0 10px;
+  font: italic 400 15.5px/1 var(--okuma);
+  text-decoration: none;
+  color: var(--ink-2);
+}
+
+/* El yelpazesi: dört dikey müze kartı, alt orta eksende döner ve hafifçe üst üste biner */
+#uygulama .sk-ekran .sk-yelpaze {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 0;
+  margin: 0;
+  padding: 0 0 14px;
+}
+#uygulama .sk-ekran .sk-kart {
+  position: relative;
+  z-index: var(--z);
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  width: var(--sk-kart-w);
+  height: var(--sk-kart-h);
+  min-height: 0;
+  margin: 0 calc(-1 * var(--sk-bindirme));
+  padding: 14px 10px;
+  border: 1px solid color-mix(in srgb, var(--ink) 17%, transparent);
+  border-radius: 13px;
+  background:
+    linear-gradient(170deg, color-mix(in srgb, var(--ink) 6%, transparent), rgba(var(--sk-golge), 0.08)),
+    var(--surface);
+  box-shadow: -4px 10px 24px -6px rgba(var(--sk-golge), 0.56);
+  color: var(--ink);
+  transform-origin: 50% 100%;
+  transform: translateY(var(--y)) rotate(var(--aci));
+  transition:
+    transform 0.26s cubic-bezier(0.3, 1.4, 0.5, 1),
+    opacity 0.15s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+  animation: sk-kart-gir 0.42s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  animation-delay: calc(var(--z) * 40ms);
+  -webkit-tap-highlight-color: transparent;
+}
+:root[data-tema='gunduz'] #uygulama .sk-ekran .sk-kart {
+  background:
+    linear-gradient(170deg, color-mix(in srgb, var(--surface) 70%, transparent), color-mix(in srgb, var(--bg) 55%, transparent)),
+    var(--surface);
+  box-shadow: -4px 10px 24px -6px rgba(var(--sk-golge), 0.16);
+}
+/* ince pirinç iç çerçeve (akım sorusunda çift çizgi) */
+#uygulama .sk-ekran .sk-kart::before,
+#uygulama .sk-ekran .sk-akim .sk-kart::after {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 1px solid color-mix(in srgb, var(--pirinc) 22%, transparent);
+  border-radius: 8px;
+  pointer-events: none;
+}
+#uygulama .sk-ekran .sk-akim .sk-kart::before {
+  border-color: color-mix(in srgb, var(--pirinc) 30%, transparent);
+}
+#uygulama .sk-ekran .sk-akim .sk-kart::after {
+  inset: 7px;
+  border-color: color-mix(in srgb, var(--pirinc) 30%, transparent);
+}
+.sk-elmas {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin-top: 2px;
+  transform: rotate(45deg);
+  background: color-mix(in srgb, var(--pirinc) 75%, transparent);
+}
+#uygulama .sk-ekran .sk-kart .ad {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  width: 100%;
+  font: 500 var(--sk-punto, 13.5px) / 1.25 var(--sans);
+  text-align: center;
+  overflow-wrap: normal;
+  hyphens: none;
+  color: var(--ink);
+}
+.sk-cizgi {
+  flex: none;
+  width: 18px;
+  height: 1.5px;
+  border-radius: 1px;
+  background: color-mix(in srgb, var(--pirinc) 42%, transparent);
+}
+/* Büyük yazıda ya da iki satıra sığmayan adda şıklar 2×2 ızgarada: aynı müze kartı, eğiksiz; adlar kısalmaz */
+#uygulama .sk-ekran .sk-yelpaze.sk-izgara {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  align-items: stretch;
+  gap: 10px;
+  padding: 4px 0 10px;
+}
+#uygulama .sk-ekran .sk-izgara .sk-kart {
+  width: auto;
+  height: auto;
+  min-height: 56px;
+  margin: 0;
+  padding: 8px 12px;
+  transform: none;
+  animation-name: sk-izgara-gir;
+}
+#uygulama .sk-ekran .sk-izgara .sk-kart .ad {
+  font-size: 15px;
+}
+#uygulama .sk-ekran .sk-izgara .sk-kart:active {
+  transform: scale(0.975);
+}
+@keyframes sk-izgara-gir {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+}
+/* Basılı an: kart yelpazeden sıyrılır (24 px yukarı, düz, 1,08), pirinç çerçeve parlar; ötekiler %48 */
+#uygulama .sk-ekran .sk-kart:active {
+  z-index: 10;
+  transform: translateY(-24px) rotate(0deg) scale(1.08);
+  border-color: var(--pirinc);
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--pirinc) 45%, transparent),
+    0 22px 38px -10px rgba(var(--sk-golge), 0.62);
+}
+#uygulama .sk-ekran .sk-yelpaze:has(.sk-kart:active) .sk-kart {
+  opacity: 0.48;
+}
+#uygulama .sk-ekran .sk-yelpaze .sk-kart:active {
+  opacity: 1;
+}
+@keyframes sk-kart-gir {
+  from {
+    opacity: 0;
+    transform: translateY(calc(var(--y) + 28px)) rotate(var(--aci));
+  }
+}
+
+/* Cevaptan sonra: elenen kartlar çekilir; doğru ve seçilen düzleşip ters döner */
+#uygulama .sk-ekran .sk-donuk {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin: 0;
+  perspective: 600px;
+}
+#uygulama .sk-ekran .sk-arka {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  width: min(158px, calc((100vw - 42px) / 2));
+  height: 112px;
+  min-height: 0;
+  margin: 0;
+  padding: 10px 12px;
+  padding-right: 12px;
+  border: 1px solid var(--right);
+  border-radius: 13px;
+  background: linear-gradient(var(--right-bg), var(--right-bg)), var(--surface);
+  box-shadow: none;
+  color: var(--ink);
+  opacity: 1;
+  animation: sk-kart-don 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+#uygulama .sk-ekran .sk-arka.yanlis {
+  border-color: var(--wrong);
+  background: linear-gradient(var(--wrong-bg), var(--wrong-bg)), var(--surface);
+}
+#uygulama .sk-ekran .sk-arka.yanlis {
+  animation-delay: 0.08s;
+}
+#uygulama .sk-ekran .sk-arka::before,
+#uygulama .sk-ekran .sk-arka::after {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 1px solid color-mix(in srgb, var(--right) 48%, transparent);
+  border-radius: 8px;
+  pointer-events: none;
+}
+#uygulama .sk-ekran .sk-arka::after {
+  inset: 7.5px;
+}
+#uygulama .sk-ekran .sk-arka.yanlis::before,
+#uygulama .sk-ekran .sk-arka.yanlis::after {
+  border-color: color-mix(in srgb, var(--wrong) 48%, transparent);
+}
+#uygulama .sk-ekran .sk-arka > .sk-muhur {
+  position: static;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  transform: none;
+  background: var(--right);
+  color: var(--bg);
+}
+#uygulama .sk-ekran .sk-arka.yanlis > .sk-muhur {
+  background: var(--wrong);
+}
+#uygulama .sk-ekran .sk-arka > .sk-muhur .ikon {
+  width: 13px;
+  height: 13px;
+}
+#uygulama .sk-ekran .sk-arka .ad {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  font: 500 14px/1.25 var(--sans);
+  text-align: center;
+  color: var(--ink);
+}
+.sk-arka-not {
+  font: 600 11.5px/1 var(--sans);
+  color: var(--ink-2);
+}
+@keyframes sk-kart-don {
+  from {
+    opacity: 0.5;
+    transform: rotateY(90deg) scale(0.94);
+  }
+}
+/* yanlışta ipucunun ilk cümlesi kartların altında: kartlar kısalır, mühür yazının yanına iner */
+#uygulama .sk-ekran .sk-deste:has(.ilk-ipucu) .sk-arka {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-content: center;
+  height: 76px;
+  gap: 4px 6px;
+}
+#uygulama .sk-ekran .sk-deste:has(.ilk-ipucu) .sk-arka .ad {
+  flex: 0 0 100%;
+  order: -1;
+}
+#uygulama .sk-ekran .sk-deste:has(.ilk-ipucu) .sk-arka > .sk-muhur {
+  width: 18px;
+  height: 18px;
+}
+#uygulama .sk-ekran .sk-deste .ilk-ipucu {
+  flex: none;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 0 0 8px;
+  padding: 0 4px;
+  border: 0;
+  background: none;
+  color: var(--pirinc);
+}
+#uygulama .sk-ekran .sk-deste .ilk-ipucu::after {
+  display: none;
+}
+#uygulama .sk-ekran .sk-deste .ilk-ipucu .ipucu {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  font: 400 13.5px/1.35 var(--sans);
+  color: var(--ink);
+}
+
+/* Geçiş satırı: durum yazısı ve ekrandaki tek dolu düğme ("Tekrar" yok) */
+#uygulama .sk-ekran .sk-gecis {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--sk-cam-kenar);
+  animation: sk-gecis-gir 0.35s ease-out 0.15s backwards;
+}
+#uygulama .sk-ekran .sk-gecis .sonuc {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  column-gap: 6px;
+  margin: 0;
+  font: 600 14px/1.25 var(--sans);
+  color: var(--right-ikon);
+}
+#uygulama .sk-ekran .sk-gecis .sonuc[data-dogru='false'] {
+  color: var(--wrong-ikon);
+}
+#uygulama .sk-ekran .sk-gecis .sonuc :is(b, .sonuc-not) {
+  font: inherit;
+  font-style: normal;
+  text-transform: none;
+  letter-spacing: 0;
+}
+#uygulama .sk-ekran .sk-gecis .sonuc .ikon {
+  width: 13px;
+  height: 13px;
+  align-self: center;
+}
+#uygulama .sk-ekran .sk-gecis .sonuc .sonuc-not {
+  grid-column: 2;
+  display: block;
+  margin: 2px 0 0;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--ink-2);
+}
+#uygulama .sk-ekran .sk-gecis .dugme {
+  flex: none;
+  width: auto;
+  min-height: 46px;
+  margin: 0;
+  padding: 0 22px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--bg);
+  font: 600 14.5px/1 var(--sans);
+}
+@keyframes sk-gecis-gir {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+/* Yelpazeli soruda yaprak sabit şık alanının altında akar (eser küçülmez); ekran yaprağın başını gösterecek kadar kayar */
+#uygulama .sk-yaprak {
+  position: relative;
+  inset: auto;
+  z-index: 1;
+  max-height: none;
+  margin: 4px calc(10px - var(--yan)) 0;
+  overflow: visible;
+}
+@media (prefers-reduced-motion: reduce) {
+  #uygulama .sk-ekran .sk-kart,
+  #uygulama .sk-ekran .sk-arka,
+  #uygulama .sk-ekran .sk-gecis {
+    animation: none;
+    transition: opacity 0.15s ease;
+  }
+  #uygulama .sk-ekran .sk-kart:active {
+    transform: translateY(var(--y)) rotate(var(--aci));
+  }
+}
+:root[data-hareket='kapali'] #uygulama .sk-ekran :is(.sk-kart, .sk-arka, .sk-gecis) {
+  animation: none;
+  transition: none;
+}
+:root[data-hareket='kapali'] #uygulama .sk-ekran .sk-kart:active {
+  transform: translateY(var(--y)) rotate(var(--aci));
+}
+
+/* Pekiştir'in soru kartı (nora-sanat KartGorunumu.swift `gorselYuksekligi`: min(430, max(190, H − 430))): tablo üstte,
+   altında "Bu eser kimin?" ve "Soru 1 / 2 · Kolay", 2×2 A–D kartları ve "Bilmiyorum" kaydırmadan görünür */
+#uygulama .soru-sahne.sk-pk {
+  --soru-resim-h: clamp(190px, calc(100dvh - 430px - env(safe-area-inset-top) - env(safe-area-inset-bottom)), 430px);
+}
+#uygulama .seviye-haplar + .soru-sahne.sk-pk {
+  --soru-resim-h: clamp(190px, calc(100dvh - 474px - env(safe-area-inset-top) - env(safe-area-inset-bottom)), 430px);
+}
