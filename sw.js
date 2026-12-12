@@ -53,6 +53,7 @@ const KABUK_DOSYALARI = [
   'js/ekranlar/ayarlar.js',
   'js/ekranlar/hizliAyar.js',
   'js/ekranlar/konuBitir.js',
+  'js/ipucu.js',
   'js/ekranlar/bugun.js',
   'js/ekranlar/gozat.js',
   'js/ekranlar/soruTurlari.js',
