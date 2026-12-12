@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { agiHazirla } from './ortak.js';
+import { agiHazirla, ayarAc } from './ortak.js';
 
 // İş 106: cevapta titreşim; Ayarlar'dan kapatılınca titremez
 test('İş 106: cevap verince titreşir (doğru 1, yanlış 2 darbe); Ayarlar’dan kapatılır', async ({ page, context }) => {
@@ -74,7 +74,7 @@ test.describe('dokunmatik', () => {
     expect(await dene.locator('.tik input').isChecked()).toBe(true); // parmağın değdiği anahtar çevrildi
     // anahtar: kapat, aç; açık kalır
     const anahtar = page.locator('[data-test="ayar-titresim"]');
-    const satir = page.locator('label.konu', { has: anahtar });
+    const satir = page.locator('label.ay-satir', { has: anahtar });
     await satir.tap();
     await page.waitForTimeout(500);
     await expect(anahtar).not.toBeChecked();

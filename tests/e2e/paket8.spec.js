@@ -1,7 +1,7 @@
 // Rapor 8. paket: K4 Koleksiyonum, İ1 takvim ve seri, İ2 rozet, İ4 grafikler, İ5 hatalı görsel bildirimi, T2 geç yüklenen notlar, T4 yenilikler
 import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
-import { agiHazirla, ilerleme } from './ortak.js';
+import { agiHazirla, ilerleme, ayarAc } from './ortak.js';
 
 const hazir = (page) => page.waitForFunction(() => window.__atlas && window.__atlas.ilerleme);
 const onbellek = JSON.parse(readFileSync(new URL('../../data/eserler_onbellek.json', import.meta.url), 'utf8'));
@@ -90,7 +90,8 @@ test('İ5: görüntüleyici ⋯ menüsü: "Yanlış sanatçı" eseri pekiştirme
   await page.goto('./#/ayarlar');
   const bolum = page.locator('[data-test="bildirimler"]');
   await expect(bolum).toContainText('1 bildirim');
-  await expect(bolum.locator('.bildir-liste li')).toHaveCount(1);
+  await expect(bolum.locator('.ay-mini-liste li')).toHaveCount(1);
+  await ayarAc(page, 'gelismis'); // SA2: Gelişmiş kapalı bölüm
   await bolum.locator('[data-bildirim-kopyala]').click();
   await expect(page.locator('#bildirim-cikti')).toHaveValue(/"tur": "gorsel-bildirimleri"/);
 });
@@ -264,7 +265,7 @@ test('T4: sürüm değişince Bugün’de bir kez “Yenilikler”; Ayarlar’da
   await expect(not).toBeVisible();
   await expect(not).toContainText('1.26 ·');
   await expect(not).toContainText('Koleksiyonum');
-  expect((await ilerleme(page)).sonSurum).toBe('1.95.0');
+  expect((await ilerleme(page)).sonSurum).toBe('1.95.1');
   // aynı oturumda ana sayfaya dönünce durur; kapatılınca gider; sonraki açılışta yok
   await not.getByRole('button', { name: 'Yenilikler notunu kapat' }).click();
   await expect(not).toHaveCount(0);
@@ -280,7 +281,7 @@ test('T4: yepyeni kullanıcıya Yenilikler notu gösterilmez', async ({ page }) 
   await page.goto('./');
   await hazir(page);
   await expect(page.locator('[data-test="yenilik-not"]')).toHaveCount(0);
-  expect((await ilerleme(page)).sonSurum).toBe('1.95.0');
+  expect((await ilerleme(page)).sonSurum).toBe('1.95.1');
 });
 
 test('T2: eser notları ilk ekrandan sonra yüklenir; önce açılan görüntüleyici not gelince yenilenir', async ({ page, context }) => {

@@ -1,6 +1,6 @@
 // İş 42: Ayarlar'daki geliştirici modu her şeyi açar, kapanınca ilerleme eski haline döner
 import { test, expect } from '@playwright/test';
-import { agiHazirla } from './ortak.js';
+import { agiHazirla, ayarAc } from './ortak.js';
 
 const ilerleme = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('sanat-atlasi:ilerleme')));
 
@@ -11,6 +11,7 @@ test('geliştirici modu: açınca bütün harita durakları açık, kapanınca e
   const once = await ilerleme(page);
 
   await page.goto('./#/ayarlar');
+  await ayarAc(page, 'gelismis'); // SA2: Gelişmiş kapalı bölüm
   const anahtar = page.locator('[data-ayar-gelistirici]');
   await expect(anahtar).not.toBeChecked();
   await anahtar.check();
@@ -27,6 +28,7 @@ test('geliştirici modu: açınca bütün harita durakları açık, kapanınca e
   await page.reload();
   await page.goto('./#/ayarlar');
   await expect(page.locator('[data-ayar-gelistirici]')).toBeChecked();
+  await ayarAc(page, 'gelismis');
   await page.locator('[data-ayar-gelistirici]').uncheck();
   await expect(page.locator('#gelistirici-mesaj')).toContainText('Kapatıldı');
   const geri = await ilerleme(page);

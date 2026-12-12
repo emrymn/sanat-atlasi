@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { agiHazirla, ilerleme } from './ortak.js';
+import { agiHazirla, ilerleme, ayarAc } from './ortak.js';
 
 test.beforeEach(async ({ context }) => {
   await agiHazirla(context);
@@ -203,6 +203,7 @@ test('Ayarlar: yedekle → geri yükle gidiş-dönüşü', async ({ page, contex
   expect(Object.keys((await ilerleme(page)).skorlar)).toHaveLength(0);
 
   page.once('dialog', (d) => d.accept());
+  await ayarAc(page, 'geri-yukle'); // SA2: açılır satırda
   await page.locator('#yedek-girdi').fill(yedek);
   await page.getByRole('button', { name: 'Geri yükle' }).click();
   await expect(page.locator('#geri-mesaj')).toContainText('Yedek yüklendi');
@@ -217,6 +218,7 @@ test('Ayarlar: yedekle → geri yükle gidiş-dönüşü', async ({ page, contex
   await page.goto('./#/ayarlar');
 
   // bozuk yedek reddedilir
+  await ayarAc(page, 'geri-yukle');
   await page.locator('#yedek-girdi').fill('{bozuk');
   await page.getByRole('button', { name: 'Geri yükle' }).click();
   await expect(page.locator('#geri-mesaj')).toContainText('JSON');
