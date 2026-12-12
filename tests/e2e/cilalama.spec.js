@@ -85,44 +85,42 @@ test('Pekiştir · Hatalarım boşken: başlık tek satır ("Pekiştir" üstte e
 
 // İş 51: geri dönünce ve sekmeye dönünce kaydırma yeri
 const y = (page) => page.evaluate(() => Math.round(window.scrollY));
-const gorunenAkimLinki = (page) =>
-  page.evaluate(() =>
-    [...document.querySelectorAll('a[href^="#/akim/"]')]
+const gorunenLink = (page, secici) =>
+  page.evaluate((secici) =>
+    [...document.querySelectorAll(secici)]
       .find((a) => {
         const t = a.getBoundingClientRect().top;
         return t > 100 && t < innerHeight - 140;
       })
-      .click(),
+      .click(), secici,
   );
 
 test('geri düğmesiyle dönünce liste kalınan yerde açılır; ileri gidişte sayfa en baştan', async ({ page, context }) => {
   await agiHazirla(context);
-  await page.goto('./#/gozat');
-  await expect(page.locator('a[href^="#/akim/"]').first()).toBeVisible();
-  await page.locator('[data-test="akim-dizin-ac"]').click(); // 1.81.0: dizin "Bütün akımlar" ile açılır; dönünce açık kalır
-  // dizin yüklenip sayfa uzayana kadar kaydırma 800'e ulaşmayabilir: her denemede yeniden kaydır
+  // SC3: Galeri'nin ana ekranı artık tek ekran (bütün akımlar alttan çekmecede); uzun liste olarak akımın salonu
+  await page.goto('./#/akim/Gotik');
+  await expect(page.locator('a[href^="#/sanatci/"]').first()).toBeVisible();
+  // liste yüklenip sayfa uzayana kadar kaydırma 800'e ulaşmayabilir: her denemede yeniden kaydır
   await expect.poll(async () => { await page.evaluate(() => window.scrollTo(0, 800)); return y(page); }).toBe(800);
-  await gorunenAkimLinki(page);
-  await expect(page).toHaveURL(/#\/akim\//);
+  await gorunenLink(page, 'a[href^="#/sanatci/"]');
+  await expect(page).toHaveURL(/#\/sanatci\//);
   await expect.poll(() => y(page)).toBe(0);
   await page.locator('.ust .geri, .geri').first().click();
-  await expect(page).toHaveURL(/#\/gozat$/);
+  await expect(page).toHaveURL(/#\/akim\/Gotik$/);
   await expect.poll(() => y(page)).toBe(800);
 });
 
 test('sekme çubuğu: başka sekmeden dönünce kalınan yer; açık sekmeye yeniden dokununca en başa', async ({ page, context }) => {
   await agiHazirla(context);
-  await page.goto('./#/gozat');
-  await expect(page.locator('a[href^="#/akim/"]').first()).toBeVisible();
-  await page.locator('[data-test="akim-dizin-ac"]').click(); // 1.81.0: dizin "Bütün akımlar" ile açılır; dönünce açık kalır
-  await page.evaluate(() => window.scrollTo(0, 800));
-  await expect.poll(() => y(page)).toBe(800);
+  // SC3: Galeri'nin ana ekranı artık tek ekran (bütün akımlar alttan çekmecede); uzun ana sayfa olarak Hikâyeler sekmesi
+  await page.goto('./#/hikayeler');
+  await expect.poll(async () => { await page.evaluate(() => window.scrollTo(0, 800)); return y(page); }).toBe(800);
   await page.locator('#sekmeler a[data-sekme="pekistir"]').click();
   await expect(page).toHaveURL(/#\/pekistir$/);
-  await page.locator('#sekmeler a[data-sekme="gozat"]').click();
-  await expect(page).toHaveURL(/#\/gozat$/);
+  await page.locator('#sekmeler a[data-sekme="hikayeler"]').click();
+  await expect(page).toHaveURL(/#\/hikayeler$/);
   await expect.poll(() => y(page)).toBe(800);
-  await page.locator('#sekmeler a[data-sekme="gozat"]').click();
+  await page.locator('#sekmeler a[data-sekme="hikayeler"]').click();
   await expect.poll(() => y(page)).toBe(0);
 });
 
