@@ -388,9 +388,10 @@ export function gununRengi() {
 }
 
 // [data-kucuk="<sanatçı id>"] kutularına en bilinen eserin küçük görseli
-export function kucukKareleriDoldur() {
-  eserKareleriDoldur();
-  for (const el of ekran.querySelectorAll('[data-kucuk]')) {
+// kok: ekran dışındaki bir yaprak da doldurulabilir (SA1: js/ekranlar/konuBitir.js)
+export function kucukKareleriDoldur(kok = ekran) {
+  if (kok === ekran) eserKareleriDoldur();
+  for (const el of kok.querySelectorAll('[data-kucuk]')) {
     const s = d.harita.get(el.dataset.kucuk);
     if (!s) continue;
     sanatciEserleri(s).then((eserler) => {
@@ -740,6 +741,10 @@ export function geriDugmesi(yedek) {
 }
 
 // Başlık: isteğe bağlı geri düğmesi, vurgu renginde etiket ve Bodoni başlık; sağda isteğe bağlı öğe
+// SA1 (uygulamadaki A2): geliştirici modu açıkken başlıklarda küçük "DENEME" hapı (çözülenler sayılmaz)
+export const denemeIsareti = () =>
+  d.ilerleme && d.ilerleme.gelistirici ? '<span class="deneme-isaret" data-test="deneme-isaret" title="Geliştirici modu açık: çözdüklerin sayılmaz">DENEME</span>' : '';
+
 export function ust(baslik, yedek = '#/', { geriYok = false, sag = '', ustEtiket = '' } = {}) {
   return `<header class="ust">${geriYok ? '' : geriDugmesi(yedek)}<div class="ust-yazi">${ustEtiket ? etiket(ustEtiket, { vurgu: true }) : ''}<h1 tabindex="-1">${kacis(baslik)}</h1></div>${sag}</header>`;
 }

@@ -47,6 +47,7 @@ import {
   sayfaZemini,
   akiminDonemi,
   simdikiDonem,
+  denemeIsareti,
 } from './ortak.js';
 import { turBilgisi } from './bugun.js';
 import { durumlar as bolumDurumu, bolumler as tumBolumler } from './harita.js';
@@ -288,7 +289,7 @@ export async function dersMenusu() {
     adimlar: (ad) => aciklar.find((b) => b.akim === ad).adimlar,
   });
   const b = aciklar.find((x) => x.akim === bugunku);
-  const baslik = `${sayfaZemini(b ? akiminDonemi(b.akim) : simdikiDonem())}<header class="ders-bas"><h1 tabindex="-1">Çalış</h1><span class="ders-konum" data-test="ders-konum">${kacis(konumYazisi())}</span></header>`;
+  const baslik = `${sayfaZemini(b ? akiminDonemi(b.akim) : simdikiDonem())}<header class="ders-bas"><h1 tabindex="-1">Çalış</h1>${denemeIsareti()}<span class="ders-konum" data-test="ders-konum">${kacis(konumYazisi())}</span></header>`;
   if (!acikListe().length) {
     ciz(`${baslik}${devamKarti()}<div class="bos-kutu"><p>Henüz açık sanatçı yok.</p><p class="kucuk ikincil"><a href="#/ilerleme">Ben</a> sayfasında işlediğin konuları işaretle.</p></div>`);
     return devamResmiDoldur();

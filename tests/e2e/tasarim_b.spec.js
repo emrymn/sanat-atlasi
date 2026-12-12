@@ -99,7 +99,7 @@ test('Galeri: Başyapıtlar hapı ve Koleksiyon kalbi; Çalış: Başka turlar �
   await expect(page.locator('.pk-salonlar')).toBeInViewport();
 });
 
-test('Yolculuk: kurs rozeti; panelde sıradaki konu "İşlendi yap" ile işlenir ve sayı artar', async ({ page }) => {
+test('Yolculuk: kurs rozeti; panelde sıradaki konu "Kursta bu konuyu bitirdim" + onayla işlenir ve sayı artar', async ({ page }) => {
   await page.goto('./#/harita');
   const rozet = page.locator('[data-test="kurs-rozet"]');
   await expect(rozet).toBeVisible();
@@ -112,6 +112,12 @@ test('Yolculuk: kurs rozeti; panelde sıradaki konu "İşlendi yap" ile işlenir
   await expect(panel.locator('[data-test="kurs-siradaki"]')).toContainText('Sıradaki · Konu');
   const acikOnce = await page.evaluate(() => window.__atlas.ilerleme.islenen.length);
   await panel.locator('[data-test="kurs-isle"]').click();
+  // SA1: önce önizleme; Vazgeç hiçbir şeyi değiştirmez
+  await page.locator('[data-test="konu-bitir-vazgec"]').click();
+  await expect(page.locator('[data-test="konu-bitir"]')).toHaveCount(0);
+  expect(await page.evaluate(() => window.__atlas.ilerleme.islenen.length)).toBe(acikOnce);
+  await panel.locator('[data-test="kurs-isle"]').click();
+  await page.locator('[data-test="konu-bitir-evet"]').click();
   await expect.poll(() => page.evaluate(() => window.__atlas.ilerleme.islenen.length)).toBe(acikOnce + 1);
   await expect(page.locator('[data-test="kurs-rozet"] b')).toHaveText(`${once + 1} / ${toplam} konu`);
   await expect(page.locator('[data-test="kurs-pencere"]')).toBeVisible();

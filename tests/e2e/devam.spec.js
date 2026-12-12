@@ -65,7 +65,14 @@ test('yarım oturum: akım sorusundan devam, Bitir ve yeni oturum sorusu', async
   await page.locator('[data-test="sanatci-secenekleri"] button').first().click();
   await page.goto('./#/pekistir');
   await expect(page.locator('[data-test="devam-ozet"]')).toHaveText(/^Döneme göre · Gotik · 2 \//);
+  // SA1: × önce onay ister ("Turu sil? 1/… kart tamamlandı")
+  const soru = page.waitForEvent('dialog').then(async (dl) => {
+    const m = dl.message();
+    await dl.accept();
+    return m;
+  });
   await page.getByRole('button', { name: 'Bitir' }).click();
+  expect(await soru).toMatch(/^Turu sil\?\n1\/\d+ kart tamamlandı/);
   await expect(page.locator('[data-test="devam-kart"]')).toHaveCount(0);
   await page.reload();
   await expect(page.locator('[data-test="devam-kart"]')).toHaveCount(0);

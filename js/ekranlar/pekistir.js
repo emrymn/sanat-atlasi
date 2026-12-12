@@ -656,6 +656,12 @@ export function devamKarti({ bitir = true } = {}) {
     </section>`;
 }
 
+// SA1: yarım turu silme onayı; biten kart sayısı devam kartındaki halkayla aynı
+export function yarimSilmeSorusu(y) {
+  const bitti = Math.max(0, devamKonumu(y) - 1);
+  return `Turu sil?\n${bitti}/${y.kuyruk.length} kart tamamlandı. Silinince bu tura dönülemez.`;
+}
+
 // yuvarlak, ince halkalı düğmenin içi (halka: oran 0–1; eylem kartlarında tam)
 const halkaIci = () =>
   `<svg class="devam-halka" viewBox="0 0 56 56" aria-hidden="true"><circle class="iz" cx="28" cy="28" r="26"/><circle class="dolu" cx="28" cy="28" r="26"/></svg><span class="devam-ok">${ikon('ileri', 22, 1.8)}</span>`;
@@ -1823,6 +1829,8 @@ export function olaylariBagla() {
 
   ekran.addEventListener('click', (e) => {
     if (e.target.closest('[data-yarim-bitir]')) {
+      // SA1 (uygulamadaki A1): × doğrudan silmez; kaç kartın bittiği sorulur
+      if (d.yarim && !confirm(yarimSilmeSorusu(d.yarim))) return;
       if (d.oturum && d.yarim && d.oturum.kimlik === d.yarim.kimlik) d.oturum = null;
       yarimSil();
       yonlendir();
