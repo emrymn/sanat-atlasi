@@ -102,14 +102,15 @@ test('Yazının son 15 saniyesinde "Sıradaki · Burada dur"', async ({ page }) 
   await expect(tam(page)).toBeVisible();
 });
 
-test('Köprüler: sanatçı sayfasında hikâye kartı ve "Dizilerde"; okuma sonunda "Galeride"', async ({ page }) => {
+test('Köprüler: sanatçı sayfasında hikâye kartı ve "Temalarda"; okuma sonunda "Galeride"', async ({ page }) => {
   await page.goto('./#/sanatci/michelangelo');
   const kart = page.locator('[data-test="hk-kopru-kart"]');
   await expect(kart).toBeVisible();
   await expect(kart).toContainText('Michelangelo');
   await expect(page.locator('[data-test="hk-kopru-bolum"]').first()).toBeVisible();
-  await expect(page.locator('[data-test="hk-kopru-diziler"]')).toContainText('Dizilerde');
-  // Dinle: tam ekran bulunulan yerde
+  await expect(page.locator('[data-test="hk-kopru-diziler"]')).toContainText('Temalarda');
+  // Hikâyeyi dinle (SC6): tam ekran bulunulan yerde
+  await expect(kart.locator('[data-test="hk-kopru-dinle"]')).toHaveText(/^Hikâyeyi dinle · \d+ dk$/);
   await kart.locator('[data-test="hk-kopru-dinle"]').click();
   await expect(tam(page)).toBeVisible();
   await expect(page).toHaveURL(/#\/sanatci\/michelangelo$/);

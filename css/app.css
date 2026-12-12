@@ -27657,3 +27657,14 @@ html.dn-acik {
   min-height: 52px;
   margin: 0;
 }
+
+/* SC6 · Sanatçı sayfasının "Hikâyesi" kartı (nora-sanat HikayeKopruleri.swift `SanatciHikayeKarti`): "Hikâyeyi dinle ·
+   N dk" uzun; uygulama yazıyı %75'e kadar küçültüyor, burada hap yazının genişliğini alır ve Oku kalan yeri doldurur
+   (dar kartta yazı yine üç noktayla kısalır). */
+.hk-kopru-dugmeler .hk-kopru-hap[data-test='hk-kopru-dinle'] {
+  flex: 0 1 auto;
+  padding: 0 16px;
+}
+.hk-kopru-dugmeler .hk-kopru-hap[data-test='hk-kopru-oku'] {
+  flex: 1 1 0;
+}

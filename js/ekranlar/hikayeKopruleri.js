@@ -1,9 +1,11 @@
 // SB2 · Hikâyeleri sitenin öbür yerlerine bağlar (uygulamadaki HikayeKopruleri.swift, Z4i: "ressamın sayfası onun
 // hikâyesine göndersin"; harita, Bugün ve geri bağlantı da):
-//   - Sanatçı sayfası (Galeri): künyenin altında hikâye kartı ve "Dizilerde" bölümleri
+//   - Sanatçı sayfası (Galeri): künyenin altında hikâye kartı ve "Temalarda" bölümleri
+//     (SC6: uygulamadaki SanatciSayfasi.swift / HikayeKopruleri.swift `SanatciHikayeKarti`, `SanatciDiziBolumleri`:
+//     "Oku" ve "Hikâyeyi dinle · N dk", ardından "Temalarda")
 //   - Yolculuk: durak penceresinde o konunun sanatçılarının hikâyeleri (yatay şerit; dokununca pencere kapanır)
 //   - Bugün: "Resmi gezdin" kısmında günün sanatçısının hikâyesi
-// "Oku" yazıyı Hikâyeler'de açar; "Dinle" tam ekran çaları bulunulan yerde açar (küçük çalar altta kalır).
+// "Oku" yazıyı Hikâyeler'de açar; "Hikâyeyi dinle" tam ekran çaları bulunulan yerde açar (küçük çalar altta kalır).
 // Ekran yer tutucuyu yazar (`kartYeri`, `dizilerYeri`, `seritYeri`), çizimden sonra `kopruleriDoldur(kok)` çağırır;
 // hikâyeler henüz inmediyse bir kez iner. Hikâyesi olmayan sanatçıda yer tutucu boş kalır.
 import { kacis } from '../yardimci.js';
@@ -30,13 +32,13 @@ function kartHtml(h, el) {
     </a>
     <div class="hk-kopru-dugmeler">
       <a class="hk-kopru-hap${s.dinlenebilir ? '' : ' dolu'}" href="${D.yaziAdresi(h)}" data-test="hk-kopru-oku">${ikon('sekme-hikayeler', 17, 1.7)}<span>Oku</span></a>
-      ${s.dinlenebilir ? `<button type="button" class="hk-kopru-hap dolu" data-hk-kopru-dinle="${kacis(h.id)}" data-test="hk-kopru-dinle">${ikon('kulaklik', 17, 1.7)}<span>Dinle</span></button>` : ''}
+      ${s.dinlenebilir ? `<button type="button" class="hk-kopru-hap dolu" data-hk-kopru-dinle="${kacis(h.id)}" data-test="hk-kopru-dinle">${ikon('kulaklik', 17, 1.7)}<span>Hikâyeyi dinle · ${s.dinlemeDk} dk</span></button>` : ''}
     </div>
   </section>`;
 }
 function dizilerHtml(l) {
-  return `<section class="hk-kopru-diziler" data-test="hk-kopru-diziler" aria-label="Dizilerde">
-    <h2 class="hk-ust">Dizilerde</h2>
+  return `<section class="hk-kopru-diziler" data-test="hk-kopru-diziler" aria-label="Temalarda">
+    <h2 class="hk-ust">Temalarda</h2>
     <ul>${l
       .map((b) => {
         const dz = D.dizi(b.dizi);
