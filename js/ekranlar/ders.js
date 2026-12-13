@@ -226,7 +226,8 @@ function calisKapagi(b, dk) {
   return `<section class="co-kapak" aria-label="Bugünün dersi kapağı">
       ${resim}
       <header class="co-kapak-ust"><h1 tabindex="-1">Çalış</h1>${denemeIsareti()}${hap}</header>
-      <span class="co-fisilti" data-co-fisilti hidden aria-hidden="true"><i class="nefes-nokta"></i><span></span></span>
+      <button type="button" class="co-incele" hidden aria-label="Tabloyu tam ekranda incele">${ikon('buyut', 23, 1.7)}</button>
+      <span class="co-fisilti" data-co-fisilti hidden><i class="nefes-nokta"></i><span></span></span>
     </section>`;
 }
 
@@ -242,11 +243,12 @@ function akisIzi(b) {
   const dugum = (x) => {
     const simdi = !x.bitti && x.adim === b.durum.siradaki;
     const okunus = x.bitti ? 'tamam' : simdi ? 'sırada' : 'bekliyor';
-    return `<li><a class="akis-dugum ${x.bitti ? 'bitti' : simdi ? 'simdi' : ''}" href="${dersAdresi(b.akim, x.adim)}" data-test="adim-${x.adim}" aria-label="${x.ad}: ${okunus}"><span class="dugum-nokta" aria-hidden="true">${x.bitti ? TIK() : ''}</span><span class="dugum-ad" aria-hidden="true">${x.ad}</span></a></li>`;
+    return `<li><a class="akis-dugum ${x.bitti ? 'bitti' : simdi ? 'simdi' : ''}" href="${dersAdresi(b.akim, x.adim)}" data-test="adim-${x.adim}" aria-label="${x.ad}: ${okunus}"><span class="dugum-nokta" aria-hidden="true">${x.bitti ? TIK(17) : ikon(({ gor: 'ara', ogren: 'kitap', ayirt: 'karsilastir' })[x.adim] || 'kitap', 21, 1.6)}</span><span class="dugum-ad" aria-hidden="true">${x.ad}</span></a></li>`;
   };
+  const hedef = `<span class="dugum-nokta" aria-hidden="true">${ikon(b.durum.bitti ? 'harita' : 'kilit', 19, 1.6)}</span><span class="dugum-ad">Harita</span>`;
   const harita = b.durum.bitti
-    ? '<li><a class="akis-dugum ufuk simdi" href="#/harita" data-test="adim-harita" aria-label="Haritaya geç"><span class="dugum-nokta" aria-hidden="true"></span><span class="dugum-ad" aria-hidden="true">Harita</span></a></li>'
-    : '<li><span class="akis-dugum ufuk kapali" data-test="adim-harita" aria-label="Harita: ders bitince açılır"><span class="dugum-nokta" aria-hidden="true"></span><span class="dugum-ad" aria-hidden="true">Harita</span></span></li>';
+    ? `<li><a class="akis-dugum ufuk simdi" href="#/harita" data-test="adim-harita" aria-label="Haritaya geç">${hedef}</a></li>`
+    : `<li><span class="akis-dugum ufuk kapali" data-test="adim-harita" aria-label="Harita: ders bitince açılır">${hedef}</span></li>`;
   return `<ol class="akis-izi" aria-label="Dersin adımları" style="--n:${sutun};--dolu:${(dolu * 100).toFixed(1)}%"><li class="akis-hat" aria-hidden="true"><span></span></li>${l.map(dugum).join('')}${harita}</ol>`;
 }
 
@@ -264,8 +266,7 @@ function bugununOturumu(b, dk) {
       <a class="co-asil-dugme" href="${dersAdresi(b.akim, a)}" data-test="ders-devam" data-adim="${a}">
         <span class="co-asil-sol"><b>${baslik}</b>${alt ? `<span>${kacis(alt)}</span>` : ''}</span>${OK_SAG}
       </a>
-    </section>
-    <div class="co-bag" aria-hidden="true">Ardından günlük tekrar</div>`;
+    </section>`;
 }
 
 const tumuBittiKarti = () =>
@@ -467,11 +468,17 @@ export async function dersMenusu() {
       ${calisKapagi(kapakDersi, oturumDk)}
       <div class="co-ic">
         ${devamKarti()}
-        ${b ? bugununOturumu(b, dersDk) : aciklar.length ? tumuBittiKarti() : ''}
-        ${tekrarDuragi(tur, aciklar)}
-        ${hafizaRitmi()}
-        ${donemYolu(aciklar, kilitliler, bugunku, kaynak)}
-        ${baskaTurlar()}
+        <div class="co-masa">
+          <div class="co-dersler">
+            ${b ? bugununOturumu(b, dersDk) : aciklar.length ? tumuBittiKarti() : ''}
+            ${donemYolu(aciklar, kilitliler, bugunku, kaynak)}
+          </div>
+          <div class="co-plan">
+            ${tekrarDuragi(tur, aciklar)}
+            ${hafizaRitmi()}
+            ${baskaTurlar()}
+          </div>
+        </div>
       </div>
     </div>`);
   ritimSecimi();
@@ -512,7 +519,13 @@ function kapaklariDoldur(kaynak) {
         const e = x && x.e;
         if (e && e.gorseller && e.gorseller.length) odakliGorsel(el, e, genislik);
         // SC1: Çalış kapağında eserin adı ve sanatçısı (nefes noktalı fısıltı)
-        const fisilti = el === buyukKapak && ekran.querySelector('[data-co-fisilti]');
+        const kapak = el.closest('.co-kapak');
+        const fisilti = kapak?.querySelector('[data-co-fisilti]');
+        const incele = kapak?.querySelector('.co-incele');
+        if (incele && e?.gorseller?.length) {
+          incele.hidden = false;
+          incele.addEventListener('click', () => goruntuleyiciAc({ eserler: [e], baslangic: 0, notu: notuIcin(x.sid), ...gorselTercihi() }));
+        }
         if (e && fisilti) {
           fisilti.querySelector('span').textContent = [eserBaslik(e), kisaAd(x.sid)].filter(Boolean).join(' · ');
           fisilti.hidden = false;
