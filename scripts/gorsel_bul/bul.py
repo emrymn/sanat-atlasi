@@ -351,15 +351,16 @@ def liste(argv):
                          'mevcut_url': f"{adres}/b/{ad}{'-' + bsur[ad] if ad in bsur else ''}.jpg", 'kaynak': kaynak,
                          'not': ''})
 
+    # önce Wikidata'lı kayıtlar (QID'li), sonra kursun verdiği dosyalar
+    for sid, s in onb.items():
+        for e in s.get('eserler') or []:
+            for g in e.get('gorseller') or []:
+                ekle(sid, e, g)
     for sid, s in sanatcilar.items():
         for e in s.get('kurs_eserleri') or []:
             if e.get('commons_dosya'):
                 ekle(sid, {'baslik': e.get('baslik'), 'yil': e.get('tarih'), 'muze': e.get('yer')},
                      {'k': 'commons', 'd': e['commons_dosya']})
-    for sid, s in onb.items():
-        for e in s.get('eserler') or []:
-            for g in e.get('gorseller') or []:
-                ekle(sid, e, g)
     Path(a.cikti).parent.mkdir(parents=True, exist_ok=True)
     with open(a.cikti, 'w', encoding='utf-8', newline='') as f:
         w = csv.DictWriter(f, SUTUNLAR)
