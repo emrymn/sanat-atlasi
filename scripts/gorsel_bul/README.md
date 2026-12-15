@@ -75,6 +75,7 @@ python3 scripts/r2_yukle.py --10gb-ustu                      # R2'ye yükleme: y
 - Bulutta (Claude'un ortamı) `upload.wikimedia.org` özgün dosyalara 429 veriyor. O zaman Commons API'nin boyu
   ve `thumb.php`'nin gerçek bir görsel döndürmesi kanıt sayılır; panelde "Denetim" satırında yazar. Mac'te
   çalıştırınca özgün dosyanın kendisi denetlenir.
-- SMK (`api.smk.dk`) ve Rijksmuseum'un Linked Art adresi (`id.rijksmuseum.nl`) bulut ortamından açılmadı.
+- SMK (`api.smk.dk`, `iip.smk.dk`) bulut ortamından açılmıyor (izinli olduğu hâlde bağlantı TLS'te kapanıyor);
+  Mac'te çalışır. Rijksmuseum (`data.rijksmuseum.nl` → `id.rijksmuseum.nl` → `iiif.micr.io`) çalışıyor.
 - Sanatçının kendi tekrarları (aynı kompozisyonun ikinci versiyonu) görsel olarak ayrılamaz; müze ve envanter
   bilgisi panelde yazılı, elle bakılır.
