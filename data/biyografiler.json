@@ -1,1230 +1,2150 @@
 {
- "aciklama": "Kısa biyografiler. tr: Türkçe Vikipedi giriş bölümü (kısaltılmış). en→tr: İngilizce Vikipedi girişinden Claude çevirisi. claude: Vikipedi bilgilerine dayanarak Claude tarafından yazılmış kısa özet.",
+ "aciklama": "Sanatçı biyografileri. 2026-12-15: Atlas toplu metin paketi (03-Biyografiler) uygulandı; metinler editoryal, tarihsel ayrıntıları kaynakla ayrıca doğrulanmalı. eserler: biyografinin altında gösterilecek eser anahtarları (Q numarası ya da 'sanatçı|özgün başlık'), sırası korunur. onceki_kaynak: eski metnin kaynağı (yeni metni doğrulamaz).",
  "olusturma": "2026-10-20T03:08:23.833Z",
  "sanatcilar": {
   "duccio-di-buoninsegna": {
    "metin": "Duccio’nun adı Siena kayıtlarında hem belediyeden aldığı işler hem de ödemediği borçlar ve cezalar yüzünden geçiyor. Henüz genç bir ustayken Floransa’daki bir kardeşlik ona büyük bir Meryem resmi sipariş etti. Siena’nın rakibi olan kentte de müşteri bulmuştu.\n\n1308’de Siena Katedrali’yle yaptığı sözleşme, başka iş almaması karşılığında çalıştığı günler için ücret almasını sağladı. Üç yılını bu işe verdi. Yetiştirdiği kuşak Siena resmini İtalya dışındaki saraylara taşıdı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Duccio_di_Buoninsegna"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q136752841"
+   ]
   },
   "simone-martini": {
    "metin": "Simone Martini Siena’nın yönetim merkezinde çalışırken Napoli’deki Anjou hanedanından da sipariş aldı. Kralın kardeşi Aziz Louis’yi resmetti ve saray çevresine girdi.\n\nSiena’da ressam Lippo Memmi’nin kız kardeşiyle evlendi. Aileler büyük işleri birlikte üstlendi. Son yıllarında papaların yaşadığı Avignon’a yerleşti. Orada dost olduğu Petrarca, Simone’nin yaptığı ve bugün kayıp olan Laura portresine iki şiir yazdı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Simone_Martini"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q979440"
+   ]
   },
   "giotto-di-bondone": {
    "metin": "Giotto Floransa çevresinde yetişti. Assisi’de ona atfedilen resimlerin hangilerini bizzat yaptığı tartışılıyor. Padova’da bankacı Enrico Scrovegni için çalıştığında ise büyük bir duvar resmi programını yönetecek deneyime sahipti.\n\nNapoli’de kralın hizmetinde geçirdiği yıllardan sonra Floransa’ya döndü. Kent onu katedral inşaatının başına getirdi. Bugün adını taşıyan çan kulesinin yalnızca alt bölümünün yükseldiğini görebildi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Giotto_di_Bondone"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2067212"
+   ]
   },
   "masaccio": {
    "metin": "Babası öldüğünde Masaccio henüz çocuktu. Doğduğu San Giovanni Valdarno’dan Floransa’ya gidip yirmi yaşında ressamlar loncasına girdi. Kendisinden yaşça büyük Masolino’yla aynı siparişlerde çalışmaya başladı.\n\nMasolino Macaristan’a gidince Brancacci Şapeli’ndeki işin önemli bir kısmını Masaccio üstlendi. İnsan bedenini ışık ve perspektifle ele alışını burada geliştirdi. Roma’da yirmi altı yaşında öldü. Yarım kalan şapeli yıllar sonra Filippino Lippi tamamladı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Masaccio"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q977200"
+   ]
   },
   "andrea-mantegna": {
    "metin": "Andrea Mantegna daha çocukken Padova’da ressam ve antika meraklısı Squarcione’nin evine girdi. Ustasının kendisini emeğinin karşılığını ödemeden çalıştırdığını ileri sürerek ondan ayrıldı. Giovanni Bellini’nin kız kardeşi Nicolosia’yla evlendi.\n\nMantova’da Gonzaga ailesinin hizmetine girince düzenli bir ücret ve uzun yıllar aynı aileyi gözlemleme fırsatı buldu. Sarayın talepleriyle kendi antika koleksiyonunun masrafları arasında sık sık para sıkıntısı çekti. Son yıllarında koleksiyonundan parçalar satmak zorunda kaldı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Andrea_Mantegna"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q125753676"
+   ]
   },
   "fra-angelico": {
    "metin": "Guido di Pietro ressam olarak çalışmaya başladıktan sonra Dominiken tarikatına katıldı ve Fra Giovanni adını aldı. Bugün kullandığımız Angelico adı, ölümünden sonra yaygınlaştı.\n\nFloransa’daki San Marco’ya taşınınca rahiplerin gündelik ibadeti için resimler hazırladı. Roma’da iki papanın hizmetinde çalıştıktan sonra bir süre Fiesole’deki manastırın yöneticiliğini üstlendi. Son yolculuğu yine Roma’ya oldu. Orada öldü ve bir Dominiken kilisesine gömüldü.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Fra_Angelico"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2378534"
+   ]
   },
   "paolo-uccello": {
    "metin": "Paolo Uccello gençliğinde Floransa Vaftizhanesi’nin bronz kapılarını yapan Ghiberti’nin atölyesinde çalıştı. Venedik’e gittiğinde geçimini San Marco Bazilikası için mozaik yaparak sağladı.\n\nFloransa’ya döndüğünde katedral yönetimi ondan ölmüş bir komutan için atlı bir anıt resmi istedi. Yerden yüksekteki bu işi farklı bakış açılarından hesaplaması gerekti. Perspektifle uğraşı sonraki savaş ve av resimlerinde de sürdü.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Paolo_Uccello"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2265370"
+   ]
   },
   "sandro-botticelli": {
    "metin": "Sandro Botticelli Floransa’da bir deri ustasının oğlu olarak büyüdü. Filippo Lippi’nin yanında yetişti, kendi atölyesini açtığında Medici ailesinin çevresinden siparişler aldı. Roma’ya çağrılıp Sistina Şapeli’nin duvarlarında çalışan ressamlardan biri oldu.\n\nFloransa’ya dönüşünden sonra Medici ailesinin sürgününe ve Savonarola’nın yükselişine tanık oldu. Kardeşi Simone vaizin takipçisiydi. Botticelli’nin bağlılığının derecesini bilmiyoruz ama son resimlerindeki yazılarda şehrin yaşadığı siyasi ve dinî çalkantılardan kendisi söz etti.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Sandro_Botticelli"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q974674"
+   ]
   },
   "pietro-perugino": {
    "metin": "Pietro Vannucci, doğduğu kasabadan ayrılıp Perugia ve Floransa’da çalıştı. Perugino adıyla tanınması bu kentlerden ilkiyle bağından gelir. Papa IV. Sixtus onu Roma’ya çağırdığında Sistina Şapeli’nin en önemli duvarlarından biri ona verildi.\n\nRoma’daki başarısından sonra hem Floransa’da hem Perugia’da atölye yönetti. Çok sayıda siparişi yardımcılarıyla paylaşırken başarılı desenlerini tekrar kullandı. Genç Raffaello’nun ilk eserlerinde onun atölyesinde yaygınlaşan figür düzeni açıkça seçilir.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Pietro_Perugino"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2620028"
+   ]
   },
   "albrecht-durer": {
    "metin": "Albrecht Dürer Nürnberg’de babasının kuyumcu tezgâhında metal işlemeyi öğrendi. Resme yönelince kitap baskıları hazırlayan Wolgemut’un yanına girdi. Avrupa’yı dolaştıktan sonra Agnes Frey’la evlendi ve kendi işini kurdu.\n\nAgnes baskıları fuarlarda satıyordu. Bu aile işi Dürer’in bir saraya bağlı kalmadan Avrupa’da tanınmasını sağladı. İtalya yolculuklarında incelediği insan oranları ve perspektif üzerine Almanca kitaplar yazdı. Son kitabını ölümünden sonra Agnes yayımladı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Albrecht_D%C3%BCrer"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q5980742"
+   ]
   },
   "jan-van-eyck": {
    "metin": "Jan van Eyck önce Hollanda kontunun, ardından Burgonya Dükü İyi Philippe’in hizmetine girdi. Dük onu diplomatik görevlere de gönderdi. Portekiz’e giden heyette yer almasının bir nedeni, dükün evlenmeyi düşündüğü Isabel’in portresini yapmaktı.\n\nBrugge’e yerleşip Margareta’yla evlendi. Saraydan düzenli gelir alırken kentteki tüccar ve din adamları için de çalıştı. Ölümünden sonra atölyenin sürdürülmesinde dul kalan eşinin payı vardı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Jan_van_Eyck"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q734834"
+   ]
   },
   "rogier-van-der-weyden": {
    "metin": "Rogier van der Weyden, Tournai’de Robert Campin’in atölyesine kaydolduğunda evli ve çocuk sahibiydi. Ustalığını aldıktan birkaç yıl sonra ailesini Brüksel’e taşıdı. Kent yönetimi ona şehir ressamlığı görevini verdi.\n\nBu görev belediye işleri dışında sipariş almasına da imkân tanıdı. Burgonya sarayıyla ilişkileri sayesinde portreleri ve sunak resimleri Avrupa’nın farklı kentlerine ulaştı. Oğlu Pieter de aynı mesleği sürdürdü.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Rogier_van_der_Weyden"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q568847"
+   ]
   },
   "hans-baldung-grien": {
    "metin": "Hans Baldung hukukçuların ve üniversite hocalarının bulunduğu bir ailede ressamlığı seçti. Nürnberg’de Dürer’in atölyesinde çalıştı. Yeşil anlamına gelen Grien lakabı bu yıllarda adına eklendi.\n\nStrasbourg’da evlenip atölye açtı. Freiburg Katedrali’nin büyük sunağı için birkaç yıl kentten ayrıldı. Döndüğünde Reform hareketi kilise siparişlerini azaltıyordu. Portrelere, mitolojiye ve büyücülükle ilgili baskılara daha çok yer verdi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Hans_Baldung"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q60741536"
+   ]
   },
   "lucas-cranach-yasl": {
    "metin": "Lucas Cranach, Viyana’daki ilk çalışmalarının ardından Saksonya elektörünün saray ressamı olarak Wittenberg’e yerleşti. Burada bir eczane ve matbaa işlerine de yatırım yaptı, birkaç kez belediye başkanı seçildi.\n\nMartin Luther’in evliliğine tanıklık edecek kadar yakın dostuydu. Reformcuların portrelerini yaygınlaştıran atölyesinde oğulları da çalıştı. Yaşlılığında esir düşen hükümdarının yanına gitti. Wittenberg’deki işleri oğlu Genç Lucas devraldı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Ya%C5%9Fl%C4%B1_Lucas_Cranach"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3937603"
+   ]
   },
   "hans-holbein-genc": {
    "metin": "Genç Hans Holbein, Augsburg’da ressam babasının yanında yetişti. Basel’de kitap resimleri yaptı, evlendi ve Erasmus’la tanıştı. Erasmus’un verdiği tavsiye mektubu İngiltere’de Thomas More’un ailesine ulaşmasını sağladı.\n\nBasel’de Reform yüzünden kilise işleri azalınca yeniden Londra’ya gitti. Eşi ve çocukları Basel’de kaldı. VIII. Henry’nin sarayına girdikten sonra krala evlilik adayı olarak önerilen kadınların portrelerini yapmak için Avrupa’ya gönderildi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Hans_Holbein"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q4373334"
+   ]
   },
   "hieronymus-bosch": {
    "metin": "Jheronimus van Aken, büyükbabası ve babası da ressam olan bir ailede büyüdü. Resimlerini yaşadığı ’s-Hertogenbosch kentinden aldığı Bosch adıyla imzaladı. Aleid van de Meervenne’yle evliliği ona maddi güvence sağladı.\n\nKentteki Meryem Ana Kardeşliği’nin seçkin üyeleri arasına girdi. Dini törenler için tasarımlar hazırlarken Burgonya sarayından da sipariş aldı. Olağandışı resimlerinin ilk alıcıları arasında dönemin en güçlü aileleri vardı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Hieronymus_Bosch"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1217288"
+   ]
   },
   "pieter-bruegel-yasl": {
    "metin": "Pieter Bruegel Anvers’te usta olduktan sonra İtalya’ya gitti. Dönüşünde yayıncı Hieronymus Cock için baskıya dönüştürülecek çizimler yaptı. Bu ortaklık manzaralarının çok sayıda insana ulaşmasını sağladı.\n\nMayken Coecke’yle evlenince Brüksel’e taşındı. Son yıllarında tüccarların evleri için büyük resim dizileri hazırladı. Öldüğünde iki oğlu da küçüktü. İkisi de ileride ressam oldu ve aile atölyeleri babalarının konularını farklı biçimlerde sürdürdü.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Pieter_Bruegel_(baba)"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q500985"
+   ]
   },
   "leonardo-da-vinci": {
    "metin": "Leonardo, Vinci yakınlarında bir noterin oğlu olarak doğdu. Floransa’da Verrocchio’nun atölyesinde resim, heykel ve mekanikle birlikte uğraştı. Milano’da Ludovico Sforza’nın hizmetine girmek isterken yazdığı mektupta önce mühendislik becerilerini sıraladı.\n\n1499’da Fransız ordusu Milano’yu alınca yıllardır çalıştığı saray dağıldı. Bundan sonra farklı hükümdarlar arasında iş aradı. Sayısız çizimini ve yarım bıraktığı bazı tabloları seyahatlerinde yanında taşıdı. Son yıllarını Fransa Kralı I. François’nın himayesinde, Amboise yakınlarında geçirdi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Leonardo_da_Vinci"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q591128"
+   ]
   },
   "michelangelo": {
    "metin": "Michelangelo, babasının itirazına rağmen Floransa’da Ghirlandaio’nun yanına çırak girdi. Medici ailesinin çevresinde antik heykelleri inceledi. Roma’da Pietà’yı, Floransa’da Davut’u tamamladığında henüz otuzuna gelmemişti.\n\nPapa II. Julius için tasarladığı büyük mezarı defalarca küçültmek zorunda kaldı. Bu sırada Sistina Şapeli’nin tavanını boyadı. Floransa’nın kuşatmasında cumhuriyet için savunma çalışmalarına katıldıktan birkaç yıl sonra temelli Roma’ya yerleşti. Yaşlılığında Aziz Petrus Bazilikası’nın yapımını yönetti.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Michelangelo"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q567861"
+   ]
   },
   "raphael": {
    "metin": "Raffaello, Urbino sarayında çalışan bir ressamın oğluydu. On bir yaşına gelmeden annesini ve babasını kaybetti. Genç yaşta kendi adına sipariş aldı, Floransa’da Leonardo ve Michelangelo’nun çalışmalarını inceledi.\n\nRoma’da Papa II. Julius’un dairelerini resimlemesi, büyük bir atölye kurmasının yolunu açtı. Bramante öldüğünde Aziz Petrus Bazilikası’nın mimarlığını da üstlendi. Otuz yedi yaşında öldüğünde bazı projelerini yetiştirdiği yardımcılar tamamladı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Raffaello_Sanzio"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q186953"
+   ]
   },
   "donato-bramante": {
    "metin": "Donato Bramante Urbino çevresinde yetişti. Milano’da önce ressam olarak çalıştı. Perspektif bilgisi mimarlığa geçtiğinde dar arsalara çözüm bulmasını sağladı. Santa Maria presso San Satiro’da derin bir koro bölümü izlenimini çok sığ bir kabartmayla yarattı.\n\nFransızların Milano’yu ele geçirmesiyle Roma’ya taşındı. Antik yapıları yerinde inceleyip Papa II. Julius’un en büyük projesini üstlendi. Yeni Aziz Petrus Bazilikası’nın temeli 1506’da atıldı. Bramante öldüğünde kubbeyi taşıyacak ayaklar yükseliyordu.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Donato_Bramante"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q5896513"
+   ]
   },
   "correggio": {
    "metin": "Antonio Allegri doğduğu Correggio kasabasının adıyla tanındı. Büyük saraylara taşınmadan, çoğunlukla Parma ve çevresinde çalıştı. Bir kadın manastırının başrahibesinden aldığı özel oda siparişi ona tavan resmi üzerine denemeler yapma fırsatı verdi.\n\nArdından Parma’da iki büyük kubbeyi resimledi. Eşi Girolama’yı genç yaşta kaybetti. Son yıllarında Mantova’daki Gonzaga ailesi için mitolojik konulara döndü. Oğlu Pomponio da ressam oldu.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Antonio_Allegri_da_Correggio"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q771210"
+   ]
   },
   "marcantonio-raimondi": {
    "metin": "Marcantonio Raimondi Bologna’da kuyumcu ve ressam Francesco Francia’nın yanında yetişti. Dürer’in ahşap baskılarını bakır levhaya aktararak çizginin farklı baskı tekniklerinde nasıl değiştiğini öğrendi.\n\nRoma’da Raffaello’yla kurduğu ortaklık mesleğinin yönünü belirledi. Ustanın çizimlerini çoğaltıp satan bir çevrenin başlıca gravürcüsü oldu. Raffaello’nun ölümünden sonra Giulio Romano’nun erotik desenlerinden yaptığı baskılar yüzünden hapse girdi. Roma’nın yağmalandığı 1527’den sonraki yaşamı hakkında çok az bilgi var.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Marcantonio_Raimondi"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q18579333"
+   ]
   },
   "titian": {
    "metin": "Tiziano Venedik’e çocuk yaşta geldi. Bellini ailesinin çevresinde yetişti, Giorgione’yle aynı yapı üzerinde çalıştı. Giorgione’nin erken ölümü ve Giovanni Bellini’nin ardından Venedik’in en çok aranan ressamlarından biri oldu.\n\nEşi Cecilia öldükten sonra kız kardeşi Orsa çocukların bakımına yardım etti. Tiziano Venedik’teki aile atölyesinden imparatorlara ve krallara resimler gönderdi. Oğlu Orazio son yıllarına kadar yanında çalıştı. İkisi de 1576’daki veba salgını sırasında öldü.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Titian"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q572697"
+   ]
   },
   "giovanni-bellini": {
    "metin": "Giovanni Bellini, babası Jacopo ve ağabeyi Gentile’yle Venedik’te bir aile atölyesinde yetişti. Kız kardeşi Nicolosia, Andrea Mantegna’yla evlendi. İki kayınbirader yıllarca benzer konular için birbirlerinin desenlerinden yararlandı.\n\nGentile İstanbul’a gönderildiğinde Giovanni, Venedik’teki bazı devlet işlerini üstlendi. İleri yaşlarında yağlıboyanın imkânlarını araştırmayı sürdürdü. Venedik’e gelen Dürer, yaşlı Bellini’nin kentte hâlâ en iyi ressam olduğunu yazdı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Giovanni_Bellini"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2269343"
+   ]
   },
   "giorgione": {
    "metin": "Giorgio da Castelfranco Venedik’te Giorgione adıyla tanındı. Kilise ve devlet işleri aldı ama ününün önemli bir kısmını özel evler için yaptığı küçük resimlere borçluydu. Bu siparişlerin konuları çoğu zaman yalnızca alıcıların çevresinde biliniyordu.\n\nGenç Tiziano’yla Venedik’teki Alman tüccarların binasının cephesinde çalıştı. 1510’da vebadan öldüğünde otuzlu yaşlarındaydı. Yarım kalan işlerine başka ressamların devam etmesi bugün bile eserlerini ayırmayı zorlaştırıyor.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Giorgione"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q500812"
+   ]
   },
   "tintoretto": {
    "metin": "Venedikli bir kumaş boyacısının oğlu olan Jacopo Robusti, babasının işinden dolayı Tintoretto diye anıldı. Kentteki köklü atölyelerle rekabet edebilmek için bazen yalnızca malzeme parasına büyük işler üstlendi.\n\nSan Rocco Kardeşliği’yle kurduğu ilişki yaklaşık yirmi yılını dolduracak bir çalışma programına dönüştü. Kızı Marietta ve oğlu Domenico da atölyesinde yetişti. Özellikle son yıllarında büyük siparişleri ailesiyle birlikte yürüttü.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Tintoretto"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q490312"
+   ]
   },
   "paolo-veronese": {
    "metin": "Paolo Caliari Verona’da taş ustası bir babanın yanında büyüdü. Venedik’e gidince doğduğu kentten dolayı Veronese diye anıldı. Palladio’nun tasarladığı villalarda ve manastır yemekhanelerinde geniş duvarları resimledi.\n\n1573’te bir manastır için yaptığı yemek sahnesi yüzünden Engizisyon’a ifade verdi. Tutanaklar, siparişle çalışan bir ressamın hayal gücünü nasıl savunduğunu kendi sözleriyle aktarıyor. Ölümünden sonra kardeşi ve oğulları aile atölyesini ortak imzayla sürdürdü.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Paolo_Veronese"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q951105"
+   ]
   },
   "agnolo-bronzino": {
    "metin": "Agnolo Bronzino gençliğinde Pontormo’nun yanında yetişti. Ustasıyla dostluğu ömür boyu sürdü. Floransa Dükü Cosimo’nun düğün törenleri için yaptığı süslemeler Medici sarayında düzenli iş almasının yolunu açtı.\n\nDüşes Eleonora’nın özel şapelini ve ailenin portrelerini yaptı. Saray dışındaki hayatının önemli bir bölümünü şiir yazdığı dost çevresiyle geçirdi. Öğrencisi ve evlatlığı Alessandro Allori atölyesini devraldı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Agnolo_Bronzino"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1328065"
+   ]
   },
   "el-greco": {
    "metin": "Domenikos Theotokopulos Girit’te ikon ustası olarak çalışmaya başladı. Venedik ve Roma’da geçirdiği yıllarda yağlıboyaya ve büyük figürlü resimlere yöneldi. İspanya’ya gittiğinde II. Felipe’nin sarayında kalıcı bir görev edinmeyi umuyordu.\n\nBeklediği siparişler gelmeyince Toledo’ya yerleşti. Burada Jerónima de las Cuevas’la bir oğlu oldu. Kiliseler için resim, heykel ve mimariyi birlikte tasarlayan bir atölye kurdu. Oğlu Jorge Manuel hem ressam hem mimar olarak babasıyla çalıştı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/El_Greco"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q94802"
+   ]
   },
   "rosso-fiorentino": {
    "metin": "Giovanni Battista di Jacopo kızıl saçları yüzünden Rosso diye anıldı. Floransa’da yetişti, Volterra’da çalıştıktan sonra Roma’ya gitti. 1527’de kentin yağmalanması sırasında kötü muamele gördü ve kaçtı.\n\nBirkaç yıl boyunca Orta İtalya’da yer değiştirdi. Fransa Kralı I. François’nın davetiyle sonunda düzenli bir çalışma ortamı buldu. Fontainebleau Sarayı’nda ressamların ve alçı ustalarının birlikte çalıştığı büyük bir ekibi yönetti.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Rosso_Fiorentino"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1863885"
+   ]
   },
   "caravaggio": {
    "metin": "Michelangelo Merisi altı yaşındayken babasını ve dedesini vebadan kaybetti. Ailesinin sığındığı Caravaggio kasabasının adı zamanla kendi adının yerini aldı. Milano’da eğitim gördükten sonra Roma’ya gitti. Geçimini bir süre başka ressamların tablolarına çiçek ve meyve ekleyerek sağladı. Kardinal del Monte’nin evine girmesi ona hem kalacak yer hem de düzenli siparişler kazandırdı.\n\nİlk büyük kilise resimleriyle ünü arttığı sırada adı kavgalara ve davalara da karıştı. 28 Mayıs 1606’da Roma’da Ranuccio Tomassoni’yi bir kavgada öldürdü. Kendisi de başından yaralandı. İki tarafta da dörder kişinin bulunması, karşılaşmanın önceden kararlaştırılmış olabileceğini düşündürüyor. Kavganın nedeni ve Caravaggio’nun niyeti kesin olarak bilinmiyor. Yaralı hâlde Roma’dan kaçtı. Hakkında ölüm hükmü verildi ve bir daha kente dönemedi.\n\nColonna ailesinin desteği ve eski müşterileri sayesinde kaçarken de resim yapabildi. Napoli’de büyük siparişler aldı. Affedilmesini kolaylaştıracağını umduğu Malta Şövalyeleri’ne kabul edildi ama başka bir kavgadan sonra hapsedildi. Adadan kaçıp Sicilya’ya geçti. Roma’ya dönmeye çalışırken 1610’da Porto Ercole’de öldü. Otuz sekiz yaşındaydı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Caravaggio"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q318947",
+    "Q597114",
+    "Q2097931"
+   ]
   },
   "artemisia-gentileschi": {
    "metin": "Artemisia Gentileschi annesini çocukken kaybetti. Babası Orazio’nun Roma’daki atölyesinde kardeşleriyle büyüdü, genç yaşta kendi resimlerini imzaladı. 1612’de kendisine tecavüz eden Agostino Tassi’nin yargılandığı davada aylarca ifade verdi. Dava sonunda Tassi mahkûm edildi.\n\nEvlendikten sonra Floransa’ya taşındı. Kendi adına siparişler aldı ve kentin çizim akademisine kabul edilen ilk kadın oldu. Eşiyle yolları ayrıldıktan sonra kızlarını geçindirmek ve atölyesini ayakta tutmak için çalıştı. Napoli’de büyük bir atölye kurdu, bir süre Londra’da babasıyla yeniden çalıştı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Artemisia_Gentileschi"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3612415"
+   ]
   },
   "diego-velazquez": {
    "metin": "Diego Velázquez Sevilla’da ustası Francisco Pacheco’nun kızı Juana’yla evlendi. Madrid’de IV. Felipe’nin portresini yapma fırsatı bulunca henüz yirmili yaşlarında saray ressamlığına getirildi.\n\nKralın desteğiyle iki kez İtalya’ya gitti. İkinci yolculuğunda saray için sanat eserleri de satın aldı. Madrid’e dönünce sarayın günlük düzeninden sorumlu bir göreve yükseldi. Soyluluğun meslekten daha çok önemsendiği bu çevrede yıllarca uğraştıktan sonra Santiago Tarikatı’na kabul edildi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q208758"
+   ]
   },
   "francisco-de-zurbaran": {
    "metin": "Francisco de Zurbarán bir tüccarın oğlu olarak Extremadura’da büyüdü. Sevilla’da çıraklık yaptıktan sonra küçük bir kentte kendi işini kurdu. Sevilla’daki Dominikenlerden aldığı yirmi bir resimlik sipariş hayatının yönünü değiştirdi.\n\nManastırlar için kurduğu atölyede oğlu Juan da çalıştı. 1649’daki salgında Juan’ı kaybetti. Sevilla’da siparişler azalınca Amerika’daki İspanyol kentlerine resimler gönderdi. Son yıllarında Madrid’e taşındı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Francisco_de_Zurbaran"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2361683"
+   ]
   },
   "peter-paul-rubens": {
    "metin": "Peter Paul Rubens babasının sürgünü sırasında Almanya’da doğdu. Annesiyle Anvers’e döndü, ardından sekiz yıl İtalya’da çalıştı. Annesinin hastalığı üzerine eve dönünce saray ressamı oldu. Kendi atölyesini Anvers’te tutma ayrıcalığı aldı.\n\nİlk eşi Isabella Brant’ın ölümünün ardından diplomatik görevlerle Madrid ve Londra arasında yolculuk etti. Hélène Fourment’la ikinci evliliğini yaptıktan sonra şehir dışında bir malikâne satın aldı. Son yıllarında ailesini ve arazisinin çevresini kendi isteğiyle daha sık resmetti.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Peter_Paul_Rubens"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q4009226"
+   ]
   },
   "anthony-van-dyck": {
    "metin": "Anthony van Dyck Anvers’te genç yaşta usta oldu. Rubens’in atölyesinde çalıştıktan sonra İtalya’ya gitti. Cenova’da aristokrat ailelerden aldığı portre siparişleri, bir kişinin toplumdaki yerini duruşu ve çevresiyle anlatma becerisini geliştirdi.\n\nİngiltere Kralı I. Charles onu başressamı yaptı ve şövalye ilan etti. Londra’daki müşteri sayısı artınca yardımcılarıyla iş bölümü yaptı. Saray çevresinden Mary Ruthven’la evlendi. Kızının doğumundan kısa süre sonra kırk iki yaşında öldü.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Anthony_van_Dyck"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3998985"
+   ]
   },
   "rembrandt-van-rijn": {
    "metin": "Rembrandt Leiden’da bir değirmencinin oğlu olarak büyüdü. Üniversiteye kaydoldu ama resim öğrenmek için ayrıldı. Amsterdam’a taşındığında portre siparişleri hızla arttı. Saskia’yla evlendi, büyük bir ev aldı ve baskılarla sanat eserleri toplamaya başladı.\n\nDört çocuklarından yalnız Titus yetişkinliğe ulaşabildi. Saskia da Titus henüz bebekken öldü. Yıllar sonra borçları yüzünden evini ve koleksiyonunu kaybetti. Hayat arkadaşı Hendrickje ile Titus bir sanat ticareti işletmesi kurarak çalışmalarını sürdürmesine yardımcı oldular. Rembrandt ikisinden de uzun yaşadı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Rembrandt"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1218084"
+   ]
   },
   "frans-hals": {
    "metin": "Frans Hals’ın ailesi Anvers’ten Haarlem’e göç etti. Hals burada evlendi, ilk eşini kaybettikten sonra Lysbeth Reyniers’le kalabalık bir aile kurdu. Çocuklarının birkaçı da ressam oldu.\n\nMilis birliklerinin ve hayır kurumlarının yöneticilerini resmetti. Bu büyük siparişlere rağmen düzenli bir gelir elde edemedi. Yaşlılığında Haarlem Belediyesinden yakacak ve geçim yardımı alırken kentin en önemli kurumları için portre yapmayı sürdürüyordu.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Frans_Hals"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q16166017"
+   ]
   },
   "johannes-vermeer": {
    "metin": "Johannes Vermeer’in babası Delft’te bir han işletiyor, bir yandan da tablo satıyordu. Vermeer aile işini sürdürdü. Catharina Bolnes’le evlendi ve kayınvalidesi Maria Thins’in evinde kalabalık bir aile kurdu. Çiftin on bir çocuğu babalarının ölümünde hayattaydı.\n\nAz sayıda tablo yapıyor, gelirinin bir kısmını sanat ticaretinden sağlıyordu. 1672’de savaş başlayınca alıcılar çekildi. Catharina, kocasının ölümünden sonra verdiği dilekçede bu dönemde ne kendi resimlerini ne de elindeki başka tabloları satabildiğini anlattı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Johannes_Vermeer"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q467359"
+   ]
   },
   "jan-steen": {
    "metin": "Jan Steen Leiden’da bira ticareti yapan bir aileden geldi. Manzara ressamı Jan van Goyen’in kızı Margriet’le evlendi. Farklı Hollanda kentlerinde yaşarken bir dönem Delft’te bira imalathanesi de işletti.\n\nEşini ve babasını kısa aralıklarla kaybedince Leiden’a döndü. Burada meyhane açma izni aldı. Kalabalık aileleri ve içki sofralarını anlatırken sık sık kendisini de oyunculardan biri olarak resmetti.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Jan_Steen"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q764831"
+   ]
   },
   "jacob-van-ruisdael": {
    "metin": "Jacob van Ruisdael Haarlem’de resim ticaretiyle uğraşan bir babanın ve manzara ressamı bir amcanın yanında yetişti. Gençliğinde Alman sınırına kadar gidip kaleleri ve ormanları çizdi.\n\nAmsterdam’a yerleşince gördüğü yerlerin yanı sıra hiç gitmediği İskandinavya’yı çağrıştıran şelaleler de resmetti. Başka ressamların getirdiği görünümler atölyesinde yeni manzaralara kaynak oldu. Öğrencisi Meindert Hobbema da orman ve değirmen resimleriyle tanındı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Jacob_van_Ruisdael"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2881603"
+   ]
   },
   "charles-le-brun": {
    "metin": "Charles Le Brun Paris’te bir heykeltıraşın oğlu olarak doğdu. Genç yaşta devlet adamlarının desteğini kazandı ve Roma’da Poussin’le çalıştı. Fransa’ya döndüğünde Kraliyet Akademisi’nin kuruluşuna katıldı.\n\nXIV. Louis’nin başressamı olunca Versailles’ın süslemelerini ve Gobelins atölyelerini yönetti. Bakan Colbert’in ölümünden sonra saraydaki etkisi azaldı. Ressamların yüz ifadelerini nasıl çizecekleri üzerine verdiği dersler ise Avrupa’da uzun süre okutuldu.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Charles_Le_Brun"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q27097122"
+   ]
   },
   "nicolas-poussin": {
    "metin": "Nicolas Poussin Normandiya’dan Paris’e, oradan da yıllardır ulaşmaya çalıştığı Roma’ya gitti. Ağır bir hastalık geçirdiğinde kendisine bakan ailenin kızı Anne-Marie Dughet’yle evlendi. Roma’daki evi ve dost çevresi hayatının merkezi oldu.\n\nKralın davetiyle Paris’e döndüğünde büyük dekorasyon işlerinin yönetimi onu kendi resimlerinden uzaklaştırdı. İki yıl sonra Roma’ya geri gitti. Bundan böyle çoğunlukla özel müşterilerle mektuplaşarak çalıştı. Son yıllarında ellerindeki titreme resim yapmasını güçleştirdi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Nicolas_Poussin"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q16690724"
+   ]
   },
   "claude-lorrain": {
    "metin": "Claude Lorrain genç yaşta Lorraine’den İtalya’ya gitti. Roma’da Agostino Tassi’nin yanında çalıştı. Kent dışında yaptığı doğa çizimlerini atölyesinde büyük liman ve kır manzaralarına dönüştürdü.\n\nAvrupa saraylarına ulaşan tablolarının taklitleri yayılınca sattığı resimlerin çizimlerini bir defterde toplamaya başladı. Kimi sayfalara müşterisinin adını da yazdı. Bugün eserlerinin izini sürmemizi sağlayan bu defteri ömrünün sonuna dek tuttu.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Claude_Lorrain"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q7731855"
+   ]
   },
   "jean-antoine-watteau": {
    "metin": "Antoine Watteau doğduğu Valenciennes’den Paris’e gidip geçimini resim kopyalayarak sağladı. Tiyatro dekorları yapan Claude Gillot’yla çalışınca sahne oyuncularını ve onların rollerini yakından tanıdı.\n\nAkademiye kabul edildiğinde kır eğlencelerini anlatan resimleri ayrı bir tür olarak tanınmaya başlamıştı. Sağlığı bozulunca tedavi umuduyla Londra’ya gitti. Paris’e döndükten sonra dostlarının evlerinde kaldı ve otuz altı yaşında öldü.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Antoine_Watteau"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q766011"
+   ]
   },
   "francois-boucher": {
    "metin": "François Boucher bir desen ustasının oğluydu. Gençliğinde Watteau’nun çizimlerini gravüre aktararak para kazandı. İtalya’dan döndükten sonra Paris’te tiyatrolar, duvar halısı atölyeleri ve saray için çalıştı.\n\nMadame de Pompadour’la kurduğu uzun iş ilişkisi sayesinde hem portre hem dekorasyon siparişleri aldı. Pompadour’un ölümünden bir yıl sonra kralın başressamı oldu. Ömrünün sonunda değişen zevklerle birlikte eskiden övgü alan konuları sert eleştirilerle karşılaştı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Fran%C3%A7ois_Boucher"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q18552705"
+   ]
   },
   "giovanni-battista-tiepolo": {
    "metin": "Venedikli Giambattista Tiepolo ressam Francesco Guardi’nin kız kardeşi Cecilia’yla evlendi. Çocuklarından Giandomenico ve Lorenzo da ressam oldu. Ailece yolculuk ederek büyük saray tavanlarını kısa sürede tamamlayabilen bir atölye kurdular.\n\nWürzburg’daki çalışmalarından sonra İspanya kralı onu Madrid’e çağırdı. Altmışlı yaşlarında iki oğluyla İspanya’ya taşındı. Son yıllarında saraydaki beğeni değişiyor, daha ölçülü bir klasik anlayışı savunan Anton Raphael Mengs öne çıkıyordu.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Giovanni_Battista_Tiepolo"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q5916308"
+   ]
   },
   "jean-baptiste-greuze": {
    "metin": "Jean-Baptiste Greuze taşrada bir çatı ustasının oğlu olarak büyüdü. Lyon’da eğitim aldıktan sonra Paris’te aile ilişkilerini konu alan resimleriyle ün kazandı. Diderot’nun Salon yazıları onu geniş bir okur çevresine tanıttı.\n\nAkademide tarih ressamı olarak kabul edilmek istiyordu. Jürinin onu gündelik hayat ressamı sayması üzerine yıllarca resmî Salon’a katılmadı. Devrimle birlikte eski müşteri çevresini ve gelirinin büyük bölümünü kaybetti.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Jean-Baptiste_Greuze"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3201415"
+   ]
   },
   "william-hogarth": {
    "metin": "William Hogarth çocukken babası borçları yüzünden hapse girdi. Ailenin geçimine katkıda bulunmak için gümüş üzerine desen kazımayı öğrendi. Bu beceri daha sonra kendi resim dizilerini baskı olarak satmasını sağladı.\n\nİzinsiz kopyalar gelirini azaltınca gravürcülerin haklarını koruyan yasanın çıkması için çalıştı. Eşi Jane’le birlikte Londra’daki kimsesiz çocuklar hastanesini destekledi. Buraya bağışladığı resimler başka sanatçıların da katıldığı bir serginin başlangıcı oldu.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/William_Hogarth"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q7735910"
+   ]
   },
   "canaletto": {
    "metin": "Giovanni Antonio Canal, Venedik’te babasının yanında tiyatro dekorları yaparak yetişti. Roma yolculuğundan sonra kent görünümlerine yöneldi. İngiliz tüccar Joseph Smith onu Venedik’ten resim almak isteyen gezginlerle tanıştırdı.\n\nAvrupa’daki savaşlar yolculukları aksatınca ressam müşterilerinin yaşadığı İngiltere’ye gitti. Yaklaşık dokuz yıl boyunca Londra’yı ve kır malikânelerini çalıştı. Venedik’e dönünce kent akademisine kabul edildi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Canaletto"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2943415"
+   ]
   },
   "thomas-gainsborough": {
    "metin": "Thomas Gainsborough Londra’da eğitim aldıktan sonra Margaret Burr’la evlendi. Genç çift Suffolk’a yerleşti. Portre siparişleri iki kızını yetiştirmesini sağladı. Mektuplarında ise sık sık kırsala çekilip manzara resmi yapmak istediğini yazdı.\n\nBath’a taşınması onu zengin bir müşteri çevresiyle tanıştırdı. Londra’da kraliyet ailesinin portrelerini yaptı. Kurucuları arasında yer aldığı Kraliyet Akademisi’yle resimlerinin asılacağı yükseklik konusunda anlaşamayınca kendi evinde sergi açtı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Thomas_Gainsborough"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1619527"
+   ]
   },
   "jacques-louis-david": {
    "metin": "Jacques-Louis David babasını küçük yaşta kaybetti. Mimar akrabalarının yanında büyüdü. Roma Ödülü’nü dördüncü denemesinde kazandı. İtalya’da geçirdiği yıllardan sonra Paris’te hem büyük siparişler alan hem de çok sayıda öğrenci yetiştiren bir ressam oldu.\n\nFransız Devrimi’nde milletvekili seçildi ve kralın idamı yönünde oy verdi. Robespierre düşünce hapse girdi. Daha sonra Napolyon’un başressamı oldu. Krallık geri geldiğinde eski oyu yüzünden Fransa’dan ayrılmak zorunda kaldı. Son yıllarını Brüksel’de geçirdi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Jacques-Louis_David"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q636537"
+   ]
   },
   "angelica-kauffman": {
    "metin": "Angelica Kauffman çocukken ressam babasıyla şehir şehir dolaştı. Hem müzik hem resim eğitimi aldı. İtalya’da geçimini portre yaparak sağlamaya başlayınca meslek olarak resmi seçti.\n\nLondra Kraliyet Akademisi’nin iki kadın kurucusundan biri oldu. Kadınların canlı model derslerine alınmadığı bir dönemde tarih resminde uzmanlaştı. Ressam Antonio Zucchi’yle evlenip Roma’ya döndü. Evleri Avrupa’dan gelen sanatçıların ve yazarların buluşma yeri oldu.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Angelica_Kauffmann"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "angelica-kauffman|Cornelia, Mother of the Gracchi (slaytta: Cornelia Pointing to Her Children as Her Treasures)"
+   ]
   },
   "william-blake": {
    "metin": "William Blake Londra’da bir gravürcünün yanına çırak girdi. Westminster Abbey’deki mezarları çizerek geçirdiği yıllar, ileride şiirlerine eşlik edecek figürleri etkiledi. Eşi Catherine baskı hazırlamayı ve renklendirmeyi öğrenerek onunla birlikte çalıştı.\n\nYayıncılardan aldığı işler evin geçimini sağlıyordu. Kendi şiirleri için yazıyla resmi aynı levhadan basabileceği bir yöntem geliştirdi. Sağlığında kitaplarının çok az nüshasını satabildi. Ömrünün sonunda genç sanatçıların evine gelip çalışmalarını izlemesine izin verdi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/William_Blake"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2324840"
+   ]
   },
   "henry-fuseli": {
    "metin": "Henry Fuseli Zürih’te din eğitimi aldı ve papaz oldu. Bir yöneticinin yolsuzluklarını açıklayan yazıya katılınca kentten ayrılmak zorunda kaldı. Londra’da çevirmenlik yaparken çizimlerini gören Joshua Reynolds onu resme yöneltti.\n\nİtalya’da sekiz yıl geçirdi. İngiltere’ye döndüğünde Shakespeare ve Milton okumalarından çıkardığı sahnelerle tanındı. Kraliyet Akademisi’nde yıllarca ders verdi. Öğrencileri arasında John Constable da vardı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Johann_Heinrich_F%C3%BCssli"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2317837"
+   ]
   },
   "caspar-david-friedrich": {
    "metin": "Caspar David Friedrich Baltık kıyısında bir sabun ve mum üreticisinin oğlu olarak büyüdü. Çocukluğunda annesini ve birkaç kardeşini kaybetti. Kopenhag’daki eğitiminin ardından Dresden’e yerleşti, yürüyüşlerde yaptığı çizimleri atölyesinde birleştirerek manzaralar kurdu.\n\nKırklı yaşlarında Caroline Bommer’le evlendi. Eşi ve çocukları resimlerine yeni modeller kazandırdı. 1835’te geçirdiği felç yağlıboyayla çalışmasını zorlaştırınca daha küçük kâğıt işlerine ağırlık verdi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Caspar_David_Friedrich"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1451490"
+   ]
   },
   "john-constable": {
    "metin": "John Constable’ın babası Suffolk’ta değirmen işletiyordu. Ailesi işi onun devralmasını bekledi. Bir süre değirmende çalıştıktan sonra küçük kardeşinin işi üstlenmesiyle Londra’ya gidip resim eğitimi alabildi.\n\nÇocukluğundan beri tanıdığı Maria Bicknell’le evlenmesine ailesi yıllarca karşı çıktı. Sonunda evlendiler ve yedi çocukları oldu. Maria’nın veremi yüzünden Brighton’da geçirdikleri dönem Constable’ın deniz ve fırtına çalışmalarını artırdı. Eşini kaybettikten sonra çocukların sorumluluğunu üstlendi. Ertesi yıl Kraliyet Akademisi’ne tam üye seçildi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/John_Constable"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2366825"
+   ]
   },
   "eugene-delacroix": {
    "metin": "Eugène Delacroix henüz gençken anne ve babasını kaybetti. Paris’te ressam Guérin’in atölyesine girdi. Burada tanıştığı Géricault’nun çağdaş olayları büyük tablolara taşıması kendi konu seçimlerini de etkiledi.\n\n1832’de diplomatik bir heyetle Fas’a gitti. Defterlerine çizimlerin yanına renkleri ve giysileri anlatan notlar düştü. Paris’e döndükten sonra yıllarca bu defterlere başvurdu. Son dönemini kamu binalarında ve kiliselerde büyük duvar resimleri yaparak geçirdi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Eug%C3%A8ne_Delacroix"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1212737"
+   ]
   },
   "francisco-de-goya": {
    "metin": "Francisco de Goya Zaragoza’da yetişti. Madrid’de ressam Francisco Bayeu’nun kız kardeşi Josefa’yla evlendi. Sarayın duvar halıları için desenler hazırlarken kraliyet ailesinin portrelerini yapmaya başladı. Kırklı yaşlarında geçirdiği ağır hastalık kalıcı işitme kaybına yol açtı.\n\nİspanya’daki savaş yıllarında saray görevini sürdürürken sivillerin yaşadıklarını da baskılarında kaydetti. Bu dizi hayattayken yayımlanmadı. Eşini kaybettikten sonra Madrid dışında bir eve taşındı ve duvarlarına Kara Resimler’i yaptı. Son yıllarında siyasi baskıdan uzaklaşarak Bordeaux’ya yerleşti.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Francisco_Goya"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2736720"
+   ]
   },
   "j-m-w-turner": {
    "metin": "J. M. W. Turner’ın babası Londra’da berberdi. Oğlunun çizimlerini dükkânında sergileyip satıyordu. Turner on dört yaşında Kraliyet Akademisi’ne girdi. Babası ilerleyen yıllarda işini bırakıp oğlunun atölyesinde tuvallerini hazırladı.\n\nBritanya ve Avrupa yolculuklarında tuttuğu yüzlerce defter atölyedeki resimlerine kaynak oldu. Babasının ölümü günlük hayatını büyük ölçüde değiştirdi. Son yıllarında Chelsea’de Sophia Booth’la yaşadı. Geride bıraktığı binlerce çalışma İngiliz ulusal koleksiyonuna geçti.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/J._M._W._Turner"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q60514853"
+   ]
   },
   "theodore-gericault": {
    "metin": "Théodore Géricault varlıklı ailesinin desteğiyle genç yaşta Paris’te resim eğitimi aldı. Atlarla ilgisi onu ahırlarda ve yarışlarda çalışmaya götürdü. İtalya’dan dönünce gazetelerde okuduğu bir gemi faciasını araştırmaya başladı.\n\nBu olay üzerine yaptığı büyük resmi Paris’te devlet satın almayınca Londra’ya götürdü. Biletli sergi ona hem para hem yeni bir izleyici çevresi kazandırdı. Fransa’ya döndükten sonra geçirdiği kazalar ve hastalıklar yüzünden sağlığı bozuldu. Otuz iki yaşında öldü.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Th%C3%A9odore_G%C3%A9ricault"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q212616"
+   ]
   },
   "dante-gabriel-rossetti": {
    "metin": "Dante Gabriel Rossetti Londra’da İtalyan bir siyasi sürgünün oğlu olarak büyüdü. Kız kardeşi Christina gibi şiir yazıyordu. Millais ve Hunt’la Ön Raffaellocu Kardeşliği kurduğunda edebiyat ile resmi birlikte ele alıyordu.\n\nRessam ve şair Elizabeth Siddal’la evlendi. Siddal’ın ölümünde yayımlanmamış şiirlerini onunla birlikte gömdürdü. Yedi yıl sonra metinleri geri aldırıp yayımladı. Eşinin yüzünü ise yıllarca sakladığı çizimlerden yeniden çalıştı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Dante_Gabriel_Rossetti"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2712679"
+   ]
   },
   "john-everett-millais": {
    "metin": "John Everett Millais on bir yaşında Kraliyet Akademisi okullarına girdi. Daha öğrenciyken tanıştığı arkadaşlarıyla Ön Raffaellocu Kardeşliği kurdu. İlk resimlerine gelen ağır eleştiriler karşısında onu kamuoyunda savunanlardan biri John Ruskin’di.\n\nRuskin ve eşi Effie Gray’le İskoçya’da geçirdiği yaz Millais’nin özel hayatını değiştirdi. Effie’nin Ruskin’le evliliği iptal edildikten sonra Millais’yle evlendiler. Sekiz çocukları oldu. İlerleyen yıllarda portreler aile gelirinin önemli bir bölümünü sağladı. Ölümünden birkaç ay önce Kraliyet Akademisi’nin başkanlığına seçildi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/John_Everett_Millais"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1065493"
+   ]
   },
   "william-holman-hunt": {
    "metin": "William Holman Hunt, babasının isteğiyle bir süre büroda çalıştı. Akşamları çizim yaparak hazırlandığı Kraliyet Akademisi’ne birkaç denemeden sonra girdi. Millais ve Rossetti’yle birlikte Ön Raffaellocu Kardeşliği kurdu.\n\nİncil’de okuduğu yerleri kendi gözleriyle görmek için defalarca Orta Doğu’ya gitti. İlk eşi Fanny doğumdan sonra Floransa’da öldü. Daha sonra Fanny’nin kız kardeşi Edith’le evlendi. Görme gücü azaldığında büyük resimlerini yardımcılarıyla tamamladı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/William_Holman_Hunt"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1757920"
+   ]
   },
   "jean-auguste-dominique-ingres": {
    "metin": "Jean-Auguste-Dominique Ingres, ressam babasından çizim öğrendi. Toulouse’da eğitim görürken orkestrada keman da çalıyordu. Paris’te David’in atölyesine girdi. Kazandığı Roma Ödülü’nün yol parasını alabilmek için beş yıl bekledi.\n\nİtalya’da Fransız yönetimi çökünce gelirini kaybetti. Geçimini ziyaretçilere küçük portreler çizerek sağladı. Paris’te bir sunak resminin kazandığı başarı ona akademinin kapılarını açtı. Yıllar sonra Roma’ya bu kez Fransız Akademisi’nin müdürü olarak döndü.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Jean_Auguste_Dominique_Ingres"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1978815"
+   ]
   },
   "jean-leon-gerome": {
    "metin": "Jean-Léon Gérôme Paris’te Paul Delaroche’un öğrencisi oldu. Roma Ödülü’nü kazanamadı ama iki yıl sonra Salon’da aldığı madalyayla kendine müşteri buldu. Mısır’a ve Osmanlı topraklarına yaptığı yolculuklarda çizimler ve fotoğraflar topladı.\n\nSanat yayıncısı Adolphe Goupil’in kızı Marie’yle evlendi. Aile şirketi tablolarını baskılarla uluslararası bir pazara taşıdı. Paris’te uzun yıllar öğretmenlik yaptı. İleri yaşlarında heykel çalışmalarına giderek daha fazla zaman ayırdı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Jean-L%C3%A9on_G%C3%A9r%C3%B4me"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3224275"
+   ]
   },
   "william-adolphe-bouguereau": {
    "metin": "William Bouguereau ailesinin ticaret işinde çalışırken portre siparişleri alarak Paris’teki eğitimi için para biriktirdi. Roma Ödülü’nü kazanınca yıllarca İtalya’da eski ustaları inceledi.\n\nParis’e döndüğünde sanat tacirleri aracılığıyla özellikle Amerika’da alıcı buldu. İlk eşini ve beş çocuğundan dördünü kaybetti. Daha sonra Amerikalı ressam Elizabeth Jane Gardner’la evlendi. Öğretmenliği boyunca kadınların akademik eğitime kabul edilmesini destekledi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/William-Adolphe_Bouguereau"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2665048"
+   ]
   },
   "alexandre-cabanel": {
    "metin": "Alexandre Cabanel Montpellier’den bursla Paris’e geldi. Roma’da geçirdiği öğrencilik yıllarından sonra büyük tarih resimleri ve portrelerle tanındı. 1863’te hem imparatorun koleksiyonuna girdi hem de Güzel Sanatlar Akademisi’ne seçildi.\n\nParis’te açtığı atölyede farklı ülkelerden yüzlerce öğrenci yetiştirdi. Salon jürilerinde yer alması ona genç ressamların meslek hayatını etkileyecek bir güç verdi. Öğrencileri arasında daha sonra hocasından çok farklı bir yol izleyecek Jules Bastien-Lepage da vardı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Alexandre_Cabanel"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1212861"
+   ]
   },
   "honore-daumier": {
    "metin": "Honoré Daumier ailesine yardım etmek için genç yaşta bir hukuk bürosunda çalıştı. Taş baskı öğrenince gazetelere siyasi karikatürler çizmeye başladı. Kral Louis-Philippe’i eleştiren bir karikatürü yüzünden altı ay hapis yattı.\n\nBasına getirilen kısıtlamalar onu mahkeme salonlarına ve Paris sokaklarına yöneltti. Binlerce baskısına rağmen resimlerinden düzenli para kazanamadı. Görme gücünü kaybettiği son yıllarda dostu Corot’nun desteğiyle Valmondois’da yaşadı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Honor%C3%A9_Daumier"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3228340"
+   ]
   },
   "gustave-courbet": {
    "metin": "Gustave Courbet ailesi tarafından hukuk okuması için Paris’e gönderildi. Zamanını Louvre’da eski ustaları kopyalayarak geçirdi. Doğduğu Ornans’a döndükçe akrabalarını ve komşularını büyük resimlerine model yaptı.\n\n1855’te resmî serginin dışında kendi sergisini açtı. Paris Komünü’ne katılmasının ardından hapse girdi. Vendôme Sütunu’nun yeniden yapım masraflarının kendisinden istenmesi üzerine İsviçre’ye sığındı. Son dört yılını Cenevre Gölü kıyısında geçirdi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Gustave_Courbet"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1167178"
+   ]
   },
   "camille-corot": {
    "metin": "Camille Corot yıllarca kumaş tüccarlarının yanında çalıştı. Yirmili yaşlarının ortasında ailesi ona düzenli gelir bağlayınca mesleğini bırakıp resme geçti. İlk İtalya yolculuğunda küçük yağlıboya çalışmalarını açık havada yapmaya başladı.\n\nFransa’ya döndükten sonra yazları yolculuk ediyor, kışları atölyesinde çalışıyordu. Geç gelen maddi başarısını genç ressamlarla paylaştı. Daumier’ye yardım etti, Millet’nin ölümünden sonra ailesine para bıraktı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Jean-Baptiste-Camille_Corot"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q24283"
+   ]
   },
   "jean-francois-millet": {
    "metin": "Jean-François Millet Normandiya’da çiftçilik yapan ailesinin en büyük oğluydu. Tarla işlerini sürdürürken çizim eğitimi aldı. Paris’te portre siparişleriyle geçinmeye çalıştığı yıllarda ilk eşi Pauline’i kaybetti.\n\nCatherine Lemaire’le kurduğu kalabalık aileyi 1849’da Barbizon’a taşıdı. Burada çocukluğundan bildiği kırsal işlere döndü. Resimlerindeki köylüler siyasi tartışmalara konu olurken kendi ailesi de yıllarca satılacak bir sonraki tablonun gelirine bağımlı kaldı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Millet"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1368055"
+   ]
   },
   "gustave-caillebotte": {
    "metin": "Gustave Caillebotte hukuk eğitimi aldı ve savaşta görev yaptı. Babasından kalan servet sayesinde resim satışına bağlı kalmadan çalışabildi. Salon’dan geri çevrilince Degas ve Renoir’ın katıldığı bağımsız sergilere yöneldi.\n\nArkadaşlarının tablolarını satın aldı, sergi masraflarını karşıladı. İlerleyen yıllarda Seine kıyısına taşındı ve yarış tekneleri tasarladı. Fransız devletine bıraktığı koleksiyonun ancak bir kısmı, Renoir’ın yürüttüğü uzun görüşmeler sonunda kabul edildi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Gustave_Caillebotte"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1766454"
+   ]
   },
   "edouard-manet": {
    "metin": "Édouard Manet’nin babası onun hukukçu olmasını istiyordu. Denizcilik sınavlarında başarısız olduktan sonra resim eğitimi almasına izin verdi. Manet, Thomas Couture’ün atölyesinde yetişti. Ailesine piyano dersi veren Suzanne Leenhoff’la evlendi.\n\nResimleri Salon’da skandal yarattıkça genç ressamlar çevresinde toplandı. Onlarla dosttu ama bağımsız sergilerine katılmadı. Resmî Salon’da kabul görmeyi önemsiyordu. Hastalığı ilerlediğinde uzun süre ayakta çalışamadığı için küçük çiçek resimlerine ve pastellere yöneldi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/%C3%89douard_Manet"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2529703"
+   ]
   },
   "edgar-degas": {
    "metin": "Edgar Degas bir bankacının oğluydu. Hukuk öğrenimini bırakıp Paris ve İtalya’da eski ustaları inceledi. Babası ölünce aile şirketinin borçlarını öğrendi. Kardeşinin yükümlülüklerini karşılamak için mal varlığının bir kısmını sattı.\n\nArtık resimlerinden gelir elde etmesi gerekiyordu. Bağımsız sergilerin düzenlenmesinde sorumluluk aldı. Opera çevresinde tanıdığı insanları yıllarca provalarda çalıştı. Görme sorunları ilerledikçe pastel ve balmumu heykel gündelik çalışmasının önemli bir bölümünü oluşturdu.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Edgar_Degas"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1239950"
+   ]
   },
   "mary-cassatt": {
    "metin": "Mary Cassatt Philadelphia’daki eğitiminin ardından Avrupa’ya tek başına çalışmaya gitti. Paris’te Salon’a resim gönderirken Degas onu bağımsız sergilere davet etti. Bu çevrede kendi baskılarını da üretmeye başladı.\n\nAnne babası ve kız kardeşi Lydia Paris’e yanına taşındı. Lydia’yı hastalığı sırasında sık sık model olarak kullandı. Amerikalı koleksiyonculara verdiği tavsiyeler arkadaşlarının eserlerini Atlantik’in ötesine taşıdı. İleri yaşlarında görme kaybı yüzünden çalışmayı bıraktı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Mary_Cassatt"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q65362417"
+   ]
   },
   "berthe-morisot": {
    "metin": "Berthe Morisot ablası Edma’yla aynı öğretmenlerden ders aldı. Paris Salonu’na birlikte kabul edildiler. Edma evlendikten sonra sergi hayatından çekildi. Kardeşlerin mektupları Berthe’in çalışmayı sürdürmekte ne kadar kararlı olduğunu gösteriyor.\n\nÉdouard Manet’nin kardeşi Eugène’le evlendi. Eugène sergi işlerinde ona yardım etti, kızları Julie yıllarca en sık çalıştığı modellerden biri oldu. Morisot sekiz İzlenimci sergisinin yedisine katıldı. Yalnızca Julie’nin doğumunu izleyen sergiyi kaçırdı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Berthe_Morisot"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q5966403"
+   ]
   },
   "claude-monet": {
    "metin": "Claude Monet Le Havre’da karikatürlerini satarak harçlığını çıkarıyordu. Eugène Boudin onu kıyıda açık havada çalışmaya götürdü. Paris’te tanıştığı ressamlarla sergi açtığı ilk yıllarda eşi Camille ve çocuklarının geçimini sağlamakta zorlandı.\n\nCamille’in ölümünün ardından Alice Hoschedé’yle geniş bir aile kurdu. Giverny’de önce kiraladığı, sonra satın aldığı evin bahçesini yıllar içinde kendisi tasarladı. Alice’i ve büyük oğlu Jean’ı kaybettiği, kataraktla uğraştığı dönemde gölet resimlerini dev boyutlara taşımaya başladı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Claude_Monet"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1189907"
+   ]
   },
   "pierre-auguste-renoir": {
    "metin": "Pierre-Auguste Renoir bir terzinin oğluydu. Çocukken porselenlere desen çizerek eve para getirdi. Paris’te resim eğitimi alırken Monet ve Sisley’yle tanıştı. Açık havadaki ortak çalışmalarını finanse etmek için portre siparişleri aldı.\n\nAline Charigot’yla üç oğlu oldu. Ailesini ve evlerinde çalışan insanları sık sık resmetti. Romatizması ağırlaşınca Fransa’nın güneyine taşındı. Ellerini kullanabilmek için yardım alıyor, büyük tuvalleri oturduğu yerden hareket ettirecek bir düzenekle çalışıyordu.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Pierre_Auguste_Renoir"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q6251620"
+   ]
   },
   "camille-pissarro": {
    "metin": "Camille Pissarro Karayipler’deki Saint Thomas adasında büyüdü. Aile dükkânını bırakıp ressam Fritz Melbye’yle Venezuela’ya gitti. Paris’e yerleştiğinde ailesinin karşı çıkmasına rağmen Julie Vellay’la birlikte bir hayat kurdu. Çocuklarının birkaçı ressam oldu.\n\nSavaş sırasında Londra’ya sığındı. Döndüğünde geride bıraktığı tabloların çoğu yok olmuştu. Sekiz İzlenimci sergisinin tümüne katılan tek ressam oldu. Göz rahatsızlığı açık havada çalışmasını güçleştirince otel pencerelerinden kent dizileri hazırladı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Camille_Pissarro"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q278722"
+   ]
   },
   "alfred-sisley": {
    "metin": "Alfred Sisley Paris’te İngiliz bir tüccarın oğlu olarak büyüdü. Ticaret öğrenmesi için gönderildiği Londra’da İngiliz manzara resmini tanıdı. Paris’e döndüğünde Monet ve Renoir’la aynı atölyede çalıştı.\n\n1870 savaşıyla ailesinin maddi desteği kesildi. Eşi Eugénie ve çocuklarıyla birlikte Seine çevresinde sık sık ev değiştirdi. Sonunda Moret’ya yerleşti. Hayatı boyunca geçimini zor sağlayan ressamın manzaraları ölümünden kısa süre sonra yüksek fiyatlara satılmaya başladı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Alfred_Sisley"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3212767"
+   ]
   },
   "utagawa-hiroshige": {
    "metin": "Utagawa Hiroshige anne ve babasını küçük yaşta kaybedince Edo’daki aile itfaiye görevini devraldı. Bir yandan Utagawa Toyohiro’nun yanında baskı tasarlamayı öğrendi. Görevi ailesinden birine devrettikten sonra bütünüyle sanata yöneldi.\n\nTōkaidō yolu boyunca konaklama yerlerini anlattığı dizi büyük ilgi gördü. Yayıncılardan yeni yolculuk dizileri için sipariş aldı. Son yıllarında doğduğu Edo’ya dönen konuları yüzü aşkın kent görünümünde topladı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Utagawa_Hiroshige"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q5826309"
+   ]
   },
   "katsushika-hokusai": {
    "metin": "Katsushika Hokusai Edo’da bir kitapçıda çalıştı, ardından tahta kalıp oymayı öğrendi. Katsukawa atölyesinde oyuncu portreleri hazırladı. Uzun meslek hayatı boyunca defalarca ad değiştirdi, kitap resimlerinden çizim kılavuzlarına kadar birçok alanda çalıştı.\n\nYetmişine yaklaşırken aile borçları ve eşinin ölümüyle uğraşıyordu. Bu dönemde Fuji Dağı baskıları büyük ilgi gördü. Ressam kızı Ōi son yıllarında yanına döndü. Baba kız aynı evde çalıştı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Hokusai"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3565037"
+   ]
   },
   "paul-cezanne": {
    "metin": "Paul Cézanne babasının isteğiyle Aix’te hukuk okudu ve bir dönem aile bankasında çalıştı. Çocukluk arkadaşı Émile Zola’nın da desteğiyle Paris’e gitti. Pissarro’yla açık havada yan yana çalışması koyu renklerle başladığı resmini değiştirdi.\n\nHortense Fiquet’yle ilişkisini ve oğullarının varlığını maddi desteğini kaybetme korkusuyla yıllarca babasından sakladı. Mirasını aldıktan sonra Aix’te daha bağımsız çalışabildi. Paris’te ilk kişisel sergisini açtığında elli altı yaşındaydı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Paul_C%C3%A9zanne"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3821663"
+   ]
   },
   "georges-seurat": {
    "metin": "Georges Seurat akademide çizim öğrenirken ışık ve renk üzerine bilimsel yayınları da okuyordu. İlk büyük tablosu Salon’a alınmayınca bağımsız sergilerin kuruluşuna katıldı. Burada tanıştığı Paul Signac’la yıllarca renk üzerine tartıştı.\n\nÖzel hayatını yakın çevresinden bile büyük ölçüde ayrı tuttu. Madeleine Knobloch’la bir oğulları oldu. Seurat otuz bir yaşında aniden öldüğünde son büyük tablosu Sirk henüz bitmemişti. Küçük oğlu da birkaç gün sonra öldü.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Georges_Seurat"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1044742"
+   ]
   },
   "paul-signac": {
    "metin": "Paul Signac genç yaşta Monet’nin sergisini gezdikten sonra resme yöneldi. Düzenli akademi eğitimi görmeden Paris çevresini ve Seine kıyılarını çalıştı. Seurat’yla tanışınca renkleri ayrı vuruşlarla uygulamaya başladı.\n\nSeurat’nın erken ölümünden sonra ortak denemelerini kitaplaştırdı. Yelken tutkusuyla Akdeniz limanlarını dolaştı, Saint-Tropez’ye yerleşti. Bağımsız Sanatçılar Derneği’nin başkanı olarak genç ressamlara jürisiz sergi imkânı sağladı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Paul_Signac"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q19883434"
+   ]
   },
   "vincent-van-gogh": {
    "metin": "Vincent van Gogh bir papazın oğluydu. Sanat ticaretinde, öğretmenlikte ve Belçika’da madenciler arasında vaizlikte tutunamadı. Yirmi yedi yaşında resme yöneldi. Kardeşi Theo hem masraflarını üstlendi hem de mektuplarında en açık konuşabildiği kişi oldu.\n\nParis’te Theo’yla yaşarken yeni ressamlarla tanıştı ve renkleri değişti. Arles’da ortak bir atölye kurmak istedi. Gauguin’le geçirdiği iki ayın sonunda ağır bir kriz yaşadı ve kulağını yaraladı. Ertesi yıl kendi isteğiyle Saint-Rémy’de hastaneye yattı. Atakların arasındaki dönemlerde çalışmayı sürdürdü. 1890’da Theo’ya daha yakın olmak için Auvers’a taşındı. İki ay sonra orada öldü.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Vincent_van_Gogh"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q45585"
+   ]
   },
   "henri-de-toulouse-lautrec": {
    "metin": "Henri de Toulouse-Lautrec aristokrat bir ailede büyüdü. Ergenlikte iki bacağında geçirdiği kırıklar ve kemik hastalığı hareketlerini kısıtladı. Ailesinin av ve binicilik gezilerini çizerek geçirdiği yıllardan sonra Paris’te eğitim aldı.\n\nMontmartre’da sanatçılar ve sahne çalışanlarıyla yakın dostluklar kurdu. Afişleri sayesinde çizimleri Paris sokaklarına yayıldı. Alkol bağımlılığı nedeniyle tedavi gördüğü sırada ezberden sirk resimleri çizdi. Otuz altı yaşında ailesinin yanında öldü.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Henri_de_Toulouse-Lautrec"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q17026577"
+   ]
   },
   "paul-gauguin": {
    "metin": "Paul Gauguin çocukluğunun bir bölümünü Peru’da geçirdi. Denizcilikten sonra Paris’te borsada çalıştı. Mette Gad’la evlendi ve beş çocukları oldu. Piyasa krizi sonrasında resimden geçinme kararı aileyi maddi sıkıntıya soktu. Mette çocuklarla Kopenhag’da kaldı.\n\nGauguin Bretonya’da ve kısa bir süre Van Gogh’la Arles’da çalıştı. Ardından Fransız sömürgesi Tahiti’ye gitti. Orada reşit olmayan genç kızlarla ilişkiler kurdu. Kızı Aline’in ölüm haberini Avrupa’dan aldı. Hastalık ve borçlarla geçen son yıllarında Markiz Adaları’na taşındı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Paul_Gauguin"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q890678"
+   ]
   },
   "gustave-moreau": {
    "metin": "Gustave Moreau mimar babasının desteğiyle resim eğitimi aldı. Yakın arkadaşı Théodore Chassériau’nun erken ölümünün ardından İtalya’ya gidip eski ustaların eserlerini kopyaladı. Paris’e dönünce mitoloji ve edebiyattan aldığı konular üzerinde yıllarca çalıştı.\n\nAnnesiyle uzun süre aynı evde yaşadı. Annesini ve hayat arkadaşı Alexandrine Dureux’yü kaybettikten sonra evi müzeye dönüştürmeye başladı. Akademide öğrencileri Matisse ve Rouault’ya kendi yollarını bulmaları için alan tanıdı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Gustave_Moreau"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q6314660"
+   ]
   },
   "odilon-redon": {
    "metin": "Odilon Redon çocukluğunun büyük bölümünü ailesinden ayrı, Médoc’ta bir akrabasının yanında geçirdi. Babasının istediği mimarlık eğitimini sürdüremedi. Bordeaux’da gravür ustası Rodolphe Bresdin’den baskı öğrendi.\n\nParis’te siyah beyaz albümleriyle tanındı. Camille Falte’la evlendi. İlk oğullarını bebekken kaybettiler. İkinci oğulları Arï’nin büyüdüğü yıllarda pastel ve yağlıboyaya daha fazla ağırlık verdi. Son döneminde özel evler için büyük renkli duvar düzenlemeleri hazırladı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Odilon_Redon"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3793426"
+   ]
   },
   "arnold-bocklin": {
    "metin": "Arnold Böcklin Basel’de bir tüccarın oğlu olarak büyüdü. Düsseldorf’ta manzara eğitimi aldı. Roma’ya yerleşince Angela Pascucci’yle evlendi. Çok sayıda çocukları oldu ve birkaçını küçük yaşta kaybettiler.\n\nAilenin geçimini sağlamak için Almanya ve İsviçre’de öğretmenlik ve duvar resmi işleri aldı. İtalya’ya her dönüşünde çevresindeki kıyıları ve antik kalıntıları mitolojik konularına kattı. Uzun süre düzensiz gelirle yaşadıktan sonra resimlerinin baskıları sayesinde geniş bir izleyici kitlesine ulaştı. Son yıllarını Floransa yakınında geçirdi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Arnold_B%C3%B6cklin"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q669994"
+   ]
   },
   "gustav-klimt": {
    "metin": "Gustav Klimt kuyumcu bir babanın yedi çocuğundan biriydi. Kardeşi Ernst ve arkadaşları Franz Matsch’la tiyatrolar için dekorasyon işleri aldı. 1892’de babasını ve Ernst’i birkaç ay arayla kaybedince iki ailenin sorumluluğunu paylaştı.\n\nViyana Secession’un ilk başkanı oldu. Üniversite için hazırladığı tablolar tepki çekince ücretini geri verdi ve özel koleksiyonculara yöneldi. Moda tasarımcısı Emilie Flöge’yle uzun yıllar yakınlığını korudu. Yazlarını Flöge ailesiyle geçirdiği Attersee kıyılarında manzaralar çalıştı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Gustav_Klimt"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q354396"
+   ]
   },
   "edvard-munch": {
    "metin": "Edvard Munch beş yaşında annesini, on üç yaşında ablası Sophie’yi veremden kaybetti. Çocukların bakımını teyzesi Karen üstlendi. Çizimlerini destekleyen ilk kişilerden biri de oydu. Munch mühendislik okulunu bırakıp ressam olmaya karar verdi.\n\nBerlin’de sergisinin protestolar sonucunda erken kapanması adını duyurdu. Aşk, kıskançlık ve ölümü ele aldığı resimleri yıllar içinde bir diziye dönüştürdü. 1908’de tedavi görmek için Kopenhag’da bir kliniğe yattı. Norveç’e döndüğünde günlük hayatını yeniden düzenledi, son yıllarını Ekely’de çalışarak geçirdi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Edvard_Munch"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2267579"
+   ]
   },
   "ernst-ludwig-kirchner": {
    "metin": "Ernst Ludwig Kirchner Dresden’de mimarlık okurken üç arkadaşıyla Die Brücke’yi kurdu. Birlikte atölye tuttular, tahta baskılar hazırladılar. Berlin’e taşınınca büyük kentin sokakları çalışmalarında ağırlık kazandı.\n\nBirinci Dünya Savaşı’nda askerî eğitim sırasında sağlığı bozuldu. Tedavinin ardından İsviçre’de Davos yakınlarına yerleşti. Hayat arkadaşı Erna Schilling’le burada yaşadı. Nazilerin eserlerini Alman müzelerinden toplatmasından bir yıl sonra, 1938’de yaşamına son verdi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Ernst_Ludwig_Kirchner"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q24953623"
+   ]
   },
   "emil-nolde": {
    "metin": "Emil Hansen bir çiftçi ailesinde doğdu. Mobilya oymacılığı öğrendi, öğretmenlik yaptı. Ada Vilstrup’la evlendiği yıl doğduğu köyün adını soyadı olarak aldı. Kısa süre Die Brücke’ye katıldıktan sonra bağımsız çalışmayı seçti.\n\nNolde Nazi hareketini destekledi ve antisemit görüşlerini sürdürdü. Buna rağmen rejim bini aşkın eserini müzelerden toplattı ve onu meslek birliğinden çıkardı. Savaştan sonra yalnızca uğradığı baskıyı öne çıkaran anlatısı, kişisel arşivinin incelenmesiyle yeniden değerlendirildi.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Emil_Nolde"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "emil-nolde|The Last Supper"
+   ]
   },
   "wassily-kandinsky": {
    "metin": "Vasili Kandinski Moskova’da hukuk eğitimi aldı. Otuz yaşında akademik kariyerini bırakıp Münih’te resme başladı. Öğrencisi Gabriele Münter’le uzun bir ilişki yaşadı. Murnau’da birlikte çalıştıkları yıllarda resimlerinde nesneler giderek daha az tanınır oldu.\n\nBirinci Dünya Savaşı onu Rusya’ya dönmeye zorladı. Moskova’da Nina Andreyevskaya’yla evlendi. Almanya’ya döndüğünde Bauhaus’ta ders verdi. Nazilerin okulu kapatması üzerine son kez ülke değiştirdi ve Paris yakınlarına yerleşti.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Vasili_Kandinski"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2990634"
+   ]
   },
   "franz-marc": {
    "metin": "Franz Marc ressam bir babanın oğluydu. Bir süre din eğitimi almayı düşündü, ardından Münih’te resme başladı. Paris gezilerinde Van Gogh’un renk kullanımını inceledi. Hayvanları çizerken anatomilerini öğrenmek için uzun süre çalıştı.\n\nMaria Franck’la kurduğu hayat ve August Macke’yle dostluğu yeni bir sanatçı çevresinin merkezindeydi. Kandinski’yle Der Blaue Reiter yıllığını hazırladı. Savaşta önce Macke’yi kaybetti. Kendisi de 1916’da Verdun yakınlarında otuz altı yaşında öldü.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Franz_Marc"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1197647"
+   ]
   },
   "pablo-picasso": {
    "metin": "Pablo Picasso ilk derslerini resim öğretmeni babasından aldı. Ailesiyle taşındığı Barselona’da genç sanatçıların çevresine girdi. Paris’e gidip geldiği dönemde arkadaşı Carlos Casagemas’ın ölümü onu derinden etkiledi. Yas ve yoksulluk mavi döneminde sıkça işlediği konular oldu.\n\nParis’te Georges Braque’la yıllarca birbirlerinin çalışmalarına bakarak Kübizmi geliştirdiler. İspanya İç Savaşı sırasında cumhuriyetçi hükümet için Guernica’yı yaptı. Franco yönetimindeki ülkesine dönmedi. Güney Fransa’daki son yıllarında seramik, baskı ve heykelle uğraşmayı sürdürdü.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Pablo_Picasso"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "pablo-picasso|The Frugal Meal"
+   ]
   },
   "marcel-duchamp": {
    "metin": "Marcel Duchamp ağabeylerinin de sanatla uğraştığı bir ailede büyüdü. Paris’te resim yaparken çalışmalarını sergilemek için karikatürler çizerek geçindi. 1913’te New York’taki bir sergide tablosunun yarattığı tartışma onu gitmediği bir ülkede ünlü etti.\n\nNew York’a taşınınca hazır nesneleri seçip sergileyerek sanatçının rolünü sorguladı. Bir dönem zamanının çoğunu satranca verdi ve Fransa adına turnuvalara katıldı. Sanatı bıraktığı sanılırken yirmi yıl boyunca gizlice son büyük yerleştirmesi üzerinde çalıştı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Marcel_Duchamp"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q20816341"
+   ]
   },
   "man-ray": {
    "metin": "Emmanuel Radnitzky Brooklyn’de bir terzinin oğlu olarak büyüdü. Man Ray adını kullanmaya başladığı dönemde reklam işleriyle geçiniyor, boş zamanlarında resim yapıyordu. Tablolarını belgelemek için öğrendiği fotoğrafçılık zamanla asıl gelir kaynağına dönüştü.\n\nMarcel Duchamp’la dostluğunun ardından Paris’e taşındı. Portre ve moda çekimlerinden kazandığı parayla kendi denemelerini sürdürdü. Lee Miller’la hem hayatını hem karanlık odayı paylaştı. Savaşta ABD’ye sığındı, sonrasında eşi Juliet’le Paris’e döndü.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Man_Ray"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q20527532"
+   ]
   },
   "salvador-dali": {
    "metin": "Salvador Dalí Madrid’de öğrenciyken Federico García Lorca ve Luis Buñuel’le yakınlaştı. Akademiden atıldıktan sonra Buñuel’le sinema alanında çalıştı. 1929’da Gala’yla tanışması ailesiyle zaten gergin olan ilişkisini daha da zorladı.\n\nGala zamanla eserlerinin satışını ve iş anlaşmalarını yönetti. Çift savaş yıllarını ABD’de geçirdi. İspanya’ya döndüklerinde Dalí çocukluğunun geçtiği Figueres’te eski tiyatroyu kendi müzesine dönüştürdü. Gala’nın ölümünden sonra büyük ölçüde gözlerden uzak yaşadı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Salvador_Dal%C3%AD"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q167536"
+   ]
   },
   "rene-magritte": {
    "metin": "René Magritte genç yaşta annesini kaybetti. Brüksel’de sanat eğitimi gördü, duvar kâğıdı tasarladı ve reklam işleriyle geçindi. Çocukluk yıllarından tanıdığı Georgette Berger’le evlendi. Georgette portrelerinde en sık yer alan kişilerden biri oldu.\n\nParis’te sürrealistlerle geçirdiği üç yılın ardından Brüksel’e döndü. Kardeşiyle reklam işleri aldı. Evinde çalışıyor, yeni resimlerine başlık bulmak için şair dostlarıyla bir araya geliyordu. Uluslararası ününün genişlemesi hayatının son dönemine rastladı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Ren%C3%A9_Magritte"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1061035"
+   ]
   },
   "joan-miro": {
    "metin": "Joan Miró ailesinin isteğiyle ticaret eğitimi aldı. Bir büroda çalışırken hastalanınca Mont-roig’deki aile çiftliğine gitti. İyileşme döneminin ardından işini bırakıp resim eğitimi almaya karar verdi.\n\nParis’te şairlerle yakınlaştı, yazlarını Katalonya’da çalışarak geçirdi. İspanya İç Savaşı ve ardından Fransa’nın işgali ailesini sık sık yer değiştirmeye zorladı. Mallorca’da yıllardır istediği büyük atölyeye kavuşunca seramik ve büyük heykel çalışmalarına daha fazla zaman ayırdı.",
    "dil": "tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "Türkçe Vikipedi",
     "url": "https://tr.wikipedia.org/wiki/Joan_Mir%C3%B3"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "joan-miro|The Farm"
+   ]
   },
   "bonaventura-berlinghieri": {
    "metin": "Bonaventura Berlinghieri’nin babası Berlinghiero, Lucca’da bir resim atölyesi yönetiyordu. Bonaventura ile kardeşleri Barone ve Marco da ressam oldu. Aile üyelerinin adları birlikte 1228 tarihli bir kent belgesinde geçiyor.\n\nBonaventura daha sonra Lucca dışındaki kiliselerden de sipariş aldı. Yıllar boyunca belgelerde adına rastlansa da çalışmalarını kardeşlerininkinden ayırmak güç. Pescia’da imzaladığı pano, ona ait olabilecek diğer resimleri belirlemede başlıca dayanak.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Bonaventura_Berlinghieri"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3947103"
+   ]
   },
   "cimabue": {
    "metin": "Floransalı Cimabue’nin gençliği hakkında anlatılanların çoğu ölümünden çok sonra yazıldı. 1272’de Roma’da bir belgede tanık olarak adı geçiyor. Floransa ve Pisa’daki farklı tarikatlar için büyük ahşap panolar yaptı.\n\nAssisi’deki duvar resimleri ona geniş bir ekiple çalışma imkânı verdi. Son yıllarında Pisa Katedrali’nde mozaik üzerinde çalıştığını ödeme belgelerinden biliyoruz. Giotto’yu keşfettiği yönündeki ünlü öykü ise kesin olarak doğrulanamıyor.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Cimabue"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3698260"
+   ]
   },
   "pietro-lorenzetti": {
    "metin": "Pietro Lorenzetti, kardeşi Ambrogio gibi Siena’da yetişti. 1320’de Arezzo’da büyük bir sunak siparişi aldığında başka kentlerde de tanınan bir ustaydı. Assisi’de geniş duvarlara birbiriyle bağlantılı olayları resmetti.\n\nSiena’ya dönünce katedralin yıllara yayılan resim programında görev aldı. Kardeşiyle aynı yıllarda kimi zaman aynı kurumlar için çalıştılar. 1348’deki veba salgınının ardından ikisinin de izine rastlanmıyor. Kesin ölüm koşulları bilinmiyor.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3873247"
+   ]
   },
   "ambrogio-lorenzetti": {
    "metin": "Ambrogio Lorenzetti’nin ilk tarihli eseri Floransa yakınlarında bir kilise için yaptığı Meryem panosudur. Floransa’da ressamlar loncasına katıldı. Siena’ya döndüğünde ağabeyi Pietro’yla aynı kentte büyük siparişler almaya başladı.\n\nSiena yönetimi, iyi ve kötü yönetimin günlük hayattaki sonuçlarını belediye sarayına resmetmesini istedi. Bu çalışma kent yaşamını gözlemleme yeteneğini ortaya koydu. 1348’de salgın sırasında ailesi için vasiyet düzenledi. Ardından adına ilişkin kayıtlar kesiliyor.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3910903"
+   ]
   },
   "limbourg-kardesler": {
    "metin": "Pol, Herman ve Jean, Nijmegenli bir ahşap ustasının oğullarıydı. Dayıları Jean Malouel Burgonya sarayında çalışıyordu. Kardeşlerden ikisi Paris’te kuyumculuk eğitimi görürken savaş yüzünden rehin alındı. Serbest kalmaları için Burgonya Dükü yardım etti.\n\nKardeşler önce onun, sonra Berry Dükü’nün hizmetinde el yazmaları resimledi. Kendilerine ev ve değerli armağanlar veren dükle uzun süre çalıştılar. 1416’da üç kardeş de koruyucuları da öldü. Son dua kitaplarını başka ressamlar tamamladı.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Limbourg_brothers"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q211062"
+   ]
   },
   "gentile-da-fabriano": {
    "metin": "Gentile da Fabriano küçük bir İtalyan kentinden çıkıp Venedik’teki Dükler Sarayı’nda çalışacak kadar tanındı. Ardından Brescia, Floransa, Siena ve Roma’da siparişler aldı. Bir saraydan diğerine giderken yanında yardımcılarını ve öğrendiği süsleme tekniklerini taşıdı.\n\nFloransalı tüccarlar da saraylarda beğenilen bu işçiliği aile şapelleri için istediler. Son yıllarını papanın Roma’daki Laterano Bazilikası için verdiği büyük işe ayırdı. Öldüğünde yarım kalan çalışmayı Pisanello sürdürdü.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Gentile_da_Fabriano"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1055117"
+   ]
   },
   "domenico-di-michelino": {
    "metin": "Domenico di Michelino Floransa’da yetişti ve kentteki ressamlar birliğine katıldı. Mesleğini uzun süre burada sürdürdü. Özel yaşamına ilişkin bildiklerimiz sınırlı. Çalışma hayatını daha çok lonca kayıtlarından ve kilise siparişlerinden izleyebiliyoruz.\n\n1465’te Floransa yönetimi ona büyük bir anma resmi verdi. Görevi, Alesso Baldovinetti’nin hazırladığı tasarımı katedral için büyük ölçekte uygulamaktı. Bugün adını yaşatan bu ortak iş, dönemin ressamları arasındaki görev paylaşımına da örnek.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Domenico_di_Michelino"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "domenico-di-michelino|Dante'yi Divine Comedy ile gösteren resim"
+   ]
   },
   "piero-della-francesca": {
    "metin": "Piero della Francesca Borgo Sansepolcro’da tüccar bir ailede büyüdü. Floransa’da Domenico Veneziano’nun yanında çalıştı. Rimini, Arezzo ve Urbino’da aldığı işlerden sonra memleketine dönüyor, kentin yönetiminde de görev alıyordu.\n\nMatematik bilgisi ticari hesaplardan resimde perspektife kadar uzanıyordu. İlerleyen yaşlarında bu bilgiyi kitaplara aktardı. Ressamlar için yazdığı çalışmada bir insan başının farklı açılardan nasıl çizileceğini adım adım gösterdi.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Piero_della_Francesca"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q1212920"
+   ]
   },
   "robert-campin": {
    "metin": "Robert Campin Tournai’de kendi evine ve kalabalık bir atölyeye sahip bir ustaydı. Loncaların kent yönetiminde söz sahibi olduğu yıllarda siyasi görevler de aldı. Rogier van der Weyden atölyesine kaydedilen öğrenciler arasındaydı.\n\nÖzel hayatı hakkında açılan bir dava sonunda sürgün cezası aldı. Nüfuzlu bir destekçisinin araya girmesiyle ceza para cezasına çevrildi. Kentte çalışmayı sürdürdü. İmzalı resmi bilinmediği için kendi eliyle yaptıklarını atölye çalışmalarından ayırmak hâlâ zor.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Robert_Campin"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q285392"
+   ]
   },
   "petrus-christus": {
    "metin": "Petrus Christus 1444’te Brugge vatandaşlığını satın aldı. Bu işlem ona kentte bağımsız bir ressam olarak çalışma hakkı sağladı. Jan van Eyck birkaç yıl önce ölmüştü. Onun öğrencisi olduğuna dair doğrudan belge yok.\n\nBrugge’de yabancı tüccarlar için portreler, yerel kurumlar için dinî resimler yaptı. Eşiyle birlikte bir dinî kardeşliğe katıldı. Şehrin büyük düğün ve törenleri için geçici süslemelerin hazırlanmasında da çalıştı.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Petrus_Christus"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2409245"
+   ]
   },
   "quentin-metsys": {
    "metin": "Quentin Metsys Leuven’den Anvers’e giderek 1491’de ressamlar loncasına katıldı. Demircilikten aşka düşüp ressamlığa geçtiği hikâyesi ölümünden çok sonra yayıldı. Bildiğimiz, hızla büyüyen ticaret kentinde hem dinî resimler hem portreler yaptığı.\n\nErasmus ve dostlarının siparişleri onu hümanist çevrelerle buluşturdu. Kentteki para işleri ve alışveriş de resimlerine konu oldu. Oğulları Jan ve Cornelis, Anvers’te başlayan aile geleneğini başka ülkelere taşıdı.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Quentin_Matsys"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q2892964"
+   ]
   },
   "jacopo-pontormo": {
    "metin": "Jacopo Pontormo küçük yaşta ailesini kaybetti. Floransa’da farklı atölyelerde çalıştıktan sonra Andrea del Sarto’nun yanında yetişti. Veba salgını sırasında şehir dışındaki bir manastıra çekildi ve orada duvar resimleri yaptı.\n\nÖğrencisi Bronzino’yla ömür boyu yakın kaldı. Son yıllarını San Lorenzo Kilisesi’nde bugün kayıp olan büyük bir resim dizisine verdi. Tuttuğu günlükte yaptığı işlerin yanında ne yediğini, sağlığını ve Bronzino’nun ziyaretlerini de kaydetti.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Pontormo"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3705703"
+   ]
   },
   "francesco-salviati": {
    "metin": "Francesco de’ Rossi bir dokumacının oğluydu. Floransa’da Andrea del Sarto’nun çevresinde yetişti ve Giorgio Vasari’yle dost oldu. Roma’da Kardinal Giovanni Salviati’nin himayesine girince onun soyadıyla tanınmaya başladı.\n\nRoma, Floransa ve Venedik arasında çalıştı. Medici ailesinin geçmişini kamu binalarına taşıyan resimler yaptı. Fransa sarayında kısa süre geçirdikten sonra İtalya’ya döndü. Yaşamına ilişkin en ayrıntılı erken anlatılardan birini arkadaşı Vasari yazdı.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Francesco_Salviati_(painter)"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q124414174"
+   ]
   },
   "sofonisba-anguissola": {
    "metin": "Sofonisba Anguissola’nın babası Cremona’da kızlarına resim eğitimi aldırdı ve yeteneklerini tanıtmak için Michelangelo’ya çizimler gönderdi. Erkek öğrencilerin girdiği bazı model çalışmalarına katılamayan Sofonisba, kardeşleriyle gündelik hayattan sahneler kurdu.\n\nİspanya sarayında Kraliçe Isabel’in nedimesi ve resim öğretmeni oldu. İtalya’ya döndüğünde ilk eşini kaybetti. Daha sonra tanıştığı gemi kaptanı Orazio Lomellini’yle ailesinin itirazına rağmen evlendi. İleri yaşında Palermo’da kendisini ziyaret eden Van Dyck’a portre konusunda tavsiyeler verdi.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Sofonisba_Anguissola"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q23008305"
+   ]
   },
   "daniele-da-volterra": {
    "metin": "Daniele da Volterra Siena’da yetişip Roma’ya gitti. Michelangelo’yla kurduğu dostluk ona hem yeni siparişler hem büyük duvar resimleri için tasarım desteği sağladı. Zamanla heykel ve bronz dökümle de uğraştı.\n\nMichelangelo’nun ölümünün ardından Sistina Şapeli’ndeki Son Yargı’da bazı çıplak figürleri örtmekle görevlendirildi. Bu yüzden kendisine takılan “Pantoloncu” lakabı uzun süre kendi eserlerinin önüne geçti. Aynı yıllarda dostunun bronz büstlerini de hazırladı.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Daniele_da_Volterra"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q19911651"
+   ]
   },
   "parmigianino": {
    "metin": "Parma’da babasını küçük yaşta kaybeden Francesco Mazzola’yı ressam amcaları yetiştirdi. Roma’ya gidip papaya kendi portresini sunduğunda henüz yirmili yaşlarının başındaydı. Parmigianino adı doğduğu şehirden gelir.\n\n1527’de Roma’nın yağmalanması üzerine Bologna’ya sığındı. Parma’ya döndükten sonra bir kilise için üstlendiği işi geciktirince sözleşme anlaşmazlığı yüzünden hapsedildi. Serbest kaldığında Casalmaggiore’ye çekildi ve otuz yedi yaşında öldü.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Parmigianino"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q867403"
+   ]
   },
   "giulio-romano": {
    "metin": "Giulio Romano Roma’da Raffaello’nun en yakın yardımcılarından biriydi. Ustası öldüğünde henüz gençti ama papalık sarayındaki yarım kalmış işleri tamamlayacak ekibin sorumluluğunu paylaştı.\n\nMantova’ya taşındığında Gonzaga ailesi ona binaların tasarımından şölen düzenine kadar uzanan yetkiler verdi. Palazzo Te’de kendi mimarisini kendi duvar resimleriyle birleştirdi. Roma’dan gelen yeni tekliflere rağmen hayatının kalanını Mantova’da geçirdi.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Giulio_Romano"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q19966572"
+   ]
   },
   "annibale-carracci": {
    "metin": "Annibale Carracci Bologna’da kardeşi Agostino ve kuzeni Ludovico’yla bir atölye okulu kurdu. Öğrenciler canlı modelden çalışıyor, sokakta gördükleri insanları çiziyor ve birlikte eski ustaları inceliyordu.\n\nKardinal Farnese’nin davetiyle Roma’ya taşınınca ailesiyle geliştirdiği çalışma yöntemini büyük bir saray projesine taşıdı. Son yıllarında sağlığı bozuldu ve çalışmaları seyrekleşti. Yetiştirdiği ressamlar Roma’daki büyük siparişlerin başına geçti.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Annibale_Carracci"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3998957"
+   ]
   },
   "georges-de-la-tour": {
    "metin": "Georges de La Tour Lorraine’de bir fırıncının oğlu olarak büyüdü. Evlendikten sonra eşinin ailesinin yaşadığı Lunéville’e yerleşti. Burada atölye kurdu ve yerel yöneticilerden sipariş aldı.\n\nOtuz Yıl Savaşı bölgeyi yıktı. La Tour bu dönemde Paris’te kralın ressamı unvanını aldı. Ölümünden sonra bazı resimleri başka ustalara mal edildi. Adının yeniden tanınması için 20. yüzyılda arşivlerle imzalı tabloların karşılaştırılması gerekti.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Georges_de_La_Tour"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q60515901"
+   ]
   },
   "orazio-gentileschi": {
    "metin": "Orazio Gentileschi Pisa’da bir kuyumcu ailesinde yetişti. Roma’da uzun süre başka ustalarla kilise duvarları üzerinde çalıştı. Caravaggio’yla tanıştığında kırk yaşına yaklaşıyordu. Gerçek modellerle çalışması ve ışık kullanımı bu dönemde değişti.\n\nEşini kaybettikten sonra kızı Artemisia’yı atölyesinde yetiştirdi. Kızına tecavüz eden Agostino Tassi hakkında dava açtı. Sonraki yıllarda Cenova, Paris ve Londra saray çevrelerinde çalıştı. Ölümünden önce Artemisia’yla İngiltere’de yeniden bir araya geldi.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Orazio_Gentileschi"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q20176925"
+   ]
   },
   "hyacinthe-rigaud": {
    "metin": "Hyacinthe Rigaud Perpignan’da doğdu. Montpellier ve Lyon üzerinden Paris’e geldi. Roma Ödülü’nü kazanmasına rağmen portre siparişleri artınca İtalya yolculuğundan vazgeçti. Paris’te kalmak ona geniş bir müşteri çevresi kazandırdı.\n\nKraliyet ailesinin yanı sıra bankerler, sanatçılar ve yabancı elçiler için de çalıştı. Atölyesinde yardımcıları kıyafetler ve kopyalar üzerinde uzmanlaştı. Tutulan hesap defterleri kimin kaç portre ısmarladığını ve ne ödediğini bugün de gösteriyor.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Hyacinthe_Rigaud"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3399440"
+   ]
   },
   "jean-honore-fragonard": {
    "metin": "Jean-Honoré Fragonard Grasse’dan Paris’e taşınan bir ailenin oğluydu. Boucher’nin yanında yetişti ve Roma Ödülü sayesinde İtalya’da çalıştı. Paris’e döndüğünde akademik kariyer yerine özel koleksiyoncularla çalışmayı seçti.\n\nRessam Marie-Anne Gérard’la evlendi. Fransız Devrimi eski müşterilerinin çoğunu kaybetmesine yol açtı. Bir süre ailesiyle Grasse’a döndü. Paris’e yeniden yerleştiğinde Louvre’un kuruluş yıllarında koleksiyonun düzenlenmesine yardım etti.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Jean-Honor%C3%A9_Fragonard"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q18686539"
+   ]
   },
   "jean-baptiste-simeon-chardin": {
    "metin": "Jean-Baptiste Chardin Paris’te bilardo masaları yapan bir ustanın oğluydu. Kraliyet Akademisi’ne iki natürmortla kabul edildi. İlk eşini ve küçük kızını kaybettiği yıllarda ev içindeki işleri ve çocukları daha sık resmetti.\n\nİkinci evliliği maddi durumunu rahatlattı. Akademinin saymanlığını ve Salon sergilerinin yerleşimini üstlendi. Ömrünün sonuna doğru yağlıboyayla çalışmak zorlaşınca pastele geçti. Kendisini ve eşini bu teknikle resmetti.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Jean_Sim%C3%A9on_Chardin"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3212142"
+   ]
   },
   "benjamin-west": {
    "metin": "Benjamin West Pennsylvania’da büyüdü. Gençliğinde portre siparişlerinden sağladığı gelir ve destekçileri sayesinde İtalya’ya gitti. Londra’ya yerleşince İngiltere Kralı III. George’dan uzun yıllar sürecek siparişler aldı.\n\nAmerika’dan gelen genç ressamlara evini ve atölyesini açtı. Kraliyet Akademisi’nin kurucuları arasında yer aldı ve Joshua Reynolds’ın ardından başkan seçildi. Doğduğu ülkeye bir daha dönmedi.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Benjamin_West"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q956541"
+   ]
   },
   "elisabeth-vigee-le-brun": {
    "metin": "Élisabeth Vigée babasını çocukken kaybetti ve genç yaşta portre yaparak ailesine destek oldu. Sanat taciri Jean-Baptiste Le Brun’le evlendi. Marie Antoinette’in defalarca portresini yaptı ve kraliçenin desteğiyle akademiye girdi.\n\n1789’da kızı Julie’yle Paris’ten ayrıldı. İtalya, Avusturya ve Rusya’da kurduğu yeni müşteri çevreleri sayesinde sürgünde geçimini sağladı. Fransa’ya on iki yıl sonra döndü. Yaşlılığında yazdığı anılarda hem saray çevresini hem de çalışan bir anne olarak yaptığı yolculukları anlattı.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/%C3%89lisabeth_Vig%C3%A9e_Le_Brun"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q19361572"
+   ]
   },
   "theodore-rousseau": {
    "metin": "Théodore Rousseau genç yaşta Paris Salonu’nda başarı kazandı. Ardından aynı jüri yıllarca resimlerini reddetti. Bu dönemde Fontainebleau Ormanı çevresinde daha uzun süreler geçirdi ve sonunda Barbizon’a yerleşti.\n\nMillet’yle komşu ve yakın dost oldu. Yıllarca çizdiği yaşlı ağaçların kesilmemesi için yetkililere başvurdu. Ölümünden kısa süre önce Paris’te geçmişte onu dışarıda bırakan sanat çevresinin en yüksek ödüllerinden birini aldı.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Th%C3%A9odore_Rousseau"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q19912312"
+   ]
   },
   "pierre-puvis-de-chavannes": {
    "metin": "Pierre Puvis de Chavannes mühendisliğe hazırlanırken geçirdiği bir hastalık öğrenimini aksattı. İtalya’ya yaptığı yolculukların ardından resme yöneldi. Paris’te kısa süre farklı ustaların yanında çalıştıktan sonra kendi atölyesini kurdu.\n\nAmiens Müzesi’nden aldığı siparişler onu kamu binalarında aranan bir duvar ressamı yaptı. Yıllarca hayatını paylaşan Prenses Marie Cantacuzène pek çok resmine model oldu. Hayatlarının sonunda evlendiler ve birkaç ay arayla öldüler.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Pierre_Puvis_de_Chavannes"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q56377683"
+   ]
   },
   "fernand-khnopff": {
    "metin": "Fernand Khnopff çocukluğunun bir bölümünü babasının görev yaptığı Brugge’de geçirdi. Ailesinin isteğiyle başladığı hukuk eğitimini bırakıp Brüksel Güzel Sanatlar Akademisi’ne girdi. Genç sanatçıların kurduğu Les XX grubunun üyeleri arasındaydı.\n\nŞairlerle ve kitap yayıncılarıyla çalıştı. Kız kardeşi Marguerite sık sık ona modellik yaptı. Sonraki yıllarda Brüksel’deki evini, hangi eserin nerede ve nasıl bir ışıkta görüleceğini belirleyecek kadar ayrıntılı biçimde kendisi tasarladı.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Fernand_Khnopff"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q15880874"
+   ]
   },
   "hannah-hoch": {
    "metin": "Hannah Höch Berlin’de tasarım eğitimi gördü. Bir yayınevinde nakış ve el işi dergileri için desen hazırlayarak geçimini sağladı. Fotoğrafları kesip yeniden düzenleme deneyimi, Berlin Dada grubunda ürettiği fotomontajların temelini oluşturdu.\n\nRaoul Hausmann’la çalkantılı ilişkisinin ardından Hollandalı yazar Til Brugman’la yıllarca birlikte yaşadı. Nazi döneminde sergi imkânları daraldı. Berlin’in dışında satın aldığı evde hem kendi çalışmalarını hem de arkadaşlarının Dada arşivini sakladı.",
    "dil": "en→tr",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Hannah_H%C3%B6ch"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q114143738"
+   ]
   },
   "guido-reni": {
    "metin": "Guido Reni müzisyen bir ailede doğdu. Babasının mesleği yerine resmi seçti. Bologna’da önce Denys Calvaert, ardından Carracci ailesiyle çalıştı. Roma’da papalık çevresinden büyük siparişler aldıktan sonra memleketine geri döndü.\n\nBologna’daki atölyesi Avrupa’nın farklı saraylarına resimler gönderdi. Biyografisini yazan Malvasia, kumar borçlarını karşılamak için zaman zaman aceleyle çalıştığını anlatır. Son dönemindeki değişimi yalnızca bu anlatıya bağlamak güç. Aynı ince boya tekniğini farklı siparişlerde tekrar tekrar denedi.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Guido_Reni"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q107595426"
+   ]
   },
   "guercino": {
    "metin": "Giovanni Francesco Barbieri çocukluğundan beri gözündeki kayma nedeniyle Guercino lakabıyla anıldı. Küçük bir kent olan Cento’da yetişti. Destekçisi Kardinal Ludovisi papa seçilince Roma’ya çağrıldı.\n\nPapanın kısa süre sonra ölmesi üzerine Cento’ya döndü. Guido Reni’nin ölümünün ardından Bologna’ya yerleşti. Kardeşi Paolo Antonio atölyenin hesaplarını tuttu. Bu defterlerden müşterilerin hangi resme ne ödediğini ve figür sayısının ücreti nasıl etkilediğini izleyebiliyoruz.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Guercino"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q259012"
+   ]
   },
   "bartolomeo-manfredi": {
    "metin": "Bartolomeo Manfredi Kuzey İtalya’daki Ostiano’dan Roma’ya geldi. Gençliği hakkında birbirinden farklı anlatılar var. Caravaggio’nun doğrudan öğrencisi olup olmadığı kesinleşmiş değil. Roma’daki koleksiyoncular arasında onun ışık anlayışını sürdüren bir ressam olarak tanındı.\n\nBüyük kilise işleri yerine özel evlere giren tablolarla ün kazandı. Roma’ya gelen Fransız ve Hollandalı ressamlar yöntemini benimsedi. Kırk yaşına varmadan öldü. Takipçilerinin işleri uzun süre kendi resimleriyle karıştırıldı.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Bartolomeo_Manfredi"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q18572305"
+   ]
   },
   "hendrick-ter-brugghen": {
    "metin": "Hendrick ter Brugghen genç yaşta Hollanda’dan İtalya’ya gitti. Orada yaklaşık on yıl geçirdi. Utrecht’e döndüğünde loncaya girdi ve Jacomijna Verbeeck’le evlendi. İtalya deneyimi olan ressamların toplandığı küçük bir çevrede çalıştı.\n\nRoma’da tanıdığı ışık kullanımını Utrecht’te alıcı bulan müzik sahnelerine taşıdı. Kırkına yeni girmişken öldü. Yıllar sonra oğlu Richard babasının adının sanat tarihi kitaplarında unutulmaması için ressamlar ve yazarlarla yazıştı.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Hendrick_ter_Brugghen"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q27768160"
+   ]
   },
   "gerrit-van-honthorst": {
    "metin": "Gerrit van Honthorst Utrecht’te eğitim aldıktan sonra Roma’ya gitti. Mum ışığında geçen sahneleri ona İtalyanca “Gecelerin Gerardo’su” lakabını kazandırdı. Hollanda’ya döndüğünde kendi okulunu açtı.\n\nİngiltere Kralı I. Charles’ın daveti üzerine Londra’da çalıştı. Bu yolculuk mesleğinin ikinci dönemini belirledi. Lahey’de saray portrelerine ve büyük dekorasyon siparişlerine ağırlık verdi. Kardeşi Willem de aynı alanda çalıştı.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Gerrit_van_Honthorst"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q11690349"
+   ]
   },
   "dirck-van-baburen": {
    "metin": "Dirck van Baburen Utrecht’teki eğitiminin ardından İtalya’ya gitti. Roma’da İspanyol bir diplomatın himayesine girerek bir aile şapelinin resimlerini üstlendi. Sanat koleksiyonları sayesinde Caravaggio’nun tablolarını yakından inceleyebildi.\n\nUtrecht’e döndüğünde kilise resimlerinden çok evler için müzisyenler ve eğlence sahneleri çalıştı. Birkaç yıl sonra genç yaşta öldü. Resimleri başka Hollanda kentlerindeki koleksiyonlarda dolaşmayı sürdürdü.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Dirck_van_Baburen"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q63341"
+   ]
   },
   "valentin-de-boulogne": {
    "metin": "Valentin de Boulogne Fransa’da ressam bir ailede büyüdü. Roma’ya yerleştiğinde yabancı sanatçıların oluşturduğu bir topluluğa katıldı. Askerleri, çalgıcıları ve falcıları konu alan resimleri özel koleksiyoncuların ilgisini çekti.\n\nKardinal Francesco Barberini’nin desteğiyle Aziz Petrus Bazilikası için büyük bir sunak resmi siparişi aldı. Böylece yıllarca evler için çalışan ressam Roma’nın en görünür kilisesine girdi. Bu siparişten birkaç yıl sonra kırk bir yaşında öldü.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Valentin_de_Boulogne"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q4231873"
+   ]
   },
   "jusepe-de-ribera": {
    "metin": "Jusepe de Ribera İspanya’da doğdu, gençliğinde İtalya’ya gitti. Roma’daki sanatçılar arasında küçük İspanyol anlamına gelen Spagnoletto adıyla tanındı. Napoli’ye yerleşince ressam Bernardino Azzolino’nun kızı Caterina’yla evlendi.\n\nİspanya’nın yönettiği Napoli’de hem genel valilerden hem tarikatlardan sipariş aldı. Baskılarıyla resimlerini görme fırsatı bulamayanlara da ulaştı. Son yıllarında hastalık yüzünden çalışmaları aksayınca büyük işleri tamamlamak için atölyesinin yardımına daha çok ihtiyaç duydu.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Jusepe_de_Ribera"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3842290"
+   ]
   },
   "salvator-rosa": {
    "metin": "Salvator Rosa Napoli’de büyüdü. Babasının ölümünden sonra ailesine destek olmak için küçük resimlerini satmaya başladı. Roma’da hem ressam hem tiyatro oyuncusu olarak tanındı. Yazdığı hicivler yüzünden güçlü kişilerle anlaşmazlıklar yaşadı.\n\nFloransa’da ona düzenli gelir sağlayan bir çevre buldu. Şairlerin ve müzisyenlerin katıldığı toplantılar düzenledi. Roma’ya döndüğünde müşterileri ondan sürekli manzara istiyordu. Kendisiyse düşüncelerini daha açık ifade edebildiği tarih ve felsefe konularına öncelik vermek istiyordu.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Salvator_Rosa"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q20087469"
+   ]
   },
   "mattia-preti": {
    "metin": "Mattia Preti Calabria’dan Roma’ya, ressam ağabeyi Gregorio’nun yanına gitti. Malta Şövalyeleri’ne kabul edilince doğduğu bölgeye gönderme yapan “Calabrialı Şövalye” adıyla tanındı.\n\n1656’daki veba salgınının ardından Napoli’nin şehir kapıları için resimler yaptı. Sonra Malta’ya yerleşti. Valletta’daki Aziz Yuhanna Kilisesi’nin içini yıllar boyunca yeniden düzenledi ve hayatının geri kalanını büyük ölçüde adada geçirdi.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Mattia_Preti"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3947947"
+   ]
   },
   "luca-giordano": {
    "metin": "Luca Giordano ilk resim derslerini Napoli’de babasından aldı. Gençliğinde Ribera’nın resimlerini ve Venedik ustalarını inceledi. Farklı ressamların üsluplarını taklit edebilmesi ve hızlı çalışması ona geniş bir müşteri çevresi kazandırdı.\n\nFloransa’daki saray işlerinin ardından İspanya Kralı II. Carlos onu Madrid’e çağırdı. Yaklaşık on yıl İspanya’da çalıştı. Altmışlı yaşlarının sonunda Napoli’ye döndü ve son büyük duvar resimlerini burada tamamladı.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Luca_Giordano"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q3967207"
+   ]
   },
   "giovanni-battista-gaulli": {
    "metin": "Giovanni Battista Gaulli Cenova’daki veba salgını sırasında ailesinin büyük bölümünü kaybetti. Genç yaşta Roma’ya taşındı. Baciccio lakabıyla tanınan ressam, Bernini’yle dostluğu sayesinde papalık çevresinde portre siparişleri aldı.\n\nBernini’nin desteğiyle Cizvitlerin ana kilisesi Il Gesù’nun içini resimleme görevini üstlendi. Heykeltıraş ve alçı ustalarıyla yıllarca birlikte çalıştı. Roma’daki meslektaşları onu San Luca Akademisi’nin başına seçti.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Gaulli"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q54647365"
+   ]
   },
   "andrea-pozzo": {
    "metin": "Andrea Pozzo ressamlık eğitiminin ardından Cizvit tarikatına katıldı. Dinî törenler için hazırladığı geçici sahnelerde düz yüzeylere derinlik kazandırmayı öğrendi. Tarikatın farklı kentlerdeki siparişleri bu deneyleri büyütmesini sağladı.\n\nRoma’daki kilise çalışmalarının ardından uyguladığı hesapları resimli bir perspektif kitabında topladı. Kitap farklı dillere çevrildi. İmparatorun daveti üzerine gittiği Viyana’da hem kiliseler hem saraylar için çalıştı ve orada öldü.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Andrea_Pozzo"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q112401018"
+   ]
   },
   "francesco-solimena": {
    "metin": "Francesco Solimena babası Angelo’nun yanında yetişti. Gençliğinde dinî öğrenim de gördü. Napoli’ye yerleştikten sonra kiliselerin geniş yüzeyleri için çalıştı ve Luca Giordano’nun İspanya’ya gitmesiyle kentte daha fazla sipariş almaya başladı.\n\nAvusturya ve İspanya saraylarına kadar uzanan müşteri çevresini çoğunlukla Napoli’den yönetti. Atölyesi Avrupa’nın farklı yerlerinden gelen genç ressamların eğitim aldığı bir merkez oldu. Seksenli yaşlarında hâlâ çalışıyordu.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Francesco_Solimena"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q20087509"
+   ]
   },
   "giuseppe-maria-crespi": {
    "metin": "Giuseppe Maria Crespi Bologna’da farklı ustaların yanında çalıştı. İspanyol giyimine merakından dolayı Spagnolo lakabıyla anıldı. Floransa’da Medici ailesinin desteğini kazandıktan sonra da Bologna’yla bağını sürdürdü.\n\nKiliseler için büyük işler yaparken evlerdeki sıradan uğraşları konu alan küçük resimler hazırladı. Oğulları da atölyesinde yetişti. Oğlu Luigi’nin yazdıkları sayesinde çalışma alışkanlıkları ve müşterileriyle ilişkileri hakkında ayrıntılı bilgi kaldı.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Giuseppe_Maria_Crespi"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q50939921"
+   ]
   },
   "sebastiano-ricci": {
    "metin": "Sebastiano Ricci Venedik’te yetişti. Gençliğinde evlilikleri ve özel hayatıyla ilgili davalar yüzünden birkaç kez şehir değiştirdi. Bologna ve Parma’da çalıştıktan sonra Roma’da Farnese ailesinin desteğini kazandı.\n\nFloransa’da saraylar için yaptığı büyük işlerin ardından yeğeni Marco’yla İngiltere’ye gitti. Birlikte çalıştıklarında manzarayı çoğu kez Marco, figürleri Sebastiano üstleniyordu. Paris üzerinden Venedik’e döndü ve son yıllarında Avrupa saraylarından sipariş almaya devam etti.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Sebastiano_Ricci"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q50846578"
+   ]
   },
   "giovanni-battista-piazzetta": {
    "metin": "Giovanni Battista Piazzetta çocukluğunda ahşap heykel ustası babasının atölyesinde çalıştı. Bologna’ya giderek Crespi’nin çevresinde gündelik konulara ve koyu gölgelerle çalışmaya ilgi duydu. Venedik’e dönünce kiliseler için siparişler aldı.\n\nBüyük resimleri uzun sürede bitiriyordu. Çizimlerini ayrıca satması ve kitaplar için resimler hazırlaması geçimine katkı sağladı. Hayatının son döneminde Venedik’te yeni kurulan akademinin ilk yöneticilerinden biri olarak genç ressamlara ders verdi.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Piazzetta"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q20092326"
+   ]
   },
   "alessandro-magnasco": {
    "metin": "Alessandro Magnasco ressam babasını çocuk yaşta kaybetti. Cenova’dan Milano’ya gitti ve başka ustaların manzaralarına küçük insan figürleri ekleyerek çalıştı. Kısa fırça vuruşlarıyla uzaktaki bir kişinin hareketini anlatmayı bu işlerde geliştirdi.\n\nFloransa’da Medici ailesinin çevresine girdi. Milano’ya döndüğünde manastırlardan mahkeme salonlarına kadar sıra dışı konuları özel koleksiyoncular için resmetti. Hayatının son bölümünü doğduğu Cenova’da geçirdi.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Alessandro_Magnasco"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "Q23948775"
+   ]
   },
   "francis-bacon": {
    "metin": "Francis Bacon Dublin’de İngiliz bir ailede doğdu. Eşcinselliği yüzünden babasıyla yaşadığı çatışmaların ardından genç yaşta evden ayrıldı. Berlin ve Paris’te kaldı. Londra’da mobilya ve iç mekân tasarlarken düzenli bir okul eğitimi almadan resme yöneldi.\n\nİlk çalışmalarının çoğunu yok etti. 1945’te sergilediği üç parçalı bir resimle tanındı. Yakın arkadaşlarının fotoğraflarını atölyesinde biriktiriyor, portrelerini çoğu kez onlar yokken çalışıyordu. Sevgilisi George Dyer’ın 1971’de Paris’te ölmesinden sonra kaybını birkaç büyük üçlemede tekrar ele aldı.",
    "dil": "claude",
-   "kaynak": {
+   "onceki_kaynak": {
     "ad": "İngilizce Vikipedi",
     "url": "https://en.wikipedia.org/wiki/Francis_Bacon_(artist)"
-   }
+   },
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12, kaynak denetimi bekliyor)"
+   },
+   "eserler": [
+    "francis-bacon|Study for the Portrait of Pope Innocent X"
+   ]
   }
  }
 }
