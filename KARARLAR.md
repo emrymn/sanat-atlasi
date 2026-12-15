@@ -2849,3 +2849,10 @@ Yalnız metin alanları değişti; kimlikler, eser eşleşmeleri, işaret koordi
   çelişki bulunmadı, metin değişmedi. `kaynak` boş bağlantı yerine karşılaştırılan ilk kaynağı gösterir; bütün
   kaynaklar `karsilastirma` alanında. Kaynak bulunamayan ayrıntılar zaten "anlatılır / tartışılıyor" diye yazılmış.
 - **Ses:** Metni değişen 66 rehber parçasının (5 eser hikâyesi) kaydı artık eşleşmiyor; sesler yeniden üretilmedi.
+
+## Berlinghieri çıkarıldı (2026-12-15)
+
+- Emre: "Berlinghieri'yi toptan çıkar". Bonaventura Berlinghieri `data/eser_turleri.json` → `ana_ugras_disi`'ye
+  eklendi: sitenin ve uygulamanın ortak süzgeci (`js/resim.js resimSanatcisiMi`, NoraCekirdek `ResimSuzgeci`) onu
+  görünen sanatçılardan çıkarır (Galeri, Pekiştir, Yolculuk, günün sanatçısı). Kayıt `sanatcilar.json`'da kalır
+  (içerik alanlarına dokunulmaz, ilerleme kayıtları bozulmaz); geri almak için satırı silmek yeter.
