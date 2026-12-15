@@ -14,7 +14,10 @@ test('V2: raporda eksik olan 19 sanatçının biyografisi var', () => {
     const x = b[id];
     assert.ok(x, `${id} biyografisi`);
     assert.equal(x.dil, 'claude');
-    assert.match(x.kaynak.url, /^https:\/\/en\.wikipedia\.org\/wiki\//);
+    // Atlas toplu metin paketi (2026-12): eski Vikipedi kaynağı yeni metni doğrulamaz, onceki_kaynak'ta durur
+    assert.match(x.onceki_kaynak.url, /^https:\/\/en\.wikipedia\.org\/wiki\//);
+    assert.ok(x.kaynak.ad, `${id}: kaynak notu`);
+    assert.ok(Array.isArray(x.eserler) && x.eserler.length, `${id}: eser anahtarları`);
     const n = x.metin.split(/\s+/).length;
     assert.ok(n >= 50 && n <= 130, `${id}: ${n} kelime`);
   }
