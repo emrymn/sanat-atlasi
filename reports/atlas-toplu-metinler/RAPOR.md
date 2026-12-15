@@ -19,6 +19,8 @@ Ek olarak:
 - Eski hikâye metinleri (`sanatci_hikayeleri.json`, `diziler.json`) yedek olarak değiştirilmedi; uygulama `hikaye_kitabi.json` varken onları göstermez.
 - Paketin yardımcı dosyaları bu klasörde: `slots.json` (1460 görsel yerleşimi), `reports.json`, `kontrol.json`. Önizleme HTML'i depoya alınmadı.
 - İki birim testi içeriğe bağlıydı, yeni metne göre güncellendi (`birlesme`, `biyografi_v2`). Birim testleri: 462/462.
+- Redaksiyon dört ayrıntı notunda deponun denetimini (`scripts/ayrinti/denetle.py`: 2–4 cümle) bozuyordu: üçünde eski metindeki
+  noktalı virgüller geri kondu (5 → 3 cümle, sözcükler paketin), Yıldızlı Gece'nin 5. notu (tek cümle) eski metnine döndü. Denetim: 0 hata.
 - Paketlerdeki dosyalar birbirinin üstüne kopyalanmadı; kişisel notlar, ilerleme, görseller ve kaynak dosyalarına dokunulmadı.
 
 ## Denetimler
@@ -42,7 +44,7 @@ Ek olarak:
 3. **Site (PWA):** sitenin Hikâyeler ekranı hâlâ eski uzun metni gösteriyor (kitap yalnız uygulamada); sitenin başyapıt bölüm metni
    `\n\n`'i boşluğa çeviriyor (688 bölüm artık iki paragraf); Bugün'deki biyografi kaynak bağlantısı `url`'siz kalınca boş bağlantı olur;
    Gotik + Uluslararası Gotik birleşmesi metinleri boşlukla birleştiriyor (paragraf sınırı kayboluyor). Uygulamada bu dördü yok ya da etkisiz.
-4. Yeni seslendirme gerekiyorsa ayrıca karar (bu teslimde ses üretilmedi).
+4. Sesler: Emre baştan kaydedecek; eski kayıtlarla farklar açık iş değil (bu teslimde ses üretilmedi).
 5. Yayın (`main` + Cloudflare) Emre'nin kararı; o zamana dek uygulama eski metinleri gösterir.
 
 ## Düşük puanlı görseller (kontrol.json)
