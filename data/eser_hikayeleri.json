@@ -7,13 +7,13 @@
    "sanatci": "Caravaggio",
    "baslik": "Golyat'ın Başıyla Davut",
    "olay": [
-    "Kitab-ı Mukaddes'teki hikâye (1. Samuel 17): Filistliler ile İsrailoğulları karşı karşıya. Filistlilerin dev savaşçısı Golyat her gün İsrail ordusuna meydan okuyor; kimse karşısına çıkmaya cesaret edemiyor. Genç bir çoban olan Davut yalnızca sapanı ve bir taşla öne çıkıyor. Taş Golyat'ın alnına saplanıyor, dev yere yığılıyor; Davut onun başını Golyat'ın kendi kılıcıyla kesiyor.",
-    "Resim zaferin hemen sonrasını gösteriyor: Davut kesik başı bize doğru uzatıyor. Ama yüzünde sevinç yok; düşünceli, hatta üzgün."
+    "Birinci Samuel kitabının 17. bölümünde Filistli savaşçı Golyat her gün İsrail ordusundan birini karşısına çıkmaya çağırır. Meydan okumayı genç bir çoban kabul eder. Davut’un sapanından çıkan taş Golyat’ın alnına isabet eder. Davut yere düşen Golyat’ın başını onun kendi kılıcıyla keser.",
+    "Caravaggio olayın hemen sonrasını seçti. Davut kesik başı öne uzatırken bakışlarını Golyat’ın yüzünden ayıramıyor. Kazandığı zaferden sevinç duyduğunu söylemek zor."
    ],
    "kim": [
     {
      "ad": "Davut",
-     "metin": "Genç çoban, ileride İsrail'in kralı olacak. Yüzündeki hüzün resmin asıl sorusu: zafer mi, acıma mı?",
+     "metin": "İleride İsrail kralı olacak genç çobanın yüzündeki hüzün, düşmanına acıdığı izlenimini veriyor.",
      "kutu": [
       0.33,
       0.16,
@@ -23,7 +23,7 @@
     },
     {
      "ad": "Golyat'ın başı",
-     "metin": "Ağzı açık, gözlerinden biri hâlâ yarı canlı; alnında taşın açtığı yara. Bu yüz, Caravaggio'nun kendi yüzü olarak kabul edilir.",
+     "metin": "Alnında taşın açtığı yara var. Ağzı açık, bir gözü yarı aralık. Bu yüzün Caravaggio’nun kendi yüzü olduğu kabul ediliyor.",
      "kutu": [
       0.7,
       0.6,
@@ -33,7 +33,7 @@
     },
     {
      "ad": "Kılıç",
-     "metin": "Golyat'ın kendi kılıcı. Bıçağın üstündeki silik harfler genellikle Latince \"Humilitas occidit superbiam\" (Alçakgönüllülük kibri öldürür) diye okunur.",
+     "metin": "Kılıç Golyat’a ait. Üzerindeki silik harfler genellikle “Humilitas occidit superbiam” diye okunur. Latince sözün anlamı “Alçakgönüllülük kibri öldürür.”",
      "kutu": [
       0.03,
       0.78,
@@ -43,13 +43,13 @@
     }
    ],
    "ressam": [
-    "1606'da Caravaggio Roma'da bir kavgada Ranuccio Tomassoni'yi öldürdü, ölüm cezası aldı ve kaçtı. Yıllarca Napoli, Malta ve Sicilya arasında saklanarak yaşadı.",
-    "Resim, Papa'nın yeğeni Kardinal Scipione Borghese'ye gönderildi; affı sağlayabilecek kişilerden biri oydu. Bu yüzden resim çoğunlukla bir af dilekçesi olarak yorumlanır: Caravaggio kendini cezasını almış suçlu, yani kesik baş olarak gösteriyor. 1610'da affı beklerken Roma'ya dönüş yolunda öldü."
+    "Caravaggio 1606’da Roma’da çıkan bir kavgada Ranuccio Tomassoni’yi öldürdü. Hakkında ölüm hükmü verildi. Roma’dan kaçtı ve sonraki yıllarını Napoli, Malta ve Sicilya’da geçirdi.",
+    "Tablonun ulaştığı Kardinal Scipione Borghese, papanın yeğeniydi ve affa aracılık edebilirdi. Golyat’ın yüzünde ressamı tanıyanlar bu tabloyu kimi zaman bir af dileği olarak okur. Bu yoruma göre Caravaggio kendisini cezasını çekmiş biri olarak gösteriyordu. Ressam 1610’da affını beklerken Roma’ya dönüş yolunda öldü."
    ],
    "gozden": [
-    "Resmin tarihi tartışmalıdır: çoğu araştırmacı 1609–1610'a, bazıları daha erkene tarihler.",
-    "Davut'un modeli için bazı araştırmacılar Caravaggio'nun genç yardımcısı \"Cecco\"yu önerir; bu bir tahmindir.",
-    "Arka plan tamamen karanlık; ışık yalnızca Davut'un gövdesine ve kesik başa düşer. Caravaggio'nun ünlü ışık-gölge (chiaroscuro) kullanımı."
+    "Araştırmacıların çoğu tabloyu 1609–1610 yıllarına tarihlendiriyor. Daha erken bir tarihi savunanlar da var.",
+    "Davut için ressamın genç yardımcısı Cecco’nun poz verdiği öne sürülür. Modelin kimliği kesinleşmedi.",
+    "Karanlıkta yalnızca Davut’un gövdesi ve Golyat’ın başı ışık alıyor. Caravaggio’nun ışık ve gölgeyi karşı karşıya getiren tekniğine chiaroscuro denir."
    ]
   },
   {
@@ -57,13 +57,13 @@
    "sanatci": "Diego Velázquez",
    "baslik": "Nedimeler (Las Meninas)",
    "olay": [
-    "Madrid'deki kraliyet sarayı, 1656. Saray ressamı Velázquez'in atölyesindeyiz. Ortada beş yaşındaki prenses Margarita Teresa; çevresinde nedimeleri, saray cüceleri, bir hizmetkâr ve bir köpek var. Velázquez solda, kocaman bir tuvalin başında fırçasıyla duruyor.",
-    "Peki herkes neye bakıyor? Arka duvardaki küçük ayna cevabı veriyor: Kral IV. Felipe ile Kraliçe Mariana. Yani kral ve kraliçe tam bizim durduğumuz yerde duruyor. Resme bakan herkes bir an kralın yerine geçiyor. Velázquez'in tuvalinde ne olduğunu ise hiç göremiyoruz; en yaygın tahmin, kral ile kraliçenin portresini yaptığıdır."
+    "1656’da Madrid’deki kraliyet sarayında beş yaşındaki Prenses Margarita Teresa, Velázquez’in atölyesinde. Çevresinde nedimeleri, saray görevlileri ve bir köpek var. Solda Velázquez büyük bir tuvalin önünde çalışmasına ara vermiş.",
+    "Arka duvardaki aynada Kral IV. Felipe ile Kraliçe Mariana görünüyor. Bir yoruma göre çift tam izleyicinin bulunduğu yerde duruyor. Bir başka olasılık, aynanın ressamın üzerinde çalıştığı portreyi yansıtması. Tuvalin yalnızca arkasını görebildiğimiz için kimi resmettiğini kesin olarak bilmiyoruz."
    ],
    "kim": [
     {
      "ad": "Velázquez",
-     "metin": "Ressamın kendisi, elinde palet ve fırça. Göğsündeki kırmızı haç Santiago Tarikatı'nın nişanı; bu unvanı resimden üç yıl sonra, 1659'da aldı.",
+     "metin": "Elinde fırça ve palet tutan kişi Velázquez. Göğsündeki Santiago haçını taşıma hakkını tablo bittikten üç yıl sonra kazandı.",
      "kutu": [
       0.15,
       0.49,
@@ -73,7 +73,7 @@
     },
     {
      "ad": "Infanta Margarita",
-     "metin": "Kralın kızı, beş yaşında. Resmin ışığı onun üstünde toplanıyor.",
+     "metin": "Kralın beş yaşındaki kızı. Odadaki ışığın büyük bölümü Margarita’nın üzerinde toplanıyor.",
      "kutu": [
       0.39,
       0.63,
@@ -83,7 +83,7 @@
     },
     {
      "ad": "María Agustina Sarmiento",
-     "metin": "Nedime. Diz çökmüş, prensese kırmızı bir testide su uzatıyor.",
+     "metin": "Nedime María Agustina diz çökmüş, küçük kırmızı bir testiyle prensese su sunuyor.",
      "kutu": [
       0.27,
       0.62,
@@ -93,7 +93,7 @@
     },
     {
      "ad": "Isabel de Velasco",
-     "metin": "Öteki nedime; prensese doğru eğilmiş, reverans yapıyor.",
+     "metin": "Prensesin diğer nedimesi Isabel de Velasco öne eğilip reverans yapıyor.",
      "kutu": [
       0.55,
       0.55,
@@ -103,7 +103,7 @@
     },
     {
      "ad": "Aynadaki kral ve kraliçe",
-     "metin": "IV. Felipe ile Mariana. Resmin hiçbir yerinde doğrudan görünmüyorlar; yalnızca bu bulanık yansımada varlar.",
+     "metin": "IV. Felipe ve Mariana’yı yalnızca arka duvardaki aynanın bulanık yansımasında görüyoruz.",
      "kutu": [
       0.385,
       0.515,
@@ -113,7 +113,7 @@
     },
     {
      "ad": "Kapıdaki adam",
-     "metin": "José Nieto Velázquez, kraliçenin mabeyincisi (ressamla akraba olup olmadığı bilinmiyor). Merdivende durmuş, içeri bakıyor; gelmek mi gitmek mi üzere, belli değil.",
+     "metin": "Merdivendeki José Nieto Velázquez kraliçenin mabeyincisi. Odaya giriyor mu yoksa çıkıyor mu, hareketinden anlaşılmıyor. Ressamla akraba olup olmadığı da bilinmiyor.",
      "kutu": [
       0.53,
       0.52,
@@ -123,7 +123,7 @@
     },
     {
      "ad": "Mari Bárbola",
-     "metin": "Saray cücesi. İspanyol sarayında cüceler eğlendirici ve yoldaş olarak yaşardı; Velázquez onları onurlu ve bireysel portrelerle resmetmiştir.",
+     "metin": "Mari Bárbola sarayda yaşayan kısa boylu görevlilerden biriydi. Prensesin yanından doğrudan izleyiciye bakıyor. Velázquez onu saraydaki diğer kişiler kadar belirgin yüz hatlarıyla resmetti.",
      "kutu": [
       0.8,
       0.6,
@@ -133,7 +133,7 @@
     },
     {
      "ad": "Nicolasito Pertusato",
-     "metin": "Öteki saray cücesi, ayağını köpeğe dayamış; sahnenin tek \"oyunbaz\" hareketi.",
+     "metin": "Sarayda prensese eşlik eden Nicolasito ayağını köpeğin sırtına dayamış. Odadaki törensel havayı bu küçük şaka bozuyor.",
      "kutu": [
       0.9,
       0.67,
@@ -143,7 +143,7 @@
     },
     {
      "ad": "Köpek",
-     "metin": "Uyuklayan iri bir mastif. Bu kalabalık ve törensel sahnede hiç umursamayan tek varlık.",
+     "metin": "Ön taraftaki iri mastif etrafındaki hareketliliğe rağmen uyukluyor.",
      "kutu": [
       0.6,
       0.83,
@@ -153,7 +153,7 @@
     },
     {
      "ad": "Rahibe ve muhafız",
-     "metin": "Gölgede, prensesin refakatçisi Marcela de Ulloa ile adı bilinmeyen bir muhafız.",
+     "metin": "Gölgede konuşan iki kişiden biri prensesin refakatçisi Marcela de Ulloa. Yanındaki muhafızın adı bilinmiyor.",
      "kutu": [
       0.67,
       0.51,
@@ -163,13 +163,13 @@
     }
    ],
    "ressam": [
-    "Velázquez kendini kraliyet ailesinin resmine yerleştirmiş. 17. yüzyıl İspanya'sında ressamlık bir el zanaatı sayılıyordu; Velázquez ise resmin soylu bir sanat olduğunu kanıtlamak ve soyluluk unvanı almak istiyordu. Resimde kralın ailesiyle aynı odada, eşit bir mesafede duruyor.",
-    "Göğsündeki Santiago haçı resim bittikten sonra, 1659'da eklendi. Rivayete göre Velázquez'in ölümünden sonra kral eklettirdi; kimin eklediği kesin değil."
+    "17. yüzyıl İspanya’sında ressamlık el zanaatı sayılıyordu. Velázquez resmin soylu bir sanat olarak kabul görmesini istiyor, kendisi de soyluluk statüsü kazanmaya çalışıyordu. Bu aile resminde kendisine prensesle aynı odada, elinde fırçasıyla yer verdi.",
+    "Göğsündeki kırmızı haç tablo tamamlandığında orada değildi. Velázquez Santiago Tarikatı’na 1659’da kabul edildi. Haçı ressamın ölümünden sonra kralın eklettiği anlatılır. Kimin boyadığı kesin olarak bilinmiyor."
    ],
    "gozden": [
-    "Arka duvardaki iki büyük resim, Rubens ve çevresinin mitoloji sahnelerinin kopyaları olarak tanımlanır; ikisi de tanrılarla ölümlüler arasındaki bir sanat yarışmasını anlatır. Resmin içinde sanatın değeri üstüne bir gönderme daha var.",
-    "Picasso 1957'de bu resmi 58 ayrı resimde yeniden yorumladı.",
-    "Resmin ilk adı \"Nedimeler\" değildi; eski saray envanterlerinde \"IV. Felipe'nin ailesi\" gibi adlarla geçer, bugünkü adı 19. yüzyılda yerleşti."
+    "Arka duvardaki iki büyük tablo Rubens ve çevresine ait resimlerin kopyaları olarak tanımlanır. İkisinde de ölümlüler sanat alanında tanrılarla yarışır. Bu seçim, ressamın kendi mesleğine verdiği önemle ilişkilendirilir.",
+    "Picasso 1957’de Nedimeler’den yola çıkarak 58 resimlik bir dizi hazırladı.",
+    "Eski saray kayıtlarında tablo “IV. Felipe’nin Ailesi” gibi adlarla geçer. Nedimeler adı 19. yüzyılda yerleşti."
    ]
   },
   {
@@ -177,13 +177,13 @@
    "sanatci": "Théodore Géricault",
    "baslik": "Medusa'nın Salı",
    "olay": [
-    "Temmuz 1816. Fransız savaş gemisi Méduse, Senegal'e giderken Moritanya açıklarında sığlığa oturuyor. Kaptan, yıllardır denize çıkmamış, siyasi kayırmayla atanmış biriydi. Filikalar herkese yetmeyince yaklaşık 150 kişi derme çatma bir sala bindiriliyor. Filikalar salı önce çekiyor, sonra ipleri kesip bırakıyor.",
-    "Salda geçen 13 gün korkunç: isyan, kavga, açlık ve yamyamlık. Sonunda Argus adlı bir gemi onları buluyor; yalnızca 15 kişi canlı kurtarılıyor. Resim tam o anı gösteriyor: hayatta kalanlar ufukta küçücük bir gemi görmüş ve ona işaret ediyor. Rivayete göre gemi o an onları görmeden uzaklaşmış, saatler sonra geri dönmüştü; resim umutla umutsuzluk arasındaki bu anı yakalıyor."
+    "Temmuz 1816’da Senegal’e giden Fransız fırkateyni Méduse, Moritanya açıklarında karaya oturdu. Siyasi bağlantıları sayesinde göreve gelen kaptan yıllardır denize açılmamıştı. Filikalar yetmeyince yaklaşık 150 kişi derme çatma bir sala bindirildi. Salı çeken filikalar bir süre sonra halatları kesti.",
+    "Salda geçen 13 gün boyunca açlık, çatışmalar ve yamyamlık yaşandı. Argus gemisi yalnızca 15 kişiyi sağ buldu. Géricault, kazazedelerin ufukta gemiyi ilk fark ettiği anı seçti. Anlatılanlara göre Argus o sırada salı görmeden uzaklaşmış, birkaç saat sonra geri dönmüştü."
    ],
    "kim": [
     {
      "ad": "Bez sallayan adam",
-     "metin": "Sahnenin tepe noktası: bir fıçının üstüne çıkmış, gemiye bez sallıyor. Modeli Joseph adlı siyahi bir modeldi; kurtuluş umudunu siyahi bir figüre taşıtması, köleliğe karşı bir duruş olarak da yorumlanır.",
+     "metin": "Fıçının üzerine çıkıp gemiye işaret eden adam için Joseph adlı siyah bir model poz verdi. Kurtuluş umudunu bu figürün temsil etmesi köleliğe karşı bir tavır olarak da yorumlanıyor.",
      "kutu": [
       0.61,
       0.06,
@@ -193,7 +193,7 @@
     },
     {
      "ad": "Ufuktaki Argus",
-     "metin": "Kurtarıcı gemi, ufukta neredeyse görünmeyecek kadar küçük. Resmin bütün umudu bu nokta.",
+     "metin": "Bez sallayan adamın işaret verdiği Argus ufukta küçük bir nokta kadar görünüyor.",
      "kutu": [
       0.76,
       0.34,
@@ -203,7 +203,7 @@
     },
     {
      "ad": "Baba ve ölü oğul",
-     "metin": "Solda yaşlı bir adam, kucağındaki ölü genci tutuyor, gemiye bakmıyor bile. Umudun karşısındaki yas.",
+     "metin": "Sol taraftaki yaşlı adam ölmüş genci kucağında tutuyor. Çevresindekilerin aksine gözlerini gemiye çevirmemiş.",
      "kutu": [
       0.21,
       0.5,
@@ -213,7 +213,7 @@
     },
     {
      "ad": "Direğin yanındakiler",
-     "metin": "Gemiyi gösterenler. Olayı kitaplaştıran iki kurtulan, cerrah Savigny ile mühendis Corréard'ın bu grubun içinde resmedildiği söylenir.",
+     "metin": "Kazayı kitaplaştıran cerrah Savigny ile mühendis Corréard’ın direk çevresinde gemiyi gösterenler arasında resmedildiği söylenir.",
      "kutu": [
       0.46,
       0.25,
@@ -223,7 +223,7 @@
     },
     {
      "ad": "Suya kayan ölüler",
-     "metin": "Ön plandaki cesetler, salın kenarından denize kayıyor. İzleyici bu ölülerin arasından sahneye giriyor.",
+     "metin": "Salın bize en yakın kenarında ölüler suya kayıyor. Gemiye işaret verenlere bakarken gözümüz önce bu bedenlerden geçiyor.",
      "kutu": [
       0.6,
       0.78,
@@ -233,13 +233,13 @@
     }
    ],
    "ressam": [
-    "Olay bir skandala dönüştü: yeniden tahta çıkan Bourbon hükümeti suçu örtbas etmeye çalıştı, kurtulanlar 1817'de olanları kitap olarak yayımladı. Géricault henüz 27 yaşındaydı ve bu güncel, siyasi felaketi dev boyutlu (yaklaşık 5 × 7 metre) bir tarih tablosuna dönüştürdü.",
-    "Resim için takıntılı bir araştırma yaptı: kurtulanlarla konuştu, salın bir maketini yaptırdı, hastane morglarından ceset parçalarını atölyesine getirip inceledi. Genç ressam Delacroix'nın ön plandaki figürlerden birine poz verdiği anlatılır. Géricault bu resimden beş yıl sonra, 1824'te 32 yaşında öldü."
+    "Bourbon yönetimi olayın üzerini örtmeye çalıştı. Kurtulan iki kişinin 1817’de yayımladığı kitap ise yaşananları kamuoyuna taşıdı. Henüz 27 yaşındaki Géricault, siyasi tartışma sürerken kazayı yaklaşık 5 × 7 metrelik bir tarih resmine konu etti.",
+    "Kurtulanlarla konuştu, salın bir maketini yaptırdı ve hastane morglarından getirttiği beden parçalarını atölyesinde inceledi. Ön taraftaki figürlerden biri için genç Delacroix’nın poz verdiği anlatılır. Géricault tabloyu tamamladıktan beş yıl sonra, 1824’te 32 yaşında öldü."
    ],
    "gozden": [
-    "Figürler, gerçekte açlıktan bitkin düşmüş insanlara göre fazlasıyla kaslı ve güçlü; Géricault onları Michelangelo'nun figürleri gibi kahramanca resmetmiş.",
-    "Kompozisyon iki üçgen üstüne kurulu: biri soldaki yelkenle, öteki sağdaki bez sallayan adamla zirveye çıkar. Göz, ölülerden umuda doğru yukarı tırmanır.",
-    "Kullandığı koyu bitümlü boya yüzünden resim zamanla karardı; bazı ayrıntılar bugün eskisinden zor seçiliyor."
+    "Günlerce aç kalan kazazedeler resimde beklenmedik ölçüde kaslı görünüyor. Géricault onları Michelangelo’nun kahramanlarını andıran bedenlerle resmetti.",
+    "Solda yelken, sağda bez sallayan adam iki ayrı üçgenin tepesini oluşturuyor. Göz ön taraftaki ölülerden gemiye sesini duyurmaya çalışanlara doğru yükseliyor.",
+    "Géricault’nun kullandığı bitümlü boya zamanla koyulaştı. Bu yüzden bazı ayrıntılar bugün daha zor seçiliyor."
    ]
   },
   {
@@ -247,13 +247,13 @@
    "sanatci": "Artemisia Gentileschi",
    "baslik": "Holofernes'in Başını Kesen Judith",
    "olay": [
-    "Hikâye Kitab-ı Mukaddes'in bazı versiyonlarında yer alan Judith Kitabı'ndan. Asur komutanı Holofernes'in ordusu Yahudilerin Betulya kentini kuşatmış, kent susuzluktan teslim olmak üzere. Dul ve güzel bir kadın olan Judith, hizmetçisi Abra ile düşman kampına gidiyor ve Holofernes'in güvenini kazanıyor.",
-    "Bir ziyafetten sonra sarhoş olan Holofernes çadırında uyuyakalıyor. Judith onun kendi kılıcıyla başını kesiyor, başı bir torbaya koyup kente dönüyor. Komutanını kaybeden Asur ordusu dağılıyor. Resim, kesme anının kendisini gösteriyor."
+    "Bazı Kitab-ı Mukaddes derlemelerinde yer alan Judith Kitabı’na göre Asur ordusu Betulya’yı kuşatır. Kent susuzluktan teslim olmak üzeredir. Dul bir kadın olan Judith, hizmetçisi Abra’yla düşman kampına gider ve komutan Holofernes’in güvenini kazanır.",
+    "Ziyafetten sonra Holofernes sarhoş olup uyuyakalır. Judith onun kılıcıyla başını keser. İki kadın kesik başı bir torbaya koyup kente döner. Komutanlarını kaybeden askerler dağılır. Artemisia, Judith’le Abra’yı hâlâ çadırdayken, Holofernes’in direndiği anda gösterir."
    ],
    "kim": [
     {
      "ad": "Judith",
-     "metin": "Kollarını sıvamış, yüzünde ne korku ne öfke var; işini kararlılıkla yapan biri. Kahramanın edilgen bir güzellik değil, fiziksel güç olarak resmedilmesi o dönem için alışılmadıktır.",
+     "metin": "Judith kollarını sıvamış. Ressam, dönemin pek çok örneğinden farklı olarak kahramanının harcadığı fiziksel gücü öne çıkarıyor.",
      "kutu": [
       0.8,
       0.15,
@@ -263,7 +263,7 @@
     },
     {
      "ad": "Hizmetçi Abra",
-     "metin": "Öteki ressamların çoğunda kenarda durup torbayı tutar. Artemisia'da ise Holofernes'i bastırarak işe bizzat katılıyor; iki kadın birlikte çalışıyor.",
+     "metin": "Başka resimlerde çoğu kez kenarda torbayı tutan Abra, burada Holofernes’i iki eliyle bastırarak Judith’e yardım ediyor.",
      "kutu": [
       0.44,
       0.05,
@@ -273,7 +273,7 @@
     },
     {
      "ad": "Holofernes",
-     "metin": "Uyanmış, direniyor ama artık çok geç. Başı bize doğru ters dönmüş.",
+     "metin": "Uyanan Holofernes direniyor. Başı ters dönmüş, yüzü izleyiciye bakıyor.",
      "kutu": [
       0.46,
       0.56,
@@ -283,7 +283,7 @@
     },
     {
      "ad": "Kılıç",
-     "metin": "Holofernes'in kendi kılıcı. Kabzası bir haç gibi duruyor; sahneye dinî bir anlam katıyor.",
+     "metin": "Judith komutanın kendi kılıcını kullanıyor. Kabzanın haça benzeyen biçimi sahnenin dinî yönünü hatırlatıyor.",
      "kutu": [
       0.37,
       0.4,
@@ -293,7 +293,7 @@
     },
     {
      "ad": "Bilezik",
-     "metin": "Judith'in kolundaki madalyonlu bilezik. Madalyonlardaki figürlerin, ressamın adaşı olan av tanrıçası Artemis'i gösterdiği düşünülür.",
+     "metin": "Bileziğin madalyonlarında av tanrıçası Artemis’in betimlendiği düşünülüyor. Tanrıçanın adı ressamın adını çağrıştırıyor.",
      "kutu": [
       0.68,
       0.51,
@@ -303,13 +303,13 @@
     }
    ],
    "ressam": [
-    "Artemisia Gentileschi, 1611'de 17–18 yaşındayken babasının çalışma arkadaşı ve resim hocası Agostino Tassi tarafından tecavüze uğradı. Ardından Roma'da açılan davada, ifadesinin doğruluğunu \"kanıtlamak\" için parmakları iple sıkılarak işkence gördü. Tassi suçlu bulundu ama cezası neredeyse hiç uygulanmadı.",
-    "Artemisia bu konuyu birkaç kez resmetti; bu Uffizi versiyonu yaklaşık 1620'den. Resimlerdeki şiddet çoğu zaman yaşadıklarıyla birlikte okunur. Ama Judith o dönemin çok sevilen bir konusuydu; resmi yalnızca bir intikam olarak görmek, Artemisia'nın ressam olarak başarısını gölgede bırakabilir. Floransa Resim Akademisi'ne kabul edilen ilk kadın oydu."
+    "1611’de Artemisia henüz 17–18 yaşlarındayken babasının çalışma arkadaşı ve kendi hocası Agostino Tassi ona tecavüz etti. Roma’daki davada ifadesinin doğruluğunu sınamak için Artemisia’nın parmakları iple sıkıldı. Tassi suçlu bulundu ancak verilen ceza büyük ölçüde uygulanmadı.",
+    "Artemisia daha sonra Floransa’daki sanat akademisine kabul edilen ilk kadın oldu. Birkaç kez ele aldığı Judith öyküsünün Uffizi’deki bu versiyonunu yaklaşık 1620’de yaptı. Tablo sıklıkla davayla ilişkilendirilir. Judith’in pek çok sanatçı tarafından işlendiği bu dönemde Artemisia’nın özgün tercihlerinden biri, iki kadına eylemde eşit derecede etkin bir rol vermesiydi."
    ],
    "gozden": [
-    "Caravaggio'nun aynı konudaki resmini (yaklaşık 1599) bildiği düşünülür. Caravaggio'nun Judith'i çekingendir; Artemisia'nınki ise işine gömülmüş.",
-    "Kan, yatağın üstüne kavisler hâlinde fışkırıyor. Bazı araştırmacılar bunu, Artemisia'nın tanıdığı Galileo'nun cisimlerin yörüngesi üzerine çalışmalarıyla ilişkilendirir; bu bir yorum.",
-    "Resim Medici ailesi için yapıldı; şiddeti yüzünden uzun süre Uffizi'nin karanlık bir köşesinde tutulduğu anlatılır."
+    "Artemisia’nın Caravaggio’nun yaklaşık 1599’da yaptığı Judith’i tanıdığı düşünülüyor. Caravaggio’da Judith geriye çekilirken Artemisia’nın resminde ağırlığını öne veriyor.",
+    "Bazı araştırmacılar kanın çizdiği yayları, ressamın tanıdığı Galileo’nun cisimlerin hareketi üzerine çalışmalarıyla ilişkilendirir. Bu bağlantı kesinleşmiş değil.",
+    "Tablo Medici ailesi için yapıldı. Sahnenin şiddeti nedeniyle uzun süre Uffizi’de gözden uzak bir köşede tutulduğu anlatılır."
    ]
   },
   {
@@ -317,13 +317,13 @@
    "sanatci": "Hans Holbein (Genç)",
    "baslik": "Elçiler",
    "olay": [
-    "Londra, 1533. İki genç Fransız, Kral VIII. Henry'nin sarayında. Soldaki Jean de Dinteville, Fransa kralının İngiltere elçisi; sağdaki dostu Georges de Selve, bir piskopos ve zaman zaman diplomat.",
-    "1533 gergin bir yıl: Henry, Roma'nın izni olmadan Katherine'den boşanıp Anne Boleyn'le evlendi; İngiltere Katolik Kilisesi'nden kopmak üzere. Avrupa'da Protestanlarla Katolikler arasındaki ayrılık büyüyor. Resim, iki adamın bilgisini ve dünyasını gösterirken o dünyanın çatlaklarını da gizlice işliyor."
+    "1533’te Londra’daki Fransız elçisi Jean de Dinteville, dostu Georges de Selve’le birlikte Holbein’a poz verdi. Solda Dinteville, sağda zaman zaman diplomatik görevler de üstlenen Lavaur Piskoposu de Selve var.",
+    "O yıl VIII. Henry, Roma’nın onayını almadan Aragonlu Catherine’le evliliğini sona erdirip Anne Boleyn’le evlendi. İngiltere Roma’dan kopmak üzereydi. İki dostun arasındaki raflarda dönemin bilim ve müzik aletleriyle birlikte bu dinî ayrılığın izleri de aranır."
    ],
    "kim": [
     {
      "ad": "Jean de Dinteville",
-     "metin": "Fransız elçisi, 29 yaşında (hançerinin kınında yazıyor). Şapkasında küçük bir kurukafa rozeti var.",
+     "metin": "Fransız elçisinin hançer kınında 29 yaşında olduğu yazıyor. Şapkasında küçük bir kafatası rozeti var.",
      "kutu": [
       0.16,
       0.08,
@@ -333,7 +333,7 @@
     },
     {
      "ad": "Georges de Selve",
-     "metin": "Lavaur piskoposu, 25 yaşında (dirseğini dayadığı kitabın kenarında yazıyor). Kilisenin birliğini savunan bir din adamıydı.",
+     "metin": "Dirseğini dayadığı kitabın kenarında yaşı yazıyor. 25 yaşındaki Lavaur piskoposu kilisenin birliğini savunuyordu.",
      "kutu": [
       0.79,
       0.1,
@@ -343,7 +343,7 @@
     },
     {
      "ad": "Üst raf: göğün aletleri",
-     "metin": "Gök küresi, güneş saatleri ve gökbilim aletleri. Göklerin, yani bilginin ve düzenin dünyası.",
+     "metin": "Gök küresi, güneş saatleri ve gökbilim aletleri gökyüzünün düzenini ölçmeye yarıyordu.",
      "kutu": [
       0.39,
       0.15,
@@ -353,7 +353,7 @@
     },
     {
      "ad": "Lavta ve kopuk tel",
-     "metin": "Alt raftaki lavtanın bir teli kopuk. Uyumun bozulduğunu, Avrupa'daki dinî bölünmeyi simgelediği düşünülür.",
+     "metin": "Lavtanın tellerinden biri kopmuş. Bu ayrıntının Avrupa’daki dinî ayrılıkları simgelediği düşünülüyor.",
      "kutu": [
       0.5,
       0.54,
@@ -363,7 +363,7 @@
     },
     {
      "ad": "İlahi kitabı",
-     "metin": "Açık sayfalarda Martin Luther'in Almancaya çevirdiği ilahiler var. Katolik bir piskoposun yanında Protestan bir kitap: birlik çağrısı mı, bölünmenin işareti mi?",
+     "metin": "Kitap Martin Luther’in Almancaya çevirdiği ilahilere açık. Katolik bir piskoposun yanındaki Protestan ilahileri hem bölünmenin işareti hem de birlik çağrısı olarak yorumlanıyor.",
      "kutu": [
       0.54,
       0.62,
@@ -373,7 +373,7 @@
     },
     {
      "ad": "Anamorfik kurukafa",
-     "metin": "Yerdeki tuhaf, uzamış leke aslında bir kurukafa. Önden bakınca seçilmez; resmin sağ yanından, çok eğik bir açıyla bakınca düzgün görünür. Bütün bu bilgi, zenginlik ve gücün ölüm karşısında geçici olduğunu hatırlatır (memento mori).",
+     "metin": "Resmin sağ kenarından çok dar bir açıyla bakıldığında yerdeki uzun leke bir kafatasına dönüşüyor. Bu “memento mori”, bilginin, servetin ve gücün ölüm karşısında geçici olduğunu hatırlatıyor.",
      "kutu": [
       0.24,
       0.74,
@@ -383,7 +383,7 @@
     },
     {
      "ad": "Perdenin ardındaki çarmıh",
-     "metin": "Sol üst köşede, perdenin arkasından yarı görünen küçük bir çarmıh. Ölümün karşısındaki kurtuluş umudu, ama gizlenmiş.",
+     "metin": "Sol üstteki perdenin ardından bir çarmıhın yalnızca bir bölümü görünüyor. Ölüm karşısında kurtuluş umudunu temsil ettiği düşünülür.",
      "kutu": [
       0.0,
       0.0,
@@ -393,7 +393,7 @@
     },
     {
      "ad": "Hançer",
-     "metin": "Dinteville'in hançeri; kınında yaşı yazıyor: 29.",
+     "metin": "Hançerin kınındaki yazı Dinteville’in portre yapıldığında 29 yaşında olduğunu gösteriyor.",
      "kutu": [
       0.1,
       0.48,
@@ -403,13 +403,13 @@
     }
    ],
    "ressam": [
-    "Holbein, İsviçre'nin Basel kentinde çalışan Alman bir ressamdı; Reform'un Basel'de yol açtığı karışıklıkta iş bulamayınca İngiltere'ye geldi ve sonra VIII. Henry'nin saray ressamı oldu.",
-    "Resmi sol alt köşede, yerdeki mozaiğe \"Ioannes Holbein pingebat 1533\" diye imzaladı. Kurukafanın ressamın adına bir oyun olduğu da öne sürülür: Almancada \"hohl Bein\" \"oyuk kemik\" demektir. Bu bir yorum, kanıt değil."
+    "Alman ressam Holbein, Reform sırasında Basel’de sipariş bulmak zorlaşınca İngiltere’ye gitti. Daha sonra VIII. Henry’nin saray ressamı oldu. Sol alttaki döşemeye “Ioannes Holbein pingebat 1533” diye imza attı.",
+    "Bazı yorumcular yerdeki kafatasıyla ressamın soyadı arasında bir kelime oyunu arar. Almancada “hohl Bein” sözlerini “oyuk kemik” diye okurlar. Holbein’ın bunu amaçladığını gösteren bir kanıt yok."
    ],
    "gozden": [
-    "Yerdeki desenli mozaik, Londra'daki Westminster Abbey'deki kutsal alan döşemesine benzer.",
-    "Bazı araştırmacılar, üst raftaki aletlerin gösterdiği tarihin 11 Nisan 1533, o yılın Kutsal Cuması olduğunu öne sürer; bu tartışmalı bir okuma.",
-    "Resim, 1890'dan beri Londra'daki National Gallery'de."
+    "Döşemedeki geometrik desen Londra’daki Westminster Abbey’nin kutsal bölümünde bulunan mozaiğe benziyor.",
+    "Üst raftaki aletlerin 11 Nisan 1533’ü, o yılın Kutsal Cuma gününü gösterdiği öne sürülür. Bu tarihlendirme tartışmalı.",
+    "Tablo 1890’dan beri Londra’daki National Gallery koleksiyonunda."
    ]
   }
  ]

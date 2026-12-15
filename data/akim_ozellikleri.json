@@ -1,36 +1,191 @@
 {
   "aciklama": "Akım kimlik kartındaki ayırt edici özellikler (K3). Her akım için 3–4 kısa madde: resimde neye bakılır. Claude tarafından yazıldı (2026-10-22); genel sanat tarihi bilgisi, ders kitabı düzeyi.",
   "akimlar": {
-    "Antik Yunan ve Roma": ["İdealleştirilmiş, oranları hesaplı insan bedeni", "Kontrapost: ağırlık tek bacakta, gövde hafifçe kıvrık", "Mermer ve bronz heykel; mitoloji ve tanrılar", "Sakin, dengeli yüz ifadesi (Helenistik'te dram artar)"],
-    "Romanesk": ["Kalın, şematik ve düz figürler", "Kilise kapı alınlıklarında Kıyamet ve İsa sahneleri", "Önem sırasına göre boy: kutsal figür en büyük", "Derinlik yok; desen ve çizgi ağır basar"],
-    "Gotik": ["Altın zemin ve ahşap pano üzerine tempera", "Uzun, ince, biraz düz figürler; Bizans etkisi", "Altın çizgilerle işlenmiş kumaş kıvrımları", "Meryem ve Çocuk, boyalı haç, sunak resmi"],
-    "Uluslararası Gotik": ["Zarif, kıvrımlı çizgiler ve süslü giysiler", "Altın ve parlak, değerli renkler (lapis mavisi)", "Saray hayatı, at, av ve ayrıntılı doğa", "Minyatür inceliğinde el yazmaları"],
-    "Erken Rönesans": ["Tek kaçış noktalı doğrusal perspektif", "Antik mimari ve heykelden alınmış hacimli figürler", "Net çizgiler, berrak ve eşit ışık", "Dini sahnelerde gerçekçi mekân ve portre"],
-    "Kuzey Rönesansı": ["Yağlı boyada inanılmaz ayrıntı (kumaş, metal, cam)", "Gizli simgelerle dolu gündelik nesneler", "Pencereden görünen manzara, iç mekân ışığı", "Ciddi, gerçekçi, idealleştirilmemiş yüzler"],
-    "Yüksek Rönesans": ["Piramit biçimli, dengeli kompozisyon", "Sfumato: yumuşak geçişli gölgeler", "İdeal güzellik ve sakin, ağırbaşlı figürler", "Anatomiye hâkim, heykel gibi bedenler"],
-    "Venedik Rönesansı": ["Çizgiden çok renk (colore): sıcak, doygun tonlar", "Yumuşak ışık ve atmosferli manzara", "Görünür fırça izi, tuval üzerine yağlı boya", "Çıplak figür, mitoloji ve şölen sahneleri"],
-    "Maniyerizm": ["Uzatılmış boyunlar ve uzuvlar", "Asitli, yapay renkler (pembe, nane yeşili)", "Kıvrılan figürler, sıkışık ya da boş merkezli kompozisyon", "Soğuk, tedirgin ya da zarif-yapay bir hava"],
-    "İtalyan Barok ve Caravaggizm": ["Tenebrizm: zifiri karanlıkta sert spot ışığı", "Sokaktan alınmış gerçekçi, kirli ayaklı modeller", "En dramatik an; izleyiciye taşan hareket", "Çapraz kompozisyon, yakın plan figürler"],
-    "İspanyol Barok": ["Karanlık zemin, sert ve sade ışık", "Derin dindarlık: azizler, çileciler, natürmort", "Saray portrelerinde gümüşi gri tonlar (Velázquez)", "Gerçekçi, ağırbaşlı ve sessiz figürler"],
-    "Flaman Barok": ["Etli, canlı, hareketli bedenler (Rubens)", "Sıcak renkler, kıvrılan diyagonal kompozisyon", "Zengin portreler, ipek ve dantel (van Dyck)", "Av, mitoloji ve büyük sunak resimleri"],
-    "Hollanda Altın Çağı": ["Gündelik hayat (janr), iç mekân, natürmort", "Pencereden süzülen sakin ışık (Vermeer)", "Grup portreleri ve derin ışık-gölge (Rembrandt)", "Küçük boy, burjuva alıcı için resim"],
-    "Fransız Klasisizmi": ["Düzenli, yatay, sahne gibi kompozisyon", "Antik ve İncil konuları, ders veren anlatı", "Serin renkler, net çizgi, idealize manzara", "Duygudan çok akıl ve ölçü"],
-    "Geç İtalyan Barok": ["Tavanlarda gökyüzüne açılan yanılsama (quadratura)", "Açık, havadar renkler, uçan figürler", "Venedik manzaraları (veduta) ve kalabalık şölenler", "Teatral, dekoratif büyük ölçek"],
-    "Rokoko": ["Pastel tonlar: pembe, açık mavi, krem", "Hafif, oyunbaz aşk ve bahçe sahneleri (fête galante)", "Kıvrımlı, asimetrik süsleme", "Aristokrat zarafeti, tüy gibi fırça"],
-    "Neoklasisizm": ["Keskin çizgi, pürüzsüz yüzey, görünmez fırça", "Antik Roma ve Yunan konuları; erdem ve fedakârlık", "Friz gibi yatay, sahne düzeni", "Sert, berrak ışık; heykel gibi figürler"],
-    "Romantizm": ["Duygu, tutku ve fırtına; dramatik doğa", "Serbest, hareketli fırça ve güçlü renk", "Yüce (sublime): insan doğa karşısında küçük", "Egzotik, tarihî ve güncel trajik konular"],
-    "Prerafaelitler": ["Parlak, saf renkler; beyaz zemin üzerine", "Her yaprağı tek tek çizilmiş doğa ayrıntısı", "Orta Çağ efsaneleri, Shakespeare, uzun saçlı kadınlar", "Düz, keskin ışık; simgelerle dolu sahne"],
-    "Akademizm ve Oryantalizm": ["Kusursuz, cilalı yüzey ve akademik çizim", "Mitoloji, tarih ve idealize çıplak", "Doğu sahneleri: hamam, çarşı, harem (hayalî)", "Fotoğraf gibi ayrıntı, teatral kurgu"],
-    "Barbizon ve Realizm": ["Köylü, işçi ve sıradan insanın gündelik hayatı", "Toprak renkleri: kahve, okra, yeşil", "Açık havada doğa; orman ve tarla", "İdealize etmeden, ağır ve gerçek"],
-    "Empresyonizm": ["Kısa, görünür fırça vuruşları; bulanık değil titreşen yüzey", "Anlık ışık ve hava; gölgede bile renk", "Açık havada (en plein air) manzara, kafe, nehir", "Siyah yok denecek kadar az; açık palet"],
-    "Ukiyo-e (Japon baskısı)": ["Ahşap baskı; düz renk alanları ve net kontur", "Asimetrik, yukarıdan ya da kesik kadraj", "Dalga, Fuji, oyuncular, kurtizanlar", "Gölge ve perspektif yerine desen"],
-    "Post-Empresyonizm": ["Kalın, yönlü fırça ya da noktalar (puantilizm)", "Duygu ya da yapı için abartılmış renk", "Geometrik sadeleştirme (Cézanne)", "Kişisel üslup: her sanatçı ayrı yol"],
-    "Sembolizm": ["Rüya, ölüm, mit ve gizem", "Gerçek değil ruh hâli; düşsel ışık", "Ölümcül kadın, melek, sfenks figürleri", "Süslü ya da soluk, esrarlı renkler"],
-    "Art Nouveau ve Viyana Secession": ["Kıvrılan bitkisel çizgiler", "Altın varak ve mozaik gibi desen (Klimt)", "Düz, dekoratif yüzey; afiş ve tasarım", "Uzun saçlı, zarif kadın figürleri"],
-    "Ekspresyonizm": ["Duyguyu bağıran, gerçek dışı renkler", "Sert, açılı, çarpıtılmış biçimler", "Kalın kontur, kaba fırça; ağaç baskı", "Kaygı, yalnızlık, kent ve savaş"],
-    "Kübizm": ["Nesne aynı anda birçok açıdan, parçalanmış", "Geometrik düzlemler; kahve, gri, toprak tonları", "Natürmort, gitar, şişe, gazete harfleri", "Kolaj: yapıştırılmış kâğıt ve malzeme"],
-    "Dada": ["Akla ve sanata karşı alay", "Hazır nesne (ready-made), kolaj, fotomontaj", "Rastlantı ve saçmalık", "Savaş karşıtı, kışkırtıcı"],
-    "Sürrealizm": ["Rüya mantığı; imkânsız bir araya gelişler", "Fotoğraf gibi gerçekçi teknik, akıl dışı sahne", "Eriyen saatler, boş ufuklar, uzun gölgeler", "Bilinçaltı, arzu ve korku"],
-    "Savaş sonrası figürasyon": ["Çarpıtılmış, acı çeken insan bedeni", "Kafes ya da boş oda içinde yalnız figür", "Kalın, etli boya; çığlık ve şiddet", "Soyutun karşısında figürü sürdürmek"]
+    "Antik Yunan ve Roma": [
+      "Bedenin ağırlığı çoğu kez tek bacakta toplanır.",
+      "Omuzlar ve kalça ters yönlere eğilir.",
+      "Yunan heykelinde ideal oranlar, Roma portrelerinde kişisel yüz çizgileri öne çıkabilir.",
+      "Sütun başlıkları yapının hangi düzende kurulduğunu gösterir."
+    ],
+    "Romanesk": [
+      "Kalın duvarlarda küçük pencereler açılır.",
+      "Kapılarda ve tonozlarda yuvarlak kemerler tekrarlanır.",
+      "Kabartmadaki bedenler taş çerçevenin biçimine uyar.",
+      "En önemli kişi çoğu kez diğerlerinden büyük gösterilir."
+    ],
+    "Gotik": [
+      "Sivri kemerler bakışı yukarı taşır.",
+      "Kaburgalar tonozun nasıl kurulduğunu gösterir.",
+      "Geniş vitraylar iç mekâna renkli ışık verir.",
+      "Panolarda altın zemin korunurken yüzlerde ve duruşlarda duygu belirginleşir."
+    ],
+    "Uluslararası Gotik": [
+      "İnce uzun figürlerin giysileri kıvrılarak yere dökülür.",
+      "Kumaş işlemeleri ve takılar tek tek seçilir.",
+      "Av, şölen ve yolculuk sahneleri saray hayatından ayrıntılar taşır.",
+      "Küçük bir kitap sayfasında bile hayvanlar ve bitkiler türlerine kadar ayırt edilebilir."
+    ],
+    "Erken Rönesans": [
+      "Yer karoları ve tavan çizgileri ortak bir noktaya yönelir.",
+      "Işık figürlere hacim verir, ayakların altında gölge belirir.",
+      "Bedenin ağırlığını hangi bacağın taşıdığı anlaşılır.",
+      "Kutsal olaylar dönemin İtalyan kentlerine benzeyen yerlerde geçebilir."
+    ],
+    "Kuzey Rönesansı": [
+      "İnce boya katmanları camın ve metalin parıltısını ayırır.",
+      "Aynalar ve pencereler ana sahnenin dışını da gösterir.",
+      "Ev eşyaları dinî bir anlam taşıyabilir.",
+      "Portrelerde kırışıklıklar, benler ve sakal telleri korunur."
+    ],
+    "Yüksek Rönesans": [
+      "Kalabalık sahnelerde bile ana grup kolayca seçilir.",
+      "Figürlerin bakışları ve elleri gruplar arasında bağ kurar.",
+      "Üçgen düzen hareketli bedenleri dengeler.",
+      "Yüzlerde ve bedenlerde ışıkla gölge arasında yumuşak geçişler görülür."
+    ],
+    "Venedik Rönesansı": [
+      "Renk değiştikçe nesnenin hacmi belirginleşir.",
+      "Aynı ışık ten, kumaş ve manzara üzerinde farklı yansır.",
+      "Uzakta renkler soğur, yapılar pus içinde erir.",
+      "Tuval yüzeyinde üst üste gelen boya izleri seçilebilir."
+    ],
+    "Maniyerizm": [
+      "Boyunlar, eller ve gövdeler alışılmadık ölçüde uzar.",
+      "Figürün omuzları ve kalçası farklı yönlere döner.",
+      "Birbirine yakın kişiler arasında beklenmedik boy farkları görülür.",
+      "Pembe, yeşil ve mavi gölgeler aynı kumaşta buluşabilir."
+    ],
+    "İtalyan Barok ve Caravaggizm": [
+      "Karanlığın içinden gelen ışık birkaç yüzü ve eli seçer.",
+      "Figürler çoğu kez resmin ön kenarına yaklaşır.",
+      "Dinî sahnelerde dönemin sıradan giysileri görülür.",
+      "Bir el hareketi olayın dönüm noktasını işaret edebilir."
+    ],
+    "İspanyol Barok": [
+      "Koyu zemin önündeki açık kumaşlar belirginleşir.",
+      "Azizlerin yüzleri yaşayan bir modelden yapılmış portreleri andırır.",
+      "Bir kap ya da ekmek parçası en az figür kadar özenle işlenebilir.",
+      "Saray portrelerinde uzaktan ayrıntılı görünen yüzeyler yakından birkaç vuruşa ayrılır."
+    ],
+    "Flaman Barok": [
+      "Çapraz uzanan kollar ve kumaşlar bakışı resmin içinde dolaştırır.",
+      "Tenin gölgelerinde sıcak renkler kalır.",
+      "Kalabalık gruplar birbirine geçen hareketlerle birleşir.",
+      "Çiçek, hayvan ve figürler aynı tabloda farklı uzmanların elinden çıkabilir."
+    ],
+    "Hollanda Altın Çağı": [
+      "Pencere ışığı odanın derinliğini gösterir.",
+      "Grup portrelerinde kişiler kendi işleriyle ayırt edilir.",
+      "Manzarada ufuk alçaldıkça gökyüzüne geniş yer açılır.",
+      "Natürmortta cam, metal ve meyve kabuğu ışığı farklı yansıtır."
+    ],
+    "Fransız Klasisizmi": [
+      "Figürler okunaklı gruplara ayrılır.",
+      "El hareketleri öykünün sırasını izlemeyi kolaylaştırır.",
+      "Antik yapılara benzeyen sütunlar sahnenin sınırlarını çizer.",
+      "Arka arkaya sıralanan düzlemler derinliği ölçülü biçimde kurar."
+    ],
+    "Geç İtalyan Barok": [
+      "Boyalı sütunlar gerçek mimarinin devamı gibi görünür.",
+      "Aşağıdan görülen bedenlerin ayakları başlarına göre büyür.",
+      "Bulutlar tavanla gökyüzü arasındaki sınırı örter.",
+      "Doğru bakış noktasından uzaklaşınca yanılsama çözülür."
+    ],
+    "Rokoko": [
+      "Kıvrımlı çizgiler süslemeden figürlerin duruşuna geçer.",
+      "Açık pembe, krem ve mavi tonları yan yana gelir.",
+      "Bahçe eğlenceleri ve özel odalar sık görülür.",
+      "Bir bakış ya da küçük bir eşya sahnedeki şakayı açıklayabilir."
+    ],
+    "Neoklasisizm": [
+      "Keskin dış çizgiler figürleri birbirinden ayırır.",
+      "Bedenlerin duruşu antik heykelleri hatırlatır.",
+      "Sade mimari, el hareketlerinin gerisinde kalır.",
+      "Tarihî bir olay çoğu kez karar anında gösterilir."
+    ],
+    "Romantizm": [
+      "Doğa karşısında insan çok küçük kalabilir.",
+      "Fırtına, sis ve ateş sahnenin duygusunu belirler.",
+      "Çapraz hareketler kalabalığı bir yöne sürükler.",
+      "Güncel bir felaket büyük bir tarih resmi boyutunda işlenebilir."
+    ],
+    "Prerafaelitler": [
+      "Bitkiler tek tek ayırt edilir.",
+      "Öndeki ve uzaktaki ayrıntılar benzer netlikte olabilir.",
+      "Parlak renkler açık bir zemin üzerinde belirginleşir.",
+      "Çiçekler ve nesneler şiirdeki ya da efsanedeki ayrıntılara karşılık gelebilir."
+    ],
+    "Akademizm ve Oryantalizm": [
+      "Bedenlerde kaslar ve eklemler dikkatle modellenir.",
+      "Boya yüzeyi çoğu kez pürüzsüzdür.",
+      "Doğu konulu sahnelerde çini, kumaş ve mimari ayrıntılar öne çıkar.",
+      "Bir mekânın ayrıntılı çizilmesi ressamın orayı gördüğünü kanıtlamaz."
+    ],
+    "Barbizon ve Realizm": [
+      "Belirli orman yolları ve ağaçlar tekrar tekrar çalışılır.",
+      "Tarla ve atölye işlerinde bedenin harcadığı güç hissedilir.",
+      "Gündelik olaylara büyük tuvaller ayrılır.",
+      "Toprak tonlarıyla kalın boya izleri yüzeyi belirginleştirebilir."
+    ],
+    "Empresyonizm": [
+      "Kısa fırça vuruşları uzaktan birleşir.",
+      "Gölgelerde mavi ve mor gibi renkler seçilir.",
+      "Aynı görünüm farklı saatlerde yeniden çalışılır.",
+      "Bulvarlar, trenler ve açık hava eğlenceleri dönemin kent hayatını gösterir."
+    ],
+    "Ukiyo-e (Japon baskısı)": [
+      "Keskin çizgiler düz renk alanlarını ayırır.",
+      "Öndeki bir ağaç ya da köprü uzak manzarayı kesebilir.",
+      "Gökyüzünde ve suda renk bir uçtan diğerine kademeli açılır.",
+      "Kartuşlardaki yazılarla mühürler baskının kimliğine dair bilgi verir."
+    ],
+    "Post-Empresyonizm": [
+      "Seurat’da yan yana renk noktaları uzaktan birleşir.",
+      "Cézanne’da renk düzlemleri nesnelere kütle kazandırır.",
+      "Van Gogh’ta fırça izlerinin yönü hareketi belirler.",
+      "Gauguin’de koyu çizgiler geniş renk alanlarını çevreler."
+    ],
+    "Sembolizm": [
+      "Bir düş, efsane ya da şiir görüntüye kaynaklık edebilir.",
+      "Nesnelerin boyutları gerçek dünyadaki ilişkilerinden kopar.",
+      "Renkler sahnedeki duyguyu taşıyabilir.",
+      "Aynı simge farklı eserlerde başka anlamlara gelebilir."
+    ],
+    "Art Nouveau ve Viyana Secession": [
+      "Saç, çiçek ve harfler aynı çizginin devamı olabilir.",
+      "Afişlerde yazı resmin düzenine katılır.",
+      "Viyana örneklerinde kareler, daireler ve altın yüzeyler öne çıkar.",
+      "Ayrıntılı yüzlerle düz desenli giysiler yan yana gelebilir."
+    ],
+    "Ekspresyonizm": [
+      "Yüzdeki renkler kişinin ruh hâline göre değişebilir.",
+      "Sokaklar ve yapılar eğik açılarla sıkışır.",
+      "Ağaç baskılarda oyma izleri özellikle görünür bırakılır.",
+      "Kesik çizgilerle sert renk geçişleri figürlere gerilim verir."
+    ],
+    "Kübizm": [
+      "Aynı nesnenin önü ve yanı birlikte görülebilir.",
+      "Kenarlar parçalanır, figürle zemin birbirine geçer.",
+      "Gazete parçaları ve harfler hem biçim hem yazı olarak kullanılır.",
+      "Yapıştırılmış gerçek kâğıt, boyayla yapılmış yüzeyin yanına gelir."
+    ],
+    "Dada": [
+      "Gündelik bir eşya sergilenince yeni bir anlam kazanır.",
+      "Fotoğraflar ve gazete başlıkları kesilip yeniden birleştirilir.",
+      "Parçaların yerini rastlantı belirleyebilir.",
+      "Tanıdık simgeler bir şakanın ya da siyasi eleştirinin parçası olur."
+    ],
+    "Sürrealizm": [
+      "Tanıdık nesneler beklenmedik ilişkiler kurar.",
+      "Ölçek, yerçekimi ve zaman gündelik kurallara uymayabilir.",
+      "Düşsel bir olay son derece gerçekçi boyanabilir.",
+      "Bazı çalışmalarda serbest çizgilerden sonradan tanınan biçimler çıkar."
+    ],
+    "Savaş sonrası figürasyon": [
+      "İnsan bedeni resmin odağında kalır.",
+      "Yüz ya da gövde silinmiş, bükülmüş ya da katmanlara ayrılmış görünebilir.",
+      "Boşluk ve çevre çizgileri figürü dar bir alana sıkıştırabilir.",
+      "Fotoğraflar ve eski ustaların portreleri yeni yorumlara kaynaklık edebilir."
+    ]
   }
 }
