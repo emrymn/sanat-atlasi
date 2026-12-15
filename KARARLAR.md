@@ -2833,3 +2833,19 @@ olan konulardan başlansın, yazılar betimleme değil bilgi versin (`scripts/ay
 - **Bilerek boş kalanlar:** Resimde seçilemeyen maddeler kırpımsız (ör. Efkaristiya'daki perde ve kadeh, Septimius'taki kılıç).
 - **Telefon:** Veri dosyası önbellekten okunduğu için kırpımların telefona gelmesi sürüm artışına bağlı (1.90.3).
 
+
+## Türkçe metinler 11 · Kalan Atlas metinleri (yayın yok)
+
+Paket: `Atlas-Kalan-Metinler-Claude.zip` (temel af282ec). `uygula.py` güncel main'e çakışmasız uygulandı: 529 kayıt
+(371 konu, 76 sanatçı, 31 akımın 124 ipucu, 12 dizi tanıtımı, 5 eser hikâyesi, 34 yeni biyografi). İkinci çalıştırma 0.
+Yalnız metin alanları değişti; kimlikler, eser eşleşmeleri, işaret koordinatları, dizi bölümleri aynı kaldı.
+
+- **Akım ipuçları ↔ Çalış dersleri:** `ders_kaynaklari.json` maddeleri `akim_ozellikleri.json`'dan gelir, bu yüzden
+  `scripts/ders/kaynaklar.mjs` yeniden çalıştırıldı. Yeni maddeler eski maddelerin birebir karşılığı olmadığı için eski
+  kararlar (503) `referans/ders_dogrulama_eski_ipuclari.json`'a alındı; yeni maddelere düşen 189 aday cümleye göre tek
+  tek karara bağlandı (görsele bakılmadı, notu `n`'de). Doğrulanmış eser kanıtı olmayan madde 35 → 77. Karşılaştırma
+  cümlesi olmayan komşu çifti 27 → 72; bu, Atlas toplu metinlerdeki (#315) `akim_bilgi.json` metinlerinden geliyor.
+- **34 yeni biyografi (`dil: ozgun-tr`):** isim, tarih ve eser atıfları web kaynaklarıyla karşılaştırıldı; metinde
+  çelişki bulunmadı, metin değişmedi. `kaynak` boş bağlantı yerine karşılaştırılan ilk kaynağı gösterir; bütün
+  kaynaklar `karsilastirma` alanında. Kaynak bulunamayan ayrıntılar zaten "anlatılır / tartışılıyor" diye yazılmış.
+- **Ses:** Metni değişen 66 rehber parçasının (5 eser hikâyesi) kaydı artık eşleşmiyor; sesler yeniden üretilmedi.

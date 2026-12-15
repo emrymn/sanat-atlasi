@@ -112,8 +112,8 @@
   "dogum": -400,
   "olum": -330,
   "ad_arama": "Praxiteles",
-  "anlatim": "Praxiteles, MÖ 4. yüzyılda Atina'da çalışmış, Geç Klasik dönemin en ünlü Yunan heykeltıraşlarından biridir. Özellikle mermerde yumuşak, neredeyse ten gibi görünen yüzeyleri ve rahat, zarif duruşlu figürleriyle tanınır. Knidos Afroditi, Yunan heykelinde tamamen çıplak gösterilen ilk büyük ölçekli kadın tanrıça heykeli olarak bilinir. Eserlerinin çoğu bugün yalnızca Roma dönemi kopyalarından tanınır. Kursta işlenen Klasik dönem heykeliyle, örneğin Polykleitos'un Doryphoros'uyla karşılaştırıldığında, Praxiteles'in figürleri daha ince, daha belirgin S kıvrımlı ve daha dalgın bir havadadır. Bu yumuşak contrapposto anlayışı Rönesans heykeltıraşları için de önemli bir model olmuştur.",
-  "taninma": "Figür belirgin bir S kıvrımıyla bir desteğe (ağaç gövdesi, kumaş, sütun) yaslanır; yüz ifadesi dalgın, yüzeyler yumuşak ve pürüzsüzdür. Polykleitos'un daha kaslı, dik ve dengeli figürlerinden ve Lysippos'un daha uzun bacaklı, küçük başlı, hareketli figürlerinden bu rahatlık ve yumuşaklıkla ayrılır.",
+  "anlatim": "Praxiteles’in MÖ 4. yüzyılda Atina’da yaptığı heykellerde bir insanın dinlenirken nasıl durduğuna dikkat edin. Özellikle mermerde yumuşak, neredeyse ten gibi görünen yüzeyleri ve rahat, zarif duruşlu figürleriyle tanınır. Knidos Afroditi, Yunan heykelinde tamamen çıplak gösterilen ilk büyük ölçekli kadın tanrıça heykeli olarak bilinir. Eserlerinin çoğu bugün yalnızca Roma dönemi kopyalarından tanınır. Polykleitos’un Mızrak Taşıyan’ında kalça ve omuzlar dengededir. Praxiteles’te beden bir desteğe yaslanıp daha belirgin bir kıvrım çizer. Rönesans heykeltıraşları ağırlığı tek bacağa aktaran bu rahat duruşu yeniden ele aldı.",
+  "taninma": "Dirseğin yaslandığı ağaç gövdesinden kalçaya doğru inin. Beden yana esneyerek bir S çizer. Polykleitos’un atletlerinde ağırlık değişse de gövde daha dik kalır.",
   "onemli_eserler": [
    {
     "baslik": "Aphrodite of Knidos",
@@ -219,8 +219,8 @@
   "dogum": 1250,
   "olum": 1315,
   "ad_arama": "Giovanni Pisano",
-  "anlatim": "Giovanni Pisano, 13. yüzyılın sonu ile 14. yüzyılın başında Pisa, Siena ve Pistoia'da çalışmış İtalyan heykeltıraş ve mimardır. Heykeltıraş Nicola Pisano'nun oğludur ve mesleği babasının atölyesinde öğrenmiştir. Siena Katedrali cephesinin heykelleri ile Pistoia ve Pisa'daki mermer kürsüler (minberler) en bilinen işleridir. Babasının daha sakin, antik Roma lahitlerini andıran üslubuna karşılık o, Fransız Gotiğinin hareketli ve duygusal etkisini taşıyan dramatik figürler yapmıştır. Bu yüzden Gotikten Proto-Rönesans'a geçiş döneminde, aynı yıllarda resimde çalışan Giotto ile birlikte, figürlere gerçek duygu ve hareket kazandıran isimler arasında anılır.",
-  "taninma": "Derin oyulmuş, gölgeli mermer kabartmalar; kalabalık, birbirine sıkışmış, kıvrılıp eğilen ve yoğun acı ya da heyecan gösteren figürler. Babası Nicola Pisano'nun daha düzenli, ağır ve klasik figürlerinden bu gerginlik ve hareketlilikle, Arnolfo di Cambio'nun daha sade, blok gibi figürlerinden de daha dramatik olmasıyla ayrılır.",
+  "anlatim": "Giovanni Pisano, 13. yüzyılın sonlarında ve 14. yüzyılın başlarında Pisa, Siena ve Pistoia’da hem yapıların tasarımında hem de onları süsleyen heykellerde çalıştı. Heykeltıraş Nicola Pisano’nun oğludur ve mesleği babasının atölyesinde öğrendi. Siena Katedrali cephesinin heykelleri ile Pistoia ve Pisa’daki mermer kürsüler (minberler) en bilinen işleridir. Babasının daha sakin, antik Roma lahitlerini andıran üslubuna karşılık o, Fransız Gotiğinin hareketli ve duygusal etkisini taşıyan dramatik figürler yaptı. Bu yüzden Gotikten Proto-Rönesans’a geçiş döneminde, aynı yıllarda resimde çalışan Giotto ile birlikte, figürlere gerçek duygu ve hareket kazandıran isimler arasında anılır.",
+  "taninma": "Kabartmanın köşelerinde bile başlar birbirine döner, kollar öne uzanır. Nicola Pisano’nun daha ağırbaşlı sıralarında figürler arasında böylesine yoğun bir hareket görülmez.",
   "onemli_eserler": [
    {
     "baslik": "Façade sculptures of Siena Cathedral",
@@ -410,8 +410,8 @@
   "dogum": 1290,
   "olum": 1348,
   "ad_arama": "Ambrogio Lorenzetti",
-  "anlatim": "Ambrogio Lorenzetti, 14. yüzyılın ilk yarısında Siena'da çalışmış bir Gotik ressamdır ve ressam Pietro Lorenzetti'nin kardeşidir. En çok Siena belediye sarayı Palazzo Pubblico'daki İyi ve Kötü Yönetim Alegorisi fresk dizisiyle tanınır. Bu freskler, dini olmayan bir konuyu, yani bir şehrin ve kırsalın günlük hayatını geniş bir manzara içinde göstermesiyle döneminde çok yenidir. Duccio ve Simone Martini'nin zarif Siena geleneğini sürdürürken Giotto'nun hacimli figürlerinden ve derinlik duygusundan da etkilenmiştir. Kursta işlenen Duccio, Martini ve Giotto ile karşılaştırınca, Siena'nın süslü üslubu ile Floransa'nın gerçekçi yaklaşımı arasında bir köprü olarak düşünülebilir. 1348'deki veba salgınında öldüğü sanılır.",
-  "taninma": "Kalabalık şehir ve kır sahneleri, kuşbakışı geniş manzaralar, dans eden ya da çalışan küçük figürler ve iç mekânda derinlik vermeye çalışan mimari çizgiler ipucudur. Altın zemin ve ince zarif çizgiler onu Duccio ve Simone Martini'ye yaklaştırır, ama daha kalabalık ve anlatı dolu sahneler ile mekâna daha çok önem vermesi ayırt ettirir; kardeşi Pietro'nun figürleri ise daha ağır ve dramatiktir.",
+  "anlatim": "Ambrogio Lorenzetti, 14. yüzyılın ilk yarısında kardeşi Pietro gibi Siena’da resim yaptı. En çok Siena belediye sarayı Palazzo Pubblico’daki İyi ve Kötü Yönetim Alegorisi fresk dizisiyle tanınır. Bu freskler, dini olmayan bir konuyu, yani bir şehrin ve kırsalın günlük hayatını geniş bir manzara içinde göstermesiyle döneminde çok yenidir. Duccio ve Simone Martini’nin zarif Siena geleneğini sürdürürken Giotto’nun hacimli figürlerinden ve derinlik duygusundan da etkilenmiştir. Lorenzetti, Duccio ve Simone Martini’de görülen bezeme geleneğini Giotto’nun figürlerine verdiği hacimle buluşturdu. 1348’deki veba salgınında öldüğü sanılıyor.",
+  "taninma": "Kentin surlarını izleyin. Aynı resimde dükkânların içinden yoldaki kervanlara, oradan ekili tarlalara geçilebiliyorsa Ambrogio’nun Siena fresklerini hatırlayın.",
   "onemli_eserler": [
    {
     "baslik": "Allegory of Good and Bad Government",
@@ -577,8 +577,8 @@
   "dogum": 1370,
   "olum": 1427,
   "ad_arama": "Gentile da Fabriano",
-  "anlatim": "Gentile da Fabriano, Orta İtalya'daki Fabriano'da doğmuş, Venedik, Floransa, Siena ve Roma gibi şehirlerde çalışmış bir ressamdır. Uluslararası Gotik üslubun İtalya'daki en önemli temsilcilerinden biri sayılır. En ünlü eseri, Floransa'da Palla Strozzi için yaptığı Müneccimlerin Tapınması sunak resmidir; bu eserde altın, zengin kumaşlar, hayvanlar ve kalabalık bir alay göze çarpar. Aynı yıllarda Floransa'da Masaccio yeni perspektif anlayışını geliştiriyordu, bu yüzden Gentile eski süslü üslup ile yeni Rönesans arasındaki farkı görmek için iyi bir örnektir. Kursta işlenen Limbourg Kardeşler'in minyatürleriyle karşılaştırıldığında aynı saray zevkini, ince ayrıntı sevgisini ve parlak renkleri paylaşır.",
-  "taninma": "Bol altın varak, kabartmalı altın süslemeler, brokar kumaşlar, atlar ve egzotik hayvanlarla dolu uzun bir alay ve masalsı bir manzara tipiktir. Limbourg Kardeşler'den büyük boyutlu sunak resmi olmasıyla, Masaccio'dan ise sağlam hacim ve tek kaçış noktalı perspektif yerine süsleyici, yüzeysel düzenlemesiyle ayrılır.",
+  "anlatim": "Adını doğduğu Fabriano kentinden alan Gentile, Orta İtalya’dan Venedik’e, Floransa’dan Siena ve Roma’ya uzanan yolculuklarında farklı saray ve kiliseler için çalıştı. Uluslararası Gotik üslubun İtalya’daki en önemli temsilcilerinden biri sayılır. En ünlü eseri, Floransa’da Palla Strozzi için yaptığı Müneccimlerin Tapınması sunak resmidir. Bu eserde altın, zengin kumaşlar, hayvanlar ve kalabalık bir alay göze çarpar. Aynı yıllarda Floransa’da Masaccio yeni perspektif anlayışını geliştiriyordu, bu yüzden Gentile eski süslü üslup ile yeni Rönesans arasındaki farkı görmek için iyi bir örnektir. Aynı parlak renkleri, süslü giysileri ve saray hayatından ayrıntıları Limbourg Kardeşler’in kitap sayfalarında da bulabilirsiniz.",
+  "taninma": "Kumaşın üstündeki desenle atın koşumlarını karşılaştırın. Altın, zemin kadar bu küçük ayrıntılarda da kabartma gibi yükselir.",
   "onemli_eserler": [
    {
     "baslik": "Adoration of the Magi (Strozzi Altarpiece)",
@@ -818,8 +818,8 @@
   "dogum": 1415,
   "olum": 1492,
   "ad_arama": "Piero della Francesca",
-  "anlatim": "Piero della Francesca, 15. yüzyılda yaşamış, Toskana'daki Borgo San Sepolcro (bugünkü Sansepolcro) kasabasından bir Erken Rönesans ressamıdır. Arezzo, Urbino ve Rimini gibi şehirlerde çalışmış, özellikle Urbino Dükü Federico da Montefeltro için eserler üretmiştir. Matematik ve geometriyle çok ilgilenmiş, perspektif üzerine bir kitap (De prospectiva pingendi) da yazmıştır. Resimlerinde sakin, hareketsiz figürler, berrak gün ışığı ve dikkatle kurulmuş geometrik bir düzen vardır. Masaccio'nun doğrusal perspektif buluşunu daha matematiksel ve daha aydınlık bir dile taşıdığı için kursta işlenen Masaccio ve Mantegna ile karşılaştırarak çalışmak faydalıdır.",
-  "taninma": "Açık, tebeşirimsi pastel renkler (soluk mavi, pembe, beyaz), duru gün ışığı, yumurta gibi yuvarlak ve ifadesiz yüzler, heykel gibi sabit duran figürler. Masaccio'nun daha karanlık ve dramatik ışığından ve Mantegna'nın sert, taş gibi, keskin kısaltmalı figürlerinden bu dinginlik ve aydınlıkla ayrılır.",
+  "anlatim": "Piero della Francesca’nın 15. yüzyılda çalıştığı kentler arasında doğduğu Borgo San Sepolcro, bugünkü adıyla Sansepolcro da vardı. Arezzo, Urbino ve Rimini gibi şehirlerde çalışmış, özellikle Urbino Dükü Federico da Montefeltro için eserler üretmiştir. Matematik ve geometriyle çok ilgilenmiş, perspektif üzerine bir kitap (De prospectiva pingendi) da yazmıştır. Resimlerinde sakin, hareketsiz figürler, berrak gün ışığı ve dikkatle kurulmuş geometrik bir düzen vardır. Masaccio’nun fresklerinde figürlere ağırlık veren perspektif, Piero’da mekânın her parçası arasındaki uzaklığı ölçülebilir kılar.",
+  "taninma": "Zemindeki karolarla sütunlar mekânın derinliğini ölçmenizi sağlar. En gergin olaylarda bile yüzlerin ve dik duran bedenlerin sakinliği korunur.",
   "onemli_eserler": [
    {
     "baslik": "The Baptism of Christ",
@@ -863,8 +863,8 @@
   "dogum": 1395,
   "olum": 1455,
   "ad_arama": "Fra Angelico",
-  "anlatim": "Fra Angelico, asıl adı Guido di Pietro olan, Floransa çevresinde yaşamış Dominiken bir keşiş ve Erken Rönesans ressamıdır. Floransa'daki San Marco manastırının hücrelerine ve koridorlarına yaptığı sade, huzurlu freskler ile tanınır. Daha sonra Roma'da papa için de çalışmıştır. Resimlerinde Masaccio'dan gelen yeni doğrusal perspektifi ve sağlam mimari mekânı kullanır, ama bunu parlak renkler, altın süslemeler ve sakin, dindar bir hava ile birleştirir. Kursta işlenen Masaccio ile karşılaştırınca, aynı perspektif bilgisine rağmen daha yumuşak, ışıklı ve masalsı bir dünya kurduğu görülür. Katolik Kilisesi tarafından 1982'de kutsanmıştır (beato ilan edilmiştir).",
-  "taninma": "Açık ve temiz renkler (özellikle parlak mavi, pembe ve altın), renkli kanatlı meleklerle sakin Müjde sahneleri, sade revaklı mimari ve gölgesi az, ışıklı yüzler tipiktir. Masaccio'nun ağır, koyu gölgeli figürlerinden ve Fra Filippo Lippi'nin daha dünyevi, canlı yüzlerinden daha sade, dingin ve dinsel havasıyla ayrılır.",
+  "anlatim": "Guido di Pietro, Floransa yakınlarında Dominiken tarikatına katıldı. Bugün onu Erken Rönesans’ın keşiş ressamı Fra Angelico adıyla tanıyoruz. Floransa’daki San Marco manastırının hücrelerine ve koridorlarına yaptığı sade, huzurlu freskler ile tanınır. Daha sonra Roma’da papa için de çalıştı. Resimlerinde Masaccio’dan gelen yeni doğrusal perspektifi ve sağlam mimari mekânı kullanır, ama bunu parlak renkler, altın süslemeler ve sakin, dindar bir hava ile birleştirir. Masaccio’yla aynı perspektif bilgisini kullanan Fra Angelico, mekânı daha yumuşak bir ışıkla doldurdu. Katolik Kilisesi 1982’de ona “beato” unvanını verdi.",
+  "taninma": "San Marco fresklerinde kemerlerin arasındaki boşluk ve birkaç açık renk, dikkati birbirine karşılık veren el hareketlerine çeker.",
   "onemli_eserler": [
    {
     "baslik": "Annunciation (San Marco)",
@@ -903,8 +903,8 @@
   "dogum": 1397,
   "olum": 1475,
   "ad_arama": "Paolo Uccello",
-  "anlatim": "Paolo Uccello, Floransa'da çalışmış bir Erken Rönesans ressamıdır. Doğrusal perspektife neredeyse takıntılı bir ilgi duymasıyla bilinir; Vasari onun perspektif çalışmalarına gömüldüğünü anlatır. En ünlü eseri, bugün Londra, Floransa ve Paris'teki müzelere dağılmış üç panelden oluşan San Romano Savaşı'dır. Floransa Katedrali'nde paralı asker komutanı John Hawkwood için yaptığı fresk, bir atlı heykeli taklit eden boyalı bir anıttır. Kursta işlenen Masaccio ve Mantegna ile karşılaştırıldığında, Uccello perspektifi daha çok süsleyici ve oyuncak gibi bir dünya kurmak için kullanır; figürleri Masaccio'nunkiler kadar ağır ve dramatik değildir.",
-  "taninma": "Oyuncak ya da tahta at gibi duran tombul atlar, yere perspektif çizgileri gibi dizilmiş kırık mızraklar, geometrik zırhlar ve koyu arka plan önünde parlak renkli, sert konturlu figürler tipiktir. Masaccio'nun doğal ışıklı ağır figürlerinden ve Piero della Francesca'nın sakin, açık renkli dünyasından bu süsleyici, biraz yapay görünüşle ayrılır.",
+  "anlatim": "Paolo Uccello’nun Floransa’da çalıştığı yıllarda ressamlar, düz bir yüzeyde uzaklığı göstermenin yollarını araştırıyordu. Doğrusal perspektife neredeyse takıntılı bir ilgi duymasıyla bilinir. Vasari onun perspektif çalışmalarına gömüldüğünü anlatır. En ünlü eseri, bugün Londra, Floransa ve Paris’teki müzelere dağılmış üç panelden oluşan San Romano Savaşı’dır. Floransa Katedrali’nde paralı asker komutanı John Hawkwood için yaptığı fresk, bir atlı heykeli taklit eden boyalı bir anıttır. Masaccio bedenin ağırlığını, Mantegna bakış açısının bedeni nasıl değiştirdiğini araştırıyordu. Uccello ise perspektifi bir savaş alanındaki onlarca hareketi aynı düzene bağlamak için kullandı.",
+  "taninma": "Yere düşmüş bir mızrak, arkadan görülen bir at ya da kısalmış bir beden derinliği gösterir. Savaşın karmaşası içinde bile yerde geometrik bir düzen bulunur.",
   "onemli_eserler": [
    {
     "baslik": "The Battle of San Romano",
@@ -982,8 +982,8 @@
   "dogum": 1445,
   "olum": 1510,
   "ad_arama": "Sandro Botticelli",
-  "anlatim": "Sandro Botticelli, 15. yüzyılın ikinci yarısında Floransa'da çalışmış bir Erken Rönesans ressamıdır. Filippo Lippi'nin yanında yetişmiş, Medici ailesi ve çevresindeki zengin Floransalılar için çok sayıda eser yapmıştır. En çok Venüs'ün Doğuşu ve İlkbahar (Primavera) gibi antik mitolojiden konular işleyen büyük tablolarıyla tanınır; dini olmayan konuların bu ölçekte resmedilmesi o dönem için dikkat çekicidir. 1480'lerin başında Roma'da Sistina Şapeli'nin duvar fresklerinde de çalışmıştır. Kursta işlenen Palazzo Medici konusu Medici ailesinin sanat hamiliğini anlatır; Botticelli bu hamiliğin resimdeki en tanınmış örneklerinden biri olarak düşünülebilir.",
-  "taninma": "Belirgin, akıcı kontur çizgileri; ince uzun, hafif hüzünlü ve zarif figürler; rüzgârda dalgalanan saçlar ve kumaşlar; derinliği az, süslemeye yakın düz bir sahne. Hocası Filippo Lippi'nin daha yumuşak ve dolgun figürlerinden ve Ghirlandaio'nun gerçekçi, kalabalık şehirli sahnelerinden bu çizgisel zarafet ve rüya gibi havayla ayrılır.",
+  "anlatim": "Botticelli, 15. yüzyılın ikinci yarısında Floransa’da hem kiliseler hem de özel konutlar için resimler yaptı. Filippo Lippi’nin yanında yetişmiş, Medici ailesi ve çevresindeki zengin Floransalılar için çok sayıda eser yaptı. En çok Venüs’ün Doğuşu ve İlkbahar (Primavera) gibi antik mitolojiden konular işleyen büyük tablolarıyla tanınır. Dini olmayan konuların bu ölçekte resmedilmesi o dönem için dikkat çekicidir. 1480’lerin başında Roma’da Sistina Şapeli’nin duvar fresklerinde de çalıştı. Ailenin mimaride Palazzo Medici’yle ortaya koyduğu sanat hamiliği, resimde de Botticelli’ye verilen siparişlerde görülür.",
+  "taninma": "Saç telleriyle uçuşan kumaşların kenarları aynı kıvrımı tekrarlar. Figürleri belirginleştiren en güçlü öğe, bedenin çevresinde ilerleyen ince çizgidir.",
   "onemli_eserler": [
    {
     "baslik": "Adoration of the Magi (Uffizi)",
@@ -1226,8 +1226,8 @@
   "dogum": 1399,
   "olum": 1464,
   "ad_arama": "Rogier van der Weyden",
-  "anlatim": "Rogier van der Weyden, 15. yüzyıl Flaman (Kuzey Rönesansı) ressamıdır; Tournai'de Robert Campin'in atölyesinde yetişmiş, sonra Brüksel'in şehir ressamı olmuştur. En ünlü eseri, figürlerin bir heykel grubu gibi dar bir kutuya yerleştirildiği Haçtan İndiriliş tablosudur. Duyguyu çok güçlü gösterir: ağlayan yüzler, bayılan Meryem ve acı içinde bükülen bedenler onun imzasıdır. Ayrıca zarif ve sade portreleriyle de çok etkili olmuştur. Kursta işlenen Jan van Eyck ile karşılaştırınca, van Eyck'in sakin ve ayrıntıcı dünyasına karşı Rogier daha dramatik ve duygusaldır. Etkisi tüm Avrupa'ya yayılmış, Memling gibi sonraki ressamları biçimlendirmiştir.",
-  "taninma": "Gözyaşlı, acı dolu yüzler, uzun ince figürler, keskin çizgili kıvrımlı kumaşlar ve sığ, sahne gibi mekânlar ipucudur. Van Eyck'te derin mekân ve ışık ayrıntısı öne çıkar, Campin'de daha ağır, gündelik eşyalarla dolu iç mekânlar vardır, Memling ise daha tatlı ve durgundur; Rogier ise duygu ve çizgi gerilimiyle ayrılır.",
+  "anlatim": "Rogier van der Weyden, Tournai’de Robert Campin’in atölyesinde yetişti. 15. yüzyılın ortalarında Brüksel’in kent ressamı olarak çalışıyordu. En ünlü eseri, figürlerin bir heykel grubu gibi dar bir kutuya yerleştirildiği Haçtan İndiriliş tablosudur. Duyguyu çok güçlü gösterir: ağlayan yüzler, bayılan Meryem ve acı içinde bükülen bedenler onun imzasıdır. Ayrıca zarif ve sade portreleriyle de çok etkili oldu. Jan van Eyck’in resimlerinde mekândaki en küçük eşya bile dikkat çeker. Rogier aynı özeni bir yüzün acısını ya da elin kasılışını anlatmaya ayırdı. Bu yaklaşım Avrupa’ya yayıldı ve Hans Memling gibi ressamları etkiledi.",
+  "taninma": "Haçtan İndiriliş’te Meryem’in gevşeyen kolunu İsa’nın koluyla karşılaştırın. İki bedende tekrarlanan hareket, yüzdeki gözyaşları kadar belirleyicidir.",
   "onemli_eserler": [
    {
     "baslik": "The Descent from the Cross",
@@ -1375,8 +1375,8 @@
   "dogum": 1525,
   "olum": 1569,
   "ad_arama": "Pieter Bruegel the Elder",
-  "anlatim": "Yaşlı Pieter Bruegel, 16. yüzyılda Antwerpen ve Brüksel'de çalışmış, Kuzey Rönesansının en önemli ressamlarından biridir. Köylü hayatını, mevsim manzaralarını ve atasözlerini konu alan kalabalık sahneleriyle tanınır. Gençliğinde İtalya'ya gitmiş, Alplerin manzaraları sonraki resimlerini etkilemiştir. Kariyerinin başında Bosch tarzında baskılar için desenler hazırlamıştır; bu yüzden kursta işlenen Bosch ile doğrudan bağlantılıdır. Ancak Bruegel'in dünyası Bosch'unkinden daha gerçekçi ve gündelik insanlara odaklıdır. Oğulları Genç Pieter Brueghel ve Jan Brueghel de ressam olmuştur.",
-  "taninma": "Yüksekten, kuş bakışı görülen geniş manzaralar; kalın giysili, tıknaz, yüzleri pek seçilmeyen çok sayıda köylü figürü; toprak tonları ve kış sahnelerinde beyaz-yeşilimsi gökyüzü tipiktir. Bosch'tan canavarlar ve fantastik yaratıklar yerine gerçekçi köylülerle, oğlu Genç Pieter Brueghel'in kopyalarından ise daha incelikli işçilik ve daha dengeli kompozisyonla ayrılır.",
+  "anlatim": "Yaşlı Pieter Bruegel, 16. yüzyılda Anvers ve Brüksel’de yaşadı. Resimlerinde bir köyün ya da kentin hayatını onlarca ayrı olay üzerinden izleyebilirsiniz. Köylü hayatını, mevsim manzaralarını ve atasözlerini konu alan kalabalık sahneleriyle tanınır. Gençliğinde İtalya’ya gitmiş, Alplerin manzaraları sonraki resimlerini etkiledi. Kariyerinin başında Bosch tarzında baskılar için desenler hazırlamıştır. Bu yüzden Bosch ile doğrudan bağlantılıdır. Ancak Bruegel’in dünyası Bosch’unkinden daha gerçekçi ve gündelik insanlara odaklıdır. Oğulları Genç Pieter Brueghel ve Jan Brueghel de ressam oldu.",
+  "taninma": "Bakış çoğu kez yukarıdan gelir. Küçük grupların her biri başka bir işle uğraşır. Resme adını veren olay kalabalığın bir köşesinde kalabilir.",
   "onemli_eserler": [
    {
     "baslik": "Netherlandish Proverbs",
@@ -1819,8 +1819,8 @@
   "dogum": 1430,
   "olum": 1516,
   "ad_arama": "Giovanni Bellini",
-  "anlatim": "Giovanni Bellini, 15. yüzyılın ikinci yarısı ile 16. yüzyılın başında Venedik'te çalışmış ressamdır ve Venedik Rönesans resminin kurucularından sayılır. Ressam Jacopo Bellini'nin oğlu, Andrea Mantegna'nın da kayınbiraderidir; ilk eserlerinde Mantegna'nın etkisi açıkça görülür. Venedik'te yağlı boyayı yaygın biçimde kullanan ilk ressamlardan biri olmuş, renk ve yumuşak ışıkla atmosfer yaratmayı Venedik resminin temel özelliği haline getirmiştir. Çok sayıda Meryem ile Çocuk İsa resmi ve büyük sunak tabloları yapmıştır; Giorgione ve Titian onun atölyesinden yetişmiştir. Kursta işlenen Mantegna'nın sert çizgisinden Titian'ın renkçi resmine geçişi anlamak için iyi bir köprüdür.",
-  "taninma": "Sıcak, altın tonlu yumuşak ışık; zengin ama sakin renkler; çoğu zaman bir korkuluk ya da perde önünde, arkasında manzara görünen dingin Meryem figürleri. Mantegna'nın sert, taş gibi figürlerinden daha yumuşak oluşuyla, Giorgione ve Titian'ın daha gevşek fırça işçiliği ve daha duygusal havasından ise daha net çizgileri ve ağırbaşlılığıyla ayrılır.",
+  "anlatim": "Giovanni Bellini’nin 15. yüzyıl ortalarından 16. yüzyıl başlarına uzanan çalışma hayatı boyunca Venedik’te renk ve ışığın kullanımı değişti. Ressam Jacopo Bellini’nin oğlu, Andrea Mantegna’nın da kayınbiraderidir. İlk eserlerinde Mantegna’nın etkisi açıkça görülür. Venedik’te yağlı boyayı yaygın biçimde kullanan ilk ressamlardan biri olmuş, renk ve yumuşak ışıkla atmosfer yaratmayı Venedik resminin temel özelliği hâline getirmiştir. Çok sayıda Meryem ile Çocuk İsa resmi ve büyük sunak tabloları yaptı. Giorgione ve Titian onun atölyesinden yetişmiştir. Bellini’nin farklı dönemlerini yan yana izleyince Mantegna’yı hatırlatan keskin çizgilerin yerini giderek Tiziano’da da görülen renk geçişlerinin aldığı fark edilir.",
+  "taninma": "Bir yüzü aydınlatan ışığın uzaktaki tepelerde de sürmesine bakın. Bellini, kutsal figürlerle manzarayı aynı günün ışığında buluşturur.",
   "onemli_eserler": [
    {
     "baslik": "Saint Francis in the Desert",
@@ -1864,8 +1864,8 @@
   "dogum": 1477,
   "olum": 1510,
   "ad_arama": "Giorgione",
-  "anlatim": "Giorgione, Venedik Rönesansı'nın genç yaşta ölmüş, gizemli bir ressamıdır; hakkında çok az belge vardır ve kendisine verilen eserlerin bir kısmı hâlâ tartışmalıdır. Giovanni Bellini'nin çevresinde yetişmiş, Titian ile birlikte çalışmıştır. Konusu tam açıklanamayan, şiirsel ve manzaranın önemli olduğu resimleriyle tanınır; Fırtına bunun en ünlü örneğidir. Uyuyan Venüs, açık doğada uzanan çıplak kadın figürünün Venedik'teki ilk büyük örneklerinden biridir ve Titian tarafından tamamlandığı düşünülür. Kursta işlenen Rönesans'ta kadın konusuyla ilişkisi, bu uzanan Venüs tipinin Titian'ın Urbino Venüsü'ne ve daha sonra Manet'nin Olympia'sına kadar uzanan bir geleneği başlatmasıdır. 1510'da büyük olasılıkla vebadan ölmüştür.",
-  "taninma": "Yumuşak, sisli geçişler, sıcak altın bir ışık, figürlerin manzaraya karıştığı sessiz ve rüya gibi sahneler ipucudur. Titian'ın resimleri daha güçlü renkli, büyük ve hareketlidir; Bellini'nin figürleri daha net çizgili ve dinseldir; Giorgione ise belirsiz, şiirsel havasıyla ayrılır.",
+  "anlatim": "Venedikli Giorgione genç yaşta öldü. Hayatına ilişkin belgeler o kadar az ki hangi tabloları onun yaptığı hâlâ tartışılıyor. Giovanni Bellini’nin çevresinde yetişmiş, Titian ile birlikte çalıştı. Konusu tam açıklanamayan, şiirsel ve manzaranın önemli olduğu resimleriyle tanınır. Fırtına bunun en ünlü örneğidir. Uyuyan Venüs, açık doğada uzanan çıplak kadın figürünün Venedik’teki ilk büyük örneklerinden biridir ve Titian tarafından tamamlandığı düşünülür. Uzanmış Venüs’ün duruşu, Tiziano’nun Urbino Venüsü’nde ve yüzyıllar sonra Manet’nin Olympia’sında yeniden karşımıza çıkar. Giorgione 1510’da, büyük olasılıkla vebadan öldü.",
+  "taninma": "Figürleri çevreleyen havaya bakın. Birbirine karışan renk geçişleri içinde ağaçlar, bulutlar ve su, resimdeki insanlar kadar ağırlık kazanır.",
   "onemli_eserler": [
    {
     "baslik": "The Tempest",
@@ -1937,8 +1937,8 @@
   "dogum": 1528,
   "olum": 1588,
   "ad_arama": "Paolo Veronese",
-  "anlatim": "Paolo Veronese, Verona'da doğmuş ve kariyerinin büyük kısmını Venedik'te geçirmiş bir Venedik Rönesansı ressamıdır. Titian ve Tintoretto ile birlikte 16. yüzyıl Venedik resminin üç büyük isminden biri sayılır. Mimari arka planlar önünde, gösterişli giysili kalabalıklarla dolu dev ziyafet sahneleriyle tanınır. 1573'te bir Son Akşam Yemeği resmi, içindeki uygunsuz bulunan ayrıntılar yüzünden Engizisyon önüne çıkarılmış, Veronese de resmin adını Levi'nin Evinde Ziyafet olarak değiştirmiştir. Kursun mimari Maniyerizm konusuyla bağlantısı şudur: Palladio'nun tasarladığı Villa Barbaro'nun iç mekânlarını Veronese'nin illüzyonist freskleri süsler.",
-  "taninma": "Klasik sütunlu, Palladio tarzı mimari sahneler; aydınlık, gümüşi ışık; açık mavi gökyüzü ve ipek, saten gibi parlak kumaşlara bürünmüş kalabalıklar tipiktir. Tintoretto'nun karanlık, hızlı ve dramatik ışığından ve Titian'ın daha sıcak, koyu ve gevşek fırça işçiliğinden bu berrak, şenlikli ve düzenli görünüşle ayrılır.",
+  "anlatim": "Verona’da doğan Paolo Veronese, büyük duvarlara ve tavanlara yayılan resimlerinin çoğunu Venedik’te yaptı. Titian ve Tintoretto ile birlikte 16. yüzyıl Venedik resminin üç büyük isminden biri sayılır. Mimari arka planlar önünde, gösterişli giysili kalabalıklarla dolu dev ziyafet sahneleriyle tanınır. 1573’te bir Son Akşam Yemeği resmi, içindeki uygunsuz bulunan ayrıntılar yüzünden Engizisyon önüne çıkarılmış, Veronese de resmin adını Levi’nin Evinde Ziyafet olarak değiştirmiştir. Palladio’nun tasarladığı Villa Barbaro’da Veronese’nin duvarlara çizdiği kapılar ve balkonlar, mimarın kurduğu mekânı resmin içinde sürdürür.",
+  "taninma": "Mermer sütunlar ve merdivenler arasında hizmetkârlar, müzisyenler ve hayvanlar dolaşır. Ana olayı bu kalabalığın içinden bulmak gerekir.",
   "onemli_eserler": [
    {
     "baslik": "The Wedding at Cana",
@@ -2177,8 +2177,8 @@
   "dogum": 1494,
   "olum": 1540,
   "ad_arama": "Rosso Fiorentino",
-  "anlatim": "Rosso Fiorentino (asıl adı Giovanni Battista di Jacopo), 16. yüzyılın başında Floransa'da yetişmiş bir Maniyerist ressamdır. Pontormo ile birlikte Andrea del Sarto çevresinde yetişmiş ve erken Floransa Maniyerizminin öncülerinden olmuştur. Volterra'daki Haçtan İndiriliş gibi eserlerinde Yüksek Rönesans'ın dengeli düzenini bilerek bozan, gergin ve tuhaf kompozisyonlar kurmuştur. 1530'da Fransa'ya giderek Kral I. François için Fontainebleau Sarayı'nın süslemelerinde çalışmış ve Fontainebleau Okulu'nun kurucularından biri olmuştur. Kursun Maniyerist resim konusunda, Pontormo, Parmigianino ve Bronzino ile karşılaştırarak çalışılacak tamamlayıcı bir isimdir.",
-  "taninma": "Köşeli, sanki bıçakla yontulmuş gibi düz yüzeyli figürler; keskin ve asit renkler (parlak kırmızı, turuncu, yeşil); sert ışık ve gergin, sinirli jestler. Pontormo'nun daha yumuşak, pastel ve havada süzülür gibi figürlerinden, Parmigianino'nun uzun ve zarif bedenlerinden ve Bronzino'nun soğuk, emaye gibi pürüzsüz yüzeylerinden bu sertlik ve köşelilikle ayrılır.",
+  "anlatim": "Giovanni Battista di Jacopo, 16. yüzyıl başında Floransa’da yetişti. Kızıl saçlarından dolayı ona Rosso Fiorentino deniyordu. Pontormo ile birlikte Andrea del Sarto çevresinde yetişmiş ve erken Floransa Maniyerizminin öncülerinden oldu. Volterra’daki Haçtan İndiriliş gibi eserlerinde Yüksek Rönesans’ın dengeli düzenini bilerek bozan, gergin ve tuhaf kompozisyonlar kurmuştur. 1530’da Fransa’ya giderek Kral I. François için Fontainebleau Sarayı’nın süslemelerinde çalışmış ve Fontainebleau Okulu’nun kurucularından biri oldu. Pontormo, Parmigianino ve Bronzino da bedenin oranlarını değiştirdi. Rosso’nun figürlerinde bu arayış özellikle keskin eklemlerde ve sert yüzlerde belirir.",
+  "taninma": "Dirseklere ve dizlere bakın. Keskin açılarla kırılan bedenler, sert kumaş kıvrımları ve yan yana gelen beklenmedik pembe ve yeşiller aynı gerilimi taşır.",
   "onemli_eserler": [
    {
     "baslik": "Deposition from the Cross (Volterra)",
@@ -2216,8 +2216,8 @@
   "dogum": 1500,
   "olum": 1571,
   "ad_arama": "Benvenuto Cellini",
-  "anlatim": "Benvenuto Cellini, Floransalı bir kuyumcu ve heykeltıraştır; Roma'da, Fransa'da Kral I. François'nın sarayında ve Floransa'da Cosimo I de' Medici için çalışmıştır. En ünlü eseri Floransa'daki Loggia dei Lanzi'de duran, Medusa'nın kesik başını tutan bronz Perseus heykelidir. Fransız kralı için yaptığı altın ve mineli tuzluk (Saliera) kuyumculuk sanatının başyapıtlarından sayılır. Maceralı hayatını anlattığı otobiyografisi (Vita) de dönemin en ünlü metinlerinden biridir. Kurs resimdeki Maniyerizm'i işler; Cellini bu akımın heykel ve süsleme sanatındaki karşılığıdır ve Bronzino'nun soğuk, cilalı zarafetiyle karşılaştırılabilir.",
-  "taninma": "Çok ince işçilik, parlak cilalı yüzeyler, kuyumcu gibi ayrıntılı süslemeler ve uzun, zarif, kendinden emin duran figürler ipucudur. Giambologna'nın heykelleri spiral biçimde dönerek yükselen hareketli gruplardır, Michelangelo'nunkiler daha kaslı ve dramatiktir; Cellini ise süs ayrıntısı ve kuyumcu inceliğiyle ayrılır.",
+  "anlatim": "Floransalı Benvenuto Cellini kuyumculukla heykeltıraşlığı birlikte yürüttü. Roma’da, Fransa’da I. François’nın sarayında ve Floransa’da Cosimo I de’ Medici için çalıştı. En ünlü eseri Floransa’daki Loggia dei Lanzi’de duran, Medusa’nın kesik başını tutan bronz Perseus heykelidir. Fransız kralı için yaptığı altın ve mineli tuzluk (Saliera) kuyumculuk sanatının başyapıtlarından sayılır. Maceralı hayatını anlattığı otobiyografisi (Vita) de dönemin en ünlü metinlerinden biridir. Bronzino’nun portrelerinde Maniyerizme özgü inceliği giysilerin yüzeyinde görürüz. Cellini aynı özeni altın bir tuzluğun en küçük figürüne kadar taşır.",
+  "taninma": "Büyük bronz heykelde bile kayışların, saç buklelerinin ve kaidedeki küçük figürlerin nasıl işlendiğine bakın. Kuyumculuktan gelen incelik en iyi bu bölümlerde görülür.",
   "onemli_eserler": [
    {
     "baslik": "Perseus with the Head of Medusa",
@@ -2477,8 +2477,8 @@
   "dogum": 1575,
   "olum": 1642,
   "ad_arama": "Guido Reni",
-  "anlatim": "Guido Reni, Bolonya'da Carracci'lerin akademisinde yetişmiş İtalyan ressamdır. 1600'lerin başında Roma'da kısa bir süre Caravaggio'nun ışık-gölgesini denedi, ama asıl ününü kursta işlenen Annibale Carracci'nin klasisizmini daha da zarif ve idealize bir güzelliğe taşıyarak kazandı. Roma'daki Aurora tavan freskiyle tanındı, sonra Bolonya'ya dönüp kentin en ünlü ressamı oldu. Gökyüzüne bakan azizleri ve kusursuz yüzleriyle 17. ve 18. yüzyılda Raffaello kadar hayranlık gördü; geç döneminde paleti gümüşi ve soluk tonlara döndü.",
-  "taninma": "Porselen gibi pürüzsüz, soluk ten; yukarıya, göğe dönük iri, nemli gözler; heykel gibi zarif, dengeli pozlar ve kumaşlarda yumuşak, temiz kıvrımlar. Gölgeler hafiftir, renkler açık ve soğuktur (geç döneminde neredeyse gümüş-gri). Caravaggio'nun karanlığından ve kaba tiplerinden tam olarak ayrılır; Guercino'ya göre daha temiz, daha soğuk ve daha az gölgelidir; Carracci'den daha idealize ve 'tatlı'dır.",
+  "anlatim": "Guido Reni resim eğitimini Bolonya’da Carracci ailesinin akademisinde aldı. 1600’lerin başında Roma’da kısa bir süre Caravaggio’nun ışık-gölgesini denedi, ama asıl ününü Annibale Carracci’nin klasisizmini daha da zarif ve idealize bir güzelliğe taşıyarak kazandı. Roma’daki Aurora tavan freskiyle tanındı, sonra Bolonya’ya dönüp kentin en ünlü ressamı oldu. Gökyüzüne bakan azizleri ve kusursuz yüzleriyle 17. ve 18. yüzyılda Raffaello kadar hayranlık gördü. Geç döneminde paleti gümüşi ve soluk tonlara döndü.",
+  "taninma": "Baş hafifçe geriye yatar, gözler yukarı çevrilir. Yüzün yumuşak geçişlerle modellenmesi, acı içindeki figürlerde bile ifadeyi ölçülü tutar.",
   "onemli_eserler": [
    {
     "baslik": "Crucifixion of Saint Peter",
@@ -2516,8 +2516,8 @@
   "dogum": 1591,
   "olum": 1666,
   "ad_arama": "Guercino",
-  "anlatim": "Guercino (asıl adı Giovanni Francesco Barbieri), Bolonya yakınlarındaki Cento'da doğmuş İtalyan ressamdır; lakabı 'şaşı' anlamına gelir. Büyük ölçüde kendi kendini yetiştirdi; Ludovico Carracci'nin resimlerinden etkilendi. Bolonyalı Papa XV. Gregorius döneminde Roma'da çalıştı ve Casino Ludovisi'deki Aurora tavanını yaptı. 1642'de Guido Reni ölünce Bolonya'ya taşınıp kentin önde gelen ressamı oldu. Erken dönemindeki güçlü, lekeli ışık-gölgeden zamanla Reni'ye yakın, açık ve sakin bir üsluba geçti.",
-  "taninma": "Erken dönemde: büyük, düzensiz gölge lekeleri, parça parça aydınlanan figürler, sıcak kahverengi-mavi tonlar ve canlı, hareketli bir fırça. Geç dönemde: Reni'ye benzer açık ve sakin kompozisyonlar ama daha yumuşak, daha sıcak ve daha 'etli' figürler. Caravaggio'nun keskin, tek yönlü ışığına karşılık Guercino'nun ışığı titrek ve dağınıktır; Reni'nin soğuk mükemmelliğinden daha insani ve sıcaktır.",
+  "anlatim": "Giovanni Francesco Barbieri, Bolonya yakınlarındaki Cento’da doğdu. Onu bugün “şaşı” anlamına gelen Guercino lakabıyla tanıyoruz. Büyük ölçüde kendi kendini yetiştirdi. Ludovico Carracci’nin resimlerinden etkilendi. Bolonyalı Papa XV. Gregorius döneminde Roma’da çalıştı ve Casino Ludovisi’deki Aurora tavanını yaptı. 1642’de Guido Reni ölünce Bolonya’ya taşınıp kentin önde gelen ressamı oldu. Erken dönemindeki güçlü, lekeli ışık-gölgeden zamanla Reni’ye yakın, açık ve sakin bir üsluba geçti.",
+  "taninma": "Erken resimlerinde gölge bir anda açılarak bir omzu ya da yüzü aydınlatır. Geç döneminde aynı sahneler daha açık renkli ve düzenlidir.",
   "onemli_eserler": [
    {
     "baslik": "Et in Arcadia ego",
@@ -2643,8 +2643,8 @@
   "dogum": 1593,
   "olum": 1652,
   "ad_arama": "Georges de La Tour",
-  "anlatim": "Georges de La Tour, o dönemde bağımsız bir dükalık olan Lorraine bölgesinde, özellikle Lunéville'de çalışmış bir Fransız ressamdır. Ölümünden sonra uzun süre unutulmuş, 20. yüzyılın başında yeniden keşfedilmiştir. Mum ışığıyla aydınlanan sessiz, içe dönük gece sahneleriyle tanınır; bunlar arasında tövbekâr Magdalena ve Kutsal Aile konuları öne çıkar. Ayrıca kart oyunu ve falcı sahneleri gibi gündüz ışığında geçen tür resimleri de yapmıştır. Kursta işlenen Caravaggio'nun güçlü ışık-gölge karşıtlığından (tenebrizm) etkilenmiştir, ancak onun şiddetli dramı yerine sakin ve meditatif bir hava kurar.",
-  "taninma": "Tek bir mum ya da kandilin aydınlattığı, çoğu kez alevi elle örtülmüş ya da görünür; figürler sadeleştirilmiş, pürüzsüz, neredeyse geometrik hacimlerdir ve karanlık arka plan neredeyse boştur. Caravaggio'nun yandan gelen sert ışığından ve hareketli figürlerinden, Gerrit van Honthorst'un daha neşeli ve kalabalık mum ışığı sahnelerinden bu durgunluk ve sadelikle ayrılır.",
+  "anlatim": "Georges de La Tour, Lorraine’in bağımsız bir dükalık olduğu yıllarda özellikle Lunéville’de çalıştı. Ölümünden sonra uzun süre unutulmuş, 20. yüzyılın başında yeniden keşfedilmiştir. Mum ışığıyla aydınlanan sessiz, içe dönük gece sahneleriyle tanınır. Bunlar arasında tövbekâr Magdalena ve Kutsal Aile konuları öne çıkar. Ayrıca kart oyunu ve falcı sahneleri gibi gündüz ışığında geçen tür resimleri de yaptı. Caravaggio’nun resimleriyle özdeşleşen sert aydınlık ve karanlık karşıtlığını, yani tenebrizmi, La Tour çoğu kez sessiz bir bekleyişi anlatmak için kullandı.",
+  "taninma": "Mum alevini örten bir elin parmakları kızarır. Honthorst’un hareketli sofralarına karşılık La Tour’un gece resimlerinde birkaç kişi sessizce aynı işe odaklanır.",
   "onemli_eserler": [
    {
     "baslik": "The Cheat with the Ace of Diamonds",
@@ -2688,8 +2688,8 @@
   "dogum": 1582,
   "olum": 1622,
   "ad_arama": "Bartolomeo Manfredi",
-  "anlatim": "Bartolomeo Manfredi, Mantova yakınlarında doğup Roma'da çalışmış İtalyan ressamdır. Caravaggio'nun ölümünden sonra onun üslubunu en çok yayan sanatçı oldu: Caravaggio'nun kart oyunu, falcı ve meyhane gibi gündelik konularını, karanlık fon ve sert yan ışıkla yarım boy figürlerin kalabalık masa çevresinde toplandığı sahnelere dönüştürdü. Roma'ya gelen Fransız ve Hollandalı genç ressamlar bu formülü ondan öğrendi; Alman ressam ve yazar Joachim von Sandrart buna 'Manfredi yöntemi' (Manfrediana methodus) adını verdi. Kursta işlenen Caravaggio ile Utrecht ekolü arasındaki köprü olarak düşünülebilir.",
-  "taninma": "Karanlık bir odada masa çevresinde toplanmış, yarım boy görülen asker, kumarbaz ve müzisyenler; tek kaynaktan gelen sert yan ışık ve kırmızı, kahverengi ağırlıklı palet. Caravaggio'ya çok yakındır ama figürleri daha kalabalık ve kompozisyonu daha düz, sahne gibi dizilmiştir; Caravaggio'daki psikolojik gerilim ve keskin anlatı ondan yumuşamıştır. Utrecht ressamlarından (Honthorst, ter Brugghen) daha İtalyan, daha koyu ve sıcak tonludur.",
+  "anlatim": "Mantova yakınlarında doğan Bartolomeo Manfredi, ressam olarak Roma’da çalıştı. Caravaggio’nun ölümünden sonra onun üslubunu en çok yayan sanatçı oldu: Caravaggio’nun kart oyunu, falcı ve meyhane gibi gündelik konularını, karanlık fon ve sert yan ışıkla yarım boy figürlerin kalabalık masa çevresinde toplandığı sahnelere dönüştürdü. Roma’ya gelen Fransız ve Hollandalı genç ressamlar bu formülü ondan öğrendi. Alman ressam ve yazar Joachim von Sandrart buna “Manfredi yöntemi” (Manfrediana methodus) adını verdi. Roma’daki bu sahneler, Caravaggio’nun ışık anlayışının Utrechtli ressamlar arasında yayılmasında etkili oldu.",
+  "taninma": "Masa neredeyse resmin ön kenarına dayanır. Yarım boy figürler arasındaki bakışlar ve gizli el hareketleri kumar ya da fal sahnesinin ipucunu verir.",
   "onemli_eserler": [
    {
     "baslik": "Cupid Chastised",
@@ -2723,8 +2723,8 @@
   "dogum": 1588,
   "olum": 1629,
   "ad_arama": "Hendrick ter Brugghen",
-  "anlatim": "Hendrick ter Brugghen, Utrecht'te Abraham Bloemaert'in yanında yetişmiş Hollandalı ressamdır. Yaklaşık on yıl İtalya'da kaldı ve 1614 civarında Utrecht'e döndüğünde Caravaggio'nun yolunu Kuzey'e taşıyan 'Utrecht Caravaggistleri'nin ilki oldu. Dinsel sahnelerin yanında yarım boy flütçü, gaydacı ve şarkıcı figürleriyle tanınır. Kursta işlenen Caravaggio'dan aldığı gerçekçiliği ve ışık-gölgeyi, Hollanda resmine özgü serin ve açık bir ışıkla birleştirdi. Genç yaşta öldü ve uzun süre unutuldu; 20. yüzyılda yeniden değer kazandı.",
-  "taninma": "Gümüşi, serin ve açık bir ışık; soluk mavi, krem, gri tonlar ve neredeyse porselen gibi pürüzsüz ten. Figürler sıradan, hatta kaba yüzlüdür; yarım boy müzisyenler sık görülür. Caravaggio'nun ve Manfredi'nin koyu, sıcak fonlarından bu aydınlık serinlikle ayrılır; Honthorst'un mum ışıklı, gülen figürlerine karşılık ter Brugghen'de gün ışığı ve durgun, ciddi bir hava vardır.",
+  "anlatim": "Hendrick ter Brugghen, Utrecht’te Abraham Bloemaert’in yanında resim öğrendi. Yaklaşık on yıl İtalya’da kaldı ve 1614 civarında Utrecht’e döndüğünde Caravaggio’nun yolunu Kuzey’e taşıyan ’Utrecht Caravaggistleri’nin ilki oldu. Dinsel sahnelerin yanında yarım boy flütçü, gaydacı ve şarkıcı figürleriyle tanınır. Caravaggio’da gördüğü gerçekçi yüzleri ve keskin gölgeleri daha serin bir ışık altında resmetti. Genç yaşta öldü. Resimlerine duyulan ilgi ancak 20. yüzyılda yeniden canlandı.",
+  "taninma": "Bir müzisyenin yanağına, parmaklarına ve çizgili koluna düşen serin ışığı izleyin. Açık renkli zeminde kumaşın pembesiyle tenin grisi yan yana belirir.",
   "onemli_eserler": [
    {
     "baslik": "The Calling of Saint Matthew",
@@ -2758,8 +2758,8 @@
   "dogum": 1592,
   "olum": 1656,
   "ad_arama": "Gerrit van Honthorst",
-  "anlatim": "Gerrit van Honthorst, Utrecht'te Abraham Bloemaert'in öğrencisi olmuş Hollandalı ressamdır. 1610'larda Roma'da çalıştı ve mum ya da kandil ışığında geçen gece sahneleri yüzünden İtalyanlar ona 'Gherardo delle Notti' (Gecelerin Gerard'ı) dediler. 1620'de Utrecht'e döndü ve Caravaggio'dan aldığı ışık-gölgeyi neşeli kemancılar, içki içenler ve şarkı söyleyen gençlerle yaygınlaştırdı. Sonraki yıllarda Lahey sarayının ve İngiliz kralı I. Charles'ın ressamı olarak daha açık renkli portre ve saray resimlerine yöneldi.",
-  "taninma": "Saklı bir mum ya da kandilin aydınlattığı yüzler: ışık kaynağı çoğu kez bir el ya da figürle örtülür ve yüzler alttan turuncu bir parıltıyla aydınlanır. Utrecht dönemi tür resimlerinde gülen, seyirciye dönüp bakan kemancılar ve içki içenler vardır. La Tour'un sessiz, geometrik mum ışığı sahnelerine karşılık Honthorst daha kalabalık, hareketli ve neşelidir; ter Brugghen'in serin gün ışığından da sıcak gece ışığıyla ayrılır.",
+  "anlatim": "Gerrit van Honthorst’un Utrecht’teki hocası Abraham Bloemaert’ti. 1610’larda Roma’da çalıştı ve mum ya da kandil ışığında geçen gece sahneleri yüzünden İtalyanlar ona “Gherardo delle Notti” (Gecelerin Gerard’ı) dediler. 1620’de Utrecht’e döndü ve Caravaggio’dan aldığı ışık-gölgeyi neşeli kemancılar, içki içenler ve şarkı söyleyen gençlerle yaygınlaştırdı. Sonraki yıllarda Lahey sarayının ve İngiliz kralı I. Charles’ın ressamı olarak daha açık renkli portre ve saray resimlerine yöneldi.",
+  "taninma": "Mumun çevresinde birden fazla yüz aydınlanır. Dişler, bardak kenarları ve çalgılar ışığı küçük parıltılarla geri verir. La Tour’da aynı ışık daha durağan bir sahne kurar.",
   "onemli_eserler": [
    {
     "baslik": "Christ before the High Priest",
@@ -2797,8 +2797,8 @@
   "dogum": 1595,
   "olum": 1624,
   "ad_arama": "Dirck van Baburen",
-  "anlatim": "Dirck van Baburen, Utrecht'te yetişmiş ve 1610'ların ortasından 1620 civarına kadar Roma'da çalışmış Hollandalı ressamdır. Roma'da San Pietro in Montorio kilisesi için Caravaggio'yu doğrudan anımsatan bir 'İsa'nın Gömülüşü' yaptı. Utrecht'e döndükten sonra Honthorst ve ter Brugghen ile birlikte Utrecht Caravaggistlerinin üçlüsünü oluşturdu, ama genç yaşta öldü. Çalgı çalan gençleri ve 'Muhabbetçi Kadın' tablosuyla tanınır; bu tablo kursta işlenen Vermeer'in iki resminde duvarda asılı resim olarak görünür, çünkü Vermeer'in kayınvalidesine aitti.",
-  "taninma": "İri, yakından görülen yarım boy figürler resim yüzeyine adeta sıkıştırılmıştır; geniş, düz renk alanları, kalın konturlar ve kaba, gündelik tipler. Işık Caravaggio'daki gibi yandan gelir ama gölgeler daha yumuşaktır. Ter Brugghen'in incelikli serinliğine ve Honthorst'un mum ışığına karşılık Baburen daha iri, daha sert ve 'gürültülü'dür.",
+  "anlatim": "Utrecht’te yetişen Dirck van Baburen, 1610’ların ortalarından yaklaşık 1620’ye kadar Roma’da çalıştı. Roma’da San Pietro in Montorio kilisesi için Caravaggio’yu doğrudan anımsatan bir “İsa’nın Gömülüşü” yaptı. Utrecht’e döndükten sonra Honthorst ve ter Brugghen ile birlikte Utrecht Caravaggistlerinin üçlüsünü oluşturdu, ama genç yaşta öldü. Çalgı çalan gençleri ve “Muhabbetçi Kadın” tablosuyla tanınır. Bu tablo Vermeer’in iki resminde duvarda asılı resim olarak görünür, çünkü Vermeer’in kayınvalidesine aitti.",
+  "taninma": "Öne uzanan bir dirsek ya da lavtanın gövdesi resmin kenarına dayanır. Geniş omuzlu figürler ve açıktan açığa yapılan pazarlık jestleri sahneyi izleyiciye yaklaştırır.",
   "onemli_eserler": [
    {
     "baslik": "The Entombment of Christ",
@@ -2836,8 +2836,8 @@
   "dogum": 1591,
   "olum": 1632,
   "ad_arama": "Valentin de Boulogne",
-  "anlatim": "Valentin de Boulogne, Paris yakınlarındaki Coulommiers'de doğmuş, bütün kariyerini Roma'da geçirmiş Fransız ressamdır. Caravaggio'nun en sadık ve en güçlü takipçilerinden sayılır: kalabalık meyhane, konser, kumar ve falcı sahnelerini Manfredi'den öğrendiği düzenle ama daha derin bir duyguyla resmetti. Barberini ailesinin desteğiyle Aziz Petrus Bazilikası için bir sunak resmi siparişi aldı. Kursta işlenen Caravaggio'nun etkisinin bir kuşak sonra hâlâ ne kadar canlı olduğunu gösterir.",
-  "taninma": "Karanlık fonda, masa çevresinde toplanmış müzisyen, asker ve kumarbazlar; ama hiçbiri gülmez: yüzlerde dalgın, melankolik bir sessizlik vardır. Kırmızı ve kahverengi ağırlıklı, zengin ve koyu bir palet; masanın önünde çoğu kez antik bir kabartma ya da mermer blok görülür. Manfredi'ye benzer ama daha incelikli ve duygulu; Honthorst'un neşeli figürlerinin tam tersidir.",
+  "anlatim": "Paris yakınlarındaki Coulommiers’de doğan Valentin de Boulogne’un bilinen resimlerinin büyük kısmı Roma yıllarına aittir. Caravaggio’nun en sadık ve en güçlü takipçilerinden sayılır: kalabalık meyhane, konser, kumar ve falcı sahnelerini Manfredi’den öğrendiği düzenle ama daha derin bir duyguyla resmetti. Barberini ailesinin desteğiyle Aziz Petrus Bazilikası için bir sunak resmi siparişi aldı. Caravaggio’dan bir kuşak sonra aynı sert ışık, Valentin’in resimlerinde gürültülü bir masada bile insanın nasıl yalnız kalabildiğini gösterir.",
+  "taninma": "Müzik çalan ya da oyun oynayan grubun içinde gözleri başka yere dalmış kişileri arayın. Sönük kırmızılar ve koyu zemin bu dalgınlığı belirginleştirir.",
   "onemli_eserler": [
    {
     "baslik": "Card Sharps",
@@ -2871,8 +2871,8 @@
   "dogum": 1591,
   "olum": 1652,
   "ad_arama": "Jusepe de Ribera",
-  "anlatim": "Jusepe de Ribera, Valensiya yakınlarındaki Xàtiva'da doğmuş İspanyol ressamdır; genç yaşta İtalya'ya gitti ve 1616'dan ölümüne kadar o dönemde İspanyol yönetimindeki Napoli'de çalıştı. İtalyanlar ona 'Lo Spagnoletto' (Küçük İspanyol) dediler. Kursta işlenen Caravaggio'nun sert ışık-gölgesini yaşlı, kırışık bedenlere ve şehitlik sahnelerine uyguladı; geç döneminde paleti açıldı ve renkleri aydınlandı. Napoli üzerinden İspanyol resmine de güçlü bir etki yaptı.",
-  "taninma": "Karanlıktan çıkan, kırışık derili, kemikli yaşlı adamlar: azizler, filozoflar, dilenciler. Ten, yaşlılığın her izi görünecek kadar dokulu ve kalın boyalıdır; şehitlik sahnelerinde acı açıkça gösterilir. Caravaggio'nun genç, pürüzsüz figürlerinden bu yaşlı ve yıpranmış bedenlerle ayrılır; Zurbarán'ın sakin, heykel gibi keşişlerine karşılık Ribera daha dramatik ve dokunsal, daha 'etli'dir.",
+  "anlatim": "İspanya’nın Xàtiva kentinde doğan Jusepe de Ribera genç yaşta İtalya’ya gitti. 1616’dan ölümüne kadar İspanyol yönetimindeki Napoli’de çalıştı. İtalyanlar ona “Lo Spagnoletto” (Küçük İspanyol) dediler. Caravaggio’nun keskin ışığını özellikle yaşlı bedenleri ve şehitlik sahnelerini resmederken kullandı. Son yıllarında renkleri açıldı. Napoli’de yaptığı tablolar İspanya’daki ressamları da etkiledi.",
+  "taninma": "Işığın yaşlı bir elin üstünde bıraktığı izlere bakın. Deri kıvrımları, tırnaklar ve çıkıntılı eklemler kalın boya dokusuyla hissedilir.",
   "onemli_eserler": [
    {
     "baslik": "Magdalena Ventura with Her Husband (The Bearded Woman)",
@@ -3022,8 +3022,8 @@
   "dogum": 1598,
   "olum": 1664,
   "ad_arama": "Francisco de Zurbarán",
-  "anlatim": "Francisco de Zurbarán, 17. yüzyılda yaşamış İspanyol Barok ressamıdır ve çalışma hayatının büyük bölümünü Sevilla'da geçirmiştir. Özellikle manastırlar ve dini tarikatlar için keşişleri, azizleri ve dini sahneleri resmetmiştir. Güçlü ışık-gölge karşıtlığı (tenebrizm) nedeniyle zaman zaman 'İspanyol Caravaggio' olarak anılır; az sayıda ama çok etkileyici natürmortları da vardır. Kursta işlenen Velázquez ile aynı kuşaktan ve aynı Sevilla çevresinden olduğu için onunla karşılaştırarak çalışmak faydalıdır. Hayatının sonunda Madrid'e taşınmış ve orada ölmüştür.",
-  "taninma": "Koyu, düz bir arka plan önünde tek başına duran, heykel gibi sessiz figürler ya da nesneler; özellikle keşişlerin ağır beyaz cüppelerindeki kalın, keskin kıvrımlar. Velázquez'in daha serbest fırça darbelerinden ve havalı mekânından, Ribera'nın kaba ve şiddetli şehitlik sahnelerinden ve Murillo'nun yumuşak, tatlı ve buğulu figürlerinden bu sertlik ve dinginlikle ayrılır.",
+  "anlatim": "Francisco de Zurbarán, 17. yüzyıldaki çalışma hayatının büyük bölümünü Sevilla’da geçirdi. Özellikle manastırlar ve dini tarikatlar için keşişleri, azizleri ve dini sahneleri resmetti. Güçlü ışık-gölge karşıtlığı (tenebrizm) nedeniyle zaman zaman “İspanyol Caravaggio” olarak anılır. Az sayıda ama çok etkileyici natürmortları da vardır. Aynı kuşaktan Velázquez de resme Sevilla’da başladı. Zurbarán ömrünün son yıllarını Madrid’de geçirdi.",
+  "taninma": "Beyaz keşiş cübbesinin geniş kıvrımları sert gölgelerle ayrılır. Tek bir kap ya da kumaş bile karanlık zeminde heykel kadar belirgin durur.",
   "onemli_eserler": [
    {
     "baslik": "Saint Serapion",
@@ -3109,8 +3109,8 @@
   "dogum": 1599,
   "olum": 1641,
   "ad_arama": "Anthony van Dyck",
-  "anlatim": "Anthony van Dyck, Antwerpen doğumlu Flaman Barok ressamıdır ve gençliğinde Rubens'in atölyesinde onun en yetenekli yardımcısı olmuştur. Birkaç yıl İtalya'da, özellikle Cenova'da aristokratların portrelerini yapmış, sonra İngiltere'ye geçerek Kral I. Charles'ın saray ressamı olmuştur. Kral ve ailesi için yaptığı zarif, rahat ama görkemli portreler, İngiliz portre geleneğini yüzyıllarca etkilemiştir. Dini ve mitolojik resimler de yapmış olsa da asıl portrelerle tanınır. Kursta işlenen Rubens ile karşılaştırınca, ustasının dolgun ve hareketli figürlerine karşı daha ince, soylu ve sakin bir zarafet görülür. 1641'de Londra'da genç yaşta ölmüştür.",
-  "taninma": "Uzun boylu, ince, kendinden emin aristokrat figürler, zarif uzun parmaklı eller, parlak ipek ve dantel kumaşlar, arka planda sütun, perde ya da açık gökyüzü ipucudur. Rubens'in kalabalık, kaslı ve hareketli sahnelerinden ve Jordaens'in kaba, köylü havasındaki figürlerinden daha ince, soğukkanlı ve soylu durur.",
+  "anlatim": "Anvers’te doğan Anthony van Dyck, daha genç yaşta Rubens’in atölyesinde önemli görevler üstlendi. Birkaç yıl İtalya’da, özellikle Cenova’da aristokratların portrelerini yapmış, sonra İngiltere’ye geçerek Kral I. Charles’ın saray ressamı oldu. Kral ve ailesi için yaptığı zarif, rahat ama görkemli portreler, İngiliz portre geleneğini yüzyıllarca etkiledi. Dini ve mitolojik resimler de yapmış olsa da asıl portrelerle tanınır. Rubens’in hareketli, dolgun figürleri Van Dyck’ın portrelerinde yerlerini daha ince, ağırbaşlı modellere bıraktı. Van Dyck 1641’de Londra’da öldüğünde henüz 42 yaşındaydı.",
+  "taninma": "Modelin ince parmaklarından omuz çizgisine ilerleyin. Rahatça yana dönmüş beden, uzun siluet ve dökümlü kumaş saray portrelerine özgü bir zarafet verir.",
   "onemli_eserler": [
    {
     "baslik": "Charles I at the Hunt",
@@ -3215,8 +3215,8 @@
   "dogum": 1582,
   "olum": 1666,
   "ad_arama": "Frans Hals",
-  "anlatim": "Frans Hals, Antwerpen'de doğmuş, ailesiyle küçük yaşta Haarlem'e taşınmış ve tüm hayatını orada geçirmiş bir Hollanda Altın Çağı portre ressamıdır. Hızlı, gevşek ve görünür fırça darbeleriyle yaptığı canlı portreleriyle tanınır. Haarlem'deki sivil muhafız birlikleri için yaptığı büyük grup portreleri, figürleri hareketli ve sohbet eder gibi göstermesiyle türünde yenilikçidir. Hayatının sonunda yaptığı huzurevi yöneticilerinin portreleri daha koyu ve ciddi bir havadadır. Kursta işlenen Rembrandt ile aynı çağda ve aynı ülkede çalışmıştır; Rembrandt'ın derin ışık-gölgesine karşı Hals anlık ifadeyi ve canlı bir fırça işçiliğini öne çıkarır.",
-  "taninma": "Gülümseyen ya da konuşur gibi yakalanmış yüzler, kumaşlarda ve dantellerde hızlı, zikzaklı, birbirinden ayrı duran fırça darbeleri ve genellikle sade, açık-zeytin tonlu arka plan tipiktir. Rembrandt'ın koyu, altın ışıklı ve kalın boyalı portrelerinden ve aynı Haarlem çevresinden Judith Leyster'in daha düzgün, daha az kaba fırça işçiliğinden bu çabuk, kendiliğinden görünüşle ayrılır.",
+  "anlatim": "Frans Hals’ın ailesi o küçükken Anvers’ten Haarlem’e taşındı. Hals, Hollanda’nın Altın Çağı boyunca tanınacağı portreleri burada yaptı. Hızlı, gevşek ve görünür fırça darbeleriyle yaptığı canlı portreleriyle tanınır. Haarlem’deki sivil muhafız birlikleri için yaptığı büyük grup portreleri, figürleri hareketli ve sohbet eder gibi göstermesiyle türünde yenilikçidir. Hayatının sonunda yaptığı huzurevi yöneticilerinin portreleri daha koyu ve ciddi bir havadadır. Çağdaşı Rembrandt bir yüzün ifadesini gölgeyi derinleştirerek kurabiliyordu. Hals aynı etkiyi bazen ağız kenarına sürdüğü birkaç hızlı fırça darbesiyle yakaladı.",
+  "taninma": "Uzaktan dantel gibi görünen beyazlar yakından birkaç hızlı fırça izine ayrılır. Yüzdeki gülümseme de çoğu zaman konuşmanın ortasında yakalanmış gibidir.",
   "onemli_eserler": [
    {
     "baslik": "The Laughing Cavalier",
@@ -3292,8 +3292,8 @@
   "dogum": 1626,
   "olum": 1679,
   "ad_arama": "Jan Steen",
-  "anlatim": "Jan Steen, 17. yüzyılda Hollanda Altın Çağı'nda Leiden, Lahey, Delft ve Haarlem gibi şehirlerde çalışmış bir ressamdır. En çok kalabalık ve dağınık ev, meyhane ve aile sahnelerini gösteren esprili tür (gündelik hayat) resimleriyle tanınır; Hollandaca'da dağınık ve gürültülü bir eve hâlâ 'Jan Steen evi' denir. Resimleri eğlenceli görünse de çoğu zaman sarhoşluk, tembellik ve savurganlık üzerine ahlaki bir mesaj taşır. Manzara ressamı Jan van Goyen'in kızıyla evlenmiş, bir dönem biracılık ve meyhanecilikle de uğraşmıştır. Kursta işlenen Vermeer ile aynı dönemin tür resmini yapar ama Vermeer'in sessiz, tek figürlü iç mekânlarının tam tersi bir gürültü ve kalabalık sunar.",
-  "taninma": "Çok figürlü, gürültülü ve komik sahneler: yere saçılmış eşyalar, sarhoş yetişkinler, yaramazlık yapan çocuklar ve hayvanlar; çoğu zaman kendisi de gülen bir figür olarak sahnede yer alır. Vermeer'in sakin, pencereden gelen ışıkla aydınlanan odalarından, Pieter de Hooch'un düzenli avlu ve oda görünümlerinden ve Adriaen van Ostade'nin daha kahverengi köylü meyhane sahnelerinden bu canlı, renkli kaosla ayrılır.",
+  "anlatim": "Jan Steen 17. yüzyıl boyunca Leiden, Lahey, Delft ve Haarlem arasında birkaç kez taşındı. En çok kalabalık ve dağınık ev, meyhane ve aile sahnelerini gösteren esprili tür (gündelik hayat) resimleriyle tanınır. Hollandaca’da dağınık ve gürültülü bir eve hâlâ “Jan Steen evi” denir. Resimleri eğlenceli görünse de çoğunlukla sarhoşluk, tembellik ve savurganlık üzerine ahlaki bir mesaj taşır. Manzara ressamı Jan van Goyen’in kızıyla evlenmiş, bir dönem biracılık ve meyhanecilikle de uğraşmıştır. Vermeer’in aynı yıllarda resmettiği sessiz odalarla Steen’in evlerini yan yana düşünün. Birinde mektup okuyan tek bir kadın, ötekinde bütün evi kaplayan bir aile vardır.",
+  "taninma": "Kalabalık bir evin zeminine bakın. Devrilen eşyalar, yiyeceklerle kaçan hayvanlar ve büyükleri taklit eden çocuklar olup bitenin ikinci bir öyküsünü anlatır.",
   "onemli_eserler": [
    {
     "baslik": "Woman at her Toilet",
@@ -3332,8 +3332,8 @@
   "dogum": 1629,
   "olum": 1682,
   "ad_arama": "Jacob van Ruisdael",
-  "anlatim": "Jacob van Ruisdael, Hollanda Altın Çağı'nın en önemli manzara ressamı sayılır; Haarlem'de doğmuş, sonra Amsterdam'a yerleşmiştir. Ressam Salomon van Ruysdael'in yeğenidir ve Meindert Hobbema onun öğrencisidir. Büyük bulutlu gökyüzleri, güçlü meşe ağaçları, şelaleler, yel değirmenleri ve Haarlem çevresinin düz ovaları onun başlıca konularıdır. Manzaralarında doğa çoğu zaman ağırbaşlı, hatta hüzünlü bir havaya sahiptir; Yahudi Mezarlığı gibi eserlerde yıkıntılar ve ölü ağaçlar geçicilik fikrini çağrıştırır. Kursta işlenen Vermeer ile aynı dönemdendir; Vermeer'in Delft Manzarası ile karşılaştırınca, Ruisdael'in gökyüzünü ve doğanın dramını öne çıkardığı görülür.",
-  "taninma": "Alçak ufuk çizgisi, resmin büyük kısmını kaplayan hareketli gri-beyaz bulutlar, koyu yeşil-kahverengi ağır ağaçlar, şelaleler ve ışık lekeleriyle aydınlanan ovalar ipucudur. Hobbema daha aydınlık, ağaçlı yol ve köy sahneleri yapar; amcası Salomon van Ruysdael daha sakin, tek renge yakın nehir manzaraları; Aelbert Cuyp ise sıcak altın ışıklı inekli sahneler çizer.",
+  "anlatim": "Jacob van Ruisdael, Haarlem’de doğdu ve daha sonra Amsterdam’a yerleşti. Hollanda manzaralarında havanın değişmesini resmin ana olayı haline getirdi. Ressam Salomon van Ruysdael’in yeğenidir ve Meindert Hobbema onun öğrencisidir. Büyük bulutlu gökyüzleri, güçlü meşe ağaçları, şelaleler, yel değirmenleri ve Haarlem çevresinin düz ovaları onun başlıca konularıdır. Manzaralarında doğa çoğunlukla ağırbaşlı, hatta hüzünlü bir havaya sahiptir. Yahudi Mezarlığı gibi eserlerde yıkıntılar ve ölü ağaçlar geçicilik fikrini çağrıştırır. Çağdaşı Vermeer’in Delft Manzarası’nda göz, suyun ötesindeki kente yönelir. Ruisdael’de bulutların hareketi ve gölgelerin karada açtığı koyu alanlar başlı başına bir olaydır.",
+  "taninma": "Bulutların arasından geçen ışık uzakta yalnızca bir tarla şeridini aydınlatabilir. Önde koyu ağaçlar ve kırık dallar, gökyüzünün genişliğini daha da belirginleştirir.",
   "onemli_eserler": [
    {
     "baslik": "View of Haarlem with Bleaching Fields",
@@ -3520,8 +3520,8 @@
   "dogum": 1600,
   "olum": 1682,
   "ad_arama": "Claude Lorrain",
-  "anlatim": "Claude Lorrain (asıl adı Claude Gellée), Lorraine bölgesinde doğmuş ama hayatının neredeyse tamamını Roma'da geçirmiş bir Fransız manzara ressamıdır. Antik yapılar, limanlar ve Roma çevresinin kırları arasında geçen, altın ışıklı ideal manzaralarıyla tanınır. Resimlerinde mitolojik ya da İncil'den sahneler bulunur, ama asıl konu ışık ve manzaradır. Eserlerinin taklit edilmesini önlemek için resimlerinin çizimlerini Liber Veritatis adlı bir defterde toplamıştır. Kursun Fransız Barok konusu açısından, Roma'da çalışan diğer büyük Fransız ressam Nicolas Poussin ile birlikte Fransız Klasisizminin temsilcisidir; Poussin figürlere ve düzenli kompozisyona, Claude ise atmosfere ve ışığa ağırlık verir.",
-  "taninma": "Ufukta alçakta duran güneşin doğrudan izleyiciye baktığı altın-sarı ışık, kenarlarda çerçeve gibi duran büyük ağaçlar ya da klasik binalar, uzaklara doğru katman katman açılan manzara ve küçük figürler tipiktir. Poussin'in büyük, heykel gibi figürlerle dolu, daha sert renkli sahnelerinden; sonradan onu taklit eden Turner gibi ressamlardan ise daha düzenli ve sakin yüzeyiyle ayrılır.",
+  "anlatim": "Claude Gellée, adını aldığı Lorraine bölgesinde doğdu. Claude Lorrain olarak tanınmasını sağlayan manzaraların büyük bölümünü Roma’da yaptı. Antik yapılar, limanlar ve Roma çevresinin kırları arasında geçen, altın ışıklı ideal manzaralarıyla tanınır. Resimlerinde mitolojik ya da İncil’den sahneler bulunur, ama asıl konu ışık ve manzaradır. Eserlerinin taklit edilmesini önlemek için resimlerinin çizimlerini Liber Veritatis adlı bir defterde toplamıştır. Roma’da çalışan iki Fransız ressam, Poussin ve Claude, klasik manzarayı farklı yollarla kurdu. Poussin figürlerin yerleşimine, Claude ise ışığın uzaklıkla birlikte değişmesine ağırlık verdi.",
+  "taninma": "İki yandaki ağaçlar ya da liman yapıları ortada aydınlık bir geçit bırakır. Bakış küçük figürlerden suya, oradan alçaktaki güneşe gider.",
   "onemli_eserler": [
    {
     "baslik": "Seaport with the Embarkation of the Queen of Sheba",
@@ -3664,8 +3664,8 @@
   "dogum": 1615,
   "olum": 1673,
   "ad_arama": "Salvator Rosa",
-  "anlatim": "Salvator Rosa, Napoli'de doğmuş, Roma ve Floransa'da çalışmış İtalyan ressam, şair ve hicivcidir. Döneminin kurallarına uymayan, asi bir sanatçı imajı vardı. Ünü özellikle vahşi doğa manzaralarından gelir: sarp kayalıklar, kırık ağaçlar, fırtınalı gökler ve aralarında dolaşan haydutlar, askerler, münzeviler. Cadılık sahneleri ve filozof figürleri de resmetti. 18. yüzyıl İngiliz gezginleri ve Romantikler onu çok sevdi; Claude Lorrain'in dingin manzarasının tam karşıtı sayıldı.",
-  "taninma": "Sarp, karanlık kayalıklar, yıldırım çarpmış ya da kırılmış ağaç gövdeleri, kurşuni bulutlu gök; içinde küçük, hareketli haydut ya da asker figürleri. Kahverengi, kurşuni ve zeytin yeşili ağırlıklı bir palet ve kaba, hızlı fırça. Claude Lorrain'in altın ışıklı, sakin ideal manzarasından bu tehditkâr havayla ayrılır; Magnasco'ya benzeyen küçük figürleri vardır ama Rosa'da asıl kahraman manzaradır.",
+  "anlatim": "Napolili Salvator Rosa, Roma ve Floransa’da hem resim yaptı hem de hicivler yazdı. Döneminin kurallarına uymayan, asi bir sanatçı imajı vardı. Ünü özellikle vahşi doğa manzaralarından gelir: sarp kayalıklar, kırık ağaçlar, fırtınalı gökler ve aralarında dolaşan haydutlar, askerler, münzeviler. Cadılık sahneleri ve filozof figürleri de resmetti. 18. yüzyıl İngiliz gezginleri ve Romantikler onu çok sevdi. Claude Lorrain’in dingin manzarasının tam karşıtı sayıldı.",
+  "taninma": "Kırılmış ağaçlar ve sarp kayalar arasında insanlar küçük kalır. Claude Lorrain’in açık ufkuna karşılık Rosa’da yol çoğu kez kayaların ardında kaybolur.",
   "onemli_eserler": [
    {
     "baslik": "Witches at their Incantations",
@@ -3698,8 +3698,8 @@
   "dogum": 1613,
   "olum": 1699,
   "ad_arama": "Mattia Preti",
-  "anlatim": "Mattia Preti, Calabria'daki Taverna'da doğmuş, 'Cavalier Calabrese' (Calabrialı Şövalye) lakaplı İtalyan ressamdır. Roma'da Caravaggio'nun ve takipçilerinin ışık-gölgesini, Venedik resminin zengin rengi ve büyük kalabalık kompozisyonlarıyla birleştirdi. 1656 veba salgınından sonra Napoli'de çalıştı. Malta Şövalyeleri tarikatına katıldı ve ömrünün son kırk yılını Malta'da geçirdi; Valletta'daki St. John Ko-Katedrali'nin tonozunu Vaftizci Yahya'nın hayatıyla süsledi.",
-  "taninma": "Caravaggio'dan gelen koyu fon ve sert ışık, ama çok daha büyük ve kalabalık sahnelerde; geniş jestler, aşağıdan bakılan anıtsal figürler ve Veronese'yi hatırlatan sıcak, zengin renkler. Caravaggio takipçilerinin dar, yakın planlı sahnelerinden bu genişlik ve teatrallikle ayrılır; Luca Giordano'dan daha koyu, daha ağır ve daha ciddidir.",
+  "anlatim": "Calabria’nın Taverna kasabasında doğan Mattia Preti, “Calabrialı Şövalye” anlamına gelen Cavalier Calabrese adıyla da tanındı. Roma’da Caravaggio’nun ve takipçilerinin ışık-gölgesini, Venedik resminin zengin rengi ve büyük kalabalık kompozisyonlarıyla birleştirdi. 1656 veba salgınından sonra Napoli’de çalıştı. Malta Şövalyeleri tarikatına katıldı ve ömrünün son kırk yılını Malta’da geçirdi; Valletta’daki St. John Ko-Katedrali’nin tonozunu Vaftizci Yahya’nın hayatıyla süsledi.",
+  "taninma": "Birbirini çapraz kesen kollar ve öne eğilen iri gövdeler ışıkla ortaya çıkar. Sahneye aşağıdan bakıyormuş hissi özellikle tavandaki figürlerde güçlenir.",
   "onemli_eserler": [
    {
     "baslik": "The Feast of Absalom",
@@ -3727,8 +3727,8 @@
   "dogum": 1634,
   "olum": 1705,
   "ad_arama": "Luca Giordano",
-  "anlatim": "Luca Giordano, Napoli'de doğmuş ve gençliğinde Ribera'nın etkisinde yetişmiş İtalyan ressamdır. İnanılmaz hızı yüzünden 'Luca fa presto' (Luca çabuk yapar) diye anıldı ve binlerce eser bıraktı. Ribera'nın koyu gerçekçiliğinden başladı, sonra Rubens, Veronese ve Pietro da Cortona'dan aldığı parlak renk ve akıcı hareketle aydınlık bir üsluba geçti. Floransa'da Palazzo Medici-Riccardi'nin galerisini, İspanya'da on yıl boyunca II. Carlos için El Escorial'in tavanlarını boyadı.",
-  "taninma": "Gökyüzüne açılan, bulutlar arasında dönen kalabalık figürler; parlak, sıcak ve akıcı renkler, hızlı ve hafif fırça. Kompozisyonlar dairesel ve hareketlidir, figürler çoğu kez yarı saydam bir ışık içinde erir. Erken dönem eserleri Ribera gibi koyu ve kaba olabilir. Mattia Preti'den daha aydınlık ve hafif, Solimena'dan daha akıcı ve az gölgelidir; Tiepolo'nun aydınlık tavanlarının habercisidir.",
+  "anlatim": "Napolili Luca Giordano’nun gençlik resimlerinde kentte çalışan Ribera’nın etkisi belirgindir. İnanılmaz hızı yüzünden “Luca fa presto” (Luca çabuk yapar) diye anıldı ve binlerce eser bıraktı. Ribera’nın koyu gerçekçiliğinden başladı, sonra Rubens, Veronese ve Pietro da Cortona’dan aldığı parlak renk ve akıcı hareketle aydınlık bir üsluba geçti. Floransa’da Palazzo Medici-Riccardi’nin galerisini, İspanya’da on yıl boyunca II. Carlos için El Escorial’in tavanlarını boyadı.",
+  "taninma": "Erken tablolarındaki koyu gölgeler zamanla açılır. Büyük fresklerde hızlı fırça vuruşları, birbirine eklenen figür kümeleri ve ışıklı bulutlar öne çıkar.",
   "onemli_eserler": [
    {
     "baslik": "The Fall of the Rebel Angels",
@@ -3761,8 +3761,8 @@
   "dogum": 1639,
   "olum": 1709,
   "ad_arama": "Giovanni Battista Gaulli",
-  "anlatim": "Giovanni Battista Gaulli, 'Baciccio' lakabıyla bilinen, Cenova'da doğup Roma'da çalışmış İtalyan ressamdır. Bernini'nin himayesine girdi ve onun heykel ile mimariyi resimle birleştiren anlayışını tavan resmine taşıdı. En ünlü eseri, Roma'daki Cizvit kilisesi Il Gesù'nün tonozunu kaplayan İsa Adının Zaferi'dir: figürler çerçeveden taşıp kilisenin içine dökülüyor gibi görünür. Aynı zamanda papaların ve Bernini'nin portrelerini yapan başarılı bir portre ressamıydı.",
-  "taninma": "Çerçevesinden taşan tavan resmi: bulutlar ve figürler resim alanının dışına, mimarinin üzerine dökülür; ortada parlak, altın bir ışık kaynağı, kenarlarda karanlığa düşen kalabalıklar. Altın ışık ile koyu gölge arasındaki sert geçiş ve aşağıdan bakılan, uçan figürler. Pozzo'nun mimari yanılsamasına karşılık Gaulli'de mimari değil, ışık ve figür kalabalığı ön plandadır.",
+  "anlatim": "Baciccio lakabıyla tanınan Giovanni Battista Gaulli, Cenova’dan Roma’ya giderek burada çalışmaya başladı. Bernini’nin himayesine girdi ve onun heykel ile mimariyi resimle birleştiren anlayışını tavan resmine taşıdı. En ünlü eseri, Roma’daki Cizvit kilisesi Il Gesù’nün tonozunu kaplayan İsa Adının Zaferi’dir: figürler çerçeveden taşıp kilisenin içine dökülüyor gibi görünür. Aynı zamanda papaların ve Bernini’nin portrelerini yapan başarılı bir portre ressamıydı.",
+  "taninma": "Tavandaki yaldızlı çerçevenin dışına düşen gölgeleri izleyin. Gaulli’nin figürleri, boyalı alanın sınırını aşıp gerçek sıvaların üzerine taşıyor gibi görünür.",
   "onemli_eserler": [
    {
     "baslik": "Triumph of the Name of Jesus",
@@ -3790,8 +3790,8 @@
   "dogum": 1642,
   "olum": 1709,
   "ad_arama": "Andrea Pozzo",
-  "anlatim": "Andrea Pozzo, Trento'da doğmuş, Cizvit tarikatına rahip olmayan bir kardeş olarak katılmış İtalyan ressam ve mimardır. Perspektifin ustasıydı: Roma'daki Sant'Ignazio kilisesinin düz tavanını, gökyüzüne yükselen mimariyle Aziz Ignatius'un Yüceltilişi'ne dönüştürdü ve yapılamamış kubbenin yerine tuval üzerine sahte bir kubbe boyadı. Perspektif üzerine yazdığı kitap Avrupa'da ders kitabı oldu. Son yıllarını Viyana'da geçirdi.",
-  "taninma": "Düz tavanda gökyüzüne doğru yükselen sütunlar, kemerler ve kornişler: mimari öyle kusursuz çizilmiştir ki tavan yok olmuş gibi görünür; ortada bulutlar arasında yükselen aziz ve figürler. Yanılsama ancak yerdeki belirli bir noktadan bakınca tam çalışır. Gaulli'nin ışık ve bulut ağırlıklı tavanına karşılık Pozzo'da asıl kahraman perspektifle çizilmiş mimaridir.",
+  "anlatim": "Trento doğumlu ressam ve mimar Andrea Pozzo, Cizvitlere rahiplik görevi üstlenmeden katıldı. Perspektifin ustasıydı: Roma’daki Sant’Ignazio kilisesinin düz tavanını, gökyüzüne yükselen mimariyle Aziz Ignatius’un Yüceltilişi’ne dönüştürdü ve yapılamamış kubbenin yerine tuval üzerine sahte bir kubbe boyadı. Perspektif üzerine yazdığı kitap Avrupa’da ders kitabı oldu. Son yıllarını Viyana’da geçirdi.",
+  "taninma": "Gerçek sütunların bittiği yeri arayın. Pozzo boyalı sütunları aynı doğrultuda sürdürür. Belirli bir noktadan bakınca düz tavanın yerinde yüksek bir kubbe görülebilir.",
   "onemli_eserler": [
    {
     "baslik": "False dome, Sant'Ignazio",
@@ -3817,8 +3817,8 @@
   "dogum": 1657,
   "olum": 1747,
   "ad_arama": "Francesco Solimena",
-  "anlatim": "Francesco Solimena, Napoli yakınlarında doğmuş, Luca Giordano'dan sonra Napoli'nin en önemli ressamı olmuş İtalyan ressamdır; 'Abate Ciccio' lakabıyla da bilinir. Mattia Preti'nin koyu ışık-gölgesini Giordano'nun büyük kalabalık kompozisyonlarıyla birleştirdi, ama onlardan daha sıkı, daha düzenli bir yapı kurdu. Napoli kiliselerine büyük freskler yaptı ve kalabalık atölyesinde 18. yüzyılın pek çok ressamını yetiştirdi.",
-  "taninma": "Çapraz çizgiler boyunca kurulmuş, merdivenlerde ve mimari basamaklarda sıralanan kalabalık figürler; koyu gölgelerle parlak, sert ışıklı alanların keskin karşıtlığı ve heykel gibi sıkı modellenmiş bedenler. Giordano'nun akıcı, aydınlık hafifliğine karşılık Solimena daha koyu, daha sert ve daha 'yapılı'dır; Preti'den daha düzenli ve akademiktir.",
+  "anlatim": "Napoli yakınlarında doğan Francesco Solimena, Luca Giordano’nun ardından kentin en çok sipariş alan ressamlarından biri oldu. Çevresinde Abate Ciccio diye de anılıyordu. Mattia Preti’nin koyu ışık-gölgesini Giordano’nun büyük kalabalık kompozisyonlarıyla birleştirdi, ama onlardan daha sıkı, daha düzenli bir yapı kurdu. Napoli kiliselerine büyük freskler yaptı ve kalabalık atölyesinde 18. yüzyılın pek çok ressamını yetiştirdi.",
+  "taninma": "Merdivenler ve sütunlar sahneyi bölümlere ayırır. Koyu gölgeler içinden çıkan açık renkli kumaşlar kalabalığı birkaç büyük grup halinde toplar.",
   "onemli_eserler": [
    {
     "baslik": "Expulsion of Heliodorus from the Temple",
@@ -3841,8 +3841,8 @@
   "dogum": 1665,
   "olum": 1747,
   "ad_arama": "Giuseppe Maria Crespi",
-  "anlatim": "Giuseppe Maria Crespi, Bolonya'da doğmuş, giyimi yüzünden 'Lo Spagnuolo' (İspanyol) diye anılan İtalyan ressamdır. Dinsel ve mitolojik konuların yanında, İtalya'da o güne kadar pek ciddiye alınmayan gündelik hayat sahnelerini büyük bir sıcaklıkla resmetti: çamaşırcılar, bulaşıkçılar, pire arayan bir kadın. Yedi Kutsal Sır dizisi, dinsel konuyu bile sade bir gündelik sahne gibi anlatır. Venedikli Piazzetta onun öğrencisiydi.",
-  "taninma": "Sıcak, kahverengi-altın bir karanlıktan çıkan sade insanlar ve gündelik işler; yumuşak, dağınık bir ışık, tozlu ve dokulu yüzeyler, hızlı ama yumuşak fırça. Kahramanlık değil sessiz, sıradan anlar vardır. Hollanda tür resmini hatırlatır ama ışık daha sıcak ve koyudur; Chardin'in sessiz ev içi sahnelerine yakındır, ama Crespi'de daha çok karanlık ve hareket vardır.",
+  "anlatim": "Bolonyalı Giuseppe Maria Crespi’ye giyim tarzı yüzünden “İspanyol” anlamına gelen Lo Spagnuolo lakabı takıldı. Dinsel ve mitolojik konuların yanında, İtalya’da o güne kadar pek ciddiye alınmayan gündelik hayat sahnelerini büyük bir sıcaklıkla resmetti: çamaşırcılar, bulaşıkçılar, pire arayan bir kadın. Yedi Kutsal Sır dizisi, dinsel konuyu bile sade bir gündelik sahne gibi anlatır. Venedikli Piazzetta onun öğrencisiydi.",
+  "taninma": "Kahverengi bir iç mekânda ışık bir yüze, gömleğe ya da yatağın kenarına takılır. Kutsal bir tören bile sıradan bir ev işi kadar yakından görülür.",
   "onemli_eserler": [
    {
     "baslik": "The Flea",
@@ -3875,8 +3875,8 @@
   "dogum": 1659,
   "olum": 1734,
   "ad_arama": "Sebastiano Ricci",
-  "anlatim": "Sebastiano Ricci, Belluno'da doğmuş Venedikli ressamdır. Viyana'dan Londra'ya Avrupa'nın pek çok sarayında çalıştı ve Venedik resminin 18. yüzyıldaki yükselişini başlattı. 16. yüzyılın Venedikli ustası Veronese'nin açık, parlak renklerini ve görkemli kalabalıklarını yeniden canlandırdı. Bu aydınlık üslup, Rokoko'nun Venedikli büyük ustası Tiepolo'ya giden yolu açtı.",
-  "taninma": "Veronese'yi hatırlatan açık, parlak ve gümüşi renkler: pembe, sarı, açık mavi; şık kostümlü, hareketli kalabalıklar ve mimari dekorlar, hafif ve akıcı fırça. Gölgeler azdır, genel hava neşeli ve aydınlıktır. Tiepolo'ya çok benzer ama ondan daha az havadar ve daha ağırdır; Piazzetta'nın koyu kahverengi gölgelerinin tam tersidir.",
+  "anlatim": "Venedik resminin 18. yüzyıldaki değişiminde payı olan Sebastiano Ricci, Belluno’da doğdu. Viyana’dan Londra’ya Avrupa’nın pek çok sarayında çalıştı ve Venedik resminin 18. yüzyıldaki yükselişini başlattı. 16. yüzyılın Venedikli ustası Veronese’nin açık, parlak renklerini ve görkemli kalabalıklarını yeniden canlandırdı. Bu aydınlık üslup, Rokoko’nun Venedikli büyük ustası Tiepolo’ya giden yolu açtı.",
+  "taninma": "Açık mavi, pembe ve sarı kumaşların ışıkta hızla renk değiştirmesine bakın. Figürler kıvrılan hareketlerle birbirine bağlanır.",
   "onemli_eserler": [
    {
     "baslik": "Resurrection of Christ (apse, Royal Hospital Chelsea)",
@@ -3904,8 +3904,8 @@
   "dogum": 1682,
   "olum": 1754,
   "ad_arama": "Giovanni Battista Piazzetta",
-  "anlatim": "Giovanni Battista Piazzetta, Venedik'te doğmuş ve Bolonya'da Giuseppe Maria Crespi'nin yanında yetişmiş İtalyan ressamdır. Ricci ve Tiepolo'nun aydınlık Venedik resmine karşılık, Caravaggio'dan gelen güçlü ışık-gölge geleneğini sürdürdü. Yavaş ve titiz çalışırdı; dinsel resimlerin yanında köylü kızlar ve gençlerin yarım boy 'tür' figürleriyle tanındı. 1750'de kurulan Venedik Akademisi'nin ilk yöneticisi oldu.",
-  "taninma": "Koyu kahverengi-kızıl gölgeler içinden çıkan, sert yandan aydınlanmış figürler; sınırlı, toprak tonlu bir palet (kahverengi, krem, kızıl, soluk mavi) ve kalın, heykelsi modelleme. Figürler çoğu kez aşağıdan bakılmış ve çapraz hareketlidir. Tiepolo ve Ricci'nin parlak, havadar renklerinden bu koyu ağırlıkla ayrılır; hocası Crespi'den daha anıtsal ve daha keskin ışıklıdır.",
+  "anlatim": "Venedikli Giovanni Battista Piazzetta, Bolonya’da Giuseppe Maria Crespi’nin yanında eğitim aldı. Ricci ve Tiepolo’nun aydınlık Venedik resmine karşılık, Caravaggio’dan gelen güçlü ışık-gölge geleneğini sürdürdü. Yavaş ve titiz çalışırdı. Dinsel resimlerin yanında köylü kızlar ve gençlerin yarım boy “tür” figürleriyle tanındı. 1750’de kurulan Venedik Akademisi’nin ilk yöneticisi oldu.",
+  "taninma": "Karanlıktan çıkan bir yüzü ya da çıplak omzu çevreleyen gölge geniş ve yoğundur. Aynı dönemin Venedikli ressamları Ricci ve Tiepolo’da bu kadar koyu alanlar daha az yer kaplar.",
   "onemli_eserler": [
    {
     "baslik": "The Glory of Saint Dominic",
@@ -3931,8 +3931,8 @@
   "dogum": 1667,
   "olum": 1749,
   "ad_arama": "Alessandro Magnasco",
-  "anlatim": "Alessandro Magnasco, Cenova'da doğmuş, uzun yıllar Milano'da ve bir dönem Floransa'da Medici sarayı için çalışmış geç Barok İtalyan ressamdır; 'Lissandrino' lakabıyla da anılır. Keşişler, çingeneler, askerler, sorgu ve hapishane sahneleri ile fırtınalı manzaralarıyla tanınır. Koyu fonları ve ışık-gölgesi Barok geleneğinden gelir, ama hızlı, titrek fırça darbeleri ve küçük, ürkek figürleri onu döneminin büyük kilise ressamlarından ayırır. Bu serbest fırça, 18. yüzyıl Venedik ressamlarını ve çok sonra bazı modern ressamları etkiledi.",
-  "taninma": "Kahverengi-gri karanlık bir ortamda küçük, uzun, iskelet gibi ince figürler; hızlı, titrek, alev gibi kıvrılan fırça darbeleri ve beyaz ışık vuruşları. Keşiş toplulukları, harabeler ve fırtınalı deniz kıyıları sık görülür. Salvator Rosa'nın vahşi manzaralarına yakındır ama Magnasco'da figürler daha çok ve daha titrektir; Giordano ve Solimena'nın büyük, anıtsal figürlerinin tam tersine figürler sahnede eriyip gider.",
+  "anlatim": "Lissandrino lakaplı Alessandro Magnasco Cenova’da doğdu. Uzun yıllar Milano’da, bir süre de Floransa’da Medici sarayı için çalıştı. Keşişler, çingeneler, askerler, sorgu ve hapishane sahneleri ile fırtınalı manzaralarıyla tanınır. Koyu fonları ve ışık-gölgesi Barok geleneğinden gelir, ama hızlı, titrek fırça darbeleri ve küçük, ürkek figürleri onu döneminin büyük kilise ressamlarından ayırır. Bu serbest fırça, 18. yüzyıl Venedik ressamlarını ve çok sonra bazı modern ressamları etkiledi.",
+  "taninma": "İnce, uzun figürlere yaklaşınca yüzlerin ve ellerin kesik fırça izlerinden oluştuğunu görürsünüz. Hareket, ağaç dallarından keşişlerin giysilerine kadar sürer.",
   "onemli_eserler": [
    {
     "baslik": "Reception in a Garden in Albaro",
@@ -3955,8 +3955,8 @@
   "dogum": 1696,
   "olum": 1770,
   "ad_arama": "Giovanni Battista Tiepolo",
-  "anlatim": "Giovanni Battista Tiepolo, 18. yüzyılın en ünlü Venedikli ressamıdır ve İtalyan Rokoko'sunun en büyük temsilcisi sayılır. Özellikle saray, kilise ve villaların tavanlarına yaptığı dev fresklerle tanınır; gökyüzünde süzülen tanrılar, alegorik figürler ve bulutlarla dolu ışıl ışıl sahneler kurmuştur. Venedik'teki çalışmalarının yanı sıra Almanya'da Würzburg Rezidansı'nın ve İspanya'da Madrid Kraliyet Sarayı'nın tavanlarını boyamış, Madrid'de ölmüştür. Oğulları Giovanni Domenico ve Lorenzo da onunla birlikte çalışmıştır. Bu konudaki Fransız Rokoko ressamları (ör. Watteau, Boucher, Fragonard) daha küçük ölçekli ve mahrem sahneler yaparken, Tiepolo aynı hafif ve aydınlık renkleri devasa mimari tavanlara taşır.",
-  "taninma": "Açık mavi, bulutlu ve ışık dolu bir gökyüzü; aşağıdan bakılınca kenarlarda süzülen, kısaltılmış figürler; 16. yüzyıl Venedik kıyafetleri ve pastel ama parlak renkler. Boucher ve Fragonard'ın pembe tonlu, küçük boyutlu ve mahrem mitoloji sahnelerinden bu anıtsal, tiyatro gibi tavan düzeniyle, ilham aldığı Veronese'den ise daha uçuk renkleri ve havada süzülme hissiyle ayrılır.",
+  "anlatim": "Venedikli Giovanni Battista Tiepolo, 18. yüzyılda saray ve kilise tavanlarını İtalyan Rokokosu’nun en geniş resim yüzeylerine dönüştürdü. Özellikle saray, kilise ve villaların tavanlarına yaptığı dev fresklerle tanınır. Gökyüzünde süzülen tanrılar, alegorik figürler ve bulutlarla dolu ışıl ışıl sahneler kurmuştur. Venedik’teki çalışmalarının yanı sıra Almanya’da Würzburg Rezidansı’nın ve İspanya’da Madrid Kraliyet Sarayı’nın tavanlarını boyamış, Madrid’de ölmüştür. Oğulları Giovanni Domenico ve Lorenzo da onunla birlikte çalıştı. Bu konudaki Fransız Rokoko ressamları (ör. Watteau, Boucher, Fragonard) daha küçük ölçekli ve mahrem sahneler yaparken, Tiepolo aynı hafif ve aydınlık renkleri devasa mimari tavanlara taşır.",
+  "taninma": "Tavanın ortasında geniş bir gökyüzü kalır. Aşağıdan görülen ayaklar, bulutların kenarına toplanan figürler ve soluk renkli kumaşlar yüksekliği hissettirir.",
   "onemli_eserler": [
    {
     "baslik": "The Banquet of Cleopatra (Melbourne)",
@@ -4122,8 +4122,8 @@
   "dogum": 1697,
   "olum": 1768,
   "ad_arama": "Canaletto",
-  "anlatim": "Canaletto, asıl adı Giovanni Antonio Canal olan, 18. yüzyıl Venedikli bir manzara ressamıdır ve şehir manzarası (veduta) türünün en ünlü ustasıdır. Venedik'in kanallarını, meydanlarını ve bayram törenlerini çok net ve ayrıntılı biçimde resmetmiştir. Müşterilerinin çoğu, Büyük Tur sırasında Venedik'e gelen ve hatıra olarak resim alan İngiliz soylularıydı. 1746 ile 1750'lerin ortası arasında Londra'da yaşamış, Thames nehri ve İngiliz şehirlerini de resmetmiştir. Kursta işlenen Hogarth ile aynı yıllarda İngiltere'de çalışmıştır; Hogarth toplumu eleştiren hikâyeli sahneler yaparken Canaletto şehirleri olduğu gibi, belgeler gibi gösterir. Kompozisyonlarını hazırlarken camera obscura gibi optik araçlardan yararlandığı düşünülür.",
-  "taninma": "Keskin ve net çizilmiş binalar, cetvelle çizilmiş gibi düzgün perspektif, açık mavi gökyüzünde hafif bulutlar, kanallarda gondollar ve küçük, canlı figürler ipucudur. Francesco Guardi'nin Venedik görünümleri daha gevşek, titrek fırça vuruşlu ve puslu; yeğeni Bernardo Bellotto'nunkiler ise daha soğuk ve ağır ışıklıdır (çoğunlukla Dresden ve Varşova manzaraları).",
+  "anlatim": "Giovanni Antonio Canal, Canaletto adıyla tanındı. 18. yüzyılda Venedik’e gelen ziyaretçiler, kentin görünümünü onun veduta denen şehir manzaralarıyla evlerine götürüyordu. Venedik’in kanallarını, meydanlarını ve bayram törenlerini çok net ve ayrıntılı biçimde resmetti. Müşterilerinin çoğu, Büyük Tur sırasında Venedik’e gelen ve hatıra olarak resim alan İngiliz soylularıydı. 1746 ile 1750’lerin ortası arasında Londra’da yaşamış, Thames nehri ve İngiliz şehirlerini de resmetti. İngiltere’de çalıştığı yıllarda Hogarth da Londra sokaklarını resmediyordu. Hogarth’ın toplumsal hicvine karşılık Canaletto, kentin yapılarıyla su yolları arasındaki ilişkiye odaklandı. Görünümleri hazırlarken camera obscura gibi optik araçlardan yararlandığı düşünülüyor.",
+  "taninma": "Pencere sıralarını, iskele direklerini ve suya düşen kısa yansımaları izleyin. Kentin geniş görünümünde en küçük insan figürünün yeri bile seçilebilir.",
   "onemli_eserler": [
    {
     "baslik": "The Stonemason's Yard",
@@ -4157,8 +4157,8 @@
   "dogum": 1727,
   "olum": 1788,
   "ad_arama": "Thomas Gainsborough",
-  "anlatim": "Thomas Gainsborough, Suffolk'ta doğmuş, Ipswich, Bath ve Londra'da çalışmış bir İngiliz portre ve manzara ressamıdır. 1768'de kurulan Kraliyet Sanat Akademisinin kurucu üyelerinden biridir. Para kazanmak için portre yapmış, ama asıl sevgisinin manzara olduğu bilinir; portrelerinde de figürleri sık sık doğa içinde gösterir. Fırça işçiliği hafif, tüy gibi ve akıcıdır; bu yönüyle Fransız Rokoko'sunun zarafetini paylaşır. Kursta işlenen Hogarth'ın ahlaki, hikâye anlatan ve hicivli resimleriyle karşılaştırıldığında, Gainsborough daha zarif, şiirsel ve aristokrat bir dünya sunar.",
-  "taninma": "Tüy gibi hafif, titrek fırça darbeleri; gümüşi mavi ve yeşil tonlar; zarif giysili figürlerin arkasında ağaçlık, bulutlu bir İngiliz kırı tipiktir. Rakibi Joshua Reynolds'un daha ağır, antik heykellere ve İtalyan ustalara gönderme yapan, sıcak tonlu portrelerinden ve Hogarth'ın kalabalık, hikâyeli sahnelerinden bu hafiflik ve doğa arka planıyla ayrılır.",
+  "anlatim": "Suffolk’ta doğan Thomas Gainsborough, Ipswich, Bath ve Londra’da portre ve manzara resimleri yaptı. 1768’de kurulan Kraliyet Sanat Akademisinin kurucu üyelerinden biridir. Para kazanmak için portre yapmış, ama asıl sevgisinin manzara olduğu bilinir. Portrelerinde de figürleri sık sık doğa içinde gösterir. Fırça işçiliği hafif, tüy gibi ve akıcıdır. Bu yönüyle Fransız Rokoko’sunun zarafetini paylaşır. Hogarth’ın aynı toplumda gözlemlediği çelişkiler hicivlerine girdi. Gainsborough’nun portrelerinde ise modellerinin nasıl görünmek istediğini giysilerinden ve seçilen manzaradan okuyabiliriz.",
+  "taninma": "Bir elbisenin eteğindeki uzun fırça izleri arkadaki ağaçların yapraklarında tekrarlanır. Model ve çevresi aynı rüzgâra tutulmuş gibi görünür.",
   "onemli_eserler": [
    {
     "baslik": "Mr and Mrs Andrews",
@@ -4368,8 +4368,8 @@
   "dogum": 1757,
   "olum": 1822,
   "ad_arama": "Antonio Canova",
-  "anlatim": "Antonio Canova, 18. yüzyılın sonu ile 19. yüzyılın başında yaşamış İtalyan heykeltıraştır ve Neoklasik heykelin en ünlü ismi sayılır. Venedik yakınlarındaki Possagno'da doğmuş, Venedik'te yetişmiş, sonra Roma'ya yerleşmiştir. Antik Yunan ve Roma heykellerinden ilham alarak beyaz mermerden, çok ince cilalanmış, ideal güzellikte bedenler yontmuştur. Papalar, Napolyon ve ailesi ile Avrupa'nın birçok hükümdarı için çalışmıştır; Napolyon'un kız kardeşi Paolina Borghese'yi Venüs olarak gösteren heykeli çok ünlüdür. Neoklasik resmin önde gelen ismi Jacques-Louis David ile aynı antik ideali heykelde temsil ettiği için bu konuda onunla birlikte düşünülebilir.",
-  "taninma": "Parlak, neredeyse yumuşak ten gibi görünen, kusursuz cilalı beyaz mermer; zarif, kıvrılarak birbirine sarılan ve hafif duygusal ideal bedenler. Thorvaldsen'in daha sert, ciddi, önden görünüşlü ve daha mat yüzeyli figürlerinden ve Houdon'un gerçekçi portre büstlerinden bu yumuşaklık ve zarafetle ayrılır.",
+  "anlatim": "İtalyan heykeltıraş Antonio Canova, 18. yüzyılın sonlarından itibaren antik heykellere duyulan ilgiyi çağının portrelerine ve mitolojik gruplarına taşıdı. Venedik yakınlarındaki Possagno’da doğmuş, Venedik’te yetişmiş, sonra Roma’ya yerleşmiştir. Antik Yunan ve Roma heykellerinden ilham alarak beyaz mermerden, çok ince cilalanmış, ideal güzellikte bedenler yontmuştur. Papalar, Napolyon ve ailesi ile Avrupa’nın birçok hükümdarı için çalıştı. Napolyon’un kız kardeşi Paolina Borghese’yi Venüs olarak gösteren heykeli çok ünlüdür. Neoklasik resmin önde gelen ismi Jacques-Louis David ile aynı antik ideali heykelde temsil ettiği için bu konuda onunla birlikte düşünülebilir.",
+  "taninma": "Kolların arasından açılan boşluğu ve parmakların bedene değdiği noktaları izleyin. Pürüzsüz mermerde en küçük temas bile seçilir.",
   "onemli_eserler": [
    {
     "baslik": "Theseus and the Minotaur",
@@ -4410,8 +4410,8 @@
   "dogum": 1755,
   "olum": 1842,
   "ad_arama": "Élisabeth Vigée Le Brun",
-  "anlatim": "Élisabeth Vigée Le Brun, 18. yüzyıl sonunun en başarılı Fransız portre ressamlarından biridir ve Kraliçe Marie Antoinette'in resmi portre ressamı olarak tanınır. 1783'te Fransız Kraliyet Akademisi'ne kabul edilen az sayıdaki kadından biri olmuştur. 1789 Devrimi'nden sonra Fransa'dan kaçmış; İtalya, Viyana ve Rusya gibi yerlerde soylulara portreler yaparak yıllarca çalışmış, sonra Paris'e dönmüştür. Üslubu Rokoko'nun yumuşaklığı ile Neoklasisizm'in sadeliği arasındadır: antik giysileri andıran beyaz, sade elbiseler ve doğal saç modelleri sıkça görülür. Kursta işlenen Neoklasik sanat ve David ile karşılaştırınca, onun daha sıcak, samimi ve yumuşak bir portre anlayışı olduğu görülür. Uzun ömrünün sonunda anılarını da yayımlamıştır.",
-  "taninma": "Parlak ve yumuşak ten, hafif gülümseyen yüzler, sade beyaz muslin elbiseler, hasır şapka ya da şal, açık pastel tonlar ve anne-çocuk sarılması gibi sıcak pozlar ipucudur. David'in portreleri daha sert, heykel gibi ve ciddidir; Adélaïde Labille-Guiard'ınkiler daha ağırbaşlı ve ayrıntılıdır.",
+  "anlatim": "Élisabeth Vigée Le Brun’ün 18. yüzyıl sonunda Fransız sarayında aldığı en önemli siparişlerden biri Kraliçe Marie Antoinette’in portreleriydi. 1783’te Fransız Kraliyet Akademisi’ne kabul edilen az sayıdaki kadından biri oldu. 1789 Devrimi’nden sonra Fransa’dan kaçmış. İtalya, Viyana ve Rusya gibi yerlerde soylulara portreler yaparak yıllarca çalışmış, sonra Paris’e dönmüştür. Üslubu Rokoko’nun yumuşaklığı ile Neoklasisizm’in sadeliği arasındadır: antik giysileri andıran beyaz, sade elbiseler ve doğal saç modelleri sıkça görülür. David’in ölçülü portreleriyle karşılaştırıldığında Vigée Le Brun’ün modelleri izleyiciyle daha yakın bir ilişki kurar. Ressam ileri yaşında anılarını da yayımladı.",
+  "taninma": "Yüzdeki hafif gülümsemeyle izleyiciye çevrilen bakışa dikkat edin. Anne ve çocuk portrelerinde kollar, iki figürü tek bir kıvrımda birleştirir.",
   "onemli_eserler": [
    {
     "baslik": "Marie Antoinette with a Rose",
@@ -4512,8 +4512,8 @@
   "dogum": 1776,
   "olum": 1837,
   "ad_arama": "John Constable",
-  "anlatim": "John Constable, Suffolk'ta, Stour Nehri vadisinde doğup büyümüş bir İngiliz Romantik manzara ressamıdır. Çocukluğunun geçtiği Dedham Vale çevresini, değirmenleri, kanalları ve tarlaları defalarca resmetmiştir. Doğayı doğrudan gözlemlemeye önem vermiş, açık havada yağlı boya eskizler yapmış ve gökyüzü ile bulutlar üzerine çok sayıda çalışma yapmıştır. Saman Arabası, 1824'te Paris Salonu'nda gösterilmiş ve Fransız ressamları etkilemiştir. Kursta işlenen Turner ile aynı kuşaktandır; Turner ışığı ve doğanın dramatik gücünü öne çıkarırken Constable sakin, gündelik kır hayatına odaklanır.",
-  "taninma": "Büyük, hareketli bulutlu gökyüzü; yoğun yeşil ağaçlar; su, değirmen ve at arabaları gibi gündelik kır ayrıntıları ve yüzeylere serpiştirilmiş küçük beyaz ışık lekeleri tipiktir. Turner'ın ışık içinde eriyen, buğulu ve dramatik sahnelerinden ve Gainsborough'nun daha hafif, dekoratif manzaralarından bu sağlam, gözleme dayalı gerçekçilikle ayrılır.",
+  "anlatim": "John Constable’ın çocukluğunu geçirdiği Suffolk’taki Stour Vadisi, yıllar sonra en tanınmış manzaralarının konusu oldu. Çocukluğunun geçtiği Dedham Vale çevresini, değirmenleri, kanalları ve tarlaları defalarca resmetti. Doğayı doğrudan gözlemlemeye önem vermiş, açık havada yağlıboya eskizler yapmış ve gökyüzü ile bulutlar üzerine çok sayıda çalışma yaptı. Saman Arabası, 1824’te Paris Salonu’nda gösterilmiş ve Fransız ressamları etkiledi. Çağdaşı Turner’ın fırtınalarında ışık kimi zaman bütün manzarayı örter. Constable’ın ilgisini aynı ışığın tanıdığı bir kır yolunu gün içinde nasıl değiştirdiği çekiyordu.",
+  "taninma": "Bulutların altındaki çayırlarda, su yüzeyinde ve ıslak yapraklarda küçük beyaz boya dokunuşları arayın. Işık tek bir parlak noktadan bütün araziye dağılır.",
   "onemli_eserler": [
    {
     "baslik": "The Hay Wain",
@@ -4729,8 +4729,8 @@
   "dogum": 1828,
   "olum": 1882,
   "ad_arama": "Dante Gabriel Rossetti",
-  "anlatim": "Dante Gabriel Rossetti, 19. yüzyılda Londra'da yaşamış İngiliz ressam ve şairdir; babası İtalyan kökenlidir. 1848'de John Everett Millais ve William Holman Hunt ile birlikte Prerafaelit Kardeşliği'ni (Pre-Raphaelite Brotherhood) kurmuştur. Bu grup, akademinin Raffaello'yu örnek alan kurallarına karşı çıkıp Raffaello'dan önceki (Orta Çağ ve erken Rönesans) sanatın sadeliğine, parlak renklere ve doğaya sadakate dönmeyi savunuyordu. Rossetti ilk dönemde dini ve ortaçağ konularını, sonraki yıllarda ise Elizabeth Siddal ve Jane Morris gibi modellerle yarı boy, rüya gibi kadın figürlerini resmetmiştir. Bu konunun başlığındaki John Ruskin, Prerafaelitleri eleştirmenlere karşı savunan en önemli yazar olduğu için Rossetti'yi Ruskin ile birlikte düşünmek faydalıdır.",
-  "taninma": "Yarı boy, gür dalgalı saçlı, uzun boyunlu, dolgun dudaklı ve dalgın bakışlı kadın figürleri; çevrelerinde çiçekler ve sembolik nesneler, koyu ve mücevher gibi zengin renkler. Millais'in daha ayrıntılı, doğaya sadık anlatı sahnelerinden (ör. Ophelia) ve Burne-Jones'un solgun, uzun ve daha soluk renkli figürlerinden bu yoğun, duygusal portre tarzıyla ayrılır.",
+  "anlatim": "İtalyan kökenli bir babanın oğlu olan Dante Gabriel Rossetti, 19. yüzyıl Londra’sında hem şiir yazdı hem resim yaptı. 1848’de John Everett Millais ve William Holman Hunt ile birlikte Prerafaelit Kardeşliği’ni (Pre-Raphaelite Brotherhood) kurmuştur. Bu grup, akademinin Raffaello’yu örnek alan kurallarına karşı çıkıp Raffaello’dan önceki (Orta Çağ ve erken Rönesans) sanatın sadeliğine, parlak renklere ve doğaya sadakate dönmeyi savunuyordu. Rossetti ilk dönemde dini ve ortaçağ konularını, sonraki yıllarda ise Elizabeth Siddal ve Jane Morris gibi modellerle yarı boy, rüya gibi kadın figürlerini resmetti. Bu konunun başlığındaki John Ruskin, Prerafaelitleri eleştirmenlere karşı savunan en önemli yazar olduğu için Rossetti’yi Ruskin ile birlikte düşünmek faydalıdır.",
+  "taninma": "Yakından görülen bir yüz, yoğun saç kıvrımları ve elde tutulan tek bir çiçek ya da meyve çoğu zaman resmin bütün alanını kaplar.",
   "onemli_eserler": [
    {
     "baslik": "The Girlhood of Mary Virgin",
@@ -4773,8 +4773,8 @@
   "dogum": 1829,
   "olum": 1896,
   "ad_arama": "John Everett Millais",
-  "anlatim": "John Everett Millais, 1848'de Dante Gabriel Rossetti ve William Holman Hunt ile birlikte Prerafaelit Kardeşliği'ni kuran İngiliz ressamdır. Prerafaelitler, Raffaello'dan önceki sanatın sadeliğine dönmek, doğayı çok dikkatli ve parlak renklerle resmetmek istiyordu. Millais'nin en ünlü eseri, Shakespeare'in Hamlet'inden Ofelya'nın nehirde süzülüşünü gösteren, bitkileri gerçek doğadan tek tek resmettiği tablosudur. Kursta işlenen John Ruskin, Prerafaelitleri yazılarıyla savunmuştur; Millais daha sonra Ruskin'in eşi Effie Gray ile evlenmiştir (Ruskin'le evliliği iptal edildikten sonra). İlerleyen yıllarda daha gevşek fırçalı, popüler portre ve çocuk resimlerine yönelmiş, 1896'da Kraliyet Akademisi başkanı olmuştur.",
-  "taninma": "Her yaprağı ayrı ayrı çizilmiş gibi çok ayrıntılı doğa, parlak mücevher gibi yeşiller ve kırmızılar, edebiyattan ya da İncil'den sahneler ve gerçek modellere dayanan yüzler ipucudur. Rossetti'nin kadınları daha şehvetli, kalın dudaklı ve süslü, arka planları daha az doğal; Holman Hunt'ın resimleri ise daha sert renkli ve sembol yüklüdür.",
+  "anlatim": "John Everett Millais, 1848’de Dante Gabriel Rossetti ve William Holman Hunt’la birlikte Londra’da Prerafaelit Kardeşliği’ni kurdu. Prerafaelitler, Raffaello’dan önceki sanatın sadeliğine dönmek, doğayı çok dikkatli ve parlak renklerle resmetmek istiyordu. Millais’nin en ünlü eseri, Shakespeare’in Hamlet’inden Ofelya’nın nehirde süzülüşünü gösteren, bitkileri gerçek doğadan tek tek resmettiği tablosudur. Eleştirmen John Ruskin, Prerafaelitleri yazılarıyla savundu. Ruskin’le evliliği iptal edilen Effie Gray daha sonra Millais’yle evlendi. Millais ilerleyen yıllarda daha serbest fırça vuruşlarıyla portreler ve çocuk resimleri yaptı. 1896’da Kraliyet Akademisi başkanı seçildi.",
+  "taninma": "Ofelya’da su kıyısındaki her bitki, genç kadının yüzü kadar açık seçiktir. Bir olayın en gergin anında bile çevredeki doğayı tek tek inceleyebilirsiniz.",
   "onemli_eserler": [
    {
     "baslik": "Ophelia",
@@ -4815,8 +4815,8 @@
   "dogum": 1827,
   "olum": 1910,
   "ad_arama": "William Holman Hunt",
-  "anlatim": "William Holman Hunt, 1848'de Dante Gabriel Rossetti ve John Everett Millais ile birlikte Prerafaelit Kardeşliği'ni kuran İngiliz ressamdır. Grubun ilkelerine, yani doğaya sadakate, keskin ayrıntıya ve parlak renklere hayatı boyunca en bağlı kalan üye olarak bilinir. Dini ve ahlaki konulara ağırlık vermiş, İncil sahnelerini gerçekçi göstermek için Filistin ve Mısır'a giderek orada resim yapmıştır. Dünyanın Işığı adlı resmi, Viktorya dönemi İngiltere'sinde çok yaygın bilinen bir dini imge olmuştur. Kursta işlenen Ruskin ile bağlantısı doğrudandır: Ruskin, eleştirilere karşı Prerafaelitleri gazete yazılarıyla savunmuştur.",
-  "taninma": "Her yaprağın ve ayrıntının sert netlikle çizildiği, parlak ve neredeyse göz yoran renkler; simgesel nesnelerle dolu sahneler ve Orta Doğu manzaraları tipiktir. Millais'nin daha yumuşak, duygusal anlatımından ve Rossetti'nin rüya gibi, iri dudaklı kadın portrelerinden Hunt'ın ahlaki-dinî mesajı ve aşırı keskin gerçekçiliğiyle ayrılır.",
+  "anlatim": "William Holman Hunt, 1848’de John Everett Millais ve Dante Gabriel Rossetti’yle birlikte Prerafaelit Kardeşliği’ni kurdu. Grubun ilkelerine, yani doğaya sadakate, keskin ayrıntıya ve parlak renklere hayatı boyunca en bağlı kalan üye olarak bilinir. Dini ve ahlaki konulara ağırlık vermiş, İncil sahnelerini gerçekçi göstermek için Filistin ve Mısır’a giderek orada resim yaptı. Dünyanın Işığı adlı resmi, Viktorya dönemi İngiltere’sinde çok yaygın bilinen bir dini imge oldu. Grubun doğayı en küçük ayrıntısına kadar incelemesi eleştirilince John Ruskin, gazete yazılarında genç ressamların bu yaklaşımını savundu.",
+  "taninma": "Bir kapının paslanmış menteşesi, yere düşen iplik ya da duvardaki gölge öyküye katılır. Eşyaların anlamını aramak, sahneyi çözmenin en iyi yoludur.",
   "onemli_eserler": [
    {
     "baslik": "The Light of the World",
@@ -4928,8 +4928,8 @@
   "dogum": 1825,
   "olum": 1905,
   "ad_arama": "William-Adolphe Bouguereau",
-  "anlatim": "William-Adolphe Bouguereau, La Rochelle'de doğmuş, 19. yüzyılın ikinci yarısında Paris'te çalışmış Fransız akademik ressamdır. Paris Salonu'nun en başarılı ve en çok övülen ressamlarından biri olmuş; mitolojik sahneleri, çıplak figürleri, dini konuları ve köylü kızlarını tatlı ve ideal bir dille resmetmiştir. Yıllarca Académie Julian'da ders vermiş ve birçok öğrenci yetiştirmiştir. Empresyonistler ve sonraki modern sanatçılar onun pürüzsüz, kusursuz tarzını yapay bulmuş, bu yüzden 20. yüzyılda uzun süre küçümsenmiştir. Fransız akademik resmin tipik bir temsilcisi olarak, aynı çevreden Alexandre Cabanel ve Jean-Léon Gérôme ile karşılaştırarak çalışmak faydalıdır.",
-  "taninma": "Fırça izi neredeyse hiç görünmeyen, porselen gibi pürüzsüz yüzey; pembe-beyaz tenli, kusursuz ideal çıplaklar, melekler ve tatlı yüzlü köylü kızları. Cabanel'in benzer Venüs sahnelerinden daha kalabalık ve hareketli kompozisyonlarıyla, Gérôme'un keskin, hikâye anlatan oryantalist sahnelerinden ise daha yumuşak ve duygusal havasıyla ayrılır.",
+  "anlatim": "La Rochelle doğumlu William-Adolphe Bouguereau, 19. yüzyılın ikinci yarısında Paris’te akademik resmin en çok sipariş alan ustalarından biri oldu. Paris Salonu’nun en başarılı ve en çok övülen ressamlarından biri olmuş. Mitolojik sahneleri, çıplak figürleri, dini konuları ve köylü kızlarını tatlı ve ideal bir dille resmetti. Yıllarca Académie Julian’da ders vermiş ve birçok öğrenci yetiştirmiştir. Empresyonistler ve sonraki modern sanatçılar onun pürüzsüz, kusursuz tarzını yapay bulmuş, bu yüzden 20. yüzyılda uzun süre küçümsenmiştir. Fransız akademik resmin tipik bir temsilcisi olarak, aynı çevreden Alexandre Cabanel ve Jean-Léon Gérôme ile karşılaştırarak çalışmak faydalıdır.",
+  "taninma": "Yüzden boyna geçen gölgeyi izleyin. Fırça izi neredeyse kaybolur. Kırda yalınayak duran çocuklarda bile ten ve beden oranları aynı özenle idealize edilir.",
   "onemli_eserler": [
    {
     "baslik": "Dante and Virgil",
@@ -4965,8 +4965,8 @@
   "dogum": 1823,
   "olum": 1889,
   "ad_arama": "Alexandre Cabanel",
-  "anlatim": "Alexandre Cabanel, 19. yüzyıl Fransız akademik resminin en başarılı temsilcilerinden biridir ve Paris'teki Güzel Sanatlar Okulu'nda (École des Beaux-Arts) uzun yıllar hocalık yapmıştır. Mitolojik, tarihi ve dini konuların yanında zengin müşterilerin portrelerini de yapmıştır. En ünlü eseri olan Venüs'ün Doğuşu, 1863 Salonu'nda büyük beğeni toplamış ve İmparator III. Napolyon tarafından satın alınmıştır. Aynı yıl Manet'nin eserleri Reddedilenler Salonu'nda sergilenmiş, bu iki olay akademik sanat ile modern sanat arasındaki çatışmanın simgesi olmuştur. Kursta işlenen Fransız akademik sanatı içinde, pürüzsüz ve idealleştirilmiş çıplak figürün tipik bir örneği olarak düşünülebilir.",
-  "taninma": "Fırça izi görünmeyen, porselen gibi pürüzsüz yüzey, soluk pembe tenli idealleştirilmiş çıplaklar, uçuşan küçük melekler ve yumuşak pastel tonlar ipucudur. Bouguereau'nun resimleri benzer şekilde pürüzsüzdür ama daha tatlı, köylü kızları ve çocuk figürleriyle doludur; Gérôme ise daha keskin ayrıntılı, Doğu sahneleri ve tarihi olaylar resmeder.",
+  "anlatim": "Alexandre Cabanel, 19. yüzyılda Paris Güzel Sanatlar Okulu’nda uzun yıllar ders verdi ve Fransız akademik resminin ölçülerini yeni kuşaklara aktardı. Mitolojik, tarihi ve dini konuların yanında zengin müşterilerin portrelerini de yaptı. En ünlü eseri olan Venüs’ün Doğuşu, 1863 Salonu’nda büyük beğeni toplamış ve İmparator III. Napolyon tarafından satın alınmıştır. Aynı yıl Manet’nin eserleri Reddedilenler Salonu’nda sergilenmiş, bu iki olay akademik sanat ile modern sanat arasındaki çatışmanın simgesi oldu. Cabanel’in figürlerindeki pürüzsüz ten ve ideal oranlar, Paris’teki akademik eğitimin öğrencilerden beklediği ustalığı gösterir.",
+  "taninma": "Venüs’ün Doğuşu’nda kolun başın üzerinden çizdiği yay, uzanan gövde ve dalgalarla sürer. Soluk pembe tenle açık mavi su arasındaki geçiş çok yumuşaktır.",
   "onemli_eserler": [
    {
     "baslik": "The Birth of Venus",
@@ -5064,8 +5064,8 @@
   "dogum": 1796,
   "olum": 1875,
   "ad_arama": "Camille Corot",
-  "anlatim": "Jean-Baptiste-Camille Corot, 19. yüzyılda çalışmış bir Fransız manzara ressamıdır. Gençliğinde İtalya'ya gitmiş ve orada açık havada yaptığı, berrak ışıklı küçük manzara eskizleriyle dikkat çekmiştir. Sonraki dönemde Ville-d'Avray ve Fontainebleau çevresinde, gümüşi sisli ağaçlarla dolu şiirsel 'anı' (souvenir) manzaralarıyla ünlenmiştir. Barbizon ressamlarıyla yakın ilişki içinde olmuş, genç Empresyonistlere, örneğin Pissarro ve Morisot'ya, yol göstermiştir. Kursta işlenen Courbet ve Daumier'in toplumsal gerçekçiliğiyle karşılaştırıldığında, Corot gerçek doğayı gözlemlemekle birlikte daha lirik ve hayalî bir atmosfer kurar.",
-  "taninma": "Gümüşi gri-yeşil, puslu yapraklar; tüy gibi hafif ağaç tepeleri; durgun su ve küçük bir kırmızı ya da beyaz leke olarak beliren tek tük figürler tipiktir. Courbet'nin koyu, kalın boyalı ve ağır kayalıklı manzaralarından ve Théodore Rousseau gibi Barbizon ressamlarının daha koyu, yoğun orman resimlerinden bu sisli, hafif ve şiirsel görünüşle ayrılır.",
+  "anlatim": "Jean-Baptiste-Camille Corot’nun 19. yüzyıl boyunca yaptığı manzaralar, açık havada gözlemle atölyede hatırlayarak çalışma arasındaki farkı gösterir. Gençliğinde İtalya’ya gitmiş ve orada açık havada yaptığı, berrak ışıklı küçük manzara eskizleriyle dikkat çekmiştir. Sonraki dönemde Ville-d’Avray ve Fontainebleau çevresinde, gümüşi sisli ağaçlarla dolu şiirsel “anı” (souvenir) manzaralarıyla ünlenmiştir. Barbizon ressamlarıyla yakın ilişki içinde olmuş, genç Empresyonistlere, örneğin Pissarro ve Morisot’ya, yol gösterdi. Courbet ve Daumier’nin gündelik hayatta gördüğü toplumsal gerilimler, Corot’nun manzaralarında pek az yer tutar. Corot’nun ilgisini bir yerin belleğinde nasıl kaldığı çekiyordu.",
+  "taninma": "Geç döneminde gümüş grisine yaklaşan yapraklar ince bir sisin içinde birleşir. Küçük bir kırmızı başlık ya da giysi bu renklere ara verir.",
   "onemli_eserler": [
    {
     "baslik": "The Bridge at Narni",
@@ -5103,8 +5103,8 @@
   "dogum": 1814,
   "olum": 1875,
   "ad_arama": "Jean-François Millet",
-  "anlatim": "Jean-François Millet, Normandiya'da bir köylü ailesinde doğmuş 19. yüzyıl Fransız ressamıdır. 1849'da Paris yakınlarındaki Barbizon köyüne yerleşmiş ve Barbizon Okulu'nun en önemli isimlerinden biri olmuştur. En çok, tarlada çalışan köylüleri ağırbaşlı ve anıtsal bir biçimde gösteren resimleriyle tanınır; bu konular döneminde bazı çevrelerce siyasi bir mesaj olarak da algılanmıştır. Başak Toplayanlar ve Akşam Duası (L'Angélus) en ünlü eserleridir. Kursta işlenen Courbet ve Daumier ile birlikte Realizmin sıradan insanı ve emeği konu edinmesinin önemli örneklerinden biridir; sonradan Van Gogh'u da derinden etkilemiştir.",
-  "taninma": "Tarlada eğilmiş, çalışan, yüzleri çoğu zaman gölgede kalan ağır ve yuvarlak hatlı köylüler; toprak rengi kahverengi-altın tonlar ve akşam ışığının sessiz, neredeyse dini havası. Courbet'nin daha büyük, daha koyu ve kalın boyalı, belirli kişileri gösteren sahnelerinden ve Jules Breton'un daha güzelleştirilmiş, romantik köylü kızlarından bu sade ağırbaşlılıkla ayrılır.",
+  "anlatim": "Jean-François Millet, Normandiya’da tarımla geçinen bir ailede büyüdü. Tarlada çalışan insanların hareketlerini çocukluğundan beri tanıyordu. 1849’da Paris yakınlarındaki Barbizon köyüne yerleşmiş ve Barbizon Okulu’nun en önemli isimlerinden biri oldu. En çok, tarlada çalışan köylüleri ağırbaşlı ve anıtsal bir biçimde gösteren resimleriyle tanınır. Bu konular döneminde bazı çevrelerce siyasi bir mesaj olarak da algılanmıştır. Başak Toplayanlar ve Akşam Duası (L’Angélus) en ünlü eserleridir. Courbet ve Daumier gibi Millet de geçimini emeğiyle sağlayan insanları resmin merkezine aldı. Yıllar sonra Van Gogh, Millet’nin tarla işçilerini kendi renkleriyle yeniden resmetti.",
+  "taninma": "Eğilen sırtların, yere yaklaşan ellerin ve toprağa basan ağır ayakların tekrarına bakın. İşçiler çoğu zaman ufuk çizgisinin üzerine yükselir.",
   "onemli_eserler": [
    {
     "baslik": "The Sower",
@@ -5140,8 +5140,8 @@
   "dogum": 1812,
   "olum": 1867,
   "ad_arama": "Théodore Rousseau",
-  "anlatim": "Théodore Rousseau, Fontainebleau ormanının kenarındaki Barbizon köyünde toplanan manzara ressamlarının, yani Barbizon Okulu'nun önde gelen ismidir. Manzarayı tarihi ya da mitolojik sahnelerin arka planı olarak değil, kendi başına bir konu olarak ele almış ve doğayı açık havada dikkatle gözlemlemiştir. 1830'lar ve 1840'larda resimleri Paris Salonu'na tekrar tekrar reddedilmiş, ancak 1848'den sonra tanınmaya başlamıştır. Hayatının büyük kısmını Barbizon'da geçirmiş ve ormanın korunması için de çaba göstermiştir. Kursta işlenen Courbet ve Realizm ile bağlantısı, doğayı idealleştirmeden olduğu gibi gösterme isteğidir; bu tutum daha sonra Empresyonistleri de etkilemiştir.",
-  "taninma": "Koyu kahverengi-yeşil tonlarda, kalın boyalı, gövdesi güçlü ve yaprakları yoğun yaşlı meşe ağaçları, orman açıklıkları ve ağaçların arasından süzülen gün batımı ışığı ipucudur. Corot'nun ağaçları daha tüy gibi hafif ve gümüşi tonlu, Millet'nin resimlerinde köylü figürleri öne çıkar, Daubigny ise daha çok nehir kıyısı manzaraları yapar.",
+  "anlatim": "Théodore Rousseau, Fontainebleau Ormanı’nın kıyısındaki Barbizon köyünde bir araya gelen manzara ressamlarının öncülerindendi. Manzarayı tarihi ya da mitolojik sahnelerin arka planı olarak değil, kendi başına bir konu olarak ele almış ve doğayı açık havada dikkatle gözlemlemiştir. 1830’lar ve 1840’larda resimleri Paris Salonu’na tekrar tekrar reddedilmiş, ancak 1848’den sonra tanınmaya başlamıştır. Hayatının büyük kısmını Barbizon’da geçirmiş ve ormanın korunması için de çaba gösterdi. Courbet’yle paylaştığı, doğayı gördüğü haliyle resmetme isteği, ormana çalışmaya gelen genç Empresyonistleri de etkiledi.",
+  "taninma": "Öndeki yaşlı ağacın gövdesi, dalları ve kabuğu tek tek seçilir. Corot’nun sis içinde eriyen ağaçlarına göre burada her ağacın kendine özgü bir yapısı vardır.",
   "onemli_eserler": [
    {
     "baslik": "The Oaks of Apremont",
@@ -5327,8 +5327,8 @@
   "dogum": 1841,
   "olum": 1895,
   "ad_arama": "Berthe Morisot",
-  "anlatim": "Berthe Morisot, Paris'te çalışmış bir Fransız Empresyonist ressamdır. 1874'teki ilk Empresyonist sergiye katılmış ve sonraki sergilerin neredeyse hepsinde yer almıştır. Édouard Manet'nin yakın çevresindendir; onun birkaç resminde model olmuş, daha sonra kardeşi Eugène Manet ile evlenmiştir. Kadınların ve çocukların ev içi ve bahçe hayatını, anneleri, kız kardeşlerini ve kızı Julie'yi resmetmiştir. Kursta işlenen Mary Cassatt ile benzer konuları işler, ama Morisot'nun fırça işçiliği çok daha hızlı ve açık, resimleri neredeyse bitmemiş gibi görünür.",
-  "taninma": "Hızlı, zikzaklı, uçuşan beyaz ve açık renk fırça darbeleri; bitmemiş gibi bırakılmış kenarlar ve beyaz elbiseli kadınlar, bebekler, bahçeler tipiktir. Mary Cassatt'ın daha belirgin konturlu, Japon baskısından etkilenmiş sağlam figürlerinden ve Renoir'ın daha yuvarlak, pembe tenli figürlerinden bu hafif ve dağınık fırça işçiliğiyle ayrılır.",
+  "anlatim": "Berthe Morisot, Paris’te bağımsız sergiler açan Empresyonist grubun kurucuları arasındaydı. 1874’te başlayan bu sergilerin sekizinden yedisine katıldı. Édouard Manet’nin yakın çevresindendir. Onun birkaç resminde model olmuş, daha sonra kardeşi Eugène Manet ile evlenmiştir. Kadınların ve çocukların ev içi ve bahçe hayatını, anneleri, kız kardeşlerini ve kızı Julie’yi resmetti. Mary Cassatt da annelerle çocukları sık sık resmetti. Morisot’nun tablolarında çevredeki eşyalar birkaç hızlı fırça vuruşuyla belirir ve bazı yüzeyler açık kalır.",
+  "taninma": "Beyaz bir elbisenin kenarıyla arkadaki perdenin nerede ayrıldığını izleyin. Hızlı, açık renkli fırça izleri arasında tuvalin kendisi görünebilir.",
   "onemli_eserler": [
    {
     "baslik": "The Cradle",
@@ -5412,8 +5412,8 @@
   "dogum": 1841,
   "olum": 1919,
   "ad_arama": "Pierre-Auguste Renoir",
-  "anlatim": "Pierre-Auguste Renoir, Limoges'da doğmuş, Paris'te çalışmış Fransız ressamdır ve Empresyonizmin kurucu isimlerinden biridir. Gençliğinde porselen boyacısı olarak çalışmış, sonra Gleyre'in atölyesinde Monet, Sisley ve Bazille ile tanışmıştır. Manzaradan çok insanları; dans eden, sohbet eden, eğlenen Parisli kalabalıkları, kadın portrelerini ve çıplak figürleri resmetmeyi sevmiştir. 1880'lerde daha net çizgilere ve klasik bir düzene yönelmiş, ileri yaşlarında romatizmaya rağmen resim yapmayı sürdürmüştür. Kursta işlenen Monet ile 1869'da La Grenouillère'de yan yana resim yapmışlardır; Monet ışığı manzarada yakalarken Renoir onu insan teninde ve kalabalık sahnelerde yakalamaya çalışmıştır.",
-  "taninma": "Yumuşak, tüy gibi fırça darbeleri; pembe-sıcak ten renkleri; yaprakların arasından süzülüp figürlerin üzerine benek benek düşen güneş ışığı ve yuvarlak yüzlü, neşeli kadınlar. Monet'nin figürlerin küçük kaldığı manzara ve su sahnelerinden, Berthe Morisot'nun daha beyazımsı ve taslak gibi hızlı fırçasından ve Mary Cassatt'ın daha net çizgili anne-çocuk sahnelerinden bu sıcak, insana odaklı havayla ayrılır.",
+  "anlatim": "Limoges’da doğan Pierre-Auguste Renoir, Paris’te Empresyonist grubun kuruluşunda yer aldı. Gençliğinde porselen boyacısı olarak çalışmış, sonra Gleyre’in atölyesinde Monet, Sisley ve Bazille ile tanışmıştır. Manzaradan çok insanları; dans eden, sohbet eden, eğlenen Parisli kalabalıkları, kadın portrelerini ve çıplak figürleri resmetmeyi sevmiştir. 1880’lerde daha net çizgilere ve klasik bir düzene yönelmiş, ileri yaşlarında romatizmaya rağmen resim yapmayı sürdürmüştür. Renoir ve Monet 1869’da La Grenouillère’de yan yana çalıştı. Aynı yere baktıklarında Monet’nin sudaki yansımalara, Renoir’ın ise iskelede buluşan insanlara ne kadar yer ayırdığı görülebilir.",
+  "taninma": "Yaprakların arasından süzülen ışık, yüzlere ve giysilere pembe, mavi ve mor lekeler halinde düşer. Kalabalık içinde yakın duran kişilerin bakışları birbirine bağlanır.",
   "onemli_eserler": [
    {
     "baslik": "La Loge",
@@ -5454,8 +5454,8 @@
   "dogum": 1830,
   "olum": 1903,
   "ad_arama": "Camille Pissarro",
-  "anlatim": "Camille Pissarro, Karayipler'deki St. Thomas adasında doğmuş, Fransa'da çalışmış bir Empresyonist ressamdır. 1874 ile 1886 arasındaki sekiz Empresyonist sergisinin hepsine katılan tek sanatçıdır. Gençlerle cömertçe paylaşımcı tavrıyla Cézanne ve Gauguin'e hocalık etmiş, grubun bir tür babası sayılmıştır. 1870–1871 Fransa-Prusya Savaşı sırasında Monet ile birlikte Londra'ya gitmiştir. 1880'lerin ortasında bir süre Seurat ve Signac'ın noktacı tekniğini denemiş, hayatının sonunda ise Paris ve Rouen'in kalabalık bulvarlarını yüksek pencerelerden resmetmiştir. Kursta işlenen Monet ile karşılaştırınca, Pissarro'nun köylüler, bostanlar ve köy yolları gibi gündelik kırsal hayata daha çok ilgi duyduğu görülür.",
-  "taninma": "Köy evleri, kırmızı çatılar, meyve bahçeleri, çalışan köylüler ve yukarıdan görülen kalabalık şehir bulvarları; Monet'ye göre daha sık, düzenli ve toprak tonlarında fırça vuruşları ipucudur. Monet'nin resimlerinde su yansımaları ve ışık daha baskındır, Sisley ise daha az figürlü, geniş gökyüzü ve nehir manzaralarını tercih eder.",
+  "anlatim": "Camille Pissarro, Karayipler’deki Saint Thomas Adası’nda doğdu. Daha sonra Fransa’da hem kır yollarını hem de Paris’in kalabalık bulvarlarını resmetti. 1874 ile 1886 arasındaki sekiz Empresyonist sergisinin hepsine katılan tek sanatçıdır. Deneyimini gençlerle paylaşan Pissarro, Cézanne ve Gauguin’e de yol gösterdi. 1870–1871 Fransa-Prusya Savaşı sırasında Monet ile birlikte Londra’ya gitmiştir. 1880’lerin ortasında bir süre Seurat ve Signac’ın noktacı tekniğini denemiş, hayatının sonunda ise Paris ve Rouen’in kalabalık bulvarlarını yüksek pencerelerden resmetti. Monet’yle pek çok ortak konu seçti. Pissarro’nun kır resimlerinde bostanlara, köy yollarına ve buralarda çalışan insanlara özellikle sık rastlanır.",
+  "taninma": "Yol ya da bulvar çoğu kez çapraz ilerler. Küçük fırça dokunuşlarıyla kurulan manzarada yayalar, arabalar ve çalışan insanlar aynı hareketin parçasıdır.",
   "onemli_eserler": [
    {
     "baslik": "Hoarfrost",
@@ -5491,8 +5491,8 @@
   "dogum": 1839,
   "olum": 1899,
   "ad_arama": "Alfred Sisley",
-  "anlatim": "Alfred Sisley, Paris'te İngiliz bir ailenin çocuğu olarak doğmuş ve hayatının çoğunu Fransa'da geçirmiş bir Empresyonist manzara ressamıdır. Monet, Renoir ve Bazille ile aynı atölyede eğitim görmüş ve 1874'teki ilk Empresyonist sergiye katılmıştır. Neredeyse yalnızca manzara resmetmiş; Paris çevresindeki köyleri, Seine ve Loing nehirlerini, köprüleri, karlı yolları ve selleri konu almıştır. Hayatı boyunca ciddi bir maddi başarı görmemiş ve İngiliz vatandaşı olarak kalmıştır. Kursta işlenen Monet ile çok yakın konular ve teknikler kullanır, bu yüzden resim sınavlarında en sık karıştırılan isimlerden biridir.",
-  "taninma": "Resmin büyük kısmını kaplayan geniş, açık mavi gökyüzü; sakin nehirler, köprüler ve köy yolları; ölçülü, dengeli bir kompozisyon ve yumuşak renkler tipiktir. Monet'nin daha cesur renkli, giderek çözülen fırça işçiliğinden ve Pissarro'nun daha çok köylü figürü ve tarla içeren sahnelerinden bu sakin, sade ve gökyüzü ağırlıklı manzaralarla ayrılır.",
+  "anlatim": "Paris’te İngiliz bir ailenin çocuğu olarak dünyaya gelen Alfred Sisley, hayatının çoğunu Fransa’da geçirdi ve neredeyse bütünüyle manzaraya yöneldi. Monet, Renoir ve Bazille ile aynı atölyede eğitim görmüş ve 1874’teki ilk Empresyonist sergiye katıldı. Neredeyse yalnızca manzara resmetmiş. Paris çevresindeki köyleri, Seine ve Loing nehirlerini, köprüleri, karlı yolları ve selleri konu aldı. Hayatı boyunca ciddi bir maddi başarı görmemiş ve İngiliz vatandaşı olarak kaldı. Monet de aynı nehir kıyılarını resmetti. Sisley’de suyun kenarındaki yol ve ufka doğru küçülen ağaçlar, bakışı derinliğe taşıyan düzenli bir hat kurar.",
+  "taninma": "Alçak ufkun üstünde gökyüzü geniş yer tutar. Nehir ya da su basmış bir yol, bulutların rengini resmin alt yarısına taşır.",
   "onemli_eserler": [
    {
     "baslik": "The Bridge at Villeneuve-la-Garenne",
@@ -5540,8 +5540,8 @@
   "dogum": 1760,
   "olum": 1849,
   "ad_arama": "Hokusai",
-  "anlatim": "Katsushika Hokusai, Edo (bugünkü Tokyo) şehrinde yaşamış Japon ressam ve baskı ustasıdır ve ukiyo-e denen ağaç baskı geleneğinin en tanınmış ismidir. Uzun hayatı boyunca otuzdan fazla farklı isim kullanmış; manzara, gündelik hayat, efsaneler ve doğa üzerine binlerce resim, kitap illüstrasyonu ve baskı üretmiştir. Yaklaşık 70 yaşındayken yaptığı Fuji Dağı'nın Otuz Altı Görünümü serisi ve bu serideki Kanagawa Açıklarında Büyük Dalga dünyanın en tanınan sanat eserlerinden biridir. Hokusai Manga adlı eskiz kitapları da çok etkili olmuştur. Japonya'nın 1850'lerde dışa açılmasından sonra bu baskılar Avrupa'ya ulaşmış ve kursta işlenen Degas başta olmak üzere Empresyonistleri etkilemiştir: asimetrik kompozisyon, kenardan kesilmiş figürler ve düz renk alanları bu etkinin parçalarıdır.",
-  "taninma": "Kalın kontur çizgileri, düz renk alanları ve yoğun Prusya mavisi; arka planda küçük görünen Fuji Dağı, pençe gibi kıvrılan dev dalgalar ve doğa karşısında küçük kalan çalışkan insanlar. Hiroshige'nin daha yumuşak, yağmurlu, karlı ve buğulu, renk geçişli şiirsel manzaralarından ve Utamaro'nun güzel kadın portrelerinden (bijin-ga) bu dinamik, güçlü çizgi ve dramatik kompozisyonla ayrılır.",
+  "anlatim": "Katsushika Hokusai, bugünkü Tokyo’nun Edo adını taşıdığı dönemde yaşadı. Japonya’nın ukiyo-e geleneğinde hem resim hem de ağaç baskı üretti. Uzun hayatı boyunca otuzdan fazla farklı isim kullanmış. Manzara, gündelik hayat, efsaneler ve doğa üzerine binlerce resim, kitap illüstrasyonu ve baskı üretmiştir. Yaklaşık 70 yaşındayken yaptığı Fuji Dağı’nın Otuz Altı Görünümü serisi ve bu serideki Kanagawa Açıklarında Büyük Dalga dünyanın en tanınan sanat eserlerinden biridir. Hokusai Manga adlı eskiz kitapları da çok etkili oldu. Japonya’nın 1850’lerde dışa açılmasından sonra bu baskılar Avrupa’ya ulaşmış ve Degas başta olmak üzere Empresyonistleri etkiledi: asimetrik kompozisyon, kenardan kesilmiş figürler ve düz renk alanları bu etkinin parçalarıdır.",
+  "taninma": "Öndeki büyük bir dalga, köprü ya da ağaç gövdesi uzaktaki Fuji Dağı’yla beklenmedik bir ölçü ilişkisi kurar. Biçimlerin sınırları kesintisiz çizgilerle belirlenir.",
   "onemli_eserler": [
    {
     "baslik": "Hokusai Manga",
@@ -5621,8 +5621,8 @@
   "dogum": 1863,
   "olum": 1935,
   "ad_arama": "Paul Signac",
-  "anlatim": "Paul Signac, Georges Seurat ile birlikte Neo-Empresyonizm'i, yani saf renkleri küçük noktalar ya da vuruşlar hâlinde yan yana koyan noktacı (pointilist) tekniği geliştiren Fransız ressamdır. Seurat 1891'de genç yaşta ölünce bu akımın sözcüsü ve önderi olmuştur. 1899'da yayımladığı Eugène Delacroix'dan Neo-Empresyonizm'e adlı kitabında renk kuramını anlatmıştır. Tutkulu bir denizcidir; Akdeniz kıyısındaki Saint-Tropez'ye yerleşmiş ve limanları, tekneleri, kıyı kasabalarını sıkça resmetmiştir. Kursta işlenen Seurat ile karşılaştırınca, Signac'ın zamanla noktalarını büyütüp daha parlak, mozaik gibi bir dokuya geçtiği görülür; bu yaklaşım Matisse ve Fovistleri de etkilemiştir.",
-  "taninma": "Özellikle geç dönemde, mozaik taşları gibi iri, dikdörtgen renk vuruşları, çok parlak turuncu-mavi karşıtlıkları, Akdeniz limanları ve yelkenli tekneler ipucudur. Seurat'nın noktaları çok daha küçük, figürleri durgun ve geometrik, renkleri daha yumuşaktır; Henri-Edmond Cross benzer iri vuruşlar kullanır ama daha çok pembe-mor tonlarda, manzarada çıplak figürler resmeder.",
+  "anlatim": "Paul Signac ve Georges Seurat, renkleri palet üzerinde karıştırmadan yan yana getiren Yeni İzlenimci tekniği birlikte geliştirdi. Seurat 1891’de genç yaşta ölünce bu akımın sözcüsü ve önderi oldu. 1899’da yayımladığı Eugène Delacroix’dan Neo-Empresyonizm’e adlı kitabında renk kuramını anlatmıştır. Tutkulu bir denizcidir. Akdeniz kıyısındaki Saint-Tropez’ye yerleşmiş ve limanları, tekneleri, kıyı kasabalarını sıkça resmetti. Signac zamanla Seurat’nın kullandığı küçük noktaları genişletti. Parlak renklerden oluşan bu mozaik dokusu Matisse’i ve diğer Fovistleri de etkiledi.",
+  "taninma": "Özellikle geç dönem limanlarında ayrı renkler küçük mozaik taşları gibi görünür. Seurat’nın sık noktalarına göre vuruşlar daha iri ve dört köşelidir.",
   "onemli_eserler": [
    {
     "baslik": "Portrait of Félix Fénéon (Opus 217)",
@@ -5671,8 +5671,8 @@
   "dogum": 1864,
   "olum": 1901,
   "ad_arama": "Henri de Toulouse-Lautrec",
-  "anlatim": "Henri de Toulouse-Lautrec, güney Fransa'da aristokrat bir ailede doğmuş, Paris'in Montmartre semtinde çalışmış bir Post-Empresyonist ressam ve grafik sanatçısıdır. Çocukken geçirdiği kazalar ve muhtemelen kalıtsal bir hastalık yüzünden bacakları gelişmemiştir. Kabareleri, dans salonlarını, genelevleri ve sahne sanatçılarını, örneğin Moulin Rouge'u, La Goulue ve Jane Avril'i resmetmiştir. Renkli litografi afişleriyle modern afiş tasarımının öncülerinden sayılır. Kursta işlenen Van Gogh ile Paris'te tanışmış ve onun pastel bir portresini yapmıştır; Degas'nın gece hayatı sahnelerinden ve Japon baskılarından güçlü biçimde etkilenmiştir.",
-  "taninma": "Düz renk alanları, kalın ve kıvrımlı konturlar, karikatüre yakın yüzler, yandan ya da çaprazdan kesilen kompozisyonlar ve kabare, dans salonu ya da afiş metinleri tipiktir. Degas'nın daha yumuşak, ışık ve hareket odaklı pastel sahnelerinden ve Van Gogh'un kalın, kıvrımlı fırça darbelerinden bu grafik, çizgisel ve afiş gibi görünüşle ayrılır.",
+  "anlatim": "Güney Fransa’da aristokrat bir ailede doğan Henri de Toulouse-Lautrec, Paris’in Montmartre semtindeki eğlence mekânlarını hem tablolarına hem de afişlerine taşıdı. Çocukken geçirdiği kazalar ve muhtemelen kalıtsal bir hastalık yüzünden bacakları gelişmemiştir. Kabareleri, dans salonlarını, genelevleri ve sahne sanatçılarını, örneğin Moulin Rouge’u, La Goulue ve Jane Avril’i resmetti. Renkli litografi afişleriyle modern afiş tasarımının öncülerinden sayılır. Paris’te tanıştığı Van Gogh’un pastel bir portresini yaptı. Kendi gece sahnelerini kurarken Degas’nın alışılmadık bakış açılarından ve Japon baskılarından yararlandı.",
+  "taninma": "Sahnenin önünü kesen koyu bir siluet, kenarda yarım kalmış bir yüz ve geniş düz renkler birkaç çizgiyle bir sanatçının kimliğini belli eder.",
   "onemli_eserler": [
    {
     "baslik": "Moulin Rouge: La Goulue",
@@ -5723,8 +5723,8 @@
   "dogum": 1826,
   "olum": 1898,
   "ad_arama": "Gustave Moreau",
-  "anlatim": "Gustave Moreau, 19. yüzyılın ikinci yarısında Paris'te çalışmış Fransız ressamdır ve Sembolizmin öncülerinden sayılır. Mitoloji ve Kutsal Kitap'tan konuları, özellikle Salome, Oidipus ve Orfeus gibi figürleri, gerçek dünyadan çok bir rüya ya da iç dünya gibi görünen sahnelerle resmetmiştir. Eserleri mücevher, süs ve ayrıntıyla doludur; güzellik, ölüm ve tehlikeli kadın (femme fatale) temaları sıkça işlenir. 1890'larda École des Beaux-Arts'ta hocalık yapmış, Henri Matisse ve Georges Rouault öğrencileri arasında yer almıştır; Paris'teki evi bugün Gustave Moreau Müzesi'dir. Kursta işlenen Gauguin de Sembolist çevreyle bağlantılı olduğundan, gerçeği değil fikirleri ve duyguları resmetme anlayışını Moreau ile karşılaştırarak düşünmek faydalıdır.",
-  "taninma": "Karanlık, altın ışıltılı saray ya da tapınak içleri; boyanın üzerine ince çizgilerle işlenmiş yoğun süsleme ve mücevher ayrıntıları; Salome gibi efsanevi, tehlikeli kadın figürleri. Puvis de Chavannes'ın soluk, düz ve sakin fresk benzeri sahnelerinden ve Odilon Redon'un pastel, uçuşan, rüya gibi biçimlerinden bu kalabalık süsleme ve mücevher gibi parlak dokuyla ayrılır.",
+  "anlatim": "Gustave Moreau, 19. yüzyılın ikinci yarısında Paris’te çalıştı. Antik öykülere getirdiği kişisel yorumlar onu Sembolizmin öncüleri arasına yerleştirdi. Mitoloji ve Kutsal Kitap’tan konuları, özellikle Salome, Oidipus ve Orfeus gibi figürleri, gerçek dünyadan çok bir rüya ya da iç dünya gibi görünen sahnelerle resmetti. Eserleri mücevher, süs ve ayrıntıyla doludur. Güzellik, ölüm ve tehlikeli kadın (femme fatale) temaları sıkça işlenir. 1890’larda École des Beaux-Arts’ta hocalık yapmış, Henri Matisse ve Georges Rouault öğrencileri arasında yer aldı. Paris’teki evi bugün Gustave Moreau Müzesi’dir. Gauguin’le paylaştığı bir düşünce vardı. Resim, gözle görülebilen bir olayın yanı sıra o olayın uyandırdığı düşünceyi de aktarabilirdi.",
+  "taninma": "Taçlar, mücevherler ve ince altın çizgiler karanlık mimarinin her yanına yayılır. Hareketsiz duran figürün çevresinde ayrıntı yoğunluğu giderek artar.",
   "onemli_eserler": [
    {
     "baslik": "Oedipus and the Sphinx",
@@ -5762,8 +5762,8 @@
   "dogum": 1840,
   "olum": 1916,
   "ad_arama": "Odilon Redon",
-  "anlatim": "Odilon Redon, Bordeaux'lu bir Fransız Sembolist ressam ve baskı sanatçısıdır. Kariyerinin ilk yarısında yalnızca siyah kömür kalem ve taş baskı (litografi) ile çalışmış, bu eserlerine kendisi 'siyahlar' (noirs) adını vermiştir; havada uçan gözler, insan yüzlü örümcekler gibi tuhaf, rüya ve kâbus görüntüleriyle tanınır. 1890'lardan sonra ise parlak renkli pastel ve yağlı boya resimlere geçmiş, çiçekler, mitolojik figürler ve hayal sahneleri yapmıştır. Gerçek dünyayı değil iç dünyayı, düşü ve hayal gücünü resmetmeyi amaçlamıştır. Kursta işlenen Gauguin ile aynı Sembolist ortamda yer alır; Gauguin ona hayranlık duymuştur ve ikisi de sanatı görünen dünyanın ötesine taşımak istemiştir.",
-  "taninma": "Erken dönemde siyah beyaz, kömür kalemle yapılmış tek bir dev göz, gülümseyen örümcek ya da balonlu kafa gibi fantastik figürler; geç dönemde parlak, ışıl ışıl pastel renklerle çiçek vazoları ve profilden rüya gibi yüzler ipucudur. Gustave Moreau'nun resimleri daha süslü, altın ve mücevher ayrıntılıdır; Khnopff'un figürleri ise daha soğuk, solgun ve durgundur.",
+  "anlatim": "Bordeaux’da doğan Odilon Redon, Fransız Sembolizmi içinde hem baskılarıyla hem de renkli çalışmalarıyla ayrı bir yer edindi. Kariyerinin ilk yarısında yalnızca siyah kömür kalem ve taş baskı (litografi) ile çalışmış, bu eserlerine kendisi “siyahlar” (noirs) adını vermiştir. Havada uçan gözler, insan yüzlü örümcekler gibi tuhaf, rüya ve kâbus görüntüleriyle tanınır. 1890’lardan sonra ise parlak renkli pastel ve yağlıboya resimlere geçmiş, çiçekler, mitolojik figürler ve hayal sahneleri yaptı. Gerçek dünyayı değil iç dünyayı, düşü ve hayal gücünü resmetmeyi amaçlamıştır. Gauguin, Redon’un hayranları arasındaydı. İki ressam da düşlere ve zihinde beliren görüntülere gözlemledikleri dünya kadar yer verdi.",
+  "taninma": "Siyah baskılarda bir göz ya da yüz boşlukta asılı kalabilir. Renkli pastellerde de çiçeklerle yüzler arasındaki ölçü ve mekân ilişkisi serbesttir.",
   "onemli_eserler": [
    {
     "baslik": "The Eye, Like a Strange Balloon, Mounts Toward Infinity",
@@ -5801,8 +5801,8 @@
   "dogum": 1824,
   "olum": 1898,
   "ad_arama": "Pierre Puvis de Chavannes",
-  "anlatim": "Pierre Puvis de Chavannes, 19. yüzyılın ikinci yarısında çalışmış bir Fransız ressamdır ve özellikle kamu binaları için yaptığı büyük duvar resimleriyle tanınır. Paris'teki Panthéon'da Aziz Genevieve'in hayatını anlatan resimler ve Lyon Güzel Sanatlar Müzesi'ndeki Kutsal Koru bunların arasındadır. Sade, sakin, zamansız görünen alegorik sahneleri, soluk ve kireçli renkleri ve düzleştirilmiş figürleriyle Sembolizmin öncülerinden sayılır. Hem akademik çevrelerce hem de genç avangard ressamlarca saygı görmüştür. Kursta işlenen Gauguin, Puvis'i çok beğenmiş ve onun friz gibi düzenlenmiş, düz yüzeyli kompozisyonlarından etkilenmiştir.",
-  "taninma": "Fresk etkisi veren soluk, tebeşirli renkler (açık mavi, krem, soluk yeşil); yatay bir friz gibi dizilmiş, hareketsiz, heykel gibi figürler ve boş, sakin manzaralar tipiktir. Gauguin'in yoğun ve parlak renklerinden ve Gustave Moreau'nun mücevher gibi süslü, ayrıntılı Sembolist sahnelerinden bu sade, soluk ve durgun görünüşle ayrılır.",
+  "anlatim": "Pierre Puvis de Chavannes’ın 19. yüzyılın ikinci yarısında aldığı büyük siparişler arasında Fransa’daki kamu yapılarının duvar resimleri vardı. Paris’teki Panthéon’da Aziz Genevieve’in hayatını anlatan resimler ve Lyon Güzel Sanatlar Müzesi’ndeki Kutsal Koru bunların arasındadır. Sade, sakin, zamansız görünen alegorik sahneleri, soluk ve kireçli renkleri ve düzleştirilmiş figürleriyle Sembolizmin öncülerinden sayılır. Hem akademik çevrelerce hem de genç avangard ressamlarca saygı görmüştür. Gauguin, Puvis’nin figürlerini bir friz boyunca sıralar gibi yan yana dizmesinden ve renkleri geniş yüzeyler hâlinde kullanmasından etkilendi.",
+  "taninma": "Soluk, mat renklerle boyanmış figürler duvara paralel bir sıra kurar. Aralarında geniş boşluklar vardır ve gölgeler derinliği pek az artırır.",
   "onemli_eserler": [
    {
     "baslik": "The Sacred Grove, Beloved of the Arts and the Muses",
@@ -5841,8 +5841,8 @@
   "dogum": 1827,
   "olum": 1901,
   "ad_arama": "Arnold Böcklin",
-  "anlatim": "Arnold Böcklin, İsviçre'nin Basel kentinde doğmuş, hayatının önemli kısmını İtalya'da (özellikle Roma ve Floransa'da) geçirmiş Sembolist ressamdır. Mitolojik yaratıkları (kentaurlar, tritonlar, periler) ve ölüm temasını, gerçekçi bir doğa resmi içinde rüya gibi bir atmosferle birleştirmiştir. En ünlü eseri, karanlık serviler ve kayalıklarla çevrili küçük bir adaya yaklaşan kayığı gösteren Ölüler Adası'dır; bu resmin birkaç versiyonunu yapmıştır. Alman konuşulan ülkelerde çok popüler olmuş, sonraki kuşaklarda de Chirico ve Sürrealistler üzerinde de etkili olmuştur. Kursta işlenen Gauguin ile aynı dönemde, gözle görüleni değil ruh halini resmetmeye çalışan Sembolist anlayışın bir başka örneğidir.",
-  "taninma": "Gerçekçi ve canlı renkli, Akdeniz havasında ya da karanlık bir manzara içinde kentaurlar, deniz yaratıkları ve periler; ölüm temaları ve koyu, sivri servi ağaçları. Gustave Moreau'nun süslemeli, mücevherli iç mekânlarından ve Puvis de Chavannes'ın soluk, düz figürlerinden bu kalın, gerçekçi doğa resmi ve masalsı yaratıklarıyla ayrılır.",
+  "anlatim": "Basel’de doğan Arnold Böcklin, hayatının önemli bir bölümünü Roma ve Floransa’da geçirdi. İtalya’da gördüğü kıyılar ve eski yapılar hayalî manzaralarında yeniden belirir. Mitolojik yaratıkları (kentaurlar, tritonlar, periler) ve ölüm temasını, gerçekçi bir doğa resmi içinde rüya gibi bir atmosferle birleştirmiştir. En ünlü eseri, karanlık serviler ve kayalıklarla çevrili küçük bir adaya yaklaşan kayığı gösteren Ölüler Adası’dır. Bu resmin birkaç versiyonunu yaptı. Alman konuşulan ülkelerde çok popüler olmuş, sonraki kuşaklarda de Chirico ve Sürrealistler üzerinde de etkili oldu. Çağdaşı Gauguin gibi Böcklin de manzarayı bir ruh halini anlatmak için kullandı. Tanıdık bir kıyı, insanda yaklaşan bir tehlike duygusu uyandırabilir.",
+  "taninma": "Kayalıkların, koyu servilerin ve suyun ortasında tek bir olağandışı figür arayın. Mitolojik bir varlık, elle tutulacak kadar somut bir doğanın içine yerleşir.",
   "onemli_eserler": [
    {
     "baslik": "Self-Portrait with Death Playing the Fiddle",
@@ -5881,8 +5881,8 @@
   "dogum": 1858,
   "olum": 1921,
   "ad_arama": "Fernand Khnopff",
-  "anlatim": "Fernand Khnopff, Belçikalı bir Sembolist ressam ve heykeltıraştır ve Brüksel'de 1883'te kurulan yenilikçi sanatçı grubu Les XX'in (Yirmiler) kurucu üyelerindendir. Resimlerinde sessiz, gizemli ve yalnız bir dünya kurar; kapalı odalar, boş şehirler ve uzaklara bakan kadınlar sık görülür. Kız kardeşi Marguerite onun en önemli modeli olmuş, birçok resimdeki kadın figürü ona benzer. En bilinen eserlerinden Okşamalar'da, leopar bedenli bir sfenks ile genç bir erkeği yanak yanağa gösterir. Kursta işlenen Gauguin ile aynı Sembolist dönemde yer alır; ayrıca Viyana Secession'u ve Klimt üzerinde etkili olmuştur.",
-  "taninma": "Soğuk, solgun, mavi-gri tonlar, pürüzsüz ve hareketsiz yüzey, sabit bakışlı, hem kadınsı hem erkeksi görünen gizemli kadın figürleri ve dar, uzun kompozisyonlar ipucudur. Redon'un resimleri daha renkli ve hayal dolu, Moreau'nunkiler daha süslü ve altın ayrıntılı, Klimt'inkiler ise altın yaprak ve desen doludur.",
+  "anlatim": "Belçikalı ressam ve heykeltıraş Fernand Khnopff, 1883’te Brüksel’de kurulan Les XX adlı sanatçı grubunun kurucularındandı. Resimlerinde sessiz, gizemli ve yalnız bir dünya kurar. Kapalı odalar, boş şehirler ve uzaklara bakan kadınlar sık görülür. Kız kardeşi Marguerite onun en önemli modeli olmuş, birçok resimdeki kadın figürü ona benzer. En bilinen eserlerinden Okşamalar’da, leopar bedenli bir sfenks ile genç bir erkeği yanak yanağa gösterir. Khnopff, Belçika’da Sembolizmin gelişimine yön verdi. Eserleri Viyana Secession çevresini ve Gustav Klimt’i de etkiledi.",
+  "taninma": "Kapalı dudaklar, uzak bir noktaya çevrilen gözler ve soğuk renkler özellikle portrelerde belirgindir. Yüz bazen bir çerçeve ya da mimari bölmeyle çevresinden ayrılır.",
   "onemli_eserler": [
    {
     "baslik": "I Lock My Door Upon Myself",
@@ -5957,8 +5957,8 @@
   "dogum": 1867,
   "olum": 1956,
   "ad_arama": "Emil Nolde",
-  "anlatim": "Emil Nolde (asıl adı Emil Hansen), Almanya ile Danimarka sınırındaki Nolde köyünde doğmuş ve adını buradan almış bir Alman Ekspresyonist ressamdır. 1906–1907 yıllarında kısa bir süre Die Brücke grubuna katılmıştır. Yoğun, parlak renkli dinî resimleri, maske ve dans sahneleri, fırtınalı denizleri, çiçek bahçeleri ve suluboyalarıyla tanınır. Nazi Partisi üyesi olmasına rağmen eserleri 'yozlaşmış sanat' sayılmış, müzelerden toplatılmış ve 1941'de resim yapması yasaklanmıştır; bu dönemde gizlice küçük suluboyalar yapmıştır. Kursta işlenen Kirchner ve Munch ile karşılaştırıldığında, Nolde rengi daha da yoğun ve neredeyse vahşi kullanır, şehir sahneleri yerine dinî, doğal ve ilkel temalara yönelir.",
-  "taninma": "Kızıl, sarı, mor ve mavi gibi çok yoğun, birbirine akan renkler; maske gibi kaba yüzler ve kalın, ıslak görünen boya tipiktir. Kirchner'in keskin köşeli, sivri figürlü şehir sahnelerinden ve Munch'un dalgalı çizgili, daha ölçülü renkli resimlerinden bu taşkın renk ve kaba, maske gibi yüzlerle ayrılır.",
+  "anlatim": "Emil Hansen, sanatçı adı olarak Almanya ile Danimarka sınırında doğduğu köyün adını seçti. Bugün onu Emil Nolde olarak tanıyoruz. 1906–1907 yıllarında kısa bir süre Die Brücke grubuna katıldı. Yoğun, parlak renkli dinî resimleri, maske ve dans sahneleri, fırtınalı denizleri, çiçek bahçeleri ve suluboyalarıyla tanınır. Nazi Partisi üyesi olmasına rağmen eserleri “yozlaşmış sanat” sayılmış, müzelerden toplatılmış ve 1941’de resim yapması yasaklanmıştır. Bu dönemde gizlice küçük suluboyalar yaptı. Kirchner’in kent sokaklarında, Munch’un kaygılı yüzlerde kullandığı renk gerilimini Nolde’nin denizlerinde, çiçeklerinde ve dinî sahnelerinde bulabilirsiniz.",
+  "taninma": "Suluboyalarında morla sarı ya da kırmızıyla yeşil ıslak kâğıt üzerinde birbirine sızar. Yüzlerde ve çiçeklerde koyu renkler biçimin sınırlarını taşır.",
   "onemli_eserler": [
    {
     "baslik": "The Last Supper",
@@ -6001,8 +6001,8 @@
   "dogum": 1866,
   "olum": 1944,
   "ad_arama": "Wassily Kandinsky",
-  "anlatim": "Wassily Kandinsky, Moskova'da doğmuş Rus ressam ve kuramcıdır; hukuk ve ekonomi okuduktan sonra otuz yaşında resim için Münih'e gitmiştir. 1911'de Franz Marc ile birlikte Der Blaue Reiter (Mavi Süvari) grubunu kurmuş ve Alman Ekspresyonizminin önemli isimlerinden biri olmuştur. Renklerin ve biçimlerin müzik gibi doğrudan duyguya seslenebileceğine inanmış, 'Sanatta Ruhsallık Üzerine' adlı kitabını yazmış ve tamamen soyut resmin ilk öncülerinden biri olmuştur. 1922–1933 arasında Bauhaus okulunda ders vermiş, okul Nazi baskısıyla kapanınca Fransa'ya yerleşmiş ve orada ölmüştür. Kursta işlenen Kirchner'in Die Brücke grubuna karşılık Kandinsky, Ekspresyonizmin Münih kanadını ve onun soyutlamaya giden yolunu temsil eder.",
-  "taninma": "Erken dönemde parlak renk lekelerinden oluşan manzaralar ve atlılar; olgun dönemde müzik gibi patlayan renkler ve siyah çizgiler; Bauhaus döneminde daire, üçgen ve keskin çizgilerden oluşan geometrik kompozisyonlar. Franz Marc'ın renkli hayvanlarından (mavi atlar), Kirchner'in köşeli figürlü şehir sahnelerinden, Paul Klee'nin küçük, çocuksu ve ince çizgili resimlerinden ve Mondrian'ın katı ızgara düzeninden bu serbest, müzikal soyutlamayla ayrılır.",
+  "anlatim": "Moskova’da hukuk ve ekonomi eğitimi alan Wassily Kandinsky, otuz yaşında resim öğrenmek için Münih’e gitti. 1911’de Franz Marc ile birlikte Der Blaue Reiter (Mavi Süvari) grubunu kurmuş ve Alman Ekspresyonizminin önemli isimlerinden biri oldu. Renklerin ve biçimlerin müzik gibi doğrudan duyguya seslenebileceğine inanmış, “Sanatta Ruhsallık Üzerine” adlı kitabını yazmış ve tamamen soyut resmin ilk öncülerinden biri oldu. 1922–1933 arasında Bauhaus okulunda ders vermiş, okul Nazi baskısıyla kapanınca Fransa’ya yerleşmiş ve orada ölmüştür. Kirchner’in de üyesi olduğu Die Brücke Dresden’de doğdu. Münih’te çalışan Kandinsky ise dışavurumcu renk anlayışını giderek soyut resme taşıdı.",
+  "taninma": "Erken soyut resimlerde siyah çizgiler renk lekelerinin içinden bağımsızca geçer. Sonraki işlerde daireler, açılar ve cetvelle çekilmiş gibi duran doğrular artar.",
   "onemli_eserler": [
    {
     "baslik": "The Blue Rider",
@@ -6043,8 +6043,8 @@
   "dogum": 1880,
   "olum": 1916,
   "ad_arama": "Franz Marc",
-  "anlatim": "Franz Marc, Alman Ekspresyonizmi'nin önde gelen ressamlarındandır ve 1911'de Wassily Kandinsky ile birlikte Münih'te Der Blaue Reiter (Mavi Süvari) grubunu kurmuştur. Neredeyse tüm resimlerinde hayvanları, özellikle atları, geyikleri, inekleri ve tilkileri doğada gerçek dışı, parlak renklerle resmetmiştir. Renklere sembolik anlamlar yüklemiş; örneğin maviyi ruhsal ve erkeksi, sarıyı yumuşak ve kadınsı olarak görmüştür. Son yıllarında Kübizm ve Fütürizm'in etkisiyle formları kristal gibi kırılmış, neredeyse soyut kompozisyonlara yönelmiştir. Birinci Dünya Savaşı'nda 1916'da Verdun yakınlarında ölmüştür. Kursta işlenen Kirchner ile karşılaştırınca, Kirchner'in gergin şehir hayatına karşı Marc'ın doğa ve hayvanlardaki saflığı aradığı görülür.",
-  "taninma": "Mavi atlar, sarı inekler, kırmızı geyikler gibi gerçek dışı renkli hayvanlar, yuvarlak ve akıcı hayvan bedenleri, geç dönemde prizma gibi kırılmış renkli düzlemler ipucudur. Kirchner'in figürleri keskin köşeli ve şehirlidir, August Macke daha çok insanları neşeli renklerle resmeder, Kandinsky ise tamamen soyuta gider.",
+  "anlatim": "Franz Marc, 1911’de Münih’te Wassily Kandinsky’yle birlikte Der Blaue Reiter’ın, yani Mavi Süvari’nin kuruluşuna öncülük etti. Neredeyse tüm resimlerinde hayvanları, özellikle atları, geyikleri, inekleri ve tilkileri doğada gerçek dışı, parlak renklerle resmetti. Renklere sembolik anlamlar yüklemiş; örneğin maviyi ruhsal ve erkeksi, sarıyı yumuşak ve kadınsı olarak görmüştür. Son yıllarında Kübizm ve Fütürizm’in etkisiyle formları kristal gibi kırılmış, neredeyse soyut kompozisyonlara yönelmiştir. Birinci Dünya Savaşı’nda 1916’da Verdun yakınlarında ölmüştür. Kirchner kentte yan yana yürüyen insanlar arasındaki gerilimi izlerken Marc’ın ilgisi hayvanların çevreleriyle kurduğu ilişkiye yöneldi.",
+  "taninma": "Bir atın sırtındaki eğriyi arkasındaki tepede yeniden bulabilirsiniz. Mavi atlar ve sarı ineklerde renk, hayvanın doğal görünümünden bağımsızdır.",
   "onemli_eserler": [
    {
     "baslik": "Blue Horse I",
@@ -6109,8 +6109,8 @@
   "dogum": 1887,
   "olum": 1968,
   "ad_arama": "Marcel Duchamp",
-  "anlatim": "Marcel Duchamp, Fransız asıllı, sonradan Amerikan vatandaşı olmuş bir sanatçıdır ve 20. yüzyıl sanatının en etkili isimlerinden biri sayılır. Erken dönemde Kübizm ve Fütürizm'den etkilenen Merdivenden İnen Çıplak No. 2 ile, 1913'teki New York Armory Show'da büyük tartışma yaratmıştır. Daha sonra hazır nesneyi (readymade) sanat eseri olarak sunma fikrini geliştirmiştir; bir pisuarı imzalayıp Çeşme adıyla sergiye göndermesi bunun en bilinen örneğidir. Mona Lisa kartpostalına bıyık ve sakal çizdiği L.H.O.O.Q. ile geleneksel sanat anlayışıyla alay etmiştir. Dada hareketinin, özellikle New York kolunun, merkezindeki isimlerden biridir ve arkadaşı Man Ray ile birlikte çalışmıştır.",
-  "taninma": "Gündelik nesnelerin (bisiklet tekerleği, pisuar, şişe askısı) olduğu gibi sergilenmesi ya da ünlü imgelerin üzerine yazı ve çizimle oynanması tipiktir; resimlerinde ise kahverengi-bej tonlarda, makine gibi parçalara ayrılmış, hareket eden figürler görülür. Man Ray'in fotoğraf ağırlıklı işlerinden ve Picabia'nın renkli, makine çizimi gibi resimlerinden, Duchamp'ın nesneyi neredeyse hiç değiştirmeden sunan kavramsal yaklaşımıyla ayrılır.",
+  "anlatim": "Fransa’da doğup daha sonra Amerikan vatandaşlığına geçen Marcel Duchamp, bir nesneyi seçmenin sanatçının işi sayılıp sayılamayacağını tartışmaya açtı. Erken dönemde Kübizm ve Fütürizm’den etkilenen Merdivenden İnen Çıplak No. 2 ile, 1913’teki New York Armory Show’da büyük tartışma yaratmıştır. Daha sonra hazır nesneyi (readymade) sanat eseri olarak sunma fikrini geliştirdi. Bir pisuarı imzalayıp Çeşme adıyla sergiye göndermesi bunun en bilinen örneğidir. Mona Lisa kartpostalına bıyık ve sakal çizdiği L.H.O.O.Q. ile geleneksel sanat anlayışıyla alay etti. Dada hareketinin, özellikle New York kolunun, merkezindeki isimlerden biridir ve arkadaşı Man Ray ile birlikte çalıştı.",
+  "taninma": "Sıradan bir nesnenin yönüne, adına ve imzasına bakın. Bir pisuvarın çevrilip başka bir adla imzalanması, onu alışıldık kullanımından uzaklaştırır.",
   "onemli_eserler": [
    {
     "baslik": "Nude Descending a Staircase, No. 2",
@@ -6153,8 +6153,8 @@
   "dogum": 1889,
   "olum": 1978,
   "ad_arama": "Hannah Höch",
-  "anlatim": "Hannah Höch, Almanya'nın Gotha kentinde doğmuş, Berlin'de çalışmış bir sanatçıdır ve Berlin Dada hareketinin önde gelen isimlerinden biridir. Gazete ve dergilerden kesilmiş fotoğrafları birleştirerek yaptığı fotomontajlarla tanınır ve bu tekniğin öncülerinden biri sayılır. Eserlerinde Weimar Almanyası'nın siyasetini, kitle kültürünü ve özellikle 'Yeni Kadın' imgesini, yani değişen kadın rollerini eleştirel ve ironik bir bakışla ele almıştır. Uzun yıllar sanatçı Raoul Hausmann ile birlikte olmuş ve 1920'deki Birinci Uluslararası Dada Fuarı'nda eser sergilemiştir. Kursun Dada konusunda, Dada'nın kolaj ve rastlantı fikrinin fotoğrafla nasıl uygulandığını görmek için iyi bir örnektir.",
-  "taninma": "Dergi fotoğraflarından kesilmiş kadın yüzleri, bacaklar, makine parçaları, dişliler ve politikacı başlarının birbirine karıştığı kalabalık fotomontajlar. Raoul Hausmann'ın daha çok harf ve yazıya dayanan kolajlarından, John Heartfield'ın tek ve net mesajlı siyasi fotomontajlarından ve Kurt Schwitters'in bilet, kâğıt artığı gibi malzemelerle yaptığı soyut Merz kolajlarından bu yoğun, parçalı insan-makine karışımıyla ayrılır.",
+  "anlatim": "Gotha’da doğan Hannah Höch, Berlin’de çalışırken Dada hareketinin önde gelen isimlerinden biri oldu. Gazete ve dergilerden kesilmiş fotoğrafları birleştirerek yaptığı fotomontajlarla tanınır ve bu tekniğin öncülerinden biri sayılır. Eserlerinde Weimar Almanyası’nın siyasetini, kitle kültürünü ve özellikle “Yeni Kadın” imgesini, yani değişen kadın rollerini eleştirel ve ironik bir bakışla ele aldı. Uzun yıllar sanatçı Raoul Hausmann ile birlikte olmuş ve 1920’deki Birinci Uluslararası Dada Fuarı’nda eser sergilemiştir. Höch, aynı derginin farklı sayfalarından gelen yüzleri ve bedenleri birleştirerek basının kadınlara yakıştırdığı rollerle alay edebildi.",
+  "taninma": "Gazeteden kesilmiş bir baş, başka ölçekte bir bedene ya da makine parçasına eklenir. Kesik kenarlar ve değişen baskı dokuları birleşme yerlerini görünür bırakır.",
   "onemli_eserler": [
    {
     "baslik": "Cut with the Kitchen Knife Dada through the Last Weimar Beer-Belly Cultural Epoch of Germany",
@@ -6192,8 +6192,8 @@
   "dogum": 1886,
   "olum": 1966,
   "ad_arama": "Jean Arp",
-  "anlatim": "Jean Arp (Almanca adıyla Hans Arp), Strazburg'da doğmuş bir heykeltıraş, ressam ve şairdir; 1916'da Zürih'te Cabaret Voltaire'de doğan Dada hareketinin kurucularındandır. Kâğıt parçalarını rastgele düşürüp düştükleri yere yapıştırdığı söylenen 'şans yasalarına göre' kolajlarıyla sanatta tesadüfü bir yöntem hâline getirmiştir. Eşi Sophie Taeuber-Arp ile birlikte birçok ortak çalışma yapmıştır. Boyalı ahşap kabartmalarından sonra 1930'larda, bitki, bulut ya da beden gibi doğal biçimleri çağrıştıran yumuşak, yuvarlak taş ve bronz heykellere yönelmiştir. Daha sonra Sürrealistlerle de sergilere katılmıştır. Kurstaki Dada konusunda, Duchamp'ın hazır nesnelerine karşı Arp'ın şans ve organik biçimle oynayan daha şiirsel bir Dada örneği olduğu düşünülebilir.",
-  "taninma": "Amip ya da bulut gibi yuvarlak, akışkan ve köşesiz biçimler, düz renklerle boyanmış üst üste katmanlı ahşap kabartmalar ve pürüzsüz, parlak beyaz mermer ya da bronz heykeller ipucudur. Miró'nun organik biçimleri daha renkli ve çizgisel, yıldız ve göz gibi işaretlerle doludur; Brâncuși'nin heykelleri de pürüzsüzdür ama kuş, yüz gibi tanınır konuları sadeleştirir; Schwitters'ın kolajları ise çöp ve gündelik atıklardan oluşur.",
+  "anlatim": "Strazburg doğumlu heykeltıraş, ressam ve şair Jean Arp, Almancada Hans Arp adını kullandı. 1916’da Zürih’te Cabaret Voltaire çevresinde Dada’yı kuran sanatçılar arasındaydı. Kâğıt parçalarını rastgele düşürüp düştükleri yere yapıştırdığı söylenen “şans yasalarına göre” kolajlarıyla sanatta tesadüfü bir yöntem hâline getirmiştir. Eşi Sophie Taeuber-Arp ile birlikte birçok ortak çalışma yaptı. Boyalı ahşap kabartmalarından sonra 1930’larda, bitki, bulut ya da beden gibi doğal biçimleri çağrıştıran yumuşak, yuvarlak taş ve bronz heykellere yönelmiştir. Daha sonra Sürrealistlerle de sergilere katıldı. Duchamp seri üretilmiş bir nesneyi seçerken Arp bazen kâğıt parçalarının nereye düşeceğini rastlantıya bıraktı. İkisi de sanatçının son biçim üzerindeki denetimini sorguluyordu.",
+  "taninma": "Yuvarlak çıkıntılarla oyuklar birbirini tamamlar. Boyalı ahşap kabartmalarda da heykellerde de taş, yaprak ve beden arasında değişen biçimler görülür.",
   "onemli_eserler": [
    {
     "baslik": "Collage Arranged According to the Laws of Chance",
@@ -6232,8 +6232,8 @@
   "dogum": 1890,
   "olum": 1976,
   "ad_arama": "Man Ray",
-  "anlatim": "Man Ray (asıl adı Emmanuel Radnitzky), Philadelphia'da doğmuş bir Amerikan sanatçıdır ve fotoğraf, resim, nesne ve film alanlarında çalışmıştır. New York'ta Marcel Duchamp ile tanışmış ve birlikte New York Dada çevresinde yer almıştır. 1921'de Paris'e taşınmış, burada hem Dada hem de Sürrealist çevrelerin önemli bir üyesi olmuştur. Kamerasız, ışığa duyarlı kâğıt üzerine nesneleri koyarak yaptığı 'rayograf'larla ve fotoğrafçı Lee Miller ile birlikte geliştirdiği solarizasyon tekniğiyle tanınır. Çivili ütü (Hediye) gibi şaşırtıcı nesneleri, Duchamp'ın hazır nesne fikrini akla getirir.",
-  "taninma": "Siyah-beyaz fotoğraflar, kadın bedeni ya da yüzü ile beklenmedik nesnelerin birleşimi, kenarları gümüşi bir çizgiyle parlayan solarize görüntüler ve kamerasız, gölge gibi rayograflar tipiktir. Duchamp'ın olduğu gibi sergilenen hazır nesnelerinden fotoğrafa dayalı, şiirsel ve çoğu zaman erotik görsel oyunlarıyla ayrılır.",
+  "anlatim": "Philadelphia’da Emmanuel Radnitzky adıyla doğan Man Ray, fotoğrafın yanı sıra resim, film ve gündelik nesnelerle de çalıştı. New York’ta Marcel Duchamp ile tanışmış ve birlikte New York Dada çevresinde yer aldı. 1921’de Paris’e taşınmış, burada hem Dada hem de Sürrealist çevrelerin önemli bir üyesi oldu. Kamerasız, ışığa duyarlı kâğıt üzerine nesneleri koyarak yaptığı ’rayograf’larla ve fotoğrafçı Lee Miller ile birlikte geliştirdiği solarizasyon tekniğiyle tanınır. Çivili ütü (Hediye) gibi şaşırtıcı nesneleri, Duchamp’ın hazır nesne fikrini akla getirir.",
+  "taninma": "Fotoğraf makinesi olmadan yaptığı rayogramlarda nesnelerin bıraktığı açık izlere bakın. Kâğıda değen kenarlar keskin, yukarıda kalanlar bulanıktır.",
   "onemli_eserler": [
    {
     "baslik": "Cadeau (Gift)",
@@ -6289,8 +6289,8 @@
   "dogum": 1891,
   "olum": 1976,
   "ad_arama": "Max Ernst",
-  "anlatim": "Max Ernst, Köln yakınlarındaki Brühl'de doğmuş Alman ressam ve heykeltıraştır. Birinci Dünya Savaşı'ndan sonra Köln'deki Dada grubunun kurucularından biri olmuş, 1922'de Paris'e taşınarak Sürrealist hareketin kurucu isimleri arasına girmiştir. Frottaj (bir yüzeyin üzerine kâğıt koyup kurşun kalemle sürterek dokuyu çıkarma), grattaj ve dekalkomani gibi rastlantıya dayalı teknikler kullanarak bilinçdışından gelen imgeleri ortaya çıkarmaya çalışmıştır. İkinci Dünya Savaşı sırasında ABD'ye kaçmış, orada bir süre Peggy Guggenheim ile evli kalmış, daha sonra ressam Dorothea Tanning ile evlenmiştir. Sürrealizm konusunda Dalí ve Magritte'in net, fotoğraf gibi rüya imgelerine karşılık Ernst, dokuyla ve rastlantıyla çalışan 'otomatik' kanadın başlıca temsilcisidir.",
-  "taninma": "Sünger, mercan ya da çürümüş orman gibi görünen, frottaj ve dekalkomaniyle elde edilmiş dokulu yüzeyler; kuş başlı figürler (Loplop) ve eski gravürlerden kesilip birleştirilmiş tuhaf kolajlar. Dalí'nin pürüzsüz, fotoğraf gibi keskin illüzyonlarından, Magritte'in düz ve net boyanmış gündelik nesnelerinden ve Yves Tanguy'nin boş bir düzlükte duran kemiksi biçimlerinden bu dokulu, rastlantısal yüzeylerle ayrılır.",
+  "anlatim": "Max Ernst, Köln yakınlarındaki Brühl’de doğdu. Resimlerinde ve kolajlarında hazır bir görüntünün nasıl başka bir şeye dönüşebileceğini araştırdı. Birinci Dünya Savaşı’ndan sonra Köln’deki Dada grubunun kurucularından biri olmuş, 1922’de Paris’e taşınarak Sürrealist hareketin kurucu isimleri arasına girmiştir. Frottaj (bir yüzeyin üzerine kâğıt koyup kurşun kalemle sürterek dokuyu çıkarma), grattaj ve dekalkomani gibi rastlantıya dayalı teknikler kullanarak bilinçdışından gelen imgeleri ortaya çıkarmaya çalıştı. İkinci Dünya Savaşı sırasında ABD’ye kaçmış, orada bir süre Peggy Guggenheim ile evli kalmış, daha sonra ressam Dorothea Tanning ile evlenmiştir. Sürrealizm konusunda Dalí ve Magritte’in net, fotoğraf gibi rüya imgelerine karşılık Ernst, dokuyla ve rastlantıyla çalışan “otomatik” kanadın başlıca temsilcisidir.",
+  "taninma": "Tahta damarlarının bir ormana, kazınmış boyanın kuş tüylerine dönüştüğü yerleri arayın. Kolajlarda eski gravürlerin çizgileri beklenmedik birleşmeleri gizler.",
   "onemli_eserler": [
    {
     "baslik": "The Elephant Celebes",
@@ -6326,8 +6326,8 @@
   "dogum": 1898,
   "olum": 1967,
   "ad_arama": "René Magritte",
-  "anlatim": "René Magritte, Belçikalı bir Sürrealist ressamdır; hayatının büyük kısmını Brüksel'de geçirmiş, 1927–1930 arasında Paris'te Sürrealist çevreyle yakın ilişki kurmuştur. Gençliğinde duvar kâğıdı ve reklam tasarımı işlerinde çalışmış, bu yüzden resimleri temiz, düz ve açık bir anlatıma sahiptir. Pipo, elma, melon şapka, bulut ve perde gibi sıradan nesneleri beklenmedik yerlere koyarak izleyicinin gördüğü şeyle bildiği şey arasındaki ilişkiyi sorgulatır. Bu Bir Pipo Değildir yazılı ünlü resmi, bir nesnenin resminin o nesnenin kendisi olmadığını gösterir ve felsefede de sıkça tartışılır. Kursta işlenen Sürrealizm içinde, Dalí'nin rüya gibi eriyen dünyasına karşı Magritte'in sakin ama düşündürücü, kavramsal bir yol izlediği görülür.",
-  "taninma": "Reklam afişi gibi düz ve pürüzsüz boyanmış gündelik nesneler (melon şapkalı adamlar, elmalar, pipolar, mavi gökyüzünde beyaz bulutlar), gece ile gündüzün aynı resimde birleşmesi ve resim içinde yazılar ipucudur. Dalí'nin resimleri eriyen, bükülen biçimler ve çöl manzaralarıyla çok daha ayrıntılı ve gerilimlidir; De Chirico'nun resimlerinde uzun gölgeli boş meydanlar ve kemerler, Paul Delvaux'nunkilerde ise gece istasyonlarında çıplak kadınlar görülür.",
+  "anlatim": "René Magritte hayatının büyük bölümünü Brüksel’de geçirdi. 1927–1930 arasında Paris’te yaşarken Sürrealistlerle yakın ilişki kurdu. Gençliğinde duvar kâğıdı ve reklam tasarımı işlerinde çalışmış, bu yüzden resimleri temiz, düz ve açık bir anlatıma sahiptir. Pipo, elma, melon şapka, bulut ve perde gibi sıradan nesneleri beklenmedik yerlere koyarak izleyicinin gördüğü şeyle bildiği şey arasındaki ilişkiyi sorgulatır. Bu Bir Pipo Değildir yazılı ünlü resmi, bir nesnenin resminin o nesnenin kendisi olmadığını gösterir ve felsefede de sıkça tartışılır. Dalí bir saati eritebilir. Magritte’in dünyasında ise saat olduğu gibi kalır, onu görmeyi beklemediğimiz bir yerde buluruz.",
+  "taninma": "Nesneler gündelik hayattaki kadar açık seçiktir. Tuhaflık bir aynanın yanlış tarafı göstermesinde ya da gece karanlığındaki bir sokağın üstünde gündüz göğü bulunmasındadır.",
   "onemli_eserler": [
    {
     "baslik": "The Treachery of Images (This Is Not a Pipe)",
@@ -6368,8 +6368,8 @@
   "dogum": 1893,
   "olum": 1983,
   "ad_arama": "Joan Miró",
-  "anlatim": "Joan Miró, Barselona'da doğmuş Katalan bir ressam, heykeltıraş ve seramikçidir. 1920'lerde Paris'e gitmiş ve Sürrealist grupla yakın ilişki kurmuştur; André Breton onu hareketin en saf Sürrealisti olarak nitelemiştir. Erken dönemdeki Çiftlik gibi ayrıntılı ve gerçekçi resimlerden sonra, giderek yıldızlar, ay, kuşlar, gözler ve amip benzeri biçimlerden oluşan kendine özgü bir işaret dili geliştirmiştir. İkinci Dünya Savaşı sırasında yaptığı Takımyıldızlar dizisi bu dilin en olgun örneklerindendir. Kursta işlenen Sürrealizm konusunda, Dalí'nin rüya gibi ama fotoğraf netliğindeki resimlerine karşı, Miró'nun soyuta yakın, çocuksu ve oyunbaz yanını temsil eder.",
-  "taninma": "Düz, çoğu zaman tek renkli arka plan üzerinde siyah ince çizgiler, kırmızı, sarı, mavi ve yeşil gibi saf renklerle boyanmış küçük lekeler, yıldızlar, hilal aylar, gözler ve amip gibi yuvarlak biçimler tipiktir. Dalí'nin gerçekçi ayrıntılı, derin perspektifli sahnelerinden, Yves Tanguy'nun gri, taş gibi biçimlerinden ve Paul Klee'nin daha küçük, ince dokulu ve geometrik resimlerinden bu canlı renkler ve uçuşan işaretlerle ayrılır.",
+  "anlatim": "Barselonalı Joan Miró resim, heykel ve seramikle çalıştı. 1920’lerde Paris’e gitmiş ve Sürrealist grupla yakın ilişki kurmuştur. André Breton onu hareketin en saf Sürrealisti olarak nitelemiştir. Erken dönemdeki Çiftlik gibi ayrıntılı ve gerçekçi resimlerden sonra, giderek yıldızlar, ay, kuşlar, gözler ve amip benzeri biçimlerden oluşan kendine özgü bir işaret dili geliştirdi. İkinci Dünya Savaşı sırasında yaptığı Takımyıldızlar dizisi bu dilin en olgun örneklerindendir. Dalí düşlerini fotoğraf kadar net ayrıntılarla kurarken Miró birkaç çizgiyle kuşu, gözü ve yıldızı aynı biçimde buluşturabilir.",
+  "taninma": "İnce siyah bir çizgiyi izleyin. Bir noktada göze, başka bir yerde kuşa ya da yıldıza dönüşür. Küçük kırmızı, sarı ve mavi alanlar bu işaretlerin arasında dağılır.",
   "onemli_eserler": [
    {
     "baslik": "The Farm",

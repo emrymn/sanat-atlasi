@@ -4,7 +4,7 @@
   {
    "id": "dueller",
    "ad": "Düellolar",
-   "aciklama": "Aynı duvara, aynı kapıya ya da aynı mahkemeye düşen iki sanatçı. Kazanan ve kaybeden yok; iki tarafın da hikâyesi.",
+   "aciklama": "Aynı kapı için iki tasarım, aynı salon için iki büyük sipariş, bir de mahkemeye taşınan rekabet. Üç karşılaşmada da sanatçılar birbirlerinin çalışma biçimini değiştirdi.",
    "bolumler": [
     "dueller-leonardo-michelangelo",
     "dueller-ghiberti-brunelleschi",
@@ -14,7 +14,7 @@
   {
    "id": "dostluklar",
    "ad": "Dostluklar ve Kopuşlar",
-   "aciklama": "Birlikte çalışan, birbirini kollayan ve sonunda kırılan dostlar. Kopuş hiçbir zaman tek bir kavgadan doğmaz.",
+   "aciklama": "Gauguin’in Arles’daki ziyareti iki ay sürdü. Cézanne ile Zola’nın dostluğuysa çocuklukta başladı. Mektuplar ve portreler, bu yakınlıkların nerede zorlandığını gösteriyor.",
    "bolumler": [
     "dostluklar-van-gogh-gauguin",
     "dostluklar-manet-degas",
@@ -24,7 +24,7 @@
   {
    "id": "ayni-konu",
    "ad": "Aynı Konu, İki Usta",
-   "aciklama": "Aynı sahneyi boyamış iki usta, iki tablo yan yana. Hangisi daha iyi değil, neyi neden farklı seçtikleri.",
+   "aciklama": "Aynı öyküyü iki ressamın elinden yan yana izleyin. Yudit’in yanında duran kadının yerini değiştirmek bile sahnenin anlamını değiştiriyor.",
    "bolumler": [
     "ayni-konu-yudit",
     "ayni-konu-meryemin-evliligi",
@@ -34,7 +34,7 @@
   {
    "id": "skandallar",
    "ad": "Skandal Tablolar",
-   "aciklama": "Yapıldığı gün ortalığı karıştıran tablolar. O günün gözüyle neden dayanılmaz bulundukları, bugün neden başyapıt sayıldıkları.",
+   "aciklama": "Bir tablo sergiden döndü, biri kiliseye kabul edilmedi, biri de ressamını Engizisyon karşısına çıkardı. İtiraz edilen ayrıntılar hâlâ resimlerde.",
    "bolumler": [
     "skandallar-cimende-kahvalti",
     "skandallar-veronese-engizisyon",
@@ -44,7 +44,7 @@
   {
    "id": "hastalik",
    "ad": "Hastalık ve Delilik",
-   "aciklama": "Hastalığın sanatçının hayatına ve resmine girdiği yıllar. Dehayı doğuran bir delilik masalı değil, hastalığa rağmen süren emek.",
+   "aciklama": "Goya işitmesini kaybetti, Monet renkleri ayırt etmekte zorlandı. Van Gogh tedavi görürken de çalıştı. Üçünün değişen koşullarda resim yapmayı nasıl sürdürdüğünü kendi dönemlerinin kayıtlarından izliyoruz.",
    "bolumler": [
     "hastalik-goya",
     "hastalik-van-gogh",
@@ -54,7 +54,7 @@
   {
    "id": "para",
    "ad": "Para",
-   "aciklama": "Sanatçıların kazancı, borcu ve hesap defteri. Rakamları dönemin ölçüsüyle okuyup sanatın nasıl geçindiğini görmek.",
+   "aciklama": "Rubens işlerini bir atölyeye paylaştırdı, Dürer baskılarını fuarlarda sattı. Vermeer’in evinde ise savaşla birlikte satışlar durdu. Bir tablonun ardındaki geçim hesabı üç ayrı hayatı biçimlendirdi.",
    "bolumler": [
     "para-rubens",
     "para-vermeer",
@@ -64,7 +64,7 @@
   {
    "id": "inanc",
    "ad": "İnanç Krizi",
-   "aciklama": "İnancın sarsıldığı ve bölündüğü yıllarda resim yapmak. Sanatçının iç dünyasına dair yalnız belgelerin söylediği.",
+   "aciklama": "Floransa’da bir vaizin, Wittenberg’de bir reformcunun, Roma’da kilise yönetiminin sözleri ressamların atölyelerine kadar ulaştı. İnanç değişirken resimden beklenenler de değişti.",
    "bolumler": [
     "inanc-botticelli-savonarola",
     "inanc-cranach",
@@ -74,7 +74,7 @@
   {
    "id": "olumler",
    "ad": "Ölümler",
-   "aciklama": "Sanatçıların son ayları: neyin yarım kaldığı, kimin yanlarında olduğu, ölümün ardından eserlerine ne olduğu. Nedeni tartışmalıysa kimin ne zaman ne dediğiyle.",
+   "aciklama": "Raffaello, Caravaggio ve Van Gogh’un son günlerini anlatan tanıklıklar birbirini her zaman tutmuyor. Mektuplarda ve kayıtlarda kalanlarla sonradan anlatılanları ayırıyoruz.",
    "bolumler": [
     "olumler-raphael",
     "olumler-caravaggio",
@@ -84,7 +84,7 @@
   {
    "id": "kiskanclik",
    "ad": "Kıskançlık",
-   "aciklama": "Sanatçılar arasındaki sessiz, çoğu zaman tek taraflı kırgınlıklar. Kıskançlık ancak bir söz ya da tanıkla kanıtlanıyorsa anlatılır.",
+   "aciklama": "Salon’da iki benzer soyadının karışması bile bir ressamı öfkelendirebildi. Sanatçıların rakipleri hakkında söyledikleri, yazdıkları ve yıllar sonra hatırladıkları.",
    "bolumler": [
     "kiskanclik-michelangelo-raphael",
     "kiskanclik-manet-monet",
@@ -94,7 +94,7 @@
   {
    "id": "efsaneler",
    "ad": "Yalanlar ve Efsaneler",
-   "aciklama": "Sanat tarihinin en çok anlatılan hikâyeleri: ilk kim anlattı, belgeler ne diyor, ve efsane neden bu kadar sevildi.",
+   "aciklama": "Van Gogh’un kulağı, Michelangelo’nun tavanı ve Leonardo’nun son nefesi. Tanıkların aktardıklarıyla yıllar sonra öyküye eklenen ayrıntıları karşılaştırıyoruz.",
    "bolumler": [
     "efsaneler-van-gogh-kulagi",
     "efsaneler-sistine-sirtustu",
@@ -104,7 +104,7 @@
   {
    "id": "intikam",
    "ad": "İntikam",
-   "aciklama": "Bir tablo, bir figür, bir hesaplaşma. İntikam ancak belgeyle anlatılır; zarar gören de kişi olarak anlatılır.",
+   "aciklama": "Bir freskte düşmanının yüzünü aramakla bir insana yapılan saldırıyı belgelemek farklı şeyler. Michelangelo, Bernini ve Goya hakkında anlatılan üç hesaplaşmada kanıtın nerede bittiğine bakıyoruz.",
    "bolumler": [
     "intikam-son-yargi-biagio",
     "intikam-bernini-costanza",
@@ -114,7 +114,7 @@
   {
    "id": "cokusler",
    "ad": "Çöküşler",
-   "aciklama": "Ünün ardından gelen borç, sürgün ve unutulma yılları. Çöküşün somut nedenleri ve o yıllarda süren iş.",
+   "aciklama": "Rembrandt’ın eşyaları açık artırmaya çıktı, Frans Hals belediyeden yardım aldı, David ülkesinden ayrılmak zorunda kaldı. Üçü de o yıllarda çalışmayı sürdürdü.",
    "bolumler": [
     "cokusler-rembrandt-iflas",
     "cokusler-frans-hals",

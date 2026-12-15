@@ -1,5 +1,5 @@
 {
- "aciklama": "Sanatçı biyografileri. 2026-12-15: Atlas toplu metin paketi (03-Biyografiler) uygulandı; metinler editoryal, tarihsel ayrıntıları kaynakla ayrıca doğrulanmalı. eserler: biyografinin altında gösterilecek eser anahtarları (Q numarası ya da 'sanatçı|özgün başlık'), sırası korunur. onceki_kaynak: eski metnin kaynağı (yeni metni doğrulamaz).",
+ "aciklama": "Sanatçı biyografileri. 2026-12-15: Atlas toplu metin paketi (03-Biyografiler) uygulandı; metinler editoryal, tarihsel ayrıntıları kaynakla ayrıca doğrulanmalı. eserler: biyografinin altında gösterilecek eser anahtarları (Q numarası ya da 'sanatçı|özgün başlık'), sırası korunur. onceki_kaynak: eski metnin kaynağı (yeni metni doğrulamaz). dil 'ozgun-tr': başka bir metnin çevirisi değil, doğrudan Türkçe yazılmış editoryal metin (2026-12-15, Türkçe metinler 11; 34 biyografi). Bunlarda kaynak.url metnin karşılaştırıldığı ilk kaynaktır; karsilastirma: isim, tarih ve eser atıflarının karşılaştırıldığı kaynakların tamamı (metin bu kaynaklardan alınmadı).",
  "olusturma": "2026-10-20T03:08:23.833Z",
  "sanatcilar": {
   "duccio-di-buoninsegna": {
@@ -2144,6 +2144,574 @@
    },
    "eserler": [
     "francis-bacon|Study for the Portrait of Pope Innocent X"
+   ]
+  },
+  "phidias": {
+   "metin": "Phidias, Pers savaşlarının ardından Atina’da başlayan büyük imar çalışmalarında görev aldı. Perikles’in desteğiyle Akropolis’te çalışan farklı atölyeleri bir araya getirdiği anlatılır. Parthenon’daki heykellerin hangilerini bizzat yaptığı bilinmiyor.\n\nAtina için Athena’yı, Olympia için Zeus’u altın ve fildişinden yaptı. İki dev heykel de kayıp. Olympia’da bulunan atölyesi, aletler ve üzerinde adının yazılı olduğu bir kap, bu ölçekte nasıl çalıştığına dair önemli ipuçları veriyor.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Phidias"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Phidias"
+    },
+    {
+     "ad": "Villanova Üniversitesi · Pheidias’ın Olympia atölyesi",
+     "url": "https://exhibits.library.villanova.edu/ancient-greece/cities/olympia/pheidiass-workshop"
+    }
+   ]
+  },
+  "polykleitos": {
+   "metin": "Polykleitos MÖ 5. yüzyılda Argos çevresinde çalıştı. Bronz atlet heykelleri yaparken bedenin parçaları arasında nasıl bir oran kurulabileceğini araştırdı. Düşüncelerini Kanon adlı bir metinde topladı.\n\nMetnin tamamı günümüze ulaşmadı. Antik yazarlar, Polykleitos’un hesaplarını bir heykel üzerinde de gösterdiğini anlatır. Genellikle Mızrak Taşıyan’la ilişkilendirilen bu çalışmada ağırlığı bir bacağa vermek, kalçadan omuzlara kadar bütün bedenin duruşunu değiştirir.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Polykleitos"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Polykleitos"
+    },
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Doryphoros"
+    }
+   ]
+  },
+  "myron": {
+   "metin": "Eleutherailı Myron, MÖ 5. yüzyılda Yunan kentleri için bronz heykeller yaptı. Yarışlarda ün kazanan atletleri de hayvanları da çalıştı. Antik dönemde en çok övülen eserlerinden biri, Atina’da sergilenen bir inek heykeliydi.\n\nBugün daha çok Disk Atan’la tanınıyor. Bronz aslı kayıp olduğu için hareketin nasıl kurulduğunu Roma döneminde yapılmış mermer kopyalardan öğreniyoruz. Kopyalar arasında başın yönü bile değişebiliyor.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Myron"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Myron"
+    },
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Discobolus"
+    }
+   ]
+  },
+  "hagesandros-athenodoros-ve-polydoros-laokoon-heykeltraslar": {
+   "metin": "Bu üç Rodoslu heykeltıraşın adını birlikte anmamızın nedeni Romalı yazar Yaşlı Plinius. Roma’da gördüğü Laokoon grubunu Hagesandros, Athenodoros ve Polydoros’un birlikte yaptığını yazdı. Üç ustanın iş bölümünü bilmiyoruz.\n\nİtalya’da Sperlonga’daki bir heykel grubunda da aynı üç ada rastlandı. İmzaların aynı kişilere mi yoksa aynı aileden başka kuşaklara mı ait olduğu tartışılıyor. Bu belirsizlik, Laokoon’un tarihlendirilmesini de etkiliyor.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Laocoön_and_His_Sons"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Laocoön_and_His_Sons"
+    },
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Agesander_of_Rhodes"
+    }
+   ]
+  },
+  "praxiteles": {
+   "metin": "Praxiteles MÖ 4. yüzyılda Atina’da yetişti. Antik kaynaklar onu heykeltıraş bir aileyle ilişkilendirir. Mermer bedenlere renk veren ressam Nikias’la çalıştığı da anlatılır. Bugün beyaz gördüğümüz heykellerin yapımında ressamların da payı vardı.\n\nEn ünlü siparişi Knidos kentinin aldığı Aphrodite heykeliydi. Antik yazarlar onu görmek için kente giden ziyaretçilerden söz eder. Kaybolan aslının nasıl göründüğünü sikkelerden ve kopyalardan biliyoruz.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Praxiteles"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Praxiteles"
+    },
+    {
+     "ad": "The Met · Aphrodite of Knidos kopyası",
+     "url": "https://www.metmuseum.org/art/collection/search/248658"
+    }
+   ]
+  },
+  "gislebertus": {
+   "metin": "Gislebertus adı, Fransa’daki Autun Katedrali’nin girişinde İsa’nın ayakları altına kazınmış bir yazıtta geçer. Uzun süre bu sözlerin Son Yargı kabartmasını yapan ustanın imzası olduğu kabul edildi.\n\nBazı araştırmacılar adın yapıtı destekleyen birine ait olabileceğini düşünüyor. Katedralin sütun başlıkları ve ünlü Havva kabartması da aynı ustaya ya da atölyeye bağlanıyor. Kişisel hayatı hakkında güvenilir bilgi çok az.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Gislebertus"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Gislebertus"
+    }
+   ]
+  },
+  "diotisalvi": {
+   "metin": "Diotisalvi’nin adını Pisa’daki iki yapının yazıtlarından biliyoruz. Bunlardan biri Kutsal Kabir Kilisesi, diğeri katedralin karşısındaki vaftizhane. Vaftizhanenin inşasına 1152’de başlandı.\n\nİlk tasarımın ardından yapı kuşaklar boyunca değişti. Bugün üst katlarda görülen Gotik düzenlemeler, Diotisalvi’den sonra çalışan ustaların katkısı. Pisa Kulesi’nin tasarımı da zaman zaman ona bağlanır, ancak bunu kesinleştiren bir belge yok.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Diotisalvi"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Diotisalvi"
+    },
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Pisa_Baptistery"
+    }
+   ]
+  },
+  "nicola-pisano": {
+   "metin": "Nicola Pisano’nun adı bazı belgelerde Güney İtalya’daki Puglia’yla birlikte geçer. Nerede eğitim aldığı kesinleşmiş değil. Pisa’da çalışırken çevresindeki Roma lahitlerini inceleyip figürlerini Hristiyanlık öykülerine uyarladı.\n\nPisa Vaftizhanesi için yaptığı kürsünün ardından Siena’dan daha büyük bir sipariş aldı. Sözleşme, oğlu Giovanni ile yardımcılarının ücretlerini bile kaydeder. Bugün tek bir ustanın adıyla andığımız bu işin nasıl paylaşıldığını oradan biliyoruz.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Nicola_Pisano"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Nicola_Pisano"
+    },
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Siena_Cathedral_Pulpit"
+    }
+   ]
+  },
+  "giovanni-pisano": {
+   "metin": "Giovanni Pisano, babası Nicola’nın yanında taş oymayı öğrendi. Siena Katedrali’nin kürsüsünde onunla çalıştı. Perugia’da halkın su aldığı büyük çeşmeyi de baba oğul birlikte tamamladılar.\n\nSiena’da katedralin cephesinden sorumlu olduğunda heykellerin aşağıdaki insanlara nasıl görüneceğini hesaba kattı. Pisa Katedrali için yaptığı kürsünün yazıtında ise kendi emeğinden ve gördüğü haksızlıklardan söz etti.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Giovanni_Pisano"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Giovanni_Pisano"
+    },
+    {
+     "ad": "Encyclopedia.com · Giovanni Pisano",
+     "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/giovanni-pisano"
+    }
+   ]
+  },
+  "arnolfo-di-cambio": {
+   "metin": "Arnolfo di Cambio gençliğinde Nicola Pisano’nun ekibiyle Siena’da çalıştı. Roma’da papalar ve kardinaller için mezar anıtları ve sunak üstü yapıları tasarladı. Heykellerin çevresindeki mimariyi de işin bir parçası olarak ele aldı.\n\nFloransa’ya gittiğinde kent yeni bir katedral yaptırmaya hazırlanıyordu. İnşaatın ilk yıllarında yapının başındaydı. Ölümünden sonra plan genişletildi. İlk cephe için yaptığı heykellerin bir bölümü bugün katedral müzesinde.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Arnolfo_di_Cambio"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Arnolfo_di_Cambio"
+    }
+   ]
+  },
+  "lorenzo-ghiberti": {
+   "metin": "Lorenzo Ghiberti Floransa’da bir kuyumcu atölyesinde yetişti. 1401’de vaftizhane kapıları için açılan yarışmaya katıldı. Yarışmanın sonucunu yıllar sonra kendisi de yazdı. Rakibi Brunelleschi’nin yaşamöyküsünde ise başka bir anlatım var.\n\nİlk kapılar yirmi yılı aşkın sürede tamamlandı. İkinci siparişte küçük bölmelerin yerine on geniş sahne kullandı. Oğullarının da çalıştığı atölyesi, Floransa’da bir kuşağın bronz döküm öğrendiği yerlerden biri oldu.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Lorenzo_Ghiberti"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Lorenzo_Ghiberti"
+    },
+    {
+     "ad": "Finestre sull’Arte · 1401 yarışması",
+     "url": "https://www.finestresullarte.info/en/works-and-artists/the-1401-competition-that-changed-art-history-the-challenge-between-ghiberti-and-brunelleschi"
+    }
+   ]
+  },
+  "donatello": {
+   "metin": "Donatello bir yün işçisinin oğluydu. Gençliğinde Ghiberti’nin kapıları için çalışan ekipte yer aldı. Floransa’da heykelleri bir nişin içine ya da yüksekteki bir cepheye yerleştirmenin beden oranlarını nasıl değiştirdiğini deneyerek öğrendi.\n\nMichelozzo’yla yıllarca ortak atölye yürüttü. Padova’ya taşındığında büyük bronz dökümler üzerinde çalıştı ve Gattamelata’nın atlı anıtını yaptı. Floransa’ya döndüğünde Medici ailesiyle bağları sürdü. Son kürsü kabartmalarını yardımcıları tamamladı.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Donatello"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Donatello"
+    }
+   ]
+  },
+  "michelozzo": {
+   "metin": "Michelozzo Floransa darphanesinde çalışarak metal işçiliği öğrendi. Ghiberti’nin atölyesinden sonra Donatello’yla ortaklık kurdu. Mezar siparişlerinde heykelleri taşıyacak mimari düzeni tasarlamak da işinin parçasıydı.\n\nCosimo de’ Medici’yle kurduğu uzun ilişki onu saray, villa ve manastır mimarisine yöneltti. San Marco’da kitapların gün ışığında okunabileceği sütunlu bir kütüphane yaptı. Sonraki yıllarında bugün Dubrovnik diye bildiğimiz Ragusa’da savunma yapıları üzerinde çalıştı.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Michelozzo"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Michelozzo"
+    }
+   ]
+  },
+  "leon-battista-alberti": {
+   "metin": "Leon Battista Alberti sürgündeki Floransalı bir ailenin oğlu olarak Cenova’da doğdu. Bologna’da hukuk okudu ve papalık hizmetinde çalıştı. Ailesinin Floransa’ya dönmesine izin verildiğinde Brunelleschi ile Donatello’nun çalışmalarını yakından tanıdı.\n\nRessamların perspektif kurarken kullanabileceği yöntemi yazıya döktü. Mimarlıkta da aynı açıklıkla tasarımın ilkelerini tartıştı. Rimini, Floransa ve Mantova için çalışırken çizimlerini çoğu zaman kentteki başka ustalar uyguladı.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Leon_Battista_Alberti"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Leon_Battista_Alberti"
+    }
+   ]
+  },
+  "filippo-brunelleschi": {
+   "metin": "Filippo Brunelleschi işe kuyumcu olarak başladı. Floransa Vaftizhanesi’nin kapıları için Ghiberti’yle yarıştı. Kapı işi Ghiberti’ye verildi. Brunelleschi sonraki yıllarda Roma’nın antik yapılarını, ölçü almayı ve perspektifi araştırdı.\n\nFloransa Katedrali’nin açıklığını kapatacak kubbe için yeniden Ghiberti’yle aynı projede görevlendirildi. Yapım ilerledikçe sorumluluğu arttı. Malzemeyi yukarı taşıyacak makineleri de tasarladı. 1436’da katedralin kutsanmasına tanık oldu.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Filippo_Brunelleschi"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Filippo_Brunelleschi"
+    },
+    {
+     "ad": "Opera di Santa Maria del Fiore · Kubbe 1436",
+     "url": "https://duomo.firenze.it/en/opera-magazine/post/4649/on-30-august-1436-the-work-on-brunelleschi-s-dome-was-completed"
+    }
+   ]
+  },
+  "giambologna": {
+   "metin": "Jean de Boulogne bugünkü Fransa’nın kuzeyindeki Douai’de doğdu. Flandre’da yetişti ve antik heykelleri incelemek için Roma’ya gitti. Kuzeye dönüş yolunda Floransa’da kaldı. İtalyanlar onu Giambologna adıyla tanıdı.\n\nMedici sarayının himayesiyle Floransa’da büyük bir atölye kurdu. Kent meydanları için yaptığı heykellerin küçük bronz örnekleri diplomatik armağan olarak Avrupa saraylarına yayıldı. Öğrencileri de bu döküm geleneğini başka kentlere taşıdı.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Giambologna"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Giambologna"
+    }
+   ]
+  },
+  "benvenuto-cellini": {
+   "metin": "Benvenuto Cellini’nin babası müzisyendi ve oğlunun da müzikle geçinmesini istiyordu. Cellini kuyumculuğu seçti ama flüt çalmayı sürdürdü. Roma’da papalar için madalyalar ve değerli eşyalar hazırladı. Kavgalara karıştı, hapis yattı ve bir dönem Fransa sarayında çalıştı.\n\nFloransa’ya döndüğünde Medici ailesi için Perseus’u bronza döktü. Yaşlılığında kaleme aldığı anılarında döküm gecesindeki krizi de düşmanlıklarını da ayrıntılarıyla anlattı. Kendi rolünü büyütmeye yatkın bu anlatı, hayatına ilişkin en canlı kaynaklardan biri.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini"
+    }
+   ]
+  },
+  "andrea-palladio": {
+   "metin": "Andrea di Pietro Padova’da taş ustalığına başladı. Vicenza’da çalışırken onu korumasına alan yazar Trissino, klasik mimariyi incelemesini sağladı ve ona Palladio adını verdi. Birlikte Roma’ya gittiler.\n\nVeneto’daki toprak sahipleri için evlerle tarım yapılarını aynı plan içinde düzenledi. Venedik’te kiliseler yaptı. 1570’te yayımladığı dört kitapta ölçülü çizimlerine de yer vermesi sayesinde yapılarını görmemiş mimarlar bile tasarımlarını uygulayabildi.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Palladio"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Andrea_Palladio"
+    }
+   ]
+  },
+  "carlo-maderno": {
+   "metin": "Carlo Maderno bugünkü İsviçre’nin İtalyanca konuşulan bölgesinden Roma’ya geldi. Dayısı Domenico Fontana’nın yanında büyük inşaatların nasıl yürütüldüğünü öğrendi. Santa Susanna Kilisesi’nin cephesiyle bağımsız bir mimar olarak tanındı.\n\nAziz Petrus Bazilikası’nın başına geçtiğinde Michelangelo’nun merkezî planını uzatmak ve yeni cepheyi kurmakla görevlendirildi. Bugün meydandan kubbenin ne kadarının görülebildiği, bu kararın sonuçlarından biri.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Carlo_Maderno"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Carlo_Maderno"
+    },
+    {
+     "ad": "İsviçre Tarih Sözlüğü (HLS) · Carlo Maderno",
+     "url": "https://hls-dhs-dss.ch/articles/011329"
+    }
+   ]
+  },
+  "gian-lorenzo-bernini": {
+   "metin": "Gian Lorenzo Bernini çocukken babası Pietro’nun heykel atölyesinde çalıştı. Napoli’den Roma’ya taşınmaları ona Kardinal Scipione Borghese’nin koleksiyonunu ve siparişlerini açtı. Yirmili yaşlarında Papa VIII. Urbanus’un en yakın sanatçılarından biri oldu.\n\nAziz Petrus’taki çan kulelerinde çatlaklar ortaya çıkınca itibarı sarsıldı. Bu dönemde özel bir aile için Cornaro Şapeli’ni tasarladı. Yeni papanın desteğiyle kamu işlerine döndü ve Aziz Petrus Meydanı’nı çevreleyen sütun sıralarını kurdu.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Gian_Lorenzo_Bernini"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Gian_Lorenzo_Bernini"
+    },
+    {
+     "ad": "America Magazine · Bernini and the Bell Towers",
+     "url": "https://www.americamagazine.org/books/2003/04/21/what-st-peters-facade/"
+    }
+   ]
+  },
+  "louis-le-vau": {
+   "metin": "Louis Le Vau Paris’te inşaat işleriyle uğraşan bir ailede yetişti. Seine üzerindeki Saint-Louis Adası’nda varlıklı aileler için tasarladığı evlerle tanındı. Kraliyet başmimarı olduğunda kent konutlarında edindiği deneyimi daha büyük yapılara taşıdı.\n\nVaux-le-Vicomte’ta Le Brun ve Le Nôtre’la birlikte çalıştı. Aynı ekip daha sonra XIV. Louis’nin Versailles’daki av köşkünü genişletti. Le Vau eski yapıyı koruyarak çevresine yeni daireler ekledi. Ölümünden sonra işi François d’Orbay sürdürdü.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Louis_Le_Vau"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Louis_Le_Vau"
+    },
+    {
+     "ad": "Universalis · Louis Le Vau",
+     "url": "https://www.universalis.fr/encyclopedie/louis-le-vau/"
+    }
+   ]
+  },
+  "andre-le-notre": {
+   "metin": "André Le Nôtre’un babası Paris’te Tuileries Bahçeleri’nde çalışıyordu. O da aynı bahçelerin sorumluluğunu üstlendi. Çizim ve perspektif bilgisi, arazide yüründükçe değişen manzaraları önceden hesaplamasına yardım etti.\n\nVaux-le-Vicomte’taki başarısının ardından XIV. Louis için Versailles’da çalıştı. Uzun yolları, havuzları ve kot farklarını bir arada tasarlarken bahçenin her yerinin saraydan görünmesini istemedi. Bazı bölümler ancak ziyaretçi yaklaştığında ortaya çıkar.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Le_N%C3%B4tre"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Le_N%C3%B4tre"
+    }
+   ]
+  },
+  "jules-hardouin-mansart": {
+   "metin": "Jules Hardouin, akrabası mimar François Mansart’ın çevresinde yetişti ve onun soyadını da kullanmaya başladı. XIV. Louis için yaptığı ilk saray işleri onu kısa sürede kraliyet inşaatlarının başına taşıdı.\n\nVersailles’da Le Vau’dan kalan yapıyı genişletti. Aynalar Galerisi’ni Le Brun’la birlikte gerçekleştirdi. Paris’te Invalides’in kubbesi üzerinde çalışırken kraliyet meydanlarını ve çok sayıda şantiyeyi de yönetiyordu.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Jules_Hardouin-Mansart"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Jules_Hardouin-Mansart"
+    },
+    {
+     "ad": "Château de Versailles · Jules Hardouin-Mansart",
+     "url": "https://en.chateauversailles.fr/discover/history/great-characters/jules-hardouin-mansart"
+    }
+   ]
+  },
+  "andre-charles-boulle": {
+   "metin": "André-Charles Boulle Paris’te bir marangoz ailesinde yetişti. 1672’de Louvre’da kendisine atölye ayrıldı. Krallığın sağladığı ayrıcalık sayesinde normalde farklı loncalara bağlı ahşap ve metal ustalarını aynı işlikte çalıştırabildi.\n\nPirinç ve kaplumbağa kabuğunu birlikte keserek tek desenden birbirinin tersi iki yüzey elde etme yöntemini geliştirdi. Bir yandan da tutkulu bir sanat koleksiyoncusuydu. Borçları ve 1720’deki atölye yangını son yıllarını zorlaştırdı.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Andr%C3%A9-Charles_Boulle"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Andr%C3%A9-Charles_Boulle"
+    },
+    {
+     "ad": "Wallace Collection · Boulle",
+     "url": "https://www.wallacecollection.org/explore/explore-in-depth/boulles-furniture/the-cabinetmaker/"
+    }
+   ]
+  },
+  "jacques-germain-soufflot": {
+   "metin": "Jacques-Germain Soufflot gençliğinde Roma’ya giderek antik yapıları ölçtü. Lyon’da hastane ve tiyatro projeleriyle adını duyurdu. İkinci İtalya yolculuğunda Paestum’daki Yunan tapınaklarını inceledi.\n\nParis’te Sainte-Geneviève Kilisesi’ni tasarlarken antik sütun düzeniyle Gotik yapıların hafifliğini bağdaştırmak istedi. Taşıyıcıların yeterince güçlü olup olmadığı yıllarca tartışıldı. Ölümünden sonra tamamlanan yapı Devrim sırasında Panthéon’a dönüştürüldü.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Jacques-Germain_Soufflot"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Jacques-Germain_Soufflot"
+    }
+   ]
+  },
+  "lord-burlington": {
+   "metin": "Richard Boyle çocuk yaşta Burlington kontu oldu. Ailesinin servetiyle İtalya’ya gidebildi, mimarlık çizimleri topladı. Palladio’nun ve İngiliz mimar Inigo Jones’un tasarımlarını inceleyerek kendi yapılarını çizmeye başladı.\n\nLondra yakınlarındaki Chiswick’te klasik mimari üzerine denemelerini uyguladı. William Kent’le kurduğu ortaklık evi, iç mekânı ve bahçeyi kapsıyordu. Desteklediği yayınlar Palladio’nun fikirlerinin Britanya’da yayılmasına yardımcı oldu.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Richard_Boyle,_3rd_Earl_of_Burlington"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Richard_Boyle,_3rd_Earl_of_Burlington"
+    },
+    {
+     "ad": "English Heritage · Chiswick House tarihi",
+     "url": "https://www.english-heritage.org.uk/visit/places/chiswick-house/history/"
+    }
+   ]
+  },
+  "thomas-jefferson": {
+   "metin": "Thomas Jefferson hukukçu, ABD bağımsızlık bildirgesinin başlıca yazarı ve ülkenin üçüncü başkanıydı. Mimarlığı kitaplardan öğrendi. Fransa’da diplomatken antik Roma yapılarını ve çağdaş Fransız mimarisini inceleme fırsatı buldu.\n\nVirginia’daki evi Monticello’yu yıllarca yeniden tasarladı. Burada köleleştirdiği insanlar inşaatta ve atölyelerde çalıştı. Hayatının son büyük projesi olan Virginia Üniversitesinde kütüphaneyi merkezine alan bir yerleşke kurdu.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: Virginia Üniversitesi · Academical Village",
+    "url": "https://www.virginia.edu/visit/grounds"
+   },
+   "karsilastirma": [
+    {
+     "ad": "Virginia Üniversitesi · Academical Village",
+     "url": "https://www.virginia.edu/visit/grounds"
+    },
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Rotunda_(University_of_Virginia)"
+    }
+   ]
+  },
+  "horatio-greenough": {
+   "metin": "Horatio Greenough Boston’da doğdu. Harvard’daki öğreniminin ardından heykel eğitimi için İtalya’ya gitti. Floransa’da atölye açtı ve geçimini büyük ölçüde Amerikalı müşterilerden aldığı siparişlerle sağladı.\n\nABD Kongresi George Washington’ın doğumunun yüzüncü yılı için ondan bir anıt istedi. Greenough, Washington’ı antik bir tanrı gibi tasarladı. Başkanın bu şekilde gösterilmesi büyük tepki çekti. Heykel kısa süre içinde Kongre binasının içinden dışarı taşındı.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: Smithsonian · Greenough’un George Washington’ı",
+    "url": "https://www.si.edu/newsdesk/factsheets/horatio-greenough-s-george-washington"
+   },
+   "karsilastirma": [
+    {
+     "ad": "Smithsonian · Greenough’un George Washington’ı",
+     "url": "https://www.si.edu/newsdesk/factsheets/horatio-greenough-s-george-washington"
+    },
+    {
+     "ad": "ABD Senatosu · Vagabond Statue",
+     "url": "https://www.senate.gov/artandhistory/history/minute/Vagabond_Statue.htm"
+    }
+   ]
+  },
+  "antonio-canova": {
+   "metin": "Antonio Canova küçük yaşta babasını kaybetti ve taş ustası dedesinin yanında büyüdü. Venedik’te yetiştikten sonra Roma’ya yerleşti. Atölyesinde önce kil ve alçı modeller hazırlıyor, mermerin son yüzeyini çoğu zaman kendisi işliyordu.\n\nNapolyon ailesi ve rakipleri aynı yıllarda ona sipariş verdi. 1815’te papalık bu kez onu elçi olarak Paris’e gönderdi. Fransa’ya götürülen sanat eserlerinin önemli bir bölümünün İtalya’ya dönüşü için görüşmeleri yürüttü.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: Museo Canova · Biyografi",
+    "url": "https://www.museocanova.it/en/antonio-canova/biography/"
+   },
+   "karsilastirma": [
+    {
+     "ad": "Museo Canova · Biyografi",
+     "url": "https://www.museocanova.it/en/antonio-canova/biography/"
+    },
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Antonio_Canova"
+    }
+   ]
+  },
+  "charles-barry-ve-augustus-pugin": {
+   "metin": "Charles Barry yıllarca Avrupa ve Akdeniz’de yapı çizimleri yaptı. Augustus Pugin ise Gotik mimari üzerine yayınlar hazırlayan babasının yanında yetişti. 1834’te Westminster Sarayı yanınca açılan yarışma iki mimarı aynı projede buluşturdu.\n\nBarry’nin kazanan planında Pugin’in çizimlerinin de payı vardı. Barry büyük şantiyeyi yönetirken Pugin mobilyalardan kapı kollarına kadar pek çok ayrıntıyı tasarladı. İkisi de Parlamento binasının bütünüyle tamamlandığını göremedi.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Palace_of_Westminster"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Palace_of_Westminster"
+    },
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Augustus_Pugin"
+    }
+   ]
+  },
+  "charles-garnier": {
+   "metin": "Charles Garnier Paris’te mütevazı bir ailede büyüdü. Roma Ödülü’nü kazanınca İtalya’ya gitti. Yunanistan’da yaptığı çalışmalar, antik yapıların bir zamanlar ne kadar renkli olduğunu araştırmasına fırsat verdi.\n\nParis’in yeni opera binası için açılan yarışmayı kazandığında henüz otuz beş yaşındaydı. İnşaat savaş, kuşatma ve yönetim değişikliği yüzünden uzadı. Bina 1875’te açıldığında siparişi veren imparatorluk artık yoktu.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Charles_Garnier_(architect)"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Charles_Garnier_(architect)"
+    }
+   ]
+  },
+  "auguste-rodin": {
+   "metin": "Auguste Rodin Paris Güzel Sanatlar Okuluna üç kez başvurdu ve kabul edilmedi. Yıllarca başka heykeltıraşların ve dekorasyon atölyelerinin işlerinde çalıştı. Belçika’da geçirdiği dönemin ardından yaptığı Tunç Çağı o kadar gerçekçi bulundu ki canlı modelden kalıp almakla suçlandı.\n\nDevletin verdiği Cehennem Kapıları siparişi ona uzun süre kullanacağı bir atölye sağladı. Camille Claudel bu dönemde hem çalışma arkadaşı hem sevgilisiydi. Kapı için tasarladığı birçok figürü daha sonra bağımsız heykellere dönüştürdü.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: Musée Rodin · Tunç Çağı",
+    "url": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/age-bronze"
+   },
+   "karsilastirma": [
+    {
+     "ad": "Musée Rodin · Tunç Çağı",
+     "url": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/age-bronze"
+    },
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Auguste_Rodin"
+    }
+   ]
+  },
+  "jean-arp": {
+   "metin": "Strasbourg’da doğan Hans Arp, Almanca ve Fransızca konuşulan çevreler arasında büyüdü. Fransızcada Jean adını kullandı. Birinci Dünya Savaşı sırasında Zürih’te Dada’nın kuruluşuna katıldı. Orada tanıştığı Sophie Taeuber’le hem hayatını hem çalışmalarını paylaştı.\n\nBirlikte dokuma, kolaj ve iç mekân tasarımları üzerine çalıştılar. Arp zamanla kâğıttan kestiği organik biçimleri kabartmalara ve heykellere taşıdı. Sophie’nin 1943’teki ölümünün ardından onun çalışmalarının korunması ve sergilenmesi için uğraştı.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: İngilizce Vikipedi",
+    "url": "https://en.wikipedia.org/wiki/Jean_Arp"
+   },
+   "karsilastirma": [
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Jean_Arp"
+    },
+    {
+     "ad": "İngilizce Vikipedi",
+     "url": "https://en.wikipedia.org/wiki/Sophie_Taeuber-Arp"
+    }
+   ]
+  },
+  "max-ernst": {
+   "metin": "Max Ernst Bonn’da felsefe ve psikoloji okurken resme yöneldi. Birinci Dünya Savaşı’nda askerlik yaptı. Dönüşünde Köln’de Dada etkinliklerine katıldı. Basılı kataloglardan kestiği resimleri yeni sahneler kurmak için kullanmaya başladı.\n\nParis’te sürrealistlerle çalıştı. Nazi döneminde eserlerine el konuldu, savaş başlayınca Fransa’da gözaltına alındı. ABD’ye kaçtı. Ressam Dorothea Tanning’le evlendi ve Arizona’da yaşadı. Avrupa’ya döndükten sonra Venedik Bienali’nde büyük ödül kazandı.",
+   "dil": "ozgun-tr",
+   "kaynak": {
+    "ad": "Sanat Atlası metni (2026-12); karşılaştırıldı: Peggy Guggenheim Koleksiyonu · Max Ernst",
+    "url": "https://www.guggenheim-venice.it/en/art/artists/max-ernst/"
+   },
+   "karsilastirma": [
+    {
+     "ad": "Peggy Guggenheim Koleksiyonu · Max Ernst",
+     "url": "https://www.guggenheim-venice.it/en/art/artists/max-ernst/"
+    },
+    {
+     "ad": "Max Ernst Müzesi Brühl · Biyografi",
+     "url": "https://maxernstmuseum.lvr.de/en/max_ernst/biografie/biografie_1.html"
+    }
    ]
   }
  }

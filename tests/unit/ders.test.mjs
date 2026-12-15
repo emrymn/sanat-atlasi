@@ -176,8 +176,9 @@ test('Öğren planı: kanıt yalnız doğrulanmış adaylardan; yanlış, belirs
     });
   }
   assert.ok(yanlisVar, 'veride doğrulanmamış aday kalmadıysa bu test bir şey sınamıyor');
-  // referans/ders_eksikler.md: doğrulanmış eser kanıtı olmayan 35 madde yalnız metinle anlatılır
-  assert.deepEqual([kanitsiz, madde], [35, 115]);
+  // referans/ders_eksikler.md: doğrulanmış eser kanıtı olmayan 77 madde yalnız metinle anlatılır
+  // (2026-12-15: akım ipuçları yenilendi, adaylar yeni maddelere göre yeniden doğrulandı; önce 35)
+  assert.deepEqual([kanitsiz, madde], [77, 115]);
   // sınır kaldırılınca da doğrulanmamış aday çıkmaz
   for (const d of KAYNAK.dersler)
     d.ogren.forEach((ham, i) => {
@@ -209,7 +210,8 @@ test('Ayırt et planı: görünür komşular, açık olanlar önce; iki akımın
   assert.deepEqual(ayirtPlani(erken, { gorunur: new Set(['Gotik']), maddeler }).map((x) => x.komsu), ['Gotik']);
   // karşılaştırma cümlesi olmayan ikili cümlesiz çıkar
   const cumlesiz = KAYNAK.dersler.flatMap((d) => ayirtPlani(d, { maddeler })).filter((x) => !x.cumleler.length);
-  assert.equal(cumlesiz.length, 27);
+  // 2026-12-15: akim_bilgi.json metinleri (Atlas toplu metinler) komşu akımın adını daha az anıyor; önce 27
+  assert.equal(cumlesiz.length, 72);
 });
 
 test('eser eşleştirme: QID, başyapıt anahtarı ya da başlıkla; görseli olmayan eser sayılmaz', () => {
