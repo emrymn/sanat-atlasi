@@ -17,8 +17,8 @@ test('ayrıntılar metnin içinde: tek ayrıntı büyük kırpım, birden çoğu
   const anlam = sayfa.locator('.bsy-bolum', { hasText: 'Anlam ve semboller' });
   await expect(anlam.locator('.bsy-ayrinti figcaption')).toContainText('Tek mum');
   await expect(anlam.locator('.bsy-ayrinti figcaption')).toContainText('Pirinç avizede');
-  // köpek, takunyalar ve pencere "Ne görüyoruz?"da: yana kayan şerit
-  const gor = sayfa.locator('.bsy-bolum', { hasText: 'Ne görüyoruz?' });
+  // köpek, takunyalar ve pencere ilk bölümde ("İlk bakışta"; Atlas toplu metinlerle başlığı değişti): yana kayan şerit
+  const gor = sayfa.locator('.bsy-bolum', { hasText: 'İlk bakışta' });
   await expect(gor.locator('[data-test="bsy-serit"] [data-test="bsy-ayrinti"]')).toHaveCount(3);
   // her kırpımda resim kutuyu boşluksuz kaplar
   await kirpimlar.first().locator('img').evaluate((img) => img.decode());
