@@ -32,7 +32,13 @@ test('D3: cevaptan sonra yalnızca doğru ve seçilen seçenek kalır, eser yapr
   await expect(page.locator('[data-sonraki]')).toBeInViewport();
 });
 
-test('D3: uzun ipucu dokununca tamamen açılır', async ({ page }) => {
+test('D3: uzun ipucu dokununca tamamen açılır', async ({ page, context }) => {
+  // Atlas toplu metinlerle tanıma notları kısaldı (en çok ~190 harf): kesilen ipucu davranışı uzatılmış notla sınanır
+  await context.route('**/data/tanima_notlari.json', async (route) => {
+    const j = await (await route.fetch()).json();
+    for (const k of Object.keys(j.notlar)) j.notlar[k] = `${j.notlar[k]} ${j.notlar[k]} ${j.notlar[k]}`;
+    await route.fulfill({ json: j });
+  });
   await page.goto('./#/pekistir/donem/hepsi');
   // ipucu uzun olan ilk karta kadar cevapla
   for (let i = 0; i < 8; i++) {

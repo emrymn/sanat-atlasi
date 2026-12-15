@@ -48,7 +48,8 @@ test('akımlar: Uluslararası Gotik listede yok, komşu listelerinde Gotik oldu,
 test('dönem metni ve "Nasıl tanınır?" Gotik’in sonuna eklenir', () => {
   const b = akimBilgisiBirlestir(oku('akim_bilgi.json')).akimlar;
   assert.ok(!(IG in b));
-  assert.match(b.Gotik.metin, /Proto-Rönesans.*Uluslararası Gotik, 14\. yüzyılın sonu/s);
+  // Atlas toplu metin paketi (2026-12): Gotik'in metni önce, Uluslararası Gotik'inki sonda
+  assert.match(b.Gotik.metin, /Giotto.*Uluslararası Gotik adı bu ortaklıktan gelir.*Berry Dükü/s);
   assert.equal(b.Gotik.donem, '12. yüzyıl – y. 1425');
   const oz = ozellikleriBirlestir(oku('akim_ozellikleri.json').akimlar);
   assert.ok(!(IG in oz));

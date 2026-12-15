@@ -1,0 +1,362 @@
+[
+ {
+  "id": "caravaggio",
+  "bolum": 0,
+  "eser": 2,
+  "paragraf": 2,
+  "qid": "Q663133",
+  "puan": 0.31,
+  "tur": "bağlam",
+  "fullIndex": 13
+ },
+ {
+  "id": "hieronymus-bosch",
+  "bolum": 0,
+  "eser": 2,
+  "paragraf": 3,
+  "qid": "Q1851182",
+  "puan": 1.75,
+  "tur": "bağlam",
+  "fullIndex": 12
+ },
+ {
+  "id": "gustave-courbet",
+  "bolum": 4,
+  "eser": 2,
+  "paragraf": 3,
+  "qid": "Q326503",
+  "puan": 1.5,
+  "tur": "ilgili eser",
+  "fullIndex": 74
+ },
+ {
+  "id": "johannes-vermeer",
+  "bolum": 0,
+  "eser": 3,
+  "paragraf": 3,
+  "qid": "Q63692",
+  "puan": 1.99,
+  "tur": "bağlam",
+  "fullIndex": 11
+ },
+ {
+  "id": "georges-de-la-tour",
+  "bolum": 5,
+  "eser": 0,
+  "paragraf": 3,
+  "qid": "Q9402747",
+  "puan": 1.57,
+  "tur": "bağlam",
+  "fullIndex": 70
+ },
+ {
+  "id": "georges-de-la-tour",
+  "bolum": 5,
+  "eser": 2,
+  "paragraf": 3,
+  "qid": "Q80113878",
+  "puan": 1.09,
+  "tur": "bağlam",
+  "fullIndex": 71
+ },
+ {
+  "id": "francisco-de-zurbaran",
+  "bolum": 5,
+  "eser": 0,
+  "paragraf": 0,
+  "qid": "Q19947676",
+  "puan": 2.15,
+  "tur": "bağlam",
+  "fullIndex": 66
+ },
+ {
+  "id": "nicolas-poussin",
+  "bolum": 3,
+  "eser": 0,
+  "paragraf": 0,
+  "qid": "Q9387720",
+  "puan": 0.9,
+  "tur": "bağlam",
+  "fullIndex": 40
+ },
+ {
+  "id": "jean-honore-fragonard",
+  "bolum": 5,
+  "eser": 0,
+  "paragraf": 0,
+  "qid": "Q20179436",
+  "puan": 1.7,
+  "tur": "bağlam",
+  "fullIndex": 61
+ },
+ {
+  "id": "jean-honore-fragonard",
+  "bolum": 5,
+  "eser": 1,
+  "paragraf": 3,
+  "qid": "Q78155713",
+  "puan": 2.71,
+  "tur": "bağlam",
+  "fullIndex": 68
+ },
+ {
+  "id": "edouard-manet",
+  "bolum": 4,
+  "eser": 2,
+  "paragraf": 4,
+  "qid": "Q731639",
+  "puan": 1.57,
+  "tur": "bağlam",
+  "fullIndex": 60
+ },
+ {
+  "id": "william-blake",
+  "bolum": 2,
+  "eser": 0,
+  "paragraf": 0,
+  "qid": "Q7199551",
+  "puan": 0.67,
+  "tur": "bağlam",
+  "fullIndex": 26
+ },
+ {
+  "id": "cimabue",
+  "bolum": 5,
+  "eser": 0,
+  "paragraf": 3,
+  "qid": "Q16545900",
+  "puan": 1.29,
+  "tur": "bağlam",
+  "fullIndex": 68
+ },
+ {
+  "id": "duccio-di-buoninsegna",
+  "bolum": 3,
+  "eser": 1,
+  "paragraf": 2,
+  "qid": "Q111821761",
+  "puan": 1.44,
+  "tur": "ilgili eser",
+  "fullIndex": 40
+ },
+ {
+  "id": "duccio-di-buoninsegna",
+  "bolum": 5,
+  "eser": 2,
+  "paragraf": 3,
+  "qid": "Q26678230",
+  "puan": 1.5,
+  "tur": "bağlam",
+  "fullIndex": 66
+ },
+ {
+  "id": "pietro-perugino",
+  "bolum": 3,
+  "eser": 2,
+  "paragraf": 3,
+  "qid": "Q673112",
+  "puan": 1.57,
+  "tur": "bağlam",
+  "fullIndex": 48
+ },
+ {
+  "id": "pietro-perugino",
+  "bolum": 5,
+  "eser": 0,
+  "paragraf": 3,
+  "qid": "Q3220286",
+  "puan": 1.15,
+  "tur": "bağlam",
+  "fullIndex": 69
+ },
+ {
+  "id": "pietro-perugino",
+  "bolum": 5,
+  "eser": 1,
+  "paragraf": 3,
+  "qid": "Q3428061",
+  "puan": 0.91,
+  "tur": "bağlam",
+  "fullIndex": 70
+ },
+ {
+  "id": "pietro-perugino",
+  "bolum": 5,
+  "eser": 2,
+  "paragraf": 3,
+  "qid": "Q3201606",
+  "puan": 0.98,
+  "tur": "bağlam",
+  "fullIndex": 71
+ },
+ {
+  "id": "hans-holbein-genc",
+  "bolum": 5,
+  "eser": 1,
+  "paragraf": 3,
+  "qid": "Q3937666",
+  "puan": 2.87,
+  "tur": "bağlam",
+  "fullIndex": 66
+ },
+ {
+  "id": "dueller-leonardo-michelangelo",
+  "bolum": 0,
+  "eser": 0,
+  "paragraf": 1,
+  "qid": "cb3171986c7fe",
+  "puan": 2.18,
+  "tur": "bağlam",
+  "fullIndex": 8
+ },
+ {
+  "id": "dueller-ghiberti-brunelleschi",
+  "bolum": 2,
+  "eser": 0,
+  "paragraf": 1,
+  "qid": "cc6650b46c643",
+  "puan": 1.75,
+  "tur": "bağlam",
+  "fullIndex": 21
+ },
+ {
+  "id": "ayni-konu-meryemin-evliligi",
+  "bolum": 2,
+  "eser": 0,
+  "paragraf": 1,
+  "qid": "Q3212610",
+  "puan": 1.27,
+  "tur": "bağlam",
+  "fullIndex": 21
+ },
+ {
+  "id": "ayni-konu-meryemin-evliligi",
+  "bolum": 2,
+  "eser": 1,
+  "paragraf": 1,
+  "qid": "Q555821",
+  "puan": 1.27,
+  "tur": "bağlam",
+  "fullIndex": 22
+ },
+ {
+  "id": "ayni-konu-venus-olympia",
+  "bolum": 3,
+  "eser": 0,
+  "paragraf": 1,
+  "qid": "Q1245354",
+  "puan": 1.09,
+  "tur": "ilgili eser",
+  "fullIndex": 26
+ },
+ {
+  "id": "skandallar-veronese-engizisyon",
+  "bolum": 2,
+  "eser": 0,
+  "paragraf": 0,
+  "qid": "Q951105",
+  "puan": 2.52,
+  "tur": "ilgili eser",
+  "fullIndex": 18
+ },
+ {
+  "id": "hastalik-goya",
+  "bolum": 0,
+  "eser": 0,
+  "paragraf": 1,
+  "qid": "Q3822732",
+  "puan": 1.57,
+  "tur": "bağlam",
+  "fullIndex": 8
+ },
+ {
+  "id": "para-durer",
+  "bolum": 1,
+  "eser": 0,
+  "paragraf": 1,
+  "qid": "Q323141",
+  "puan": 1.09,
+  "tur": "ilgili eser",
+  "fullIndex": 14
+ },
+ {
+  "id": "inanc-michelangelo",
+  "bolum": 3,
+  "eser": 0,
+  "paragraf": 2,
+  "qid": "Q2709726",
+  "puan": 0.54,
+  "tur": "bağlam",
+  "fullIndex": 32
+ },
+ {
+  "id": "kiskanclik-vasari",
+  "bolum": 2,
+  "eser": 0,
+  "paragraf": 1,
+  "qid": "Q2067212",
+  "puan": 1.4,
+  "tur": "ilgili eser",
+  "fullIndex": 22
+ },
+ {
+  "id": "efsaneler-van-gogh-kulagi",
+  "bolum": 3,
+  "eser": 0,
+  "paragraf": 1,
+  "qid": "Q3630735",
+  "puan": 2.88,
+  "tur": "bağlam",
+  "fullIndex": 29
+ },
+ {
+  "id": "efsaneler-leonardo-son-nefes",
+  "bolum": 1,
+  "eser": 0,
+  "paragraf": 2,
+  "qid": "Q783215",
+  "puan": 1.2,
+  "tur": "bağlam",
+  "fullIndex": 17
+ },
+ {
+  "id": "intikam-bernini-costanza",
+  "bolum": 1,
+  "eser": 0,
+  "paragraf": 2,
+  "qid": "cfdfcfca4b218",
+  "puan": 1.74,
+  "tur": "ilgili eser",
+  "fullIndex": 15
+ },
+ {
+  "id": "cokusler-rembrandt-iflas",
+  "bolum": 1,
+  "eser": 0,
+  "paragraf": 2,
+  "qid": "Q1170480",
+  "puan": 1.02,
+  "tur": "ilgili eser",
+  "fullIndex": 17
+ },
+ {
+  "id": "cokusler-rembrandt-iflas",
+  "bolum": 2,
+  "eser": 0,
+  "paragraf": 2,
+  "qid": "Q766782",
+  "puan": 0.24,
+  "tur": "bağlam",
+  "fullIndex": 23
+ },
+ {
+  "id": "cokusler-david-surgun",
+  "bolum": 3,
+  "eser": 0,
+  "paragraf": 2,
+  "qid": "Q636537",
+  "puan": 1.63,
+  "tur": "ilgili eser",
+  "fullIndex": 32
+ }
+]

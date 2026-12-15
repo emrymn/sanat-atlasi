@@ -152,7 +152,7 @@ test('yalnızca resim: heykeltıraş ve mimarlar ile resimsiz akımlar görünme
   await expect(page.getByRole('link', { name: /^Masaccio/ })).toBeVisible();
   // dönemin hikâyesi (akim_bilgi metni) bu adları anlatı içinde geçirebilir; sanatçı ve eser olarak hiçbir yerde yoklar
   // (önce hikâyenin, yani geç dolan kimlik bölümünün gelmesi beklenir: aşağıdaki "yok" denetimi dolu sayfada yapılsın)
-  await expect(page.locator('.akim-hikaye-metin')).toContainText('Brunelleschi');
+  await expect(page.locator('.akim-hikaye-metin')).toContainText('Kutsal Üçlü');
   await expect(page.locator('.akim-eser').first()).toBeVisible();
   await expect(page.getByText('Brunelleschi').and(page.locator(':not(.akim-hikaye-metin)'))).toHaveCount(0);
   await expect(page.getByText('Donatello').and(page.locator(':not(.akim-hikaye-metin)'))).toHaveCount(0);
