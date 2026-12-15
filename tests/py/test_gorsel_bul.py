@@ -7,14 +7,13 @@ import sys
 import unittest
 from pathlib import Path
 
-import numpy as np
-
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'scripts' / 'gorsel_bul'))
-try:
+try:  # numpy/opencv kurulu değilse (CI'daki düz Python) atla
+    import numpy as np
     import cv2
     import analiz
     import kaynaklar as ky
-except ImportError:  # opencv kurulu değilse atla
+except ImportError:
     cv2 = None
 
 
