@@ -268,6 +268,10 @@ def degerlendir(mevcut, aday, es, kamera_mevcut, kamera_aday, fiziksel=None):
         return {'karar': 'red', 'puan': 0, 'iyilesme': [], 'sorun': [f'ayrıntı: mevcudun yalnız %{round(km * 100)}\'i']}
     if detay_adi and km < 0.9:
         return {'karar': 'red', 'puan': 0, 'iyilesme': [], 'sorun': ['dosya adı ayrıntı diyor']}
+    parca = km < 0.6  # aday mevcudun küçük bir bölümü: geniş salon çekimi de olabilir, çok parçalı eserin bir parçası da
+    if parca:
+        bilgi.append(f'aday mevcudun yalnız %{round(km * 100)}\'ini kaplıyor: mevcut geniş çekim mi, '
+                     'çok parçalı eserin (poliptik, dizi) bir parçası mı, bak')
     if km < 0.92:
         if aday_butun:
             iyi.append(f'mevcutta çerçeve/duvar payı (%{round((1 - km) * 100)}) yok')
@@ -327,7 +331,7 @@ def degerlendir(mevcut, aday, es, kamera_mevcut, kamera_aday, fiziksel=None):
     if lis == 'bilinmiyor':
         bilgi.append('lisans bilinmiyor: elle doğrula')
     puan = len(iyi) * 2 - len(kotu) * 3 + (min(cozunurluk, 3) - 1 if cozunurluk else 0)
-    if iyi and not kotu and not fazla_alan and lis in ('kamu', 'serbest'):
+    if iyi and not kotu and not fazla_alan and not parca and lis in ('kamu', 'serbest') and (cozunurluk or 1) >= 0.95:
         karar = 'oner'
     elif iyi or (fazla_alan and (cozunurluk or 0) >= 0.9):
         karar = 'elle'

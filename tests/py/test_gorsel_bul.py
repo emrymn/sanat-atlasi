@@ -47,16 +47,24 @@ class Eslesme(unittest.TestCase):
         self.assertFalse(analiz.eslestir(self.t, tablo(7))['ayni'])
 
     def test_cerceveli_mevcut(self):
-        cerceve = cv2.copyMakeBorder(self.t, 120, 120, 120, 120, cv2.BORDER_CONSTANT, value=(30, 60, 90))
+        cerceve = cv2.copyMakeBorder(self.t, 60, 60, 60, 60, cv2.BORDER_CONSTANT, value=(30, 60, 90))
         es = analiz.eslestir(cerceve, self.t)
         self.assertTrue(es['ayni'])
         self.assertLess(es['kapsama_mevcut'], 0.8)
         self.assertGreater(es['kapsama_aday'], 0.97)
-        mevcut = {'genislik': 1140, 'yukseklik': 940}
+        mevcut = {'genislik': 1020, 'yukseklik': 820}
         aday = {'genislik': 1800, 'yukseklik': 1400, 'kaynak': 'met', 'baslik': '', 'lisans': {'sinif': 'kamu'}}
         d = analiz.degerlendir(mevcut, aday, es, '', '', fiziksel=900 / 700)
         self.assertEqual(d['karar'], 'oner')
         self.assertTrue(any('çerçeve' in x for x in d['iyilesme']))
+
+    def test_cok_parcali_eserin_parcasi_onerilmez(self):
+        # mevcut: dört panelli bir dizi (ya da geniş salon çekimi); aday yalnız bir panel → en çok "elle bak"
+        dizi = np.hstack([self.t, tablo(3), tablo(4)])
+        es = analiz.eslestir(dizi, self.t)
+        aday = {'genislik': 3600, 'yukseklik': 2800, 'kaynak': 'commons', 'baslik': 'x.jpg', 'lisans': {'sinif': 'kamu'}}
+        d = analiz.degerlendir({'genislik': 2700, 'yukseklik': 700}, aday, es, '', '', fiziksel=900 / 700)
+        self.assertNotEqual(d['karar'], 'oner')
 
     def test_ayrinti_reddedilir(self):
         parca = cv2.resize(self.t[100:400, 200:560], (720, 600))
