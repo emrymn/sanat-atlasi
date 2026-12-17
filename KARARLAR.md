@@ -2856,3 +2856,4 @@ Yalnız metin alanları değişti; kimlikler, eser eşleşmeleri, işaret koordi
   eklendi: sitenin ve uygulamanın ortak süzgeci (`js/resim.js resimSanatcisiMi`, NoraCekirdek `ResimSuzgeci`) onu
   görünen sanatçılardan çıkarır (Galeri, Pekiştir, Yolculuk, günün sanatçısı). Kayıt `sanatcilar.json`'da kalır
   (içerik alanlarına dokunulmaz, ilerleme kayıtları bozulmaz); geri almak için satırı silmek yeter.
+- Dante görseli (Emre, 2026-12-17: "bunu kullan, eskisiyle değiştir"): Domenico di Michelino'nun *Dante ve İlahi Komedya*'sında (Q9201581) koyu, kenarları kararmış eski kopya (`1a2e0d27e42761b0`) yerine Emre'nin verdiği 2000×1610 kopya: `cc5ee0df4b390d18` (400'lük `gorseller/k`, 1280'lik ve en büyük `scripts/basyapit_arastirma/gorsel_ek/`; R2'ye Mac'te `r2_ek_yukle.py`). Kadraj aynı (yazıt dahil), yürüyüşün ayrıntı kutuları geçerli; yürüyüş ayrı `y/` kopyası yerine bu görseli kullanır. Odak [58,32] (Dante'nin yüzü).
