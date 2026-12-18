@@ -170,12 +170,10 @@
      "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Cinderella_by_Gustav_Dore_%28136548322%29.jpg",
      "gorsel": {
       "k": "commons",
-      "d": "Cinderella by Gustav Dore (136548322).jpg",
-      "en": null,
-      "boy": null
+      "d": "Cinderella by Gustav Dore (136548322).jpg"
      },
      "durum": "kontrol",
-     "not": "ChatGPT'nin verdiği Commons dosyası; benim listemde yoktu, boyutu bilinmiyor."
+     "not": "Dosya cam ayakkabının denendiği sahne; Doré'nin Külkedisi için tek levhası bu. Başlık görselle uyuşmuyor, kullanıcıya soruldu."
     }
    ]
   },
@@ -543,25 +541,34 @@
      "baslik": "Thames kıyısındaki depolar",
      "yer": "Sayfa 22",
      "tasarim_kaynagi": "https://victorianweb.org/art/illustration/dore/london/11.html",
-     "gorsel": null,
-     "durum": "yok",
-     "not": "'Thames kıyısındaki depolar' (s. 22): BnF taramaları adsız."
+     "gorsel": {
+      "k": "commons",
+      "d": "Bpt6k10470488 f72.jpg"
+     },
+     "durum": "kontrol",
+     "not": "BnF taraması f72 (karşı s.22); victorianweb 11 ile görsel olarak eşleşti. Tam boy Mac'ten inecek."
     },
     {
      "baslik": "Gece rıhtımda",
      "yer": "Sayfa 30",
      "tasarim_kaynagi": "https://victorianweb.org/art/illustration/dore/london/18.html",
-     "gorsel": null,
-     "durum": "yok",
-     "not": "'Gece rıhtımda' (s. 30): aynı."
+     "gorsel": {
+      "k": "commons",
+      "d": "Bpt6k10470488 f92.jpg"
+     },
+     "durum": "kontrol",
+     "not": "BnF f92 (karşı s.30); victorianweb 18 ile eşleşti."
     },
     {
      "baslik": "Limehouse rıhtımı",
      "yer": "Sayfa 32",
      "tasarim_kaynagi": "https://victorianweb.org/art/illustration/dore/london/17.html",
-     "gorsel": null,
-     "durum": "yok",
-     "not": "'Limehouse rıhtımı' (s. 32): aynı."
+     "gorsel": {
+      "k": "commons",
+      "d": "Bpt6k10470488 f95.jpg"
+     },
+     "durum": "kontrol",
+     "not": "BnF f95 (s.32 bölüm sonu); victorianweb 17 ile eşleşti."
     },
     {
      "baslik": "Trenle Londra’nın üzerinden",
@@ -569,12 +576,10 @@
      "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:YCBA_London_a_Pilgrimage_06_%28cropped%29.jpg",
      "gorsel": {
       "k": "commons",
-      "d": "YCBA London a Pilgrimage 06 (cropped).jpg",
-      "en": null,
-      "boy": null
+      "d": "Bpt6k10470488 f277.jpg"
      },
      "durum": "kontrol",
-     "not": "ChatGPT'nin verdiği Yale (YCBA) dosyası; boyutu bilinmiyor."
+     "not": "BnF f277. Tasarımın YCBA dosyası açık kitap fotoğrafından kırpma; düz tarama tercih edildi."
     },
     {
      "baslik": "Dudley Sokağı",
@@ -582,12 +587,10 @@
      "tasarim_kaynagi": "https://victorianweb.org/art/illustration/dore/london/24.html",
      "gorsel": {
       "k": "commons",
-      "d": "Dudley St., Seven Dials Wellcome L0000881.jpg",
-      "en": 1568,
-      "boy": 1266
+      "d": "Bpt6k10470488 f378.jpg"
      },
-     "durum": "dusuk",
-     "not": "Wellcome kopyası 1568×1266."
+     "durum": "kontrol",
+     "not": "BnF f378 (karşı s.158); victorianweb 24 ile eşleşti. Wellcome kopyasının yerine."
     }
    ]
   },
@@ -609,7 +612,7 @@
       "boy": 3128
      },
      "durum": "kontrol",
-     "not": "2400×3128. Geminin peşindeki albatros mı?"
+     "not": "2400×3128. Levha, \"The Albatross did follow\" kıtasınındır (gemicilerin albatrosu beslediği sahne; b 08 ile aynı)."
     },
     {
      "baslik": "Denizcinin suçu",
@@ -617,12 +620,10 @@
      "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Dore-I_had_done_a_hellish_thing.jpg",
      "gorsel": {
       "k": "commons",
-      "d": "Dore-I had done a hellish thing.jpg",
-      "en": 600,
-      "boy": 781
+      "d": "Der Alte Matrose b 10.jpg"
      },
-     "durum": "dusuk",
-     "not": "600×781; 'Der Alte Matrose b' dizisindeki büyük karşılığı bulunmalı."
+     "durum": "kontrol",
+     "not": "\"I had done a hellish thing\" levhasının büyük karşılığı: Der Alte Matrose b 10."
     },
     {
      "baslik": "Güvertedeki ölüler",
@@ -724,7 +725,7 @@
       "boy": 800
      },
      "durum": "dusuk",
-     "not": "'Sorrow for the lost Lenore'. Gutenberg 569×800; Met'in büyük kopyalarından biri olabilir."
+     "not": "'Sorrow for the lost Lenore'. Gutenberg 569×800; Met'in büyük kopyalarından biri olabilir. Commons 1884 dizisinde ve IA'daki Raven taramalarında yok."
     },
     {
      "baslik": "Pencereden giren kuzgun",
@@ -737,7 +738,7 @@
       "boy": 1794
      },
      "durum": "kontrol",
-     "not": "'Open here I flung the shutter' (12. levha) varsayımıyla; 1200 px."
+     "not": "Gutenberg i012 \"Open here I flung the shutter\" ile aynı levha, görsel olarak doğrulandı."
     },
     {
      "baslik": "Bir daha asla",
@@ -750,7 +751,7 @@
       "boy": 800
      },
      "durum": "dusuk",
-     "not": "Son levha. Gutenberg 526×800."
+     "not": "Son levha. Gutenberg 526×800. Commons 1884 dizisinde ve IA'daki Raven taramalarında yok."
     }
    ]
   }
