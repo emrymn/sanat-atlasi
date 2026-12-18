@@ -389,37 +389,60 @@
      "yer": "I. kitap",
      "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/satan-shown-as-the-fallen-angel-after-having-been-smitten",
      "gorsel": {
-      "k": "commons",
-      "d": "Paradise Lost 1.jpg",
-      "en": 959,
-      "boy": 1210
+      "k": "ia",
+      "u": "https://archive.org/download/miltonsparadisel00miltuoft/page/n55.jpg",
+      "s": "https://archive.org/details/miltonsparadisel00miltuoft",
+      "l": "Kamu malı",
+      "ad": "6aa905c464214fb7",
+      "oran": 0.79
      },
-     "durum": "kontrol",
-     "not": "Dizinin 1. levhası; 959×1210."
+     "durum": "tamam",
+     "not": "Internet Archive, Collier baskısı (y. 1880), 1. levha; kırpıldı (gri ton)."
     },
     {
      "baslik": "Şeytan’ın meclisi",
      "yer": "II. kitap",
      "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/satan-in-council",
-     "gorsel": null,
-     "durum": "yok",
-     "not": "'Şeytan'ın meclisi': 50 levhalık dizide numarası bilinmiyor (dosyalar yalnız numaralı)."
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/miltonsparadisel00miltuoft/page/n97.jpg",
+      "s": "https://archive.org/details/miltonsparadisel00miltuoft",
+      "l": "Kamu malı",
+      "ad": "257be395a5233c04",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "Internet Archive, Collier baskısı (y. 1880), 6. levha; kırpıldı (gri ton)."
     },
     {
      "baslik": "Kaosun içinden geçiş",
      "yer": "II. kitap",
      "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/satan-s-flight-through-chaos",
-     "gorsel": null,
-     "durum": "yok",
-     "not": "'Kaosun içinden geçiş': aynı sorun."
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/miltonsparadisel00miltuoft/page/n117.jpg",
+      "s": "https://archive.org/details/miltonsparadisel00miltuoft",
+      "l": "Kamu malı",
+      "ad": "06e4dc33bee37e34",
+      "oran": 0.82
+     },
+     "durum": "tamam",
+     "not": "Internet Archive, Collier baskısı (y. 1880), 9. levha; kırpıldı (gri ton)."
     },
     {
      "baslik": "Cennet bahçesinde",
      "yer": "IV. kitap",
      "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/satan-in-paradise",
-     "gorsel": null,
-     "durum": "yok",
-     "not": "'Cennet bahçesinde': aynı sorun."
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/miltonsparadisel00miltuoft/page/n168.jpg",
+      "s": "https://archive.org/details/miltonsparadisel00miltuoft",
+      "l": "Kamu malı",
+      "ad": "e31eb8247f105ad7",
+      "oran": 0.81
+     },
+     "durum": "tamam",
+     "not": "Internet Archive, Collier baskısı (y. 1880), 15. levha; kırpıldı (gri ton)."
     }
    ]
   },
