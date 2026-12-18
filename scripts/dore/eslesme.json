@@ -188,63 +188,78 @@
    "eserler": [
     {
      "baslik": "Şövalyenin dönüşü",
-     "yer": "I. kısım · 7. bölüm",
+     "yer": "I. kısım · 5. bölüm",
      "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/996",
      "gorsel": {
-      "k": "commons",
-      "d": "Gustave Doré - Miguel de Cervantes - Don Quixote - Part 1 - Chapter 1 - Plate 1 \"A world of disorderly notions, picked out of his books, crowded into his imagination\".jpg",
-      "en": 6456,
-      "boy": 8352
+      "k": "ia",
+      "u": "https://archive.org/download/historyofdonquix00cerv_1/page/n61.jpg",
+      "s": "https://archive.org/details/historyofdonquix00cerv_1",
+      "l": "Kamu malı",
+      "ad": "fdc99ff0f33cbc8d",
+      "oran": 0.8
      },
-     "durum": "degisti",
-     "not": "'Şövalyenin dönüşü' (I.7) için belirli bir gravür bulunamadı; yerine I.1, kitaplar arasında aklını yitiren Don Kişot (6456 px). Başlık: Kitaplar arasında"
+     "durum": "tamam",
+     "not": "1892 Cassell baskısı (Internet Archive), s. 28: 'He led them all towards the village'. Tasarımda I.7 yazıyordu; sahne 5. bölümde."
     },
     {
      "baslik": "Değirmenlere doğru",
      "yer": "I. kısım · 8. bölüm",
      "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/996",
      "gorsel": {
-      "k": "commons",
-      "d": "Adventure with the Windmills.jpg",
-      "en": 5224,
-      "boy": 6520
+      "k": "ia",
+      "u": "https://archive.org/download/historyofdonquix00cerv_1/page/n76.jpg",
+      "s": "https://archive.org/details/historyofdonquix00cerv_1",
+      "l": "Kamu malı",
+      "ad": "4a8ca542738f6e9a",
+      "oran": 1.65
      },
      "durum": "tamam",
-     "not": ""
+     "not": "1892 Cassell baskısı (Internet Archive). VIII. bölüm başı resmi (metin içi)."
     },
     {
      "baslik": "Havalanan şövalye",
      "yer": "I. kısım · 8. bölüm",
      "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/996",
-     "gorsel": null,
-     "durum": "yok",
-     "not": "'Havalanan şövalye' için ayrı bir dosya bulunamadı (I.8'in Commons'ta adı verilmiş tek büyük dosyası yel değirmenleri)."
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/historyofdonquix00cerv_1/page/n77.jpg",
+      "s": "https://archive.org/details/historyofdonquix00cerv_1",
+      "l": "Kamu malı",
+      "ad": "1528a83fb5a84ad9",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "1892 Cassell baskısı (Internet Archive). Tam sayfa gravür."
     },
     {
      "baslik": "Kırılan mızrak",
      "yer": "I. kısım · 8. bölüm",
      "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/996",
      "gorsel": {
-      "k": "commons",
-      "d": "Cap VIII Dom Quixote caido Gustave Doré.jpg",
-      "en": 1097,
-      "boy": 1405
+      "k": "ia",
+      "u": "https://archive.org/download/historyofdonquix00cerv_1/page/n79.jpg",
+      "s": "https://archive.org/details/historyofdonquix00cerv_1",
+      "l": "Kamu malı",
+      "ad": "92174d1fd2f46077",
+      "oran": 0.81
      },
-     "durum": "dusuk",
-     "not": "Yere düşen Don Kişot, 1097×1405."
+     "durum": "tamam",
+     "not": "1892 Cassell baskısı (Internet Archive). s. 47: 'Sancho ran as fast as his ass could drive'."
     },
     {
      "baslik": "Sancho ile yolda",
      "yer": "I. kısım · 10. bölüm",
      "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/996",
      "gorsel": {
-      "k": "commons",
-      "d": "Cap X Sancho Pança pede a Dom Quixote que lhe dê a ilha prometida.jpg",
-      "en": 1059,
-      "boy": 617
+      "k": "ia",
+      "u": "https://archive.org/download/historyofdonquix00cerv_1/page/n89.jpg",
+      "s": "https://archive.org/details/historyofdonquix00cerv_1",
+      "l": "Kamu malı",
+      "ad": "59e9638cea456ed7",
+      "oran": 2.05
      },
-     "durum": "dusuk",
-     "not": "Sancho adayı istiyor, 1059×617."
+     "durum": "tamam",
+     "not": "1892 Cassell baskısı (Internet Archive). X. bölüm başı resmi (metin içi)."
     }
    ]
   },
@@ -588,39 +603,45 @@
      "yer": "I. kısım",
      "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/the-rime-of-the-ancient-mariner",
      "gorsel": {
-      "k": "commons",
-      "d": "Rime of the Ancient Mariner-Albatross-Dore.jpg",
-      "en": 2400,
-      "boy": 3128
+      "k": "ia",
+      "u": "https://archive.org/download/storyofcrusadesw00boyd/page/n30.jpg",
+      "s": "https://archive.org/details/storyofcrusadesw00boyd",
+      "l": "Kamu malı",
+      "ad": "f48ec29b25d4805a",
+      "oran": 0.8
      },
-     "durum": "kontrol",
-     "not": "2400×3128. Geminin peşindeki albatros mı?"
+     "durum": "tamam",
+     "not": "Story of the Crusades, 1892 (Internet Archive). Levha IV. Taramada sayfa kırışığından çapraz beyaz çizgi var."
     },
     {
      "baslik": "Denizcinin suçu",
      "yer": "II. kısım",
      "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Dore-I_had_done_a_hellish_thing.jpg",
      "gorsel": {
-      "k": "commons",
-      "d": "Dore-I had done a hellish thing.jpg",
-      "en": 600,
-      "boy": 781
+      "k": "ia",
+      "u": "https://archive.org/download/storyofcrusadesw00boyd/page/n245.jpg",
+      "s": "https://archive.org/details/storyofcrusadesw00boyd",
+      "l": "Kamu malı",
+      "ad": "3d63b7f40788669c",
+      "oran": 0.81
      },
-     "durum": "dusuk",
-     "not": "600×781; 'Der Alte Matrose b' dizisindeki büyük karşılığı bulunmalı."
+     "durum": "tamam",
+     "not": "Story of the Crusades, 1892 (Internet Archive). Levha XLVIII."
     },
     {
      "baslik": "Güvertedeki ölüler",
      "yer": "",
      "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_17.jpg",
      "gorsel": {
-      "k": "commons",
-      "d": "Der Alte Matrose b 17.jpg",
-      "en": 2158,
-      "boy": 2884
+      "k": "ia",
+      "u": "https://archive.org/download/storyofcrusadesw00boyd/page/n299.jpg",
+      "s": "https://archive.org/details/storyofcrusadesw00boyd",
+      "l": "Kamu malı",
+      "ad": "ae1cff971a741445",
+      "oran": 0.81
      },
      "durum": "tamam",
-     "not": ""
+     "not": "Story of the Crusades, 1892 (Internet Archive). Levha LV."
     },
     {
      "baslik": "Denizcinin duası",
