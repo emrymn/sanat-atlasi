@@ -6,6 +6,8 @@ yılı ve müzesi için; görseller Commons'tan (müzenin fotoğrafı ya da kita
 
   python3 scripts/dore/topla.py            # hepsi (~10–20 dk; Wikimedia'ya saniyede ~1 istek)
   python3 scripts/dore/topla.py --kitaplar # yalnız Commons kitap kategorileri
+  python3 scripts/dore/topla.py blake      # aynısı William Blake için  → scripts/dore/sonuc/blake/
+  python3 scripts/dore/topla.py daumier    # aynısı Honoré Daumier için → scripts/dore/sonuc/daumier/
 
 Çıktı (scripts/dore/sonuc/):
   tablolar.json   Wikidata'da Doré'ye atfedilen eserler: müze, envanter no, yıl, Commons görseli, müze sayfası
@@ -23,10 +25,18 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-QID = 'Q6682'
+# Sanatçı: (QID, Met'te arama adı, Commons kök kategorileri, kategori adında aranacak sözcükler)
+SANATCILAR = {
+    'dore': ('Q6682', 'Gustave Doré', ['Category:Illustrations by Gustave Doré', 'Category:Gustave Doré'], ('doré', 'dore')),
+    'blake': ('Q41513', 'William Blake', ['Category:William Blake', 'Category:Illuminated books by William Blake',
+                                          'Category:Illustrations by William Blake'], ('blake',)),
+    'daumier': ('Q187506', 'Honoré Daumier', ['Category:Honoré Daumier', 'Category:Lithographs by Honoré Daumier'],
+                ('daumier',)),
+}
+SECILEN = next((a for a in sys.argv[1:] if a in SANATCILAR), 'dore')
+QID, MET_AD, KOK_KATEGORILER, SOZCUKLER = SANATCILAR[SECILEN]
 UA = 'SanatAtlasi/1.0 (https://sanat-atlasi.pages.dev/; personal study app)'
-SONUC = Path(__file__).resolve().parent / 'sonuc'
-KOK_KATEGORILER = ['Category:Illustrations by Gustave Doré', 'Category:Gustave Doré']
+SONUC = Path(__file__).resolve().parent / 'sonuc' / ('' if SECILEN == 'dore' else SECILEN)
 DERINLIK = 3
 
 
@@ -98,7 +108,7 @@ SELECT ?e ?ad ?adEn ?turLabel ?kolLabel ?env ?yil ?resim ?sayfa WHERE {{
 def met():
     kok = 'https://collectionapi.metmuseum.org/public/collection/v1'
     try:
-        ara = getir(f'{kok}/search?artistOrCulture=true&hasImages=true&q=' + urllib.parse.quote('Gustave Doré'), 0.2)
+        ara = getir(f'{kok}/search?artistOrCulture=true&hasImages=true&q=' + urllib.parse.quote(MET_AD), 0.2)
     except Exception as h:
         print('Met atlandı:', h)
         return []
@@ -134,7 +144,7 @@ def kategoriler():
                 break
             devam = {'cmcontinue': v['continue']['cmcontinue']}
     print(f'Commons: {len(gorulen)} kategori tarandı', flush=True)
-    return [k for k in dict.fromkeys(bulunan) if 'doré' in k.lower() or 'dore' in k.lower()]
+    return [k for k in dict.fromkeys(bulunan) if any(w in k.lower() for w in SOZCUKLER)]
 
 
 def dosyalar(kat):
@@ -167,9 +177,9 @@ def kitaplar():
 
 
 def inceleme(tab, mt, kit):
-    p = ['<!doctype html><meta charset=utf-8><title>Doré adayları</title><style>body{font:14px system-ui;margin:16px}'
+    p = ['<!doctype html><meta charset=utf-8><title>Adaylar</title><style>body{font:14px system-ui;margin:16px}'
          'figure{display:inline-block;width:180px;margin:6px;vertical-align:top}img{width:180px;height:180px;'
-         'object-fit:contain;background:#eee}figcaption{font-size:12px}</style><h1>Doré adayları</h1>']
+         'object-fit:contain;background:#eee}figcaption{font-size:12px}</style><h1>' + MET_AD + ' adayları</h1>']
 
     def kare(u, yazi):
         return f'<figure><img loading=lazy src="{html.escape(u or "")}" alt=""><figcaption>{yazi}</figcaption></figure>'
