@@ -4576,6 +4576,48 @@
   ]
  },
  {
+  "id": "gustave-dore",
+  "ad": "Gustave Doré",
+  "akim": "Romantizm",
+  "konu": 45,
+  "konu_baslik": "French Academic, Romanticism, and Orientalism",
+  "kaynak": "ek",
+  "not_cikarilmadi": false,
+  "dogum": 1832,
+  "olum": 1883,
+  "ad_arama": "Gustave Doré",
+  "anlatim": "Gustave Doré, 19. yüzyılda kitapları en çok basılan illüstratörlerden biridir. Strasbourg’da doğdu, on beş yaşında Paris’te bir mizah dergisine karikatür çizmeye başladı. Çizimlerini usta gravürcüler ağaç baskı kalıplarına aktardı; böylece kitaplar binlerce kopya basılabildi. Dante’nin Cehennem’i (1861), Don Kişot (1863) ve Kutsal Kitap (1866) için yaptığı resimler sahneleri dev kayalıklar, derin uçurumlar ve keskin ışık-gölge karşıtlıklarıyla kurar. Blanchard Jerrold’la hazırladığı Londra: Bir Hac (1872), kentin yoksul mahallelerini de gösterdi. Ressam olarak tanınmayı hep istedi; büyük yağlıboya tablolar ve heykeller de yaptı.",
+  "taninma": "Küçücük insanların üstünde yükselen kayalıklara, sonsuz basamaklara ve kalabalıklara bakın. Gravürlerde gök ve gölgeler sık, ince paralel çizgilerle örülür; ışık çoğu zaman tek bir yerden patlar. Siyah beyaz olmasına karşın sahne, bir tiyatro dekoru gibi derindir.",
+  "onemli_eserler": [
+   {
+    "baslik": "Illustrations for Dante's Inferno",
+    "tr": "Dante’nin Cehennem’i için gravürler",
+    "yil": "1861"
+   },
+   {
+    "baslik": "Illustrations for Don Quixote",
+    "tr": "Don Kişot için gravürler",
+    "yil": "1863"
+   },
+   {
+    "baslik": "La Grande Bible de Tours",
+    "tr": "Kutsal Kitap için gravürler",
+    "yil": "1866"
+   },
+   {
+    "baslik": "London: A Pilgrimage",
+    "tr": "Londra: Bir Hac",
+    "yil": "1872"
+   },
+   {
+    "baslik": "The Rime of the Ancient Mariner",
+    "tr": "Yaşlı Denizcinin Ezgisi için gravürler",
+    "yil": "1876"
+   }
+  ],
+  "emin_degil": []
+ },
+ {
   "id": "francisco-de-goya",
   "ad": "Francisco de Goya",
   "akim": "Romantizm",
