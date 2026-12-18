@@ -95,8 +95,9 @@
       "en": 6386,
       "boy": 4625
      },
-     "durum": "kontrol",
-     "not": "Kanto 33'te Ugolino'nun üç gravürü var; Alman baskısında ikisi. Doğru olanı mı?"
+     "durum": "tamam",
+     "not": "Emre: kitap sayfası fotoğrafı (sayfa ve cilt görünüyor). Konu doğru; indirirken gravürün çerçevesine göre kırpılacak.",
+     "kirp": true
     },
     {
      "baslik": "Yıldızlara dönüş",
@@ -108,8 +109,9 @@
       "en": 4607,
       "boy": 6386
      },
-     "durum": "kontrol",
-     "not": "Kanto 34'ün tek dikey gravürü; yıldızlara çıkış olmalı."
+     "durum": "tamam",
+     "not": "Emre: kitap sayfası fotoğrafı (sayfa ve cilt görünüyor). Konu doğru; indirirken gravürün çerçevesine göre kırpılacak.",
+     "kirp": true
     }
    ]
   },
@@ -406,8 +408,9 @@
       "en": 4653,
       "boy": 6300
      },
-     "durum": "kontrol",
-     "not": "Kanto 7'nin ikinci gravürü (ilki Sordello). Hükümdarlar vadisi mi?"
+     "durum": "tamam",
+     "not": "Emre: kitap sayfası fotoğrafı (sayfa ve cilt görünüyor). Konu doğru; indirirken gravürün çerçevesine göre kırpılacak.",
+     "kirp": true
     },
     {
      "baslik": "Kıskançların yamacı",
@@ -419,8 +422,9 @@
       "en": 4689,
       "boy": 6271
      },
-     "durum": "kontrol",
-     "not": "Kanto 13'ün ilk gravürü. Kıskançlar mı?"
+     "durum": "tamam",
+     "not": "Emre: kitap sayfası fotoğrafı (sayfa ve cilt görünüyor). Konu doğru; indirirken gravürün çerçevesine göre kırpılacak.",
+     "kirp": true
     },
     {
      "baslik": "Beatrice ile Satürn’de",
@@ -441,12 +445,12 @@
      "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8800",
      "gorsel": {
       "k": "commons",
-      "d": "Gottliche Komodie. T. 3, Das Paradies 1871 (148200393).jpg",
-      "en": 4607,
-      "boy": 6351
+      "d": "Paradiso Canto 31 (148200393).jpg",
+      "en": 3072,
+      "boy": 3791
      },
      "durum": "tamam",
-     "not": ""
+     "not": "Aynı taramanın Commons'taki kırpılmış kopyası."
     }
    ]
   },
