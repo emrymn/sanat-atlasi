@@ -603,45 +603,39 @@
      "yer": "I. kısım",
      "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/the-rime-of-the-ancient-mariner",
      "gorsel": {
-      "k": "ia",
-      "u": "https://archive.org/download/storyofcrusadesw00boyd/page/n30.jpg",
-      "s": "https://archive.org/details/storyofcrusadesw00boyd",
-      "l": "Kamu malı",
-      "ad": "f48ec29b25d4805a",
-      "oran": 0.8
+      "k": "commons",
+      "d": "Rime of the Ancient Mariner-Albatross-Dore.jpg",
+      "en": 2400,
+      "boy": 3128
      },
-     "durum": "tamam",
-     "not": "Story of the Crusades, 1892 (Internet Archive). Levha IV. Taramada sayfa kırışığından çapraz beyaz çizgi var."
+     "durum": "kontrol",
+     "not": "2400×3128. Geminin peşindeki albatros mı?"
     },
     {
      "baslik": "Denizcinin suçu",
      "yer": "II. kısım",
      "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Dore-I_had_done_a_hellish_thing.jpg",
      "gorsel": {
-      "k": "ia",
-      "u": "https://archive.org/download/storyofcrusadesw00boyd/page/n245.jpg",
-      "s": "https://archive.org/details/storyofcrusadesw00boyd",
-      "l": "Kamu malı",
-      "ad": "3d63b7f40788669c",
-      "oran": 0.81
+      "k": "commons",
+      "d": "Dore-I had done a hellish thing.jpg",
+      "en": 600,
+      "boy": 781
      },
-     "durum": "tamam",
-     "not": "Story of the Crusades, 1892 (Internet Archive). Levha XLVIII."
+     "durum": "dusuk",
+     "not": "600×781; 'Der Alte Matrose b' dizisindeki büyük karşılığı bulunmalı."
     },
     {
      "baslik": "Güvertedeki ölüler",
      "yer": "",
      "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_17.jpg",
      "gorsel": {
-      "k": "ia",
-      "u": "https://archive.org/download/storyofcrusadesw00boyd/page/n299.jpg",
-      "s": "https://archive.org/details/storyofcrusadesw00boyd",
-      "l": "Kamu malı",
-      "ad": "ae1cff971a741445",
-      "oran": 0.81
+      "k": "commons",
+      "d": "Der Alte Matrose b 17.jpg",
+      "en": 2158,
+      "boy": 2884
      },
      "durum": "tamam",
-     "not": "Story of the Crusades, 1892 (Internet Archive). Levha LV."
+     "not": ""
     },
     {
      "baslik": "Denizcinin duası",
@@ -670,39 +664,45 @@
      "yer": "Birinci Haçlı Seferi",
      "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/peter-the-hermit-preaching-the-crusade",
      "gorsel": {
-      "k": "commons",
-      "d": "Gustave Doré - Peter the Hermit Preaching the Crusade.jpg",
-      "en": 791,
-      "boy": 1006
+      "k": "ia",
+      "u": "https://archive.org/download/storyofcrusadesw00boyd/page/n30.jpg",
+      "s": "https://archive.org/details/storyofcrusadesw00boyd",
+      "l": "Kamu malı",
+      "ad": "f48ec29b25d4805a",
+      "oran": 0.8
      },
-     "durum": "dusuk",
-     "not": "791×1006."
+     "durum": "tamam",
+     "not": "Story of the Crusades, 1892 (Internet Archive). Levha IV. Taramada sayfa kırışığından çapraz beyaz çizgi var."
     },
     {
      "baslik": "Selahaddin’in kuşattığı ordu",
      "yer": "1187",
      "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/crusaders-surrounded-by-saladin-s-army-1877",
      "gorsel": {
-      "k": "commons",
-      "d": "Gustave Doré - Crusaders Surrounded by Saladin's Army.jpg",
-      "en": 793,
-      "boy": 995
+      "k": "ia",
+      "u": "https://archive.org/download/storyofcrusadesw00boyd/page/n245.jpg",
+      "s": "https://archive.org/details/storyofcrusadesw00boyd",
+      "l": "Kamu malı",
+      "ad": "3d63b7f40788669c",
+      "oran": 0.81
      },
-     "durum": "dusuk",
-     "not": "793×995."
+     "durum": "tamam",
+     "not": "Story of the Crusades, 1892 (Internet Archive). Levha XLVIII."
     },
     {
      "baslik": "Konstantinopolis’e giriş",
      "yer": "1204",
      "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/entry-of-the-crusaders-in-constantinople-in-1204-1877",
      "gorsel": {
-      "k": "commons",
-      "d": "Gustave dore crusades entry of the crusaders into constantinople.jpg",
-      "en": 976,
-      "boy": 1210
+      "k": "ia",
+      "u": "https://archive.org/download/storyofcrusadesw00boyd/page/n299.jpg",
+      "s": "https://archive.org/details/storyofcrusadesw00boyd",
+      "l": "Kamu malı",
+      "ad": "ae1cff971a741445",
+      "oran": 0.81
      },
-     "durum": "dusuk",
-     "not": "976×1210."
+     "durum": "tamam",
+     "not": "Story of the Crusades, 1892 (Internet Archive). Levha LV."
     }
    ]
   },
