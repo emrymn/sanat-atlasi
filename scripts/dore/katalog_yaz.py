@@ -6,6 +6,8 @@
 - data/eserler_onbellek.json › sanatcilar["gustave-dore"]: tablolar ve kitap gravürleri. Gravürlerde
   kitap / kitapSira / kitapYeri / konular alanları (nora-sanat Z22 sözleşmesi).
 - data/kitaplar.json: kitaplar yayın yılı sırasıyla; ad, yazar, renk, tanıtım tasarımın metinleridir.
+- tam_setler.json: bir kitabın tüm gravürleri metindeki sırayla (Dante). Varsa kitap bu sırayla yazılır;
+  tasarımın gravürleri görsel adresiyle eşleşip kendi başlık ve konularını korur, kitapSira tam sıradır.
 - data/yerel_gorseller.json, data/gorsel_oranlari.json: işlenmiş görsellerin (gorseller/k, R2 b/ d/) adları ve oranları.
 
 Yalnız durumu tamam, dusuk ya da degisti olanlar girer; kontrol ve yok girmez. Betik tekrar çalıştırılabilir.
@@ -76,13 +78,18 @@ def main():
         if t.get('commons'):
             wd[t['commons'].replace(' ', '_')] = t['qid']
 
+    tam_yol = BURASI / 'tam_setler.json'
+    tam_setler = oku(tam_yol)['kitaplar'] if tam_yol.exists() else {}
+
     konular = {}
     for k in e['konular']:
         konular.setdefault((k['grup'], k['sira']), []).append(k['id'])
 
     eserler, kitaplar, yerel, oranlar, rapor = [], [], {}, {}, []
 
-    def ekle(x, grup, sira, kitap=None):
+    def ekle(x, grup, sira, kitap=None, konu_sira=-1):
+        if konu_sira == -1:
+            konu_sira = sira
         if x['durum'] not in KABUL or not x.get('gorsel'):
             rapor.append(f'girmedi · {grup} · {x["baslik"]} ({x["durum"]})')
             return
@@ -113,8 +120,8 @@ def main():
             eser['kitapSira'] = sira
             if x.get('yer'):
                 eser['kitapYeri'] = x['yer']
-        if konular.get((grup, sira)):
-            eser['konular'] = konular[(grup, sira)]
+        if konular.get((grup, konu_sira)):
+            eser['konular'] = konular[(grup, konu_sira)]
         eserler.append(eser)
         if anahtar:
             yerel[anahtar] = ad
@@ -131,8 +138,21 @@ def main():
         kitap = {'id': 'dore-' + slug(k['ad']), 'sanatci': SID, 'ad': k['ad'], 'yazar': k['yazar'], 'yil': k['yil'],
                  'renk': k['renk'], 'tanitim': k['tanitim']}
         once = len(eserler)
-        for j, x in enumerate(k['eserler'], 1):
-            ekle(x, k['ad'], j, kitap)
+        tam = tam_setler.get(k['ad'])
+        if tam:
+            tasarim = {x['gorsel']['u']: (j, x) for j, x in enumerate(k['eserler'], 1) if x.get('gorsel')}
+            eksik = set(tasarim) - {t['gorsel']['u'] for t in tam}
+            if eksik:
+                raise SystemExit(f'tam sette tasarımın gravürü yok: {k["ad"]} {sorted(eksik)}')
+            for i, t in enumerate(tam, 1):
+                if t['gorsel']['u'] in tasarim:
+                    j, x = tasarim[t['gorsel']['u']]
+                    ekle(x, k['ad'], i, kitap, konu_sira=j)
+                else:
+                    ekle({**t, 'durum': 'tamam'}, k['ad'], i, kitap, konu_sira=None)
+        else:
+            for j, x in enumerate(k['eserler'], 1):
+                ekle(x, k['ad'], j, kitap)
         if len(eserler) > once:
             kitaplar.append(kitap)
         else:
