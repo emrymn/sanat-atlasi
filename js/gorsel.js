@@ -16,6 +16,9 @@ export const KAYNAK_ADI = {
   yuag: 'Yale University Art Gallery',
   // İş 173: scripts/daha_buyuk.py
   smk: 'SMK – Statens Museum for Kunst',
+  // Doré gravürleri (scripts/dore/katalog_yaz.py): kitap taramaları
+  ia: 'Internet Archive',
+  gutenberg: 'Project Gutenberg',
 };
 
 export function gorselAnahtari(g) {

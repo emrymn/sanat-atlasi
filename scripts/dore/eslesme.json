@@ -1,0 +1,1163 @@
+{
+ "kitaplar": [
+  {
+   "ad": "Cehennem",
+   "yazar": "Dante Alighieri",
+   "yil": 1861,
+   "renk": "52252a",
+   "tanitim": "Dante yolunu karanlık bir ormanda kaybeder. Ona cehennemin dokuz katında rehberlik edecek kişi, kendisinden on üç yüzyıl önce yaşamış Romalı şair Vergilius’tur.",
+   "eserler": [
+    {
+     "baslik": "Karanlık ormanda",
+     "yer": "Kanto 1",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8800",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ#INFERNO/f19.jpg",
+      "s": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ",
+      "l": "Kamu malı",
+      "ad": "d8106a7c27508c0c",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton)."
+    },
+    {
+     "baslik": "Beatrice ve Vergilius",
+     "yer": "Kanto 2",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8800",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ#INFERNO/f51 (2).jpg",
+      "s": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ",
+      "l": "Kamu malı",
+      "ad": "4a9717141bf1f536",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton)."
+    },
+    {
+     "baslik": "Cehennemin kapısı",
+     "yer": "Kanto 3",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8800",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ#INFERNO/f59 (2).jpg",
+      "s": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ",
+      "l": "Kamu malı",
+      "ad": "1336466b3a433c1d",
+      "oran": 1.24
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton)."
+    },
+    {
+     "baslik": "Kayıkçı Kharon",
+     "yer": "Kanto 3",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8800",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ#INFERNO/f65 (2).jpg",
+      "s": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ",
+      "l": "Kamu malı",
+      "ad": "5a2518921226ce67",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton)."
+    },
+    {
+     "baslik": "Minos’un hükmü",
+     "yer": "Kanto 5",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8800",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ#INFERNO/f89 (2).jpg",
+      "s": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ",
+      "l": "Kamu malı",
+      "ad": "5bd0ef8c5aa99130",
+      "oran": 1.24
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton)."
+    },
+    {
+     "baslik": "Fırtınadaki âşıklar",
+     "yer": "Kanto 5",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8800",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ#INFERNO/f99 (2).jpg",
+      "s": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ",
+      "l": "Kamu malı",
+      "ad": "3a677de34312d27b",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton)."
+    },
+    {
+     "baslik": "Ugolino’nun kulesi",
+     "yer": "Kanto 33",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8800",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ#INFERNO/f467 (2).jpg",
+      "s": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ",
+      "l": "Kamu malı",
+      "ad": "5cabfde6c1968051",
+      "oran": 1.26
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton).",
+     "kirp": true
+    },
+    {
+     "baslik": "Yıldızlara dönüş",
+     "yer": "Kanto 34",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8800",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ#INFERNO/f495.jpg",
+      "s": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ",
+      "l": "Kamu malı",
+      "ad": "786bab6eef38d764",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton).",
+     "kirp": true
+    }
+   ]
+  },
+  {
+   "ad": "Perrault Masalları",
+   "yazar": "Charles Perrault",
+   "yil": 1862,
+   "renk": "29463f",
+   "tanitim": "Kurt çoktan büyükannenin yatağına girmiştir. Perrault’nun Kırmızı Başlıklı Kız’ında kapıdan girip kızı kurtaracak bir avcı yoktur.",
+   "eserler": [
+    {
+     "baslik": "Uyuyan Güzel’in ormanı",
+     "yer": "Uyuyan Güzel",
+     "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:La_Belle_au_Bois_Dormant_%28136548149%29.jpg",
+     "gorsel": {
+      "k": "commons",
+      "d": "La_Belle_au_Bois_Dormant_(136548149).jpg",
+      "en": 2948,
+      "boy": 3707,
+      "ad": "0b2cd86a75d095ce",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": ""
+    },
+    {
+     "baslik": "Kurtla karşılaşma",
+     "yer": "Kırmızı Başlıklı Kız",
+     "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Little_Red_Riding_Hood_%28136547615%29.jpg",
+     "gorsel": {
+      "k": "commons",
+      "d": "Little_Red_Riding_Hood_(136547615).jpg",
+      "en": 3004,
+      "boy": 3773,
+      "ad": "04f404b54db62d1a",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": ""
+    },
+    {
+     "baslik": "Peri vaftiz anne",
+     "yer": "Külkedisi",
+     "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Cinderella_by_Gustav_Dore_%28136548322%29.jpg",
+     "gorsel": {
+      "k": "commons",
+      "d": "Cinderella_by_Gustav_Dore_(136548322).jpg",
+      "ad": "67b20f04347790d5",
+      "oran": 0.8
+     },
+     "durum": "degisti",
+     "not": "Doré'nin Külkedisi için tek levhası cam ayakkabının denendiği sahne; Emre'nin kararıyla bu başlıkla girer. Başlık: Cam ayakkabı"
+    }
+   ]
+  },
+  {
+   "ad": "Don Kişot",
+   "yazar": "Miguel de Cervantes",
+   "yil": 1863,
+   "renk": "384357",
+   "tanitim": "Sancho’nun yel değirmeni gördüğü yerde efendisi devler görür. Doré, şövalyenin gördüğü dünyayla başına gelenleri aynı yolculukta buluşturur.",
+   "eserler": [
+    {
+     "baslik": "Şövalyenin dönüşü",
+     "yer": "I. kısım · 5. bölüm",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/996",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/historyofdonquix00cerv_1/page/n61.jpg",
+      "s": "https://archive.org/details/historyofdonquix00cerv_1",
+      "l": "Kamu malı",
+      "ad": "fdc99ff0f33cbc8d",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "1892 Cassell baskısı (Internet Archive), s. 28: 'He led them all towards the village'. Tasarımda I.7 yazıyordu; sahne 5. bölümde."
+    },
+    {
+     "baslik": "Değirmenlere doğru",
+     "yer": "I. kısım · 8. bölüm",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/996",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/historyofdonquix00cerv_1/page/n76.jpg",
+      "s": "https://archive.org/details/historyofdonquix00cerv_1",
+      "l": "Kamu malı",
+      "ad": "4a8ca542738f6e9a",
+      "oran": 1.65
+     },
+     "durum": "tamam",
+     "not": "1892 Cassell baskısı (Internet Archive). VIII. bölüm başı resmi (metin içi)."
+    },
+    {
+     "baslik": "Havalanan şövalye",
+     "yer": "I. kısım · 8. bölüm",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/996",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/historyofdonquix00cerv_1/page/n77.jpg",
+      "s": "https://archive.org/details/historyofdonquix00cerv_1",
+      "l": "Kamu malı",
+      "ad": "1528a83fb5a84ad9",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "1892 Cassell baskısı (Internet Archive). Tam sayfa gravür."
+    },
+    {
+     "baslik": "Kırılan mızrak",
+     "yer": "I. kısım · 8. bölüm",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/996",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/historyofdonquix00cerv_1/page/n79.jpg",
+      "s": "https://archive.org/details/historyofdonquix00cerv_1",
+      "l": "Kamu malı",
+      "ad": "92174d1fd2f46077",
+      "oran": 0.81
+     },
+     "durum": "tamam",
+     "not": "1892 Cassell baskısı (Internet Archive). s. 47: 'Sancho ran as fast as his ass could drive'."
+    },
+    {
+     "baslik": "Sancho ile yolda",
+     "yer": "I. kısım · 10. bölüm",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/996",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/historyofdonquix00cerv_1/page/n89.jpg",
+      "s": "https://archive.org/details/historyofdonquix00cerv_1",
+      "l": "Kamu malı",
+      "ad": "59e9638cea456ed7",
+      "oran": 2.05
+     },
+     "durum": "tamam",
+     "not": "1892 Cassell baskısı (Internet Archive). X. bölüm başı resmi (metin içi)."
+    }
+   ]
+  },
+  {
+   "ad": "Kutsal Kitap",
+   "yazar": "Tours İncili",
+   "yil": 1866,
+   "renk": "654631",
+   "tanitim": "Tours’da yayımlanan büyük boy baskı için Doré iki yüzden fazla sahne çizdi. Seçki, Yaratılış’tan Pavlus’un deniz yolculuğuna uzanıyor.",
+   "eserler": [
+    {
+     "baslik": "Havva’nın yaratılışı",
+     "yer": "Yaratılış 2",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8710",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/gustavedore/002%20The%20Creation%20of%20Eve.jpg",
+      "s": "https://archive.org/details/gustavedore",
+      "l": "Kamu malı",
+      "ad": "38a4fe7c3abaaead",
+      "oran": 0.81
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton)."
+    },
+    {
+     "baslik": "Cennetten kovuluş",
+     "yer": "Yaratılış 3",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8710",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/gustavedore/003%20Adam%20and%20Eve%20Are%20Driven%20out%20of%20Eden.jpg",
+      "s": "https://archive.org/details/gustavedore",
+      "l": "Kamu malı",
+      "ad": "16e0099f76a9e6a4",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton)."
+    },
+    {
+     "baslik": "Habil’in ölümü",
+     "yer": "Yaratılış 4",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8710",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/gustavedore/005%20Cain%20Slays%20Abel.jpg",
+      "s": "https://archive.org/details/gustavedore",
+      "l": "Kamu malı",
+      "ad": "660085025e7feac0",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton)."
+    },
+    {
+     "baslik": "Babil Kulesi",
+     "yer": "Yaratılış 11",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8710",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/gustavedore/010%20The%20Tower%20of%20Babel.jpg",
+      "s": "https://archive.org/details/gustavedore",
+      "l": "Kamu malı",
+      "ad": "894acb742afbbc14",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton)."
+    },
+    {
+     "baslik": "İlyas’ın ateşten arabası",
+     "yer": "2. Krallar 2",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8710",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/gustavedore/097%20Elijah%20Ascends%20to%20Heaven%20in%20a%20Chariot%20of%20Fire.jpg",
+      "s": "https://archive.org/details/gustavedore",
+      "l": "Kamu malı",
+      "ad": "9bc8f2745502c030",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton)."
+    },
+    {
+     "baslik": "Doğudaki yıldız",
+     "yer": "Matta 2",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8710",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/gustavedore/161%20Matt%202A%20Wise%20Men%20Are%20Guided%20by%20a%20Star.jpg",
+      "s": "https://archive.org/details/gustavedore",
+      "l": "Kamu malı",
+      "ad": "2e4c8cdd52cd8f9a",
+      "oran": 0.81
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton)."
+    },
+    {
+     "baslik": "İsa’nın mezara konuluşu",
+     "yer": "Matta 27",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8710",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/gustavedore/222%20John%2019D%20Jesus%20is%20Buried%20in%20the%20Tomb.jpg",
+      "s": "https://archive.org/details/gustavedore",
+      "l": "Kamu malı",
+      "ad": "f9148f2e94fa5775",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton)."
+    },
+    {
+     "baslik": "Pavlus’un gemisi batarken",
+     "yer": "Elçilerin İşleri 27",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8710",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/gustavedore/235%20Acts%2027%20Paul%20is%20Shipwrecked.jpg",
+      "s": "https://archive.org/details/gustavedore",
+      "l": "Kamu malı",
+      "ad": "18d6efb7d23fecf0",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton)."
+    }
+   ]
+  },
+  {
+   "ad": "Kaybolmuş Cennet",
+   "yazar": "John Milton",
+   "yil": 1866,
+   "renk": "342d45",
+   "tanitim": "Milton destanı Âdem ile Havva’dan önce, savaşın kaybedildiği yerde başlatır. Cennetten sürülen melekler şimdi ne yapacaklarına karar vermek zorundadır.",
+   "eserler": [
+    {
+     "baslik": "Düşen melek",
+     "yer": "I. kitap",
+     "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/satan-shown-as-the-fallen-angel-after-having-been-smitten",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/miltonsparadisel00miltuoft/page/n55.jpg",
+      "s": "https://archive.org/details/miltonsparadisel00miltuoft",
+      "l": "Kamu malı",
+      "ad": "6aa905c464214fb7",
+      "oran": 0.79
+     },
+     "durum": "tamam",
+     "not": "Internet Archive, Collier baskısı (y. 1880), 1. levha; kırpıldı (gri ton)."
+    },
+    {
+     "baslik": "Şeytan’ın meclisi",
+     "yer": "II. kitap",
+     "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/satan-in-council",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/miltonsparadisel00miltuoft/page/n97.jpg",
+      "s": "https://archive.org/details/miltonsparadisel00miltuoft",
+      "l": "Kamu malı",
+      "ad": "257be395a5233c04",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "Internet Archive, Collier baskısı (y. 1880), 6. levha; kırpıldı (gri ton)."
+    },
+    {
+     "baslik": "Kaosun içinden geçiş",
+     "yer": "II. kitap",
+     "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/satan-s-flight-through-chaos",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/miltonsparadisel00miltuoft/page/n117.jpg",
+      "s": "https://archive.org/details/miltonsparadisel00miltuoft",
+      "l": "Kamu malı",
+      "ad": "06e4dc33bee37e34",
+      "oran": 0.82
+     },
+     "durum": "tamam",
+     "not": "Internet Archive, Collier baskısı (y. 1880), 9. levha; kırpıldı (gri ton)."
+    },
+    {
+     "baslik": "Cennet bahçesinde",
+     "yer": "IV. kitap",
+     "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/satan-in-paradise",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/miltonsparadisel00miltuoft/page/n168.jpg",
+      "s": "https://archive.org/details/miltonsparadisel00miltuoft",
+      "l": "Kamu malı",
+      "ad": "e31eb8247f105ad7",
+      "oran": 0.81
+     },
+     "durum": "tamam",
+     "not": "Internet Archive, Collier baskısı (y. 1880), 15. levha; kırpıldı (gri ton)."
+    }
+   ]
+  },
+  {
+   "ad": "Araf ve Cennet",
+   "yazar": "Dante Alighieri",
+   "yil": 1868,
+   "renk": "305262",
+   "tanitim": "Araf’ın tepesinde Vergilius’un görevi sona erer. Dante, yıllar önce kaybettiği Beatrice’le bu kez gökleri aşacaktır.",
+   "eserler": [
+    {
+     "baslik": "Hükümdarların vadisi",
+     "yer": "Araf · Kanto 7",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8800",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ#PURGATORIO/f95 (2).jpg",
+      "s": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ",
+      "l": "Kamu malı",
+      "ad": "ea7bf0e2b0f87d67",
+      "oran": 0.81
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton).",
+     "kirp": true
+    },
+    {
+     "baslik": "Kıskançların yamacı",
+     "yer": "Araf · Kanto 13",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8800",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ#PURGATORIO/f163 (2).jpg",
+      "s": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ",
+      "l": "Kamu malı",
+      "ad": "8cbb8d0f2a7efe23",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton).",
+     "kirp": true
+    },
+    {
+     "baslik": "Beatrice ile Satürn’de",
+     "yer": "Cennet · Kanto 21",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8800",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ#PARADISO/f547 (2).jpg",
+      "s": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ",
+      "l": "Kamu malı",
+      "ad": "2c9907303d88bb6f",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton)."
+    },
+    {
+     "baslik": "Göğün beyaz gülü",
+     "yer": "Cennet · Kanto 31",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/8800",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ#PARADISO/f625.jpg",
+      "s": "https://archive.org/details/GustaveDoreIllustrationsForTheDivineComedyByDanteAlighieriHQ",
+      "l": "Kamu malı",
+      "ad": "639e6e2d65719a30",
+      "oran": 0.81
+     },
+     "durum": "tamam",
+     "not": "Internet Archive: tam çözünürlüklü tarama, kırpıldı (gri ton)."
+    }
+   ]
+  },
+  {
+   "ad": "Londra · Bir Hac",
+   "yazar": "Blanchard Jerrold",
+   "yil": 1872,
+   "renk": "403b32",
+   "tanitim": "Bir Hac alt başlıklı kitap için Jerrold ile Doré birlikte Londra’yı dolaştı. Demiryolundan bakınca yolcuların penceresi, işçi evlerinin arka avlularına açılır.",
+   "eserler": [
+    {
+     "baslik": "Thames kıyısındaki depolar",
+     "yer": "Sayfa 22",
+     "tasarim_kaynagi": "https://victorianweb.org/art/illustration/dore/london/11.html",
+     "gorsel": {
+      "k": "commons",
+      "d": "Bpt6k10470488_f72.jpg",
+      "ad": "405c1b9efca9601e",
+      "oran": 1.04
+     },
+     "durum": "tamam",
+     "not": "BnF taraması f72 (karşı s.22); victorianweb 11 ile görsel olarak eşleşti. Tam boy Mac'ten inecek."
+    },
+    {
+     "baslik": "Gece rıhtımda",
+     "yer": "Sayfa 30",
+     "tasarim_kaynagi": "https://victorianweb.org/art/illustration/dore/london/18.html",
+     "gorsel": {
+      "k": "commons",
+      "d": "Bpt6k10470488_f92.jpg",
+      "ad": "895fc68d28e2c62d",
+      "oran": 0.71
+     },
+     "durum": "tamam",
+     "not": "BnF f92 (karşı s.30); victorianweb 18 ile eşleşti."
+    },
+    {
+     "baslik": "Limehouse rıhtımı",
+     "yer": "Sayfa 32",
+     "tasarim_kaynagi": "https://victorianweb.org/art/illustration/dore/london/17.html",
+     "gorsel": {
+      "k": "commons",
+      "d": "Bpt6k10470488_f95.jpg",
+      "ad": "27408fecee91787c",
+      "oran": 1.25
+     },
+     "durum": "tamam",
+     "not": "BnF f95 (s.32 bölüm sonu); victorianweb 17 ile eşleşti."
+    },
+    {
+     "baslik": "Trenle Londra’nın üzerinden",
+     "yer": "Sayfa 120",
+     "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:YCBA_London_a_Pilgrimage_06_%28cropped%29.jpg",
+     "gorsel": {
+      "k": "commons",
+      "d": "Bpt6k10470488_f277.jpg",
+      "ad": "87223643ddd34bd0",
+      "oran": 1.24
+     },
+     "durum": "tamam",
+     "not": "BnF f277. Tasarımın YCBA dosyası açık kitap fotoğrafından kırpma; düz tarama tercih edildi."
+    },
+    {
+     "baslik": "Dudley Sokağı",
+     "yer": "Sayfa 158",
+     "tasarim_kaynagi": "https://victorianweb.org/art/illustration/dore/london/24.html",
+     "gorsel": {
+      "k": "commons",
+      "d": "Bpt6k10470488_f378.jpg",
+      "ad": "3508dbe6c6e5ec34",
+      "oran": 1.1
+     },
+     "durum": "tamam",
+     "not": "BnF f378 (karşı s.158); victorianweb 24 ile eşleşti. Wellcome kopyasının yerine."
+    }
+   ]
+  },
+  {
+   "ad": "Yaşlı Denizcinin Ezgisi",
+   "yazar": "S. T. Coleridge",
+   "yil": 1876,
+   "renk": "233e46",
+   "tanitim": "Yaşlı denizci bir düğün konuğunu durdurur. Konuk salondan gelen müziği duysa da denizcinin öldürdüğü albatrosun hikâyesini sonuna kadar dinler.",
+   "eserler": [
+    {
+     "baslik": "Geminin peşindeki albatros",
+     "yer": "I. kısım",
+     "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/the-rime-of-the-ancient-mariner",
+     "gorsel": {
+      "k": "commons",
+      "d": "Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg",
+      "en": 2400,
+      "boy": 3128,
+      "ad": "5f4eeef03a9a3c24",
+      "oran": 0.77
+     },
+     "durum": "tamam",
+     "not": "2400×3128. Levha, \"The Albatross did follow\" kıtasınındır (gemicilerin albatrosu beslediği sahne; b 08 ile aynı)."
+    },
+    {
+     "baslik": "Denizcinin suçu",
+     "yer": "II. kısım",
+     "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Dore-I_had_done_a_hellish_thing.jpg",
+     "gorsel": {
+      "k": "commons",
+      "d": "Der_Alte_Matrose_b_10.jpg",
+      "ad": "aea1a14e132899a9",
+      "oran": 0.77
+     },
+     "durum": "tamam",
+     "not": "\"I had done a hellish thing\" levhasının büyük karşılığı: Der Alte Matrose b 10."
+    },
+    {
+     "baslik": "Güvertedeki ölüler",
+     "yer": "",
+     "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_17.jpg",
+     "gorsel": {
+      "k": "commons",
+      "d": "Der_Alte_Matrose_b_17.jpg",
+      "en": 2158,
+      "boy": 2884,
+      "ad": "7b5dcb5b516db522",
+      "oran": 0.78
+     },
+     "durum": "tamam",
+     "not": ""
+    },
+    {
+     "baslik": "Denizcinin duası",
+     "yer": "",
+     "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_21.jpg",
+     "gorsel": {
+      "k": "commons",
+      "d": "Der_Alte_Matrose_b_21.jpg",
+      "en": 2179,
+      "boy": 2900,
+      "ad": "05af6c80dfd312e6",
+      "oran": 0.78
+     },
+     "durum": "tamam",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "ad": "Haçlı Seferleri Tarihi",
+   "yazar": "Joseph-François Michaud",
+   "yil": 1877,
+   "renk": "593328",
+   "tanitim": "Michaud’nun tarihini resimleyen Doré, bir vaazı dinlemek için toplananlarla aynı çağrıya uyup surların önüne gelenleri peş peşe gösterir.",
+   "eserler": [
+    {
+     "baslik": "Keşiş Pierre’in vaazı",
+     "yer": "Birinci Haçlı Seferi",
+     "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/peter-the-hermit-preaching-the-crusade",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/storyofcrusadesw00boyd/page/n30.jpg",
+      "s": "https://archive.org/details/storyofcrusadesw00boyd",
+      "l": "Kamu malı",
+      "ad": "f48ec29b25d4805a",
+      "oran": 0.8
+     },
+     "durum": "tamam",
+     "not": "Story of the Crusades, 1892 (Internet Archive). Levha IV. Taramada sayfa kırışığından çapraz beyaz çizgi var."
+    },
+    {
+     "baslik": "Selahaddin’in kuşattığı ordu",
+     "yer": "1187",
+     "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/crusaders-surrounded-by-saladin-s-army-1877",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/storyofcrusadesw00boyd/page/n245.jpg",
+      "s": "https://archive.org/details/storyofcrusadesw00boyd",
+      "l": "Kamu malı",
+      "ad": "3d63b7f40788669c",
+      "oran": 0.81
+     },
+     "durum": "tamam",
+     "not": "Story of the Crusades, 1892 (Internet Archive). Levha XLVIII."
+    },
+    {
+     "baslik": "Konstantinopolis’e giriş",
+     "yer": "1204",
+     "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/entry-of-the-crusaders-in-constantinople-in-1204-1877",
+     "gorsel": {
+      "k": "ia",
+      "u": "https://archive.org/download/storyofcrusadesw00boyd/page/n299.jpg",
+      "s": "https://archive.org/details/storyofcrusadesw00boyd",
+      "l": "Kamu malı",
+      "ad": "ae1cff971a741445",
+      "oran": 0.81
+     },
+     "durum": "tamam",
+     "not": "Story of the Crusades, 1892 (Internet Archive). Levha LV."
+    }
+   ]
+  },
+  {
+   "ad": "Kuzgun",
+   "yazar": "Edgar Allan Poe",
+   "yil": 1884,
+   "renk": "282638",
+   "tanitim": "Lenore’u kaybeden anlatıcı, kuzgunun tek bir söz bildiğini fark eder. Yine de ona, duymaktan en çok korktuğu cevabı alacağı soruları sormayı sürdürür.",
+   "eserler": [
+    {
+     "baslik": "Lenore’un hatırası",
+     "yer": "",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/17192",
+     "gorsel": {
+      "k": "gutenberg",
+      "u": "https://www.gutenberg.org/cache/epub/17192/images/i006.jpg",
+      "en": 569,
+      "boy": 800
+     },
+     "durum": "dusuk",
+     "not": "'Sorrow for the lost Lenore'. Gutenberg 569×800; Met'in büyük kopyalarından biri olabilir. Commons 1884 dizisinde ve IA'daki Raven taramalarında yok."
+    },
+    {
+     "baslik": "Pencereden giren kuzgun",
+     "yer": "",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/17192",
+     "gorsel": {
+      "k": "commons",
+      "d": "Dore_The_Raven_1884-12.jpg",
+      "en": 1200,
+      "boy": 1794,
+      "ad": "fe1c803bbe123d58",
+      "oran": 0.67
+     },
+     "durum": "tamam",
+     "not": "Gutenberg i012 \"Open here I flung the shutter\" ile aynı levha, görsel olarak doğrulandı."
+    },
+    {
+     "baslik": "Bir daha asla",
+     "yer": "",
+     "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/17192",
+     "gorsel": {
+      "k": "gutenberg",
+      "u": "https://www.gutenberg.org/cache/epub/17192/images/i025.jpg",
+      "en": 526,
+      "boy": 800
+     },
+     "durum": "dusuk",
+     "not": "Son levha. Gutenberg 526×800. Commons 1884 dizisinde ve IA'daki Raven taramalarında yok."
+    }
+   ]
+  }
+ ],
+ "tablolar": [
+  {
+   "baslik": "Okeanos’un kızları",
+   "yil": "1860’lar",
+   "muze": "",
+   "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Les_Oceanides_Les_Naiades_de_la_mer.jpg",
+   "gorsel": {
+    "k": "commons",
+    "d": "Les_Oceanides_Les_Naiades_de_la_mer.jpg",
+    "en": null,
+    "boy": null,
+    "ad": "5d9e6998131af83b",
+    "oran": 1.44
+   },
+   "durum": "tamam",
+   "not": "Wikidata: 1860, müze yok."
+  },
+  {
+   "baslik": "Granadalı cüce müzisyenler",
+   "yil": "1861–62",
+   "muze": "National Gallery of Art, Washington",
+   "tasarim_kaynagi": "https://api.nga.gov/iiif/43c66a02-1538-41cf-89c8-b0a4e841c33a/info.json",
+   "gorsel": {
+    "k": "nga",
+    "i": "https://api.nga.gov/iiif/43c66a02-1538-41cf-89c8-b0a4e841c33a",
+    "en": 2827,
+    "boy": 3561,
+    "envanter": "2009.70.107"
+   },
+   "durum": "tamam",
+   "not": "NGA, açık erişim."
+  },
+  {
+   "baslik": "Paolo ile Francesca",
+   "yil": "1863",
+   "muze": "",
+   "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_Paolo_and_Francesca_da_Rimini.jpg",
+   "gorsel": {
+    "k": "commons",
+    "d": "Gustave_Doré_-_Paolo_and_Francesca_da_Rimini.jpg",
+    "en": null,
+    "boy": null,
+    "ad": "f5c63dfcad99db3c",
+    "oran": 0.7
+   },
+   "durum": "tamam",
+   "not": ""
+  },
+  {
+   "baslik": "İsa vali konağından ayrılırken",
+   "yil": "1867–72",
+   "muze": "Strazburg Modern ve Çağdaş Sanat Müzesi",
+   "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Le_Christ_quittant_le_pr%C3%A9toire-Gustave_Dor%C3%A9_%283%29.jpg",
+   "gorsel": {
+    "k": "commons",
+    "d": "Le_Christ_quittant_le_prétoire-Gustave_Doré_(3).jpg",
+    "en": null,
+    "boy": null,
+    "ad": "b0aeaa156a1d22f6",
+    "oran": 1.45
+   },
+   "durum": "tamam",
+   "not": ""
+  },
+  {
+   "baslik": "Öğle uykusu, İspanya hatırası",
+   "yil": "y. 1868",
+   "muze": "",
+   "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Gustave_Dore_-_La_Siesta%2C_Memory_of_Spain_-_Google_Art_Project.jpg",
+   "gorsel": {
+    "k": "commons",
+    "d": "Gustave_Dore_-_La_Siesta,_Memory_of_Spain_-_Google_Art_Project.jpg",
+    "en": null,
+    "boy": null,
+    "ad": "784634816e3ebc56",
+    "oran": 0.68
+   },
+   "durum": "tamam",
+   "not": "Wikidata: Ulusal Batı Sanatları Müzesi, Tokyo."
+  },
+  {
+   "baslik": "Londra’da bir arka sokak",
+   "yil": "1868",
+   "muze": "National Gallery of Art, Washington",
+   "tasarim_kaynagi": "https://api.nga.gov/iiif/57202b4f-5530-480a-9da4-7367b2e9f62c/info.json",
+   "gorsel": {
+    "k": "nga",
+    "i": "https://api.nga.gov/iiif/57202b4f-5530-480a-9da4-7367b2e9f62c",
+    "en": 3298,
+    "boy": 4356,
+    "envanter": "2008.73.1"
+   },
+   "durum": "tamam",
+   "not": "NGA."
+  },
+  {
+   "baslik": "Hristiyanlığın paganizme karşı zaferi",
+   "yil": "1868",
+   "muze": "",
+   "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:The_Triumph_Of_Christianity_Over_Paganism.Gustave_Dor%C3%A9.jpg",
+   "gorsel": {
+    "k": "commons",
+    "d": "The_Triumph_Of_Christianity_Over_Paganism.Gustave_Doré.jpg",
+    "en": null,
+    "boy": null,
+    "ad": "a096900e13ccda49",
+    "oran": 0.65
+   },
+   "durum": "tamam",
+   "not": ""
+  },
+  {
+   "baslik": "Andromeda",
+   "yil": "1869",
+   "muze": "",
+   "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/andromeda-1869",
+   "gorsel": {
+    "k": "commons",
+    "d": "Gustave_Doré_Andromeda.jpg",
+    "en": null,
+    "boy": null,
+    "ad": "03c551dd9806b48c",
+    "oran": 0.66
+   },
+   "durum": "tamam",
+   "not": "Kaynak WikiArt yerine Commons; Wikidata: Chimei Müzesi."
+  },
+  {
+   "baslik": "Hristiyan şehitler",
+   "yil": "1869–71",
+   "muze": "National Gallery of Art, Washington",
+   "tasarim_kaynagi": "https://api.nga.gov/iiif/02d36373-bf98-4252-a2ec-f927c5cf46e0/info.json",
+   "gorsel": {
+    "k": "nga",
+    "i": "https://api.nga.gov/iiif/02d36373-bf98-4252-a2ec-f927c5cf46e0",
+    "en": 6759,
+    "boy": 8096,
+    "envanter": "1991.150.19"
+   },
+   "durum": "tamam",
+   "not": "NGA."
+  },
+  {
+   "baslik": "Fransız askerlerinin hayaletleri",
+   "yil": "y. 1870",
+   "muze": "National Gallery of Art, Washington",
+   "tasarim_kaynagi": "https://api.nga.gov/iiif/d416f083-4d99-455c-a1d9-3af38d93974c/info.json",
+   "gorsel": {
+    "k": "nga",
+    "i": "https://api.nga.gov/iiif/d416f083-4d99-455c-a1d9-3af38d93974c",
+    "en": 4955,
+    "boy": 3630,
+    "envanter": "2006.62.1"
+   },
+   "durum": "tamam",
+   "not": "NGA."
+  },
+  {
+   "baslik": "Bilmece",
+   "yil": "1871",
+   "muze": "Orsay Müzesi",
+   "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/the-enigma-1871",
+   "gorsel": {
+    "k": "commons",
+    "d": "L'Enigme_de_Gustave_Doré.jpg",
+    "en": null,
+    "boy": null,
+    "ad": "8679580e3234fa2e",
+    "oran": 1.5
+   },
+   "durum": "tamam",
+   "not": "Kaynak WikiArt yerine Commons."
+  },
+  {
+   "baslik": "Alpler’de bir vadi",
+   "yil": "1876",
+   "muze": "National Gallery of Art, Washington",
+   "tasarim_kaynagi": "https://api.nga.gov/iiif/c5b1793c-050d-4f49-bddb-959bea797dd6/info.json",
+   "gorsel": {
+    "k": "nga",
+    "i": "https://api.nga.gov/iiif/c5b1793c-050d-4f49-bddb-959bea797dd6",
+    "en": 3420,
+    "boy": 4967,
+    "envanter": "2003.144.1"
+   },
+   "durum": "tamam",
+   "not": "NGA."
+  },
+  {
+   "baslik": "Kanyon",
+   "yil": "1878",
+   "muze": "",
+   "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/a-canyon-1878",
+   "gorsel": null,
+   "durum": "yok",
+   "not": "'Kanyon' (1878): yalnız WikiArt'ta; Commons/müze kaydı bulunamadı."
+  },
+  {
+   "baslik": "İskoçya’dan bir hatıra",
+   "yil": "1879",
+   "muze": "",
+   "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/a-souvenir-from-scotland-1879",
+   "gorsel": null,
+   "durum": "yok",
+   "not": "'İskoçya'dan bir hatıra' (1879): yalnız WikiArt'ta."
+  },
+  {
+   "baslik": "Gözyaşı Vadisi",
+   "yil": "1883",
+   "muze": "Petit Palais, Paris",
+   "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_La_Vall%C3%A9e_de_larmes.jpg",
+   "gorsel": {
+    "k": "commons",
+    "d": "Gustave_Doré_-_La_Vallée_de_larmes.jpg",
+    "en": null,
+    "boy": null,
+    "ad": "4442955f069dc1a8",
+    "oran": 1.51
+   },
+   "durum": "tamam",
+   "not": "Müze çelişkisi: tasarım Strazburg diyor, Wikidata Petit Palais. Wikidata'nınki kullanılır. Müze Wikidata'ya göre (Q-kaydı: Petit Palais)."
+  },
+  {
+   "baslik": "İsa vali konağından ayrılırken, başka bir yorum",
+   "yil": "Tarihsiz",
+   "muze": "Glynn Vivian Sanat Galerisi",
+   "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_%281832-1883%29_-_Christ_Leaving_the_Praetorium_-_38_-_Glynn_Vivian_Art_Gallery.jpg",
+   "gorsel": {
+    "k": "commons",
+    "d": "Gustave_Doré_(1832-1883)_-_Christ_Leaving_the_Praetorium_-_38_-_Glynn_Vivian_Art_Gallery.jpg",
+    "en": null,
+    "boy": null,
+    "ad": "284db95e92c3c6d7",
+    "oran": 0.67
+   },
+   "durum": "kontrol",
+   "not": "Dosya adının sonu kesik geldi, doğrulanacak."
+  },
+  {
+   "baslik": "Balonlu dağ manzarası",
+   "yil": "Tarihsiz",
+   "muze": "",
+   "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/a-mountainous-landscape-with-a-balloon",
+   "gorsel": null,
+   "durum": "yok",
+   "not": "'Balonlu dağ manzarası': yalnız WikiArt'ta."
+  },
+  {
+   "baslik": "Kleopatra",
+   "yil": "Tarihsiz",
+   "muze": "National Gallery of Art, Washington",
+   "tasarim_kaynagi": "https://api.nga.gov/iiif/1d0a7916-5cd2-4355-86ec-3cead3f4b3ab/info.json",
+   "gorsel": {
+    "k": "nga",
+    "i": "https://api.nga.gov/iiif/1d0a7916-5cd2-4355-86ec-3cead3f4b3ab",
+    "en": 3328,
+    "boy": 4884,
+    "envanter": "1991.150.18"
+   },
+   "durum": "tamam",
+   "not": "NGA."
+  },
+  {
+   "baslik": "Bayılan kadın",
+   "yil": "Tarihsiz",
+   "muze": "National Gallery of Art, Washington",
+   "tasarim_kaynagi": "https://api.nga.gov/iiif/9a1ba2c3-5a72-4322-b4ac-836e534fd15a/info.json",
+   "gorsel": {
+    "k": "nga",
+    "i": "https://api.nga.gov/iiif/9a1ba2c3-5a72-4322-b4ac-836e534fd15a",
+    "en": 2588,
+    "boy": 3826,
+    "envanter": "2009.70.108"
+   },
+   "durum": "tamam",
+   "not": "NGA."
+  }
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Newgate Hapishanesi",
+   "yer": "Doré · 1872",
+   "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Newgate-prison-exercise-yard.jpg",
+   "gorsel": {
+    "k": "commons",
+    "d": "Bpt6k10470488_f313.jpg",
+    "ad": "cb88c297bf30bc8d",
+    "oran": 0.81
+   },
+   "durum": "tamam",
+   "not": "Tasarımın dosyası yerine aynı gravürün BnF taraması (f313, aday 131), görsel olarak doğrulandı."
+  },
+  {
+   "baslik": "Tutuklular Çemberi",
+   "yer": "Van Gogh · 1890",
+   "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Prison_Courtyard_(1890).jpg"
+  }
+ ],
+ "konular": [
+  {
+   "id": "dante-and-the-divine-comedy",
+   "ad": "Dante ve İlahi Komedya",
+   "grup": "Cehennem",
+   "sira": 1
+  },
+  {
+   "id": "dante-and-virgil-in-hell",
+   "ad": "Dante ve Vergilius Cehennemde",
+   "grup": "Cehennem",
+   "sira": 3
+  },
+  {
+   "id": "paolo-and-francesca",
+   "ad": "Paolo ve Francesca",
+   "grup": "Cehennem",
+   "sira": 6
+  },
+  {
+   "id": "paolo-and-francesca",
+   "ad": "Paolo ve Francesca",
+   "grup": "Tablolar ve çizimler",
+   "sira": 3
+  },
+  {
+   "id": "dante-and-the-divine-comedy",
+   "ad": "Dante ve İlahi Komedya",
+   "grup": "Araf ve Cennet",
+   "sira": 1
+  },
+  {
+   "id": "don-quixote",
+   "ad": "Don Kişot",
+   "grup": "Don Kişot",
+   "sira": 3
+  },
+  {
+   "id": "don-quixote-and-sancho-panza",
+   "ad": "Don Kişot ve Sancho Panza",
+   "grup": "Don Kişot",
+   "sira": 5
+  },
+  {
+   "id": "adam-and-eve",
+   "ad": "Âdem ile Havva",
+   "grup": "Kutsal Kitap",
+   "sira": 1
+  },
+  {
+   "id": "expulsion-from-paradise",
+   "ad": "Cennetten Kovuluş",
+   "grup": "Kutsal Kitap",
+   "sira": 2
+  },
+  {
+   "id": "cain-and-abel",
+   "ad": "Kabil ve Habil",
+   "grup": "Kutsal Kitap",
+   "sira": 3
+  },
+  {
+   "id": "entombment",
+   "ad": "İsa'nın Mezara Konuluşu",
+   "grup": "Kutsal Kitap",
+   "sira": 7
+  },
+  {
+   "id": "paradise-lost",
+   "ad": "Kaybolmuş Cennet",
+   "grup": "Kaybolmuş Cennet",
+   "sira": 1
+  },
+  {
+   "id": "perseus-and-andromeda",
+   "ad": "Perseus ve Andromeda",
+   "grup": "Tablolar ve çizimler",
+   "sira": 8
+  }
+ ]
+}

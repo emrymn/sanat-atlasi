@@ -26,8 +26,9 @@ test('SC6: Hikâyesi kartı: Oku ve Hikâyeyi dinle · N dk yan yana, yazı kesi
   const d = await dinle.boundingBox();
   expect(Math.abs(o.y - d.y)).toBeLessThan(1);
   expect(o.x + o.width).toBeLessThan(d.x);
-  expect(o.height).toBeGreaterThanOrEqual(44);
-  expect(o.width).toBeGreaterThanOrEqual(44);
+  // alt piksel yuvarlaması (43.99997 ölçülebiliyor)
+  expect(Math.round(o.height)).toBeGreaterThanOrEqual(44);
+  expect(Math.round(o.width)).toBeGreaterThanOrEqual(44);
   // yazı üç noktayla kısalmaz
   expect(await dinle.locator('span').evaluate((s) => s.scrollWidth <= s.clientWidth)).toBe(true);
   // sonra Temalarda (bölüm satırları), sonra Eserleri

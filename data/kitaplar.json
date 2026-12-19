@@ -1,0 +1,95 @@
+{
+ "surum": 1,
+ "kitaplar": [
+  {
+   "id": "dore-cehennem",
+   "sanatci": "gustave-dore",
+   "ad": "Cehennem",
+   "yazar": "Dante Alighieri",
+   "yil": 1861,
+   "renk": "52252a",
+   "tanitim": "Dante yolunu karanlık bir ormanda kaybeder. Ona cehennemin dokuz katında rehberlik edecek kişi, kendisinden on üç yüzyıl önce yaşamış Romalı şair Vergilius’tur."
+  },
+  {
+   "id": "dore-perrault-masallari",
+   "sanatci": "gustave-dore",
+   "ad": "Perrault Masalları",
+   "yazar": "Charles Perrault",
+   "yil": 1862,
+   "renk": "29463f",
+   "tanitim": "Kurt çoktan büyükannenin yatağına girmiştir. Perrault’nun Kırmızı Başlıklı Kız’ında kapıdan girip kızı kurtaracak bir avcı yoktur."
+  },
+  {
+   "id": "dore-don-kisot",
+   "sanatci": "gustave-dore",
+   "ad": "Don Kişot",
+   "yazar": "Miguel de Cervantes",
+   "yil": 1863,
+   "renk": "384357",
+   "tanitim": "Sancho’nun yel değirmeni gördüğü yerde efendisi devler görür. Doré, şövalyenin gördüğü dünyayla başına gelenleri aynı yolculukta buluşturur."
+  },
+  {
+   "id": "dore-kutsal-kitap",
+   "sanatci": "gustave-dore",
+   "ad": "Kutsal Kitap",
+   "yazar": "Tours İncili",
+   "yil": 1866,
+   "renk": "654631",
+   "tanitim": "Tours’da yayımlanan büyük boy baskı için Doré iki yüzden fazla sahne çizdi. Seçki, Yaratılış’tan Pavlus’un deniz yolculuğuna uzanıyor."
+  },
+  {
+   "id": "dore-kaybolmus-cennet",
+   "sanatci": "gustave-dore",
+   "ad": "Kaybolmuş Cennet",
+   "yazar": "John Milton",
+   "yil": 1866,
+   "renk": "342d45",
+   "tanitim": "Milton destanı Âdem ile Havva’dan önce, savaşın kaybedildiği yerde başlatır. Cennetten sürülen melekler şimdi ne yapacaklarına karar vermek zorundadır."
+  },
+  {
+   "id": "dore-araf-ve-cennet",
+   "sanatci": "gustave-dore",
+   "ad": "Araf ve Cennet",
+   "yazar": "Dante Alighieri",
+   "yil": 1868,
+   "renk": "305262",
+   "tanitim": "Araf’ın tepesinde Vergilius’un görevi sona erer. Dante, yıllar önce kaybettiği Beatrice’le bu kez gökleri aşacaktır."
+  },
+  {
+   "id": "dore-londra-bir-hac",
+   "sanatci": "gustave-dore",
+   "ad": "Londra · Bir Hac",
+   "yazar": "Blanchard Jerrold",
+   "yil": 1872,
+   "renk": "403b32",
+   "tanitim": "Bir Hac alt başlıklı kitap için Jerrold ile Doré birlikte Londra’yı dolaştı. Demiryolundan bakınca yolcuların penceresi, işçi evlerinin arka avlularına açılır."
+  },
+  {
+   "id": "dore-yasli-denizcinin-ezgisi",
+   "sanatci": "gustave-dore",
+   "ad": "Yaşlı Denizcinin Ezgisi",
+   "yazar": "S. T. Coleridge",
+   "yil": 1876,
+   "renk": "233e46",
+   "tanitim": "Yaşlı denizci bir düğün konuğunu durdurur. Konuk salondan gelen müziği duysa da denizcinin öldürdüğü albatrosun hikâyesini sonuna kadar dinler."
+  },
+  {
+   "id": "dore-hacli-seferleri-tarihi",
+   "sanatci": "gustave-dore",
+   "ad": "Haçlı Seferleri Tarihi",
+   "yazar": "Joseph-François Michaud",
+   "yil": 1877,
+   "renk": "593328",
+   "tanitim": "Michaud’nun tarihini resimleyen Doré, bir vaazı dinlemek için toplananlarla aynı çağrıya uyup surların önüne gelenleri peş peşe gösterir."
+  },
+  {
+   "id": "dore-kuzgun",
+   "sanatci": "gustave-dore",
+   "ad": "Kuzgun",
+   "yazar": "Edgar Allan Poe",
+   "yil": 1884,
+   "renk": "282638",
+   "tanitim": "Lenore’u kaybeden anlatıcı, kuzgunun tek bir söz bildiğini fark eder. Yine de ona, duymaktan en çok korktuğu cevabı alacağı soruları sormayı sürdürür."
+  }
+ ]
+}

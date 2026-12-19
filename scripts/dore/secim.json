@@ -1,0 +1,549 @@
+{
+ "tablolar": [
+  {
+   "qid": "Q18938889",
+   "baslik": "Alplerde Nehir",
+   "baslikEn": "River in the Alps",
+   "yil": 1849,
+   "muze": "Strasbourg Museum of Modern and Contemporary Art",
+   "commons": "Gustave Doré-Fleuve des Alpes.jpg"
+  },
+  {
+   "qid": null,
+   "baslik": "Manzarada Bir Atlı ve Ölü At",
+   "baslikEn": "A Rider and a Dead Horse in a Landscape",
+   "yil": null,
+   "muze": "Metropolitan Museum of Art",
+   "met": "https://images.metmuseum.org/CRDImages/dp/original/DP805944.jpg",
+   "met_sayfa": "https://www.metmuseum.org/art/collection/search/343528",
+   "yerel_dosya": "scripts/dore/met/DP805944.jpg"
+  },
+  {
+   "qid": "Q136108491",
+   "baslik": "Sivastopol Önünde Bir Çıkış",
+   "baslikEn": null,
+   "yil": 1855,
+   "muze": "Nancy Okulu Müzesi",
+   "commons": "Une Sortie devant Sébastopol - Doré Gustave.png"
+  },
+  {
+   "qid": "Q125504519",
+   "baslik": "Mabille'de Bir İngiliz",
+   "baslikEn": "An Englishman at Mabille",
+   "yil": 1861,
+   "muze": "Metropolitan Museum of Art",
+   "commons": "An Englishman at Mabille (Un Anglais à Mabille), from Galerie pour Rire, no. 34 MET DP236725.jpg"
+  },
+  {
+   "qid": "Q59115057",
+   "baslik": "Dante ve Vergilius Cehennemin Dokuzuncu Çemberinde",
+   "baslikEn": "Dante and Virgil in the Ninth Circle of Hell",
+   "yil": 1861,
+   "muze": "Musée municipal de Bourg-en-Bresse",
+   "commons": "Gustave Doré - Dante et Virgile dans le neuvième cercle de l'Enfer.jpg"
+  },
+  {
+   "qid": "Q20419803",
+   "baslik": "Kırmızı Başlıklı Kız",
+   "baslikEn": "Little Red Riding Hood",
+   "yil": 1862,
+   "muze": "National Gallery",
+   "commons": "Little Red Riding Hood c.1862 by Gustave Doré, 03.jpg"
+  },
+  {
+   "qid": "Q130680611",
+   "baslik": "Paolo ve Francesca da Rimini",
+   "baslikEn": "Paolo and Francesca da Rimini",
+   "yil": 1863,
+   "muze": null,
+   "commons": "Gustave Doré - Paolo and Francesca da Rimini.jpg"
+  },
+  {
+   "qid": "Q19913054",
+   "baslik": "Basilio ile Quiteria, Don Kişot ve Sancho'yu Ağırlıyor",
+   "baslikEn": "Don Quixote and Sancho Panza Entertained by Basil and Quiteria",
+   "yil": 1863,
+   "muze": "Metropolitan Museum of Art",
+   "commons": "Don Quixote and Sancho Panza Entertained by Basil and Quiteria MET DP318275.jpg"
+  },
+  {
+   "qid": "Q18938828",
+   "baslik": "Asi Meleklerin Düşüşü",
+   "baslikEn": "The Fall of the Rebel Angels",
+   "yil": 1866,
+   "muze": "Strasbourg Museum of Modern and Contemporary Art",
+   "commons": "Gustave Doré-La chute des anges rebelles.jpg"
+  },
+  {
+   "qid": "Q3221346",
+   "baslik": "İsa Mahkemeden Çıkıyor",
+   "baslikEn": "Christ Leaving the Court",
+   "yil": 1867,
+   "muze": "Strasbourg Museum of Modern and Contemporary Art",
+   "commons": "Le Christ quittant le prétoire-Gustave Doré (3).jpg"
+  },
+  {
+   "qid": "Q23948054",
+   "baslik": "Öğle Uykusu, İspanya Anısı",
+   "baslikEn": null,
+   "yil": 1868,
+   "muze": "Ulusal Batı Sanatları Müzesi",
+   "commons": "Gustave Dore - La Siesta, Memory of Spain - Google Art Project.jpg"
+  },
+  {
+   "qid": "Q116256186",
+   "baslik": "Hristiyanlığın Paganizme Zaferi",
+   "baslikEn": "The Triumph of Christianity over Paganism",
+   "yil": 1868,
+   "muze": "Joey and Toby Tanenbaum Collection",
+   "commons": "The Triumph Of Christianity Over Paganism.Gustave Doré.jpg"
+  },
+  {
+   "qid": "Q15845534",
+   "baslik": "Andromeda",
+   "baslikEn": "Andromeda",
+   "yil": 1869,
+   "muze": "Chimei Museum",
+   "commons": "Gustave Doré Andromeda.jpg"
+  },
+  {
+   "qid": "Q3205326",
+   "baslik": "Bilmece",
+   "baslikEn": "Enigma",
+   "yil": 1871,
+   "muze": "Musée d'Orsay",
+   "commons": "L'Enigme de Gustave Doré.jpg"
+  },
+  {
+   "qid": "Q18938922",
+   "baslik": "Hristiyan Şehitler",
+   "baslikEn": "Christian Martyrs",
+   "yil": 1871,
+   "muze": "Strasbourg Museum of Modern and Contemporary Art",
+   "commons": "Gustave Doré Les Martyrs chretiens.JPG"
+  },
+  {
+   "qid": "Q114796507",
+   "baslik": "Yaralı Alsace",
+   "baslikEn": "L'Alsace meurtrie",
+   "yil": 1872,
+   "muze": null,
+   "commons": "L'Alsace meurtrie, Gustave Doré.jpg"
+  },
+  {
+   "qid": "Q3235307",
+   "baslik": "Cambazlar",
+   "baslikEn": "Les Saltimbanques",
+   "yil": 1874,
+   "muze": "Musée d'Art Roger-Quilliot",
+   "commons": "Gustave Doré Les Saltimbanques.jpg"
+  },
+  {
+   "qid": "Q28796174",
+   "baslik": "İskoç Dağlık Bölgesi",
+   "baslikEn": "Scottish Highlands",
+   "yil": 1875,
+   "muze": "Toledo Museum of Art",
+   "commons": "Gustave Doré - Scottish Highlands - Google Art Project.jpg"
+  },
+  {
+   "qid": "Q104468176",
+   "baslik": "Gözyaşı Vadisi",
+   "baslikEn": "The Vale of Tears",
+   "yil": 1883,
+   "muze": "Musée du Petit Palais",
+   "commons": "Gustave Doré - La Vallée de larmes.jpg"
+  }
+ ],
+ "kitaplar": [
+  {
+   "kitap": "Cehennem (Dante)",
+   "yil": 1861,
+   "gravurler": [
+    {
+     "baslik": "Karanlık Ormanda Kaybolan Dante",
+     "yer": "Kanto 1",
+     "commons": "Gustave Doré - Dante Alighieri - Inferno - Plate 1 (I found myself within a forest dark...).jpg",
+     "en": 2343,
+     "boy": 3062
+    },
+    {
+     "baslik": "Cehennem Kapısı: 'Bırakın Her Umudu'",
+     "yer": "Kanto 3",
+     "commons": "Gustave Doré - Dante Alighieri - Inferno - Plate 8 (Canto III - Abandon all hope ye who enter here).jpg",
+     "en": 2820,
+     "boy": 2314
+    },
+    {
+     "baslik": "Kayıkçı Kharon",
+     "yer": "Kanto 3",
+     "commons": "Gustave Doré - Dante Alighieri - Inferno - Plate 9 (Canto III - Charon).png",
+     "en": 4837,
+     "boy": 6506
+    },
+    {
+     "baslik": "Ruhların Kasırgası",
+     "yer": "Kanto 5",
+     "commons": "Gustave Doré - Dante Alighieri - Inferno - Plate 14 (Canto V - The hurricane of souls).jpg",
+     "en": 2314,
+     "boy": 2762
+    },
+    {
+     "baslik": "Francesca da Rimini",
+     "yer": "Kanto 5",
+     "commons": "Gustave Doré - Dante Alighieri - Inferno - Plate 15 (Canto V - Francesca di Rimini).jpg",
+     "en": 2314,
+     "boy": 2832
+    },
+    {
+     "baslik": "İntiharcılar Ormanı ve Harpiler",
+     "yer": "Kanto 13",
+     "commons": "Gustave Doré - The Inferno, Canto 13.jpg",
+     "en": 2249,
+     "boy": 1771
+    },
+    {
+     "baslik": "Buz Gölü Cocito",
+     "yer": "Kanto 32",
+     "commons": "Inferno Canto 32 (148619555).jpg",
+     "en": 3754,
+     "boy": 3031
+    },
+    {
+     "baslik": "Lucifer",
+     "yer": "Kanto 34",
+     "commons": "Dore Lucifer.jpg",
+     "en": 3779,
+     "boy": 3068
+    }
+   ]
+  },
+  {
+   "kitap": "Perrault Masalları",
+   "yil": 1862,
+   "gravurler": [
+    {
+     "baslik": "Parmak Çocuk",
+     "yer": "",
+     "commons": "Le Petit Poucet (136547780).jpg",
+     "en": 3889,
+     "boy": 3101
+    },
+    {
+     "baslik": "Mavi Sakal",
+     "yer": "",
+     "commons": "Barbebleue.jpg",
+     "en": 3150,
+     "boy": 3939
+    },
+    {
+     "baslik": "Uyuyan Güzel",
+     "yer": "",
+     "commons": "La Belle au Bois Dormant - first of six engravings by Gustave Doré.jpg",
+     "en": 2360,
+     "boy": 2983
+    }
+   ]
+  },
+  {
+   "kitap": "Don Kişot (Cervantes)",
+   "yil": 1863,
+   "gravurler": [
+    {
+     "baslik": "Kitaplar Arasında Aklını Yitiren Don Kişot",
+     "yer": "1. kısım, 1. bölüm",
+     "commons": "Gustave Doré - Miguel de Cervantes - Don Quixote - Part 1 - Chapter 1 - Plate 1 \"A world of disorderly notions, picked out of his books, crowded into his imagination\".jpg",
+     "en": 6456,
+     "boy": 8352
+    },
+    {
+     "baslik": "Yel Değirmenleri",
+     "yer": "1. kısım, 8. bölüm",
+     "commons": "Adventure with the Windmills.jpg",
+     "en": 5224,
+     "boy": 6520
+    },
+    {
+     "baslik": "Don Kişot Kötü Köylüye Saldırıyor",
+     "yer": "1. kısım, 4. bölüm",
+     "commons": "Cap IV Dom Quixote investe contra o ruim vilão.jpg",
+     "en": 3171,
+     "boy": 3957
+    },
+    {
+     "baslik": "Don Kişot ve Sancho",
+     "yer": "",
+     "commons": "Don Quijote Illustration by Gustave Dore VII.jpg",
+     "en": 3096,
+     "boy": 3851
+    },
+    {
+     "baslik": "Don Kişot'un Büyülenmesi",
+     "yer": "",
+     "commons": "The Enchantment of Don Quixote.jpg",
+     "en": 4360,
+     "boy": 5360
+    }
+   ]
+  },
+  {
+   "kitap": "Kutsal Kitap (La Grande Bible de Tours)",
+   "yil": 1866,
+   "gravurler": [
+    {
+     "baslik": "Tufan",
+     "yer": "Yaratılış",
+     "commons": "Gustave Doré - The Holy Bible - Plate I, The Deluge.jpg",
+     "en": 4770,
+     "boy": 6219
+    },
+    {
+     "baslik": "Işığın Yaratılışı",
+     "yer": "Yaratılış",
+     "commons": "001.The Creation of Light.jpg",
+     "en": 2317,
+     "boy": 2920
+    },
+    {
+     "baslik": "Babil Kulesi",
+     "yer": "Yaratılış",
+     "commons": "010.The Tower of Babel.jpg",
+     "en": 2297,
+     "boy": 2897
+    },
+    {
+     "baslik": "Davut Golyat'ı Öldürüyor",
+     "yer": "1. Samuel",
+     "commons": "071A.David Slays Goliath.jpg",
+     "en": 2314,
+     "boy": 2908
+    },
+    {
+     "baslik": "Danyal Aslanlar Çukurunda",
+     "yer": "Danyal",
+     "commons": "131.Daniel in the Lions' Den.jpg",
+     "en": 2292,
+     "boy": 2904
+    },
+    {
+     "baslik": "Dağdaki Vaaz",
+     "yer": "Matta",
+     "commons": "Dore Bible Sermon on the Mount.jpg",
+     "en": 2061,
+     "boy": 2781
+    },
+    {
+     "baslik": "Yahuda'nın Öpücüğü",
+     "yer": "Matta",
+     "commons": "Gustave Doré - The Holy Bible - Plate CXLI, The Judas Kiss.jpg",
+     "en": 4856,
+     "boy": 6184
+    },
+    {
+     "baslik": "Çarmıha Germe",
+     "yer": "",
+     "commons": "Gustave Doré - Crucifixion of Jesus.jpg",
+     "en": 2756,
+     "boy": 3506
+    }
+   ]
+  },
+  {
+   "kitap": "Kaybolmuş Cennet (Milton)",
+   "yil": 1866,
+   "gravurler": [
+    {
+     "baslik": "Cennetten Kovulan Şeytan",
+     "yer": "1. kitap",
+     "commons": "Paradise Lost 1.jpg",
+     "en": 959,
+     "boy": 1210
+    },
+    {
+     "baslik": "Şeytan, Günah ve Ölüm Cehennem Kapısında",
+     "yer": "2. kitap",
+     "commons": "Gustav Doré, Satan Confronting Sin and Death at the Gates of Hell, c 1880.jpg",
+     "en": 2595,
+     "boy": 3119
+    },
+    {
+     "baslik": "Göklerden Düşen Şeytan",
+     "yer": "1. kitap",
+     "commons": "Paradise Lost 12.jpg",
+     "en": 1867,
+     "boy": 2325
+    },
+    {
+     "baslik": "Gökteki Savaş",
+     "yer": "6. kitap",
+     "commons": "6-207 Now storming fury rose.jpg",
+     "en": 2322,
+     "boy": 2911
+    }
+   ]
+  },
+  {
+   "kitap": "Araf ve Cennet (Dante)",
+   "yil": 1868,
+   "gravurler": [
+    {
+     "baslik": "Ruhları Taşıyan Kayık",
+     "yer": "Araf, Kanto 2",
+     "commons": "Gustove Dore, The Divine Comedy, Purgatory, plate 79, The Boat of Souls.jpg",
+     "en": 5690,
+     "boy": 7485
+    },
+    {
+     "baslik": "Kibrin Yükü",
+     "yer": "Araf, Kanto 12",
+     "commons": "Gustove Dore, The Divine Comedy, Purgatory, plate 93, The Burden of Pride.jpg",
+     "en": 5626,
+     "boy": 7517
+    },
+    {
+     "baslik": "Dokuzuncu Gök",
+     "yer": "Cennet, Kanto 28",
+     "commons": "Gustove Dore, The Divine Comedy, Paradise, plate 133, The Ninth Heaven.jpg",
+     "en": 5578,
+     "boy": 7477
+    },
+    {
+     "baslik": "Göksel Gül",
+     "yer": "Cennet, Kanto 31",
+     "commons": "Paradiso Canto 31 (148200393).jpg",
+     "en": 3072,
+     "boy": 3791
+    }
+   ]
+  },
+  {
+   "kitap": "Londra: Bir Hac (Jerrold ile)",
+   "yil": 1872,
+   "gravurler": [
+    {
+     "baslik": "Wentworth Sokağı, Whitechapel",
+     "yer": "",
+     "commons": "Gustave Doré - Wentworth Street Whitechapel - London, a Pilgrimage.jpg",
+     "en": 1584,
+     "boy": 1957
+    },
+    {
+     "baslik": "Dudley Sokağı, Seven Dials",
+     "yer": "",
+     "commons": "Dudley St., Seven Dials Wellcome L0000881.jpg",
+     "en": 1568,
+     "boy": 1266
+    },
+    {
+     "baslik": "Newgate Hapishanesi Avlusu",
+     "yer": "",
+     "commons": "Newgate-prison-exercise-yard.jpg",
+     "en": 1370,
+     "boy": 1850
+    },
+    {
+     "baslik": "Ludgate Tepesi",
+     "yer": "",
+     "commons": "Gustave Doré - Ludgate Hill.jpg",
+     "en": 1011,
+     "boy": 1288
+    },
+    {
+     "baslik": "Afyon Tekkesi, East End",
+     "yer": "",
+     "commons": "Opium den, East end Wellcome L0000880.jpg",
+     "en": 1236,
+     "boy": 1556
+    }
+   ]
+  },
+  {
+   "kitap": "Yaşlı Denizcinin Ezgisi (Coleridge)",
+   "yil": 1876,
+   "gravurler": [
+    {
+     "baslik": "Albatros",
+     "yer": "",
+     "commons": "Rime of the Ancient Mariner-Albatross-Dore.jpg",
+     "en": 2400,
+     "boy": 3128
+    },
+    {
+     "baslik": "Buzlar Arasında Gemi",
+     "yer": "",
+     "commons": "Der Alte Matrose b 05.jpg",
+     "en": 2147,
+     "boy": 2868
+    },
+    {
+     "baslik": "Yalnız Denizci",
+     "yer": "",
+     "commons": "Der Alte Matrose b 14.jpg",
+     "en": 2126,
+     "boy": 2879
+    },
+    {
+     "baslik": "Su Yılanları",
+     "yer": "",
+     "commons": "Der Alte Matrose b 22.jpg",
+     "en": 2147,
+     "boy": 2879
+    }
+   ]
+  },
+  {
+   "kitap": "Haçlı Seferleri Tarihi (Michaud)",
+   "yil": 1877,
+   "gravurler": [
+    {
+     "baslik": "Haçlıları Coşturan Rahipler",
+     "yer": "",
+     "commons": "Priests Exhorting Crusaders.jpg",
+     "en": 2432,
+     "boy": 3011
+    },
+    {
+     "baslik": "İznik Kuşatması",
+     "yer": "",
+     "commons": "Battle of Nicea (Nice).jpg",
+     "en": 2446,
+     "boy": 2984
+    },
+    {
+     "baslik": "Muzaffer Selahaddin",
+     "yer": "",
+     "commons": "Saladin the Victorious.jpg",
+     "en": 2183,
+     "boy": 2827
+    }
+   ]
+  },
+  {
+   "kitap": "Kuzgun (Poe)",
+   "yil": 1884,
+   "gravurler": [
+    {
+     "baslik": "Kuzgun Kapıda",
+     "yer": "",
+     "commons": "Paul Gustave Dore Raven1.jpg",
+     "en": 5173,
+     "boy": 7579
+    },
+    {
+     "baslik": "Kuzgunun Gölgesi",
+     "yer": "",
+     "commons": "Dore raven shadow.jpg",
+     "en": 3208,
+     "boy": 4002
+    },
+    {
+     "baslik": "Kuzgun",
+     "yer": "",
+     "commons": "The Raven MET MM89636.jpg",
+     "en": 3257,
+     "boy": 4000
+    }
+   ]
+  }
+ ]
+}

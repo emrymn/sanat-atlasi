@@ -48,7 +48,7 @@
    "portre_en": 600,
    "ipa": {
     "dil": "fr",
-    "yazi": "[sislɛ]"
+    "yazi": "[alfʁɛd sislɛ]"
    }
   },
   "ambrogio-lorenzetti": {
@@ -206,7 +206,7 @@
   "benjamin-west": {
    "dil": "en",
    "ses": null,
-   "portre": "Benjamin West by Gilbert Stuart 1783-84.jpg",
+   "portre": "BenjaminWestNGA.gif",
    "okunus": true,
    "portre_en": 600
   },
@@ -816,6 +816,17 @@
     "yazi": "[ɡystav kuʁbɛ]"
    }
   },
+  "gustave-dore": {
+   "dil": "fr",
+   "ses": null,
+   "portre": "Photograph of Gustave Doré by Nadar, between 1856 and 1858.jpg",
+   "okunus": true,
+   "portre_en": 600,
+   "ipa": {
+    "dil": "fr",
+    "yazi": "[ɡystav dɔʁe]"
+   }
+  },
   "gustave-moreau": {
    "dil": "fr",
    "ses": null,
@@ -996,7 +1007,7 @@
    "portre_en": 600,
    "ipa": {
     "dil": "fr",
-    "yazi": "[ʒɑ̃ ɑ̃twan vato]"
+    "yazi": "[ʒɑ̃ ɑ̃twan wato]"
    }
   },
   "jean-arp": {
@@ -1149,7 +1160,7 @@
    "portre_en": 600,
    "ipa": {
     "dil": "ja",
-    "yazi": "[kä̀.t͡sɨ́.ɕi̥.kä̀ hò̞.kɯ̥̈.ꜜsä́í]"
+    "yazi": "[katsɯꜜɕi̥ka hoꜜkɯ̥sai]"
    }
   },
   "leon-battista-alberti": {
@@ -1160,7 +1171,7 @@
    "portre_en": 600,
    "ipa": {
     "dil": "it",
-    "yazi": "[leombatˈtista alˈbɛɾti]"
+    "yazi": "[leˈom batˈtista alˈbɛrti]"
    }
   },
   "leonardo-da-vinci": {
@@ -1225,7 +1236,7 @@
   "man-ray": {
    "dil": "en",
    "ses": null,
-   "portre": "Man Ray Salvador Dali (cropped).jpg",
+   "portre": "Man Ray Paris 1934.jpg",
    "okunus": true,
    "portre_en": 600
   },
@@ -1725,7 +1736,7 @@
    "portre_en": 600,
    "ipa": {
     "dil": "ja",
-    "yazi": "[ɯ̈̀.tä́.ɡä́.β̞ä́ çì.ɾó̞.ɕì.ɡè̞]"
+    "yazi": "[ɯtaɡawa çiɾoꜜɕiɡe]"
    }
   },
   "valentin-de-boulogne": {
