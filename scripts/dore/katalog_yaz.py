@@ -87,7 +87,12 @@ def main():
             rapor.append(f'girmedi · {grup} · {x["baslik"]} ({x["durum"]})')
             return
         g, anahtar, ad, oran = site_gorseli(x)
-        eser = {'baslik': x['baslik']}
+        baslik = x['baslik']
+        if x['durum'] == 'degisti':  # sitenin seçtiği başka gravür: notun sonundaki "Başlık: …" (nora-sanat donustur.mjs ile aynı)
+            m = re.search(r'Başlık:\s*([^.;]+)$', x.get('not', ''))
+            if m:
+                baslik = m.group(1).strip()
+        eser = {'baslik': baslik}
         if kitap:
             eser['yil'] = kitap['yil']
         else:
