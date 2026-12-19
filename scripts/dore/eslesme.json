@@ -144,9 +144,11 @@
      "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:La_Belle_au_Bois_Dormant_%28136548149%29.jpg",
      "gorsel": {
       "k": "commons",
-      "d": "La Belle au Bois Dormant (136548149).jpg",
+      "d": "La_Belle_au_Bois_Dormant_(136548149).jpg",
       "en": 2948,
-      "boy": 3707
+      "boy": 3707,
+      "ad": "0b2cd86a75d095ce",
+      "oran": 0.8
      },
      "durum": "tamam",
      "not": ""
@@ -157,9 +159,11 @@
      "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Little_Red_Riding_Hood_%28136547615%29.jpg",
      "gorsel": {
       "k": "commons",
-      "d": "Little Red Riding Hood (136547615).jpg",
+      "d": "Little_Red_Riding_Hood_(136547615).jpg",
       "en": 3004,
-      "boy": 3773
+      "boy": 3773,
+      "ad": "04f404b54db62d1a",
+      "oran": 0.8
      },
      "durum": "tamam",
      "not": ""
@@ -170,7 +174,9 @@
      "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Cinderella_by_Gustav_Dore_%28136548322%29.jpg",
      "gorsel": {
       "k": "commons",
-      "d": "Cinderella by Gustav Dore (136548322).jpg"
+      "d": "Cinderella_by_Gustav_Dore_(136548322).jpg",
+      "ad": "67b20f04347790d5",
+      "oran": 0.8
      },
      "durum": "kontrol",
      "not": "Dosya cam ayakkabının denendiği sahne; Doré'nin Külkedisi için tek levhası bu. Başlık görselle uyuşmuyor, kullanıcıya soruldu."
@@ -543,9 +549,11 @@
      "tasarim_kaynagi": "https://victorianweb.org/art/illustration/dore/london/11.html",
      "gorsel": {
       "k": "commons",
-      "d": "Bpt6k10470488 f72.jpg"
+      "d": "Bpt6k10470488_f72.jpg",
+      "ad": "405c1b9efca9601e",
+      "oran": 1.04
      },
-     "durum": "kontrol",
+     "durum": "tamam",
      "not": "BnF taraması f72 (karşı s.22); victorianweb 11 ile görsel olarak eşleşti. Tam boy Mac'ten inecek."
     },
     {
@@ -554,9 +562,11 @@
      "tasarim_kaynagi": "https://victorianweb.org/art/illustration/dore/london/18.html",
      "gorsel": {
       "k": "commons",
-      "d": "Bpt6k10470488 f92.jpg"
+      "d": "Bpt6k10470488_f92.jpg",
+      "ad": "895fc68d28e2c62d",
+      "oran": 0.71
      },
-     "durum": "kontrol",
+     "durum": "tamam",
      "not": "BnF f92 (karşı s.30); victorianweb 18 ile eşleşti."
     },
     {
@@ -565,9 +575,11 @@
      "tasarim_kaynagi": "https://victorianweb.org/art/illustration/dore/london/17.html",
      "gorsel": {
       "k": "commons",
-      "d": "Bpt6k10470488 f95.jpg"
+      "d": "Bpt6k10470488_f95.jpg",
+      "ad": "27408fecee91787c",
+      "oran": 1.25
      },
-     "durum": "kontrol",
+     "durum": "tamam",
      "not": "BnF f95 (s.32 bölüm sonu); victorianweb 17 ile eşleşti."
     },
     {
@@ -576,9 +588,11 @@
      "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:YCBA_London_a_Pilgrimage_06_%28cropped%29.jpg",
      "gorsel": {
       "k": "commons",
-      "d": "Bpt6k10470488 f277.jpg"
+      "d": "Bpt6k10470488_f277.jpg",
+      "ad": "87223643ddd34bd0",
+      "oran": 1.24
      },
-     "durum": "kontrol",
+     "durum": "tamam",
      "not": "BnF f277. Tasarımın YCBA dosyası açık kitap fotoğrafından kırpma; düz tarama tercih edildi."
     },
     {
@@ -587,9 +601,11 @@
      "tasarim_kaynagi": "https://victorianweb.org/art/illustration/dore/london/24.html",
      "gorsel": {
       "k": "commons",
-      "d": "Bpt6k10470488 f378.jpg"
+      "d": "Bpt6k10470488_f378.jpg",
+      "ad": "3508dbe6c6e5ec34",
+      "oran": 1.1
      },
-     "durum": "kontrol",
+     "durum": "tamam",
      "not": "BnF f378 (karşı s.158); victorianweb 24 ile eşleşti. Wellcome kopyasının yerine."
     }
    ]
@@ -607,11 +623,13 @@
      "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/the-rime-of-the-ancient-mariner",
      "gorsel": {
       "k": "commons",
-      "d": "Rime of the Ancient Mariner-Albatross-Dore.jpg",
+      "d": "Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg",
       "en": 2400,
-      "boy": 3128
+      "boy": 3128,
+      "ad": "5f4eeef03a9a3c24",
+      "oran": 0.77
      },
-     "durum": "kontrol",
+     "durum": "tamam",
      "not": "2400×3128. Levha, \"The Albatross did follow\" kıtasınındır (gemicilerin albatrosu beslediği sahne; b 08 ile aynı)."
     },
     {
@@ -620,9 +638,11 @@
      "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Dore-I_had_done_a_hellish_thing.jpg",
      "gorsel": {
       "k": "commons",
-      "d": "Der Alte Matrose b 10.jpg"
+      "d": "Der_Alte_Matrose_b_10.jpg",
+      "ad": "aea1a14e132899a9",
+      "oran": 0.77
      },
-     "durum": "kontrol",
+     "durum": "tamam",
      "not": "\"I had done a hellish thing\" levhasının büyük karşılığı: Der Alte Matrose b 10."
     },
     {
@@ -631,9 +651,11 @@
      "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_17.jpg",
      "gorsel": {
       "k": "commons",
-      "d": "Der Alte Matrose b 17.jpg",
+      "d": "Der_Alte_Matrose_b_17.jpg",
       "en": 2158,
-      "boy": 2884
+      "boy": 2884,
+      "ad": "7b5dcb5b516db522",
+      "oran": 0.78
      },
      "durum": "tamam",
      "not": ""
@@ -644,9 +666,11 @@
      "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_21.jpg",
      "gorsel": {
       "k": "commons",
-      "d": "Der Alte Matrose b 21.jpg",
+      "d": "Der_Alte_Matrose_b_21.jpg",
       "en": 2179,
-      "boy": 2900
+      "boy": 2900,
+      "ad": "05af6c80dfd312e6",
+      "oran": 0.78
      },
      "durum": "tamam",
      "not": ""
@@ -733,11 +757,13 @@
      "tasarim_kaynagi": "https://www.gutenberg.org/ebooks/17192",
      "gorsel": {
       "k": "commons",
-      "d": "Dore The Raven 1884-12.jpg",
+      "d": "Dore_The_Raven_1884-12.jpg",
       "en": 1200,
-      "boy": 1794
+      "boy": 1794,
+      "ad": "fe1c803bbe123d58",
+      "oran": 0.67
      },
-     "durum": "kontrol",
+     "durum": "tamam",
      "not": "Gutenberg i012 \"Open here I flung the shutter\" ile aynı levha, görsel olarak doğrulandı."
     },
     {
@@ -764,9 +790,11 @@
    "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Les_Oceanides_Les_Naiades_de_la_mer.jpg",
    "gorsel": {
     "k": "commons",
-    "d": "Les Oceanides Les Naiades de la mer.jpg",
+    "d": "Les_Oceanides_Les_Naiades_de_la_mer.jpg",
     "en": null,
-    "boy": null
+    "boy": null,
+    "ad": "5d9e6998131af83b",
+    "oran": 1.44
    },
    "durum": "tamam",
    "not": "Wikidata: 1860, müze yok."
@@ -793,9 +821,11 @@
    "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_Paolo_and_Francesca_da_Rimini.jpg",
    "gorsel": {
     "k": "commons",
-    "d": "Gustave Doré - Paolo and Francesca da Rimini.jpg",
+    "d": "Gustave_Doré_-_Paolo_and_Francesca_da_Rimini.jpg",
     "en": null,
-    "boy": null
+    "boy": null,
+    "ad": "f5c63dfcad99db3c",
+    "oran": 0.7
    },
    "durum": "tamam",
    "not": ""
@@ -807,9 +837,11 @@
    "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Le_Christ_quittant_le_pr%C3%A9toire-Gustave_Dor%C3%A9_%283%29.jpg",
    "gorsel": {
     "k": "commons",
-    "d": "Le Christ quittant le prétoire-Gustave Doré (3).jpg",
+    "d": "Le_Christ_quittant_le_prétoire-Gustave_Doré_(3).jpg",
     "en": null,
-    "boy": null
+    "boy": null,
+    "ad": "b0aeaa156a1d22f6",
+    "oran": 1.45
    },
    "durum": "tamam",
    "not": ""
@@ -821,9 +853,11 @@
    "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Gustave_Dore_-_La_Siesta%2C_Memory_of_Spain_-_Google_Art_Project.jpg",
    "gorsel": {
     "k": "commons",
-    "d": "Gustave Dore - La Siesta, Memory of Spain - Google Art Project.jpg",
+    "d": "Gustave_Dore_-_La_Siesta,_Memory_of_Spain_-_Google_Art_Project.jpg",
     "en": null,
-    "boy": null
+    "boy": null,
+    "ad": "784634816e3ebc56",
+    "oran": 0.68
    },
    "durum": "tamam",
    "not": "Wikidata: Ulusal Batı Sanatları Müzesi, Tokyo."
@@ -850,9 +884,11 @@
    "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:The_Triumph_Of_Christianity_Over_Paganism.Gustave_Dor%C3%A9.jpg",
    "gorsel": {
     "k": "commons",
-    "d": "The Triumph Of Christianity Over Paganism.Gustave Doré.jpg",
+    "d": "The_Triumph_Of_Christianity_Over_Paganism.Gustave_Doré.jpg",
     "en": null,
-    "boy": null
+    "boy": null,
+    "ad": "a096900e13ccda49",
+    "oran": 0.65
    },
    "durum": "tamam",
    "not": ""
@@ -864,9 +900,11 @@
    "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/andromeda-1869",
    "gorsel": {
     "k": "commons",
-    "d": "Gustave Doré Andromeda.jpg",
+    "d": "Gustave_Doré_Andromeda.jpg",
     "en": null,
-    "boy": null
+    "boy": null,
+    "ad": "03c551dd9806b48c",
+    "oran": 0.66
    },
    "durum": "tamam",
    "not": "Kaynak WikiArt yerine Commons; Wikidata: Chimei Müzesi."
@@ -908,9 +946,11 @@
    "tasarim_kaynagi": "https://www.wikiart.org/en/gustave-dore/the-enigma-1871",
    "gorsel": {
     "k": "commons",
-    "d": "L'Enigme de Gustave Doré.jpg",
+    "d": "L'Enigme_de_Gustave_Doré.jpg",
     "en": null,
-    "boy": null
+    "boy": null,
+    "ad": "8679580e3234fa2e",
+    "oran": 1.5
    },
    "durum": "tamam",
    "not": "Kaynak WikiArt yerine Commons."
@@ -951,16 +991,18 @@
   {
    "baslik": "Gözyaşı Vadisi",
    "yil": "1883",
-   "muze": "Strazburg Modern ve Çağdaş Sanat Müzesi",
+   "muze": "Petit Palais, Paris",
    "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_La_Vall%C3%A9e_de_larmes.jpg",
    "gorsel": {
     "k": "commons",
-    "d": "Gustave Doré - La Vallée de larmes.jpg",
+    "d": "Gustave_Doré_-_La_Vallée_de_larmes.jpg",
     "en": null,
-    "boy": null
+    "boy": null,
+    "ad": "4442955f069dc1a8",
+    "oran": 1.51
    },
-   "durum": "kontrol",
-   "not": "Müze çelişkisi: tasarım Strazburg diyor, Wikidata Petit Palais. Wikidata'nınki kullanılır."
+   "durum": "tamam",
+   "not": "Müze çelişkisi: tasarım Strazburg diyor, Wikidata Petit Palais. Wikidata'nınki kullanılır. Müze Wikidata'ya göre (Q-kaydı: Petit Palais)."
   },
   {
    "baslik": "İsa vali konağından ayrılırken, başka bir yorum",
@@ -969,9 +1011,11 @@
    "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_%281832-1883%29_-_Christ_Leaving_the_Praetorium_-_38_-_Glynn_Vivian_Art_Gallery.jpg",
    "gorsel": {
     "k": "commons",
-    "d": "Gustave Doré (1832-1883) - Christ Leaving the Praetorium - 38 - Glynn Vivian Art Gallery.jpg",
+    "d": "Gustave_Doré_(1832-1883)_-_Christ_Leaving_the_Praetorium_-_38_-_Glynn_Vivian_Art_Gallery.jpg",
     "en": null,
-    "boy": null
+    "boy": null,
+    "ad": "284db95e92c3c6d7",
+    "oran": 0.67
    },
    "durum": "kontrol",
    "not": "Dosya adının sonu kesik geldi, doğrulanacak."
@@ -1020,12 +1064,98 @@
   {
    "baslik": "Newgate Hapishanesi",
    "yer": "Doré · 1872",
-   "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Newgate-prison-exercise-yard.jpg"
+   "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Newgate-prison-exercise-yard.jpg",
+   "gorsel": {
+    "k": "commons",
+    "d": "Bpt6k10470488_f313.jpg"
+   },
+   "durum": "kontrol",
+   "not": "Tasarımın dosyası yerine aynı gravürün BnF taraması (f313, aday 131). Büyük kopyası henüz indirilmedi."
   },
   {
    "baslik": "Tutuklular Çemberi",
    "yer": "Van Gogh · 1890",
    "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Prison_Courtyard_(1890).jpg"
+  }
+ ],
+ "konular": [
+  {
+   "id": "dante-and-the-divine-comedy",
+   "ad": "Dante ve İlahi Komedya",
+   "grup": "Cehennem",
+   "sira": 1
+  },
+  {
+   "id": "dante-and-virgil-in-hell",
+   "ad": "Dante ve Vergilius Cehennemde",
+   "grup": "Cehennem",
+   "sira": 3
+  },
+  {
+   "id": "paolo-and-francesca",
+   "ad": "Paolo ve Francesca",
+   "grup": "Cehennem",
+   "sira": 6
+  },
+  {
+   "id": "paolo-and-francesca",
+   "ad": "Paolo ve Francesca",
+   "grup": "Tablolar ve çizimler",
+   "sira": 3
+  },
+  {
+   "id": "dante-and-the-divine-comedy",
+   "ad": "Dante ve İlahi Komedya",
+   "grup": "Araf ve Cennet",
+   "sira": 1
+  },
+  {
+   "id": "don-quixote",
+   "ad": "Don Kişot",
+   "grup": "Don Kişot",
+   "sira": 3
+  },
+  {
+   "id": "don-quixote-and-sancho-panza",
+   "ad": "Don Kişot ve Sancho Panza",
+   "grup": "Don Kişot",
+   "sira": 5
+  },
+  {
+   "id": "adam-and-eve",
+   "ad": "Âdem ile Havva",
+   "grup": "Kutsal Kitap",
+   "sira": 1
+  },
+  {
+   "id": "expulsion-from-paradise",
+   "ad": "Cennetten Kovuluş",
+   "grup": "Kutsal Kitap",
+   "sira": 2
+  },
+  {
+   "id": "cain-and-abel",
+   "ad": "Kabil ve Habil",
+   "grup": "Kutsal Kitap",
+   "sira": 3
+  },
+  {
+   "id": "entombment",
+   "ad": "İsa'nın Mezara Konuluşu",
+   "grup": "Kutsal Kitap",
+   "sira": 7
+  },
+  {
+   "id": "paradise-lost",
+   "ad": "Kaybolmuş Cennet",
+   "grup": "Kaybolmuş Cennet",
+   "sira": 1
+  },
+  {
+   "id": "perseus-and-andromeda",
+   "ad": "Perseus ve Andromeda",
+   "grup": "Tablolar ve çizimler",
+   "sira": 8
   }
  ]
 }

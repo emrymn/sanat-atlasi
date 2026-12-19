@@ -1,0 +1,163 @@
+#!/usr/bin/env python3
+"""Doré: doğrulanmış eşleşmeleri (eslesme.json) sitenin verisine yazar.
+
+  python3 scripts/dore/katalog_yaz.py
+
+- data/eserler_onbellek.json › sanatcilar["gustave-dore"]: tablolar ve kitap gravürleri. Gravürlerde
+  kitap / kitapSira / kitapYeri / konular alanları (nora-sanat Z22 sözleşmesi).
+- data/kitaplar.json: kitaplar yayın yılı sırasıyla; ad, yazar, renk, tanıtım tasarımın metinleridir.
+- data/yerel_gorseller.json, data/gorsel_oranlari.json: işlenmiş görsellerin (gorseller/k, R2 b/ d/) adları ve oranları.
+
+Yalnız durumu tamam, dusuk ya da degisti olanlar girer; kontrol ve yok girmez. Betik tekrar çalıştırılabilir.
+"""
+import hashlib
+import json
+import re
+import unicodedata
+from pathlib import Path
+
+BURASI = Path(__file__).resolve().parent
+KOK = BURASI.parents[1]
+SID = 'gustave-dore'
+QID = 'Q6682'
+KABUL = {'tamam', 'dusuk', 'degisti'}
+LISANS = {'ia': 'Kamu malı', 'commons': 'Kamu malı', 'gutenberg': 'Kamu malı', 'nga': 'CC0'}
+
+
+def slug(s):
+    s = s.replace('I', 'ı').replace('İ', 'i').lower().replace('ı', 'i')
+    s = ''.join(c for c in unicodedata.normalize('NFD', s) if not unicodedata.combining(c))
+    return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+
+
+def yil_sayisi(t):
+    m = re.search(r'(\d{4})', str(t or ''))
+    return int(m.group(1)) if m else None
+
+
+def oku(yol):
+    return json.loads(yol.read_text())
+
+
+def yaz(yol, veri):
+    """Sitenin büyük veri dosyaları gibi: tek satır, sonda satır sonu yok."""
+    yol.write_text(json.dumps(veri, ensure_ascii=False, separators=(',', ':')))
+
+
+def site_gorseli(x):
+    """eslesme gorsel → (sitenin gorsel kaydı, yerel anahtar ya da None, yerel ad, oran)."""
+    g = x['gorsel']
+    k = g['k']
+    if k == 'ia':
+        s = {'k': 'ia', 'u': g['u'], 'l': LISANS[k], 's': g['s'], 'p': 100}
+        anahtar = 'ia:' + g['u']
+    elif k == 'commons':
+        s = {'k': 'commons', 'd': g['d'], 'l': LISANS[k], 'p': 90}
+        anahtar = 'commons:' + g['d']
+    elif k == 'nga':
+        s = {'k': 'nga', 'i': g['i'], 'l': LISANS[k], 'p': 100}
+        anahtar = None
+    elif k == 'gutenberg':
+        s = {'k': 'gutenberg', 'u': g['u'], 'l': LISANS[k], 's': x['tasarim_kaynagi'], 'p': 40}
+        anahtar = None
+    else:
+        raise SystemExit('bilinmeyen görsel türü: ' + k)
+    ad = g.get('ad')
+    if ad and anahtar and hashlib.sha1(anahtar.encode()).hexdigest()[:16] != ad:
+        raise SystemExit(f'ad tutmuyor: {x["baslik"]} {anahtar} {ad}')
+    return s, (anahtar if ad else None), ad, g.get('oran')
+
+
+def main():
+    e = oku(BURASI / 'eslesme.json')
+    # Tabloların Wikidata kimliği (Commons dosyasıyla)
+    wd = {}
+    for t in oku(BURASI / 'sonuc/tablolar.json'):
+        if t.get('commons'):
+            wd[t['commons'].replace(' ', '_')] = t['qid']
+
+    konular = {}
+    for k in e['konular']:
+        konular.setdefault((k['grup'], k['sira']), []).append(k['id'])
+
+    eserler, kitaplar, yerel, oranlar, rapor = [], [], {}, {}, []
+
+    def ekle(x, grup, sira, kitap=None):
+        if x['durum'] not in KABUL or not x.get('gorsel'):
+            rapor.append(f'girmedi · {grup} · {x["baslik"]} ({x["durum"]})')
+            return
+        g, anahtar, ad, oran = site_gorseli(x)
+        eser = {'baslik': x['baslik']}
+        if kitap:
+            eser['yil'] = kitap['yil']
+        else:
+            y = yil_sayisi(x.get('yil'))
+            if y:
+                eser['yil'] = y
+            if x.get('yil') and str(x['yil']) != str(y):
+                eser['tarih'] = x['yil']
+            if x.get('muze'):
+                eser['muze'] = x['muze']
+            q = wd.get(g.get('d', ''))
+            if q:
+                eser['qid'] = q
+        eser['kaynaklar'] = [g['k']]
+        eser['gorseller'] = [g]
+        if kitap:
+            eser['kitap'] = kitap['id']
+            eser['kitapSira'] = sira
+            if x.get('yer'):
+                eser['kitapYeri'] = x['yer']
+        if konular.get((grup, sira)):
+            eser['konular'] = konular[(grup, sira)]
+        eserler.append(eser)
+        if anahtar:
+            yerel[anahtar] = ad
+            if oran:
+                oranlar[ad] = oran
+        if x['durum'] == 'dusuk':
+            rapor.append(f'düşük çözünürlük · {grup} · {x["baslik"]}')
+
+    for x in e['tablolar']:
+        ekle(x, 'Tablolar ve çizimler', e['tablolar'].index(x) + 1)
+
+    sirali = sorted(enumerate(e['kitaplar']), key=lambda p: (p[1]['yil'], p[0]))
+    for _, k in sirali:
+        kitap = {'id': 'dore-' + slug(k['ad']), 'sanatci': SID, 'ad': k['ad'], 'yazar': k['yazar'], 'yil': k['yil'],
+                 'renk': k['renk'], 'tanitim': k['tanitim']}
+        once = len(eserler)
+        for j, x in enumerate(k['eserler'], 1):
+            ekle(x, k['ad'], j, kitap)
+        if len(eserler) > once:
+            kitaplar.append(kitap)
+        else:
+            rapor.append(f'kitap girmedi (doğrulanmış gravür yok) · {k["ad"]}')
+
+    # eserler_onbellek.json
+    yol = KOK / 'data/eserler_onbellek.json'
+    ob = oku(yol)
+    ob['sanatcilar'][SID] = {'qid': QID, 'eserler': eserler}
+    yaz(yol, ob)
+
+    (KOK / 'data/kitaplar.json').write_text(json.dumps({'surum': 1, 'kitaplar': kitaplar}, ensure_ascii=False, indent=1) + '\n')
+
+    yol = KOK / 'data/yerel_gorseller.json'
+    yg = oku(yol)
+    yg['gorseller'].update(yerel)
+    yg['buyuk'] = sorted(set(yg['buyuk']) | set(yerel))
+    yaz(yol, yg)
+
+    yol = KOK / 'data/gorsel_oranlari.json'
+    go = oku(yol)
+    go['oranlar'].update(oranlar)
+    yaz(yol, go)
+
+    gravur = sum(1 for x in eserler if 'kitap' in x)
+    print(f'{len(eserler)} eser ({len(eserler) - gravur} tablo, {gravur} gravür), {len(kitaplar)} kitap, '
+          f'{sum(1 for x in eserler if x.get("konular"))} konu bağlı eser, {len(yerel)} yerel görsel')
+    for r in rapor:
+        print(' ', r)
+
+
+if __name__ == '__main__':
+    main()

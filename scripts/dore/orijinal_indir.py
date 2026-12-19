@@ -38,7 +38,7 @@ def getir(url):
 
 def commons_dosyalari():
     e = json.loads((BURASI / 'eslesme.json').read_text())
-    eserler = [x for k in e['kitaplar'] for x in k['eserler']] + e['tablolar']
+    eserler = [x for k in e['kitaplar'] for x in k['eserler']] + e['tablolar'] + e['karsilastirma']
     dosyalar = []
     for x in eserler:
         g = x.get('gorsel') or {}
