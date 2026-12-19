@@ -1067,10 +1067,12 @@
    "tasarim_kaynagi": "https://commons.wikimedia.org/wiki/File:Newgate-prison-exercise-yard.jpg",
    "gorsel": {
     "k": "commons",
-    "d": "Bpt6k10470488_f313.jpg"
+    "d": "Bpt6k10470488_f313.jpg",
+    "ad": "cb88c297bf30bc8d",
+    "oran": 0.81
    },
-   "durum": "kontrol",
-   "not": "Tasarımın dosyası yerine aynı gravürün BnF taraması (f313, aday 131). Büyük kopyası henüz indirilmedi."
+   "durum": "tamam",
+   "not": "Tasarımın dosyası yerine aynı gravürün BnF taraması (f313, aday 131), görsel olarak doğrulandı."
   },
   {
    "baslik": "Tutuklular Çemberi",

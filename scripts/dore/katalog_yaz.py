@@ -133,6 +133,14 @@ def main():
         else:
             rapor.append(f'kitap girmedi (doğrulanmış gravür yok) · {k["ad"]}')
 
+    # Karşılaştırmadaki Doré gravürü (Newgate): katalogda eser değil, yalnız yerel görsel
+    for x in e['karsilastirma']:
+        g = x.get('gorsel') or {}
+        if x.get('durum') in KABUL and g.get('ad'):
+            _, anahtar, ad, oran = site_gorseli(x)
+            yerel[anahtar] = ad
+            oranlar[ad] = oran
+
     # eserler_onbellek.json
     yol = KOK / 'data/eserler_onbellek.json'
     ob = oku(yol)
