@@ -46,6 +46,11 @@ def yaz(yol, veri):
     yol.write_text(json.dumps(veri, ensure_ascii=False, separators=(',', ':')))
 
 
+def gorsel_kimligi(g):
+    """Tam setle tasarımı eşleştirmek için: Internet Archive adresi ya da Commons dosya adı."""
+    return g.get('u') or 'commons:' + g.get('d', '').replace(' ', '_')
+
+
 def site_gorseli(x):
     """eslesme gorsel → (sitenin gorsel kaydı, yerel anahtar ya da None, yerel ad, oran)."""
     g = x['gorsel']
@@ -140,13 +145,13 @@ def main():
         once = len(eserler)
         tam = tam_setler.get(k['ad'])
         if tam:
-            tasarim = {x['gorsel']['u']: (j, x) for j, x in enumerate(k['eserler'], 1) if x.get('gorsel')}
-            eksik = set(tasarim) - {t['gorsel']['u'] for t in tam}
+            tasarim = {gorsel_kimligi(x['gorsel']): (j, x) for j, x in enumerate(k['eserler'], 1) if x.get('gorsel')}
+            eksik = set(tasarim) - {gorsel_kimligi(t['gorsel']) for t in tam}
             if eksik:
                 raise SystemExit(f'tam sette tasarımın gravürü yok: {k["ad"]} {sorted(eksik)}')
             for i, t in enumerate(tam, 1):
-                if t['gorsel']['u'] in tasarim:
-                    j, x = tasarim[t['gorsel']['u']]
+                if gorsel_kimligi(t['gorsel']) in tasarim:
+                    j, x = tasarim[gorsel_kimligi(t['gorsel'])]
                     ekle(x, k['ad'], i, kitap, konu_sira=j)
                 else:
                     ekle({**t, 'durum': 'tamam'}, k['ad'], i, kitap, konu_sira=None)
